@@ -11756,6 +11756,140 @@
           "seconds": 36.0
         }
       ]
+    },
+    {
+      "session_id": "ses_c086687f96",
+      "timestamp": "2026-12-26T16:31:06+00:00",
+      "session_type": "quick_drill",
+      "source_id": "quick_part2_5q",
+      "title": "Luyện nhanh Part 2 (Hỏi – Đáp nhanh) — 5 câu",
+      "mode": "part",
+      "duration_target_minutes": 2,
+      "total": 5,
+      "answered": 5,
+      "correct_count": 3,
+      "wrong_count": 2,
+      "accuracy_pct": 60.0,
+      "total_seconds": 156.0,
+      "avg_seconds": 31.2,
+      "by_part": {
+        "Part 2": {
+          "total": 5,
+          "answered": 5,
+          "correct": 3,
+          "wrong": 2,
+          "timed_count": 5,
+          "total_seconds": 156.0,
+          "slow_count": 2,
+          "ets_target": 22,
+          "accuracy_pct": 60.0,
+          "avg_seconds": 31.2
+        }
+      },
+      "items": [
+        {
+          "qid": "ETS23_T01_Q029",
+          "source_pack": "ets2023_t01_listening",
+          "part": "Part 2",
+          "dang_cau": "Câu hỏi yêu cầu / đề nghị (Part 2)",
+          "chosen": "B",
+          "correct": "C",
+          "is_correct": false,
+          "seconds": 67.0
+        },
+        {
+          "qid": "ETS23_T01_Q007",
+          "source_pack": "ets2023_t01_listening",
+          "part": "Part 2",
+          "dang_cau": "Câu hỏi What (Part 2)",
+          "chosen": "B",
+          "correct": "B",
+          "is_correct": true,
+          "seconds": 1.0
+        },
+        {
+          "qid": "ETS23_T01_Q021",
+          "source_pack": "ets2023_t01_listening",
+          "part": "Part 2",
+          "dang_cau": "Câu hỏi How (Part 2)",
+          "chosen": "C",
+          "correct": "C",
+          "is_correct": true,
+          "seconds": 20.0
+        },
+        {
+          "qid": "ETS23_T01_Q015",
+          "source_pack": "ets2023_t01_listening",
+          "part": "Part 2",
+          "dang_cau": "Câu hỏi lựa chọn (Part 2)",
+          "chosen": "C",
+          "correct": "A",
+          "is_correct": false,
+          "seconds": 67.0
+        },
+        {
+          "qid": "ETS23_T01_Q020",
+          "source_pack": "ets2023_t01_listening",
+          "part": "Part 2",
+          "dang_cau": "Câu hỏi Who (Part 2)",
+          "chosen": "A",
+          "correct": "A",
+          "is_correct": true,
+          "seconds": 1.0
+        }
+      ]
+    },
+    {
+      "session_id": "ses_59bdc0d4b3",
+      "timestamp": "2026-12-26T16:39:03+00:00",
+      "session_type": "quick_drill",
+      "source_id": "quick_part7_2q",
+      "title": "Luyện nhanh Part 7 (Đọc hiểu đoạn văn) — 1 bài · 2 câu",
+      "mode": "part",
+      "duration_target_minutes": 2,
+      "total": 2,
+      "answered": 2,
+      "correct_count": 1,
+      "wrong_count": 1,
+      "accuracy_pct": 50.0,
+      "total_seconds": 15.0,
+      "avg_seconds": 7.5,
+      "by_part": {
+        "Part 7": {
+          "total": 2,
+          "answered": 2,
+          "correct": 1,
+          "wrong": 1,
+          "timed_count": 2,
+          "total_seconds": 15.0,
+          "slow_count": 0,
+          "ets_target": 60,
+          "accuracy_pct": 50.0,
+          "avg_seconds": 7.5
+        }
+      },
+      "items": [
+        {
+          "qid": "ETS23_T01_Q147",
+          "source_pack": "ets2023_t01_reading",
+          "part": "Part 7",
+          "dang_cau": "Suy luận / Paraphrase (Part 7)",
+          "chosen": "B",
+          "correct": "A",
+          "is_correct": false,
+          "seconds": 14.0
+        },
+        {
+          "qid": "ETS23_T01_Q148",
+          "source_pack": "ets2023_t01_reading",
+          "part": "Part 7",
+          "dang_cau": "Chi tiết cụ thể (Part 7)",
+          "chosen": "B",
+          "correct": "B",
+          "is_correct": true,
+          "seconds": 1.0
+        }
+      ]
     }
   ],
   "pack_status": {

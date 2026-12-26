@@ -17,8 +17,7 @@ import zipfile
 from pathlib import Path
 from typing import Any
 
-from toeic_web import runtime_paths
-from toeic_web.server import create_server
+import toeic_ota_loader
 
 _LOCK = threading.RLock()
 _SERVER: Any | None = None
@@ -120,21 +119,33 @@ def start_server(
         os.environ["TOEIC_BUNDLE_ROOT"] = str(resolved_bundle)
         os.environ["TOEIC_DATA_DIR"] = str(resolved_data)
 
-        paths = runtime_paths.resolve_runtime_paths(
-            plan_dir=resolved_bundle / "toeic_plan",
-            data_dir=resolved_data,
-            seed_writable=True,
-        )
-        server = create_server(
-            host=host,
-            port=port,
-            plan_dir=paths.plan_dir,
-            error_log_path=paths.error_log_path,
-            history_path=paths.history_path,
-            vocab_path=paths.vocab_path,
-            sync_config_path=paths.sync_config_path,
-            override_static_dir=paths.override_static_dir,
-            ota_state_path=paths.ota_state_path,
+        def _boot_server(_ota_info: dict[str, Any]) -> Any:
+            from toeic_web import runtime_paths
+            from toeic_web.server import create_server
+
+            paths = runtime_paths.resolve_runtime_paths(
+                plan_dir=resolved_bundle / "toeic_plan",
+                data_dir=resolved_data,
+                seed_writable=True,
+            )
+            return create_server(
+                host=host,
+                port=port,
+                plan_dir=paths.plan_dir,
+                bundled_plan_dir=paths.bundled_plan_dir,
+                error_log_path=paths.error_log_path,
+                history_path=paths.history_path,
+                vocab_path=paths.vocab_path,
+                sync_config_path=paths.sync_config_path,
+                override_static_dir=paths.override_static_dir,
+                override_runtime_dir=paths.override_runtime_dir,
+                ota_state_path=paths.ota_state_path,
+            )
+
+        server = toeic_ota_loader.boot_with_ota_fallback(
+            resolved_data,
+            resolved_bundle,
+            _boot_server,
         )
         bound_host, bound_port = server.server_address[:2]
         display_host = "127.0.0.1" if bound_host in {"0.0.0.0", ""} else bound_host

@@ -2,7 +2,7 @@
   "meta": {
     "version": "1.0",
     "created_at": "2026-12-23T17:25:10+00:00",
-    "updated_at": "2026-12-25T12:15:17+00:00",
+    "updated_at": "2026-12-26T16:40:32+00:00",
     "base_date": "2026-12-24",
     "sr_intervals_days": [
       1,
@@ -90,8 +90,8 @@
       "single_part_sec_per_q": 301.49,
       "ets_target_sec_per_q": 58.0,
       "sample_insufficient": false,
-      "live_logged_correct": 1,
-      "live_logged_wrong": 3
+      "live_logged_correct": 2,
+      "live_logged_wrong": 4
     }
   },
   "items": {
@@ -4757,6 +4757,37 @@
           "date": "2026-12-25",
           "result": "wrong",
           "chosen": "D"
+        }
+      ]
+    },
+    "ETS23_T01_Q147": {
+      "id": "ETS23_T01_Q147",
+      "part": "Part 7",
+      "dang_cau": "Suy luận / Paraphrase (Part 7)",
+      "de_bai": "What is indicated about Harbis Stationery Store? || A. It provides materials for students. | B. It has stores in multiple locations. | C. It is celebrating an anniversary. | D. It provides free shipping for online orders.",
+      "toi_chon": "B",
+      "dap_an_dung": "A",
+      "nguyen_nhan_sai": "sai khi luyện đề",
+      "giai_doan": "Live Practice",
+      "de_thi": "",
+      "cau_so": "",
+      "source_ids": [
+        "ETS23_T01_Q147"
+      ],
+      "active": true,
+      "graduated": false,
+      "mistake_count": 1,
+      "streak_correct": 0,
+      "sr_stage_index": 0,
+      "next_review_date": "2026-12-27",
+      "priority_tier": "★",
+      "repetition_weight": 1.0,
+      "needs_sister_question": false,
+      "history": [
+        {
+          "date": "2026-12-26",
+          "result": "wrong",
+          "chosen": "B"
         }
       ]
     }

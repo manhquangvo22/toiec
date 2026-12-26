@@ -10,6 +10,8 @@ sync_config.json
 toeic_web/sync_config.json
 ota_state.json
 toeic_web/ota_state.json
+translation_cache.json
+toeic_web/translation_cache.json
 *.jks
 *.keystore
 *.p12
@@ -32,4 +34,5 @@ packaging/android/app/src/main/assets/toeic_bundle.zip
 packaging/android/app/src/main/assets/bundle_fingerprint.txt
 packaging/android/app/src/main/python/toeic_web/
 packaging/android/app/src/main/python/toeic_android_boot.py
+packaging/android/app/src/main/python/toeic_ota_loader.py
 packaging/android/app/src/main/res/mipmap-*/ic_launcher*.png

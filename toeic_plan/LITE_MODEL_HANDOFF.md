@@ -14,10 +14,10 @@
 
 | Nhóm / Bộ bài | File chính trong `toeic_plan/` | Nội dung trọng tâm |
 |---|---|---|
-| **Tuần 1–4 (GĐ 1)** | `week1..week4_{exercises,answers_and_explanations}.md` | Ngữ pháp lõi P5, Phá bẫy P2, khởi động Vocab/P4/P6 |
-| **GĐ 2 & Chuyên sâu** | `phase2_part5_vocab_*`, `phase2_part4_part6_*`, `phase2_part3_*`, `phase2_part7_*` *(+ `week5..9_*`, `part1..7_*`, `mock_reading_*`)* | 6 chủ điểm Vocab P5, P4 Tel/Implied/Graphic, P6 Điền câu, P3 & P7 tốc độ/đa đoạn |
-| **SR & Biến thể** | `sr_review_pack_{exercises,answers_and_explanations}.md` | 24 câu biến thể (3 sister `A1_Q112 ★★` + 14 due `24/12` + 7 phòng tái phạm kho cũ) |
-| **Sổ tay & Audio** | `personal_cheat_sheet.md` · `audio_players/*.html` | Công thức 121 lỗi, 120+ collocation, 6 bẫy P2; trình phát nghe 1 lần không tua |
+| **Tuần 1–10 (Reading)** | `week1, week3..week10_{exercises,answers_and_explanations}.md` | Ngữ pháp lõi P5, Collocation, Part 6 Điền câu |
+| **GĐ 2 & Chuyên sâu Reading** | `phase2_part5_vocab_*`, `phase2_part4_part6_*`, `phase2_part7_*`, `part5_grammar_mastery_*`, `part7_*`, `mock_reading_*` | 6 chủ điểm Vocab P5, P6 Điền câu, P7 tốc độ/đa đoạn |
+| **Kho đề ETS thật (Listening + Reading)** | `packs/ets2021..2025_*.json` · `ets_audio/ets2021_t01..05.mp3`, `ets2023_t01..10.mp3` | 100% Listening Part 2–4 dùng giọng gốc ETS MP3; Reading ETS 2021–2025 |
+| **SR & Sổ tay** | `sr_review_pack_*` · `personal_cheat_sheet.md` | 22 câu biến thể Reading; công thức 121 lỗi, 120+ collocation |
 
 ## 3. Lệnh CLI 1 dòng (chỉ chạy lệnh, không đọc JSON!)
 ```bash

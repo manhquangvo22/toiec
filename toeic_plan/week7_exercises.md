@@ -1,18 +1,16 @@
-# BỘ ĐỀ LUYỆN TẬP TOEIC TUẦN 7 — FILE ĐỀ RIÊNG (51 CÂU)
+# BỘ ĐỀ LUYỆN TẬP TOEIC TUẦN 7 — FILE ĐỀ RIÊNG (36 CÂU)
 
-> **Nguyên tắc làm bài:** File này **CHỈ CHỨA ĐỀ BÀI (không có đáp án, gợi ý hay transcript)** để bạn làm bài bấm giờ nghiêm túc đúng chuẩn phòng thi theo đúng lộ trình **Tuần 7 (`08/02–14/02`)** trong `study_plan.md`.
-> - **Listening (Phần 2 — Part 4):** Tuyệt đối **nghe 1 lần liên tục, không dừng/tua**. Trước mỗi bài nói, dành 15–20 giây đọc trước 3 câu hỏi và gạch chân câu trích dẫn hàm ý (`"..."`). Nhờ người đọc / công cụ TTS đọc phần transcript đặt riêng trong file đáp án (không nhìn chữ khi nghe).
-> - **Reading (Phần 1 & Phần 3):** Bấm đồng hồ đếm ngược đúng mốc thời gian quy định. Hết giờ phải dừng bút và khoanh chốt toàn bộ.
-> - Sau khi làm xong từng phần, mở file **[Đáp án & Giải thích chi tiết Tuần 7](week7_answers_and_explanations.md)** để chấm điểm, đọc transcript Part 4 và chữa sâu từng phương án nhiễu.
+> **Nguyên tắc làm bài:** File này **CHỈ CHỨA ĐỀ BÀI (không có đáp án hay gợi ý)** để bạn làm bài bấm giờ nghiêm túc đúng chuẩn phòng thi theo đúng lộ trình **Tuần 7 (`08/02–14/02`)** trong `study_plan.md`.
+> - **Reading (Phần 1 & Phần 2):** Bấm đồng hồ đếm ngược đúng mốc thời gian quy định. Hết giờ phải dừng bút và khoanh chốt toàn bộ.
+> - Sau khi làm xong từng phần, mở file **[Đáp án & Giải thích chi tiết Tuần 7](week7_answers_and_explanations.md)** để chấm điểm và chữa sâu từng phương án nhiễu.
 
 ## Bảng cấu trúc & Thời gian bấm giờ Tuần 7 (`08/02–14/02`)
 
 | Phần | Lịch theo `study_plan.md` | Nội dung trọng tâm | Số câu | Thời gian bấm giờ | Mục tiêu tốc độ |
 |---|---|---|---:|---|---|
 | **Phần 1** | T2 & T3 (`08–09/02`) | **Part 5** — Từ vựng & Collocation *Sản xuất, Bảo trì & Kỹ thuật* + Bẫy từ loại | 20 | **8 phút** | `≤ 24 giây/câu` |
-| **Phần 2** | T4 & T5 (`10–11/02`) | **Part 4** — *Hàm ý câu nói (Implied Meaning)*: giọng điệu & ngữ cảnh trước/sau (5 bài nói × 3 câu) | 15 | **8 phút** *(nghe 1 lần)* | Không pause/replay |
-| **Phần 3** | T6 (`12/02`) | **Part 6** — *Điền câu (3)*: 2 Email + 2 Article (4 đoạn × 4 câu) | 16 | **10 phút** | `≤ 37,5 giây/câu` (`≤ 40s/câu`) |
-| **TỔNG** | **Tuần 7** | **100% câu biên soạn mới chuẩn format ETS TOEIC** | **51** | **26 phút** *(chưa tính chữa bài)* | Chuẩn hóa tốc độ GĐ 2 |
+| **Phần 2** | T6 (`12/02`) | **Part 6** — *Điền câu (3)*: 2 Email + 2 Article (4 đoạn × 4 câu) | 16 | **10 phút** | `≤ 37,5 giây/câu` (`≤ 40s/câu`) |
+| **TỔNG** | **Tuần 7** | **100% câu Reading (Part 5 & Part 6) biên soạn mới chuẩn format ETS TOEIC** | **36** | **18 phút** *(chưa tính chữa bài)* | Chuẩn hóa tốc độ GĐ 2 |
 
 ---
 
@@ -141,113 +139,7 @@
 
 ---
 
-## PHẦN 2 — Part 4: Hàm ý câu nói (Implied Meaning — giọng điệu & ngữ cảnh trước/sau) (15 câu)
-*Bấm giờ: **8 phút** (5 bài nói × 3 câu = 15 câu · **Nghe 1 lần liên tục, tuyệt đối không dừng/tua**).*  
-*Lưu ý: Đọc trước 3 câu hỏi của từng bài nói trong 15–20 giây. Chú ý câu trích dẫn trong dấu ngoặc kép (`"..."`) và lắng nghe kỹ **câu đứng ngay trước & ngay sau** câu trích dẫn đó để suy ra ý định thật của người nói — tránh bẫy hiểu theo nghĩa đen từng từ!*
-
-### Bài nói 1 — Questions 1–3 refer to the following telephone message.
-
-**1. [`W7_P4_Q01`]** Why is the speaker calling Ms. Park?
-- (A) To confirm a delivery of refrigerated produce
-- (B) To provide a price quote for a new warehouse
-- (C) To give an update on an equipment repair
-- (D) To complain about an overdue service invoice
-
-**2. [`W7_P4_Q02`]** What does the speaker imply when he says, "your backup cooling unit is doing all the heavy lifting"?
-- (A) The backup unit needs to be relocated to a larger room.
-- (B) The backup system is currently handling the entire cooling load.
-- (C) The warehouse staff installed a new compressor motor.
-- (D) The replacement part is too heavy for one technician to carry.
-
-**3. [`W7_P4_Q03`]** What does the speaker ask the warehouse staff to do?
-- (A) Minimize how often the storage doors are opened
-- (B) Turn off the main cooler until Thursday afternoon
-- (C) Contact the regional distributor directly
-- (D) Meet the technician at the loading dock tomorrow
-
-### Bài nói 2 — Questions 4–6 refer to the following excerpt from a meeting.
-
-**4. [`W7_P4_Q04`]** What problem has Line 2 experienced since last Monday?
-- (A) Several employees have arrived late for the afternoon shift.
-- (B) The packaging machines have been jamming frequently.
-- (C) The supplier failed to deliver aluminum foil on time.
-- (D) Production costs have increased by fifteen percent.
-
-**5. [`W7_P4_Q05`]** What are line operators instructed to do every thirty minutes?
-- (A) Check the heat-seal rollers for residue
-- (B) Submit an output report to the procurement manager
-- (C) Replace the foil rolls on the conveyor belt
-- (D) Lower the temperature on the sealing machines
-
-**6. [`W7_P4_Q06`]** What does the speaker mean when she says, "until Friday, we're just going to have to make do"?
-- (A) The factory will close early on Friday for machine repairs.
-- (B) Operators must work overtime to finish Friday's shipments.
-- (C) The team will have to assemble a new sealing machine themselves.
-- (D) Staff must continue using the current foil for the rest of the week.
-
-### Bài nói 3 — Questions 7–9 refer to the following announcement.
-
-**7. [`W7_P4_Q07`]** Why will the east freight elevator be out of service tomorrow?
-- (A) Its electrical control panel needs an upgrade.
-- (B) Some of its supporting cables are worn out.
-- (C) A quarterly safety inspection is scheduled for tomorrow.
-- (D) A warehouse cart damaged the elevator doors.
-
-**8. [`W7_P4_Q08`]** Why does the speaker say, "I know how busy the receiving dock gets on Wednesdays"?
-- (A) To request extra loading staff for Wednesday afternoon
-- (B) To complain that delivery drivers rarely follow the schedule
-- (C) To acknowledge that the elevator outage could disrupt deliveries
-- (D) To explain why the safety inspection was moved to Tuesday
-
-**9. [`W7_P4_Q09`]** What are listeners asked to do today?
-- (A) Move all warehouse carts to the east wing
-- (B) Cancel shipments arriving before 2:00 P.M.
-- (C) Reserve the west service lift in advance
-- (D) Inform delivery drivers to use a different unloading bay
-
-### Bài nói 4 — Questions 10–12 refer to the following tour information.
-
-**10. [`W7_P4_Q10`]** What are visitors asked to do before entering the assembly floor?
-- (A) Put on protective equipment
-- (B) Store their bags in a hallway locker
-- (C) Sign a visitor confidentiality form
-- (D) Meet the chief solar engineer
-
-**11. [`W7_P4_Q11`]** What does the speaker imply when she says, "Don't expect to walk right up to the robots, though"?
-- (A) The robotic arms will be turned off during the tour.
-- (B) Visitors cannot enter the glass-coating room directly.
-- (C) The assembly floor is undergoing routine cleaning today.
-- (D) Tour participants are not permitted to take photographs.
-
-**12. [`W7_P4_Q12`]** What takes place at the outdoor testing yard?
-- (A) Completed solar panels are packed for overseas shipping.
-- (B) Robotic arms are calibrated by factory technicians.
-- (C) Finished panels are checked for weather resistance.
-- (D) Raw glass sheets are washed before coating.
-
-### Bài nói 5 — Questions 13–15 refer to the following news report.
-
-**13. [`W7_P4_Q13`]** What is the news report mainly about?
-- (A) A factory expansion by a local manufacturing firm
-- (B) A merger between two commercial aircraft makers
-- (C) A safety recall affecting aerospace components
-- (D) A training program hosted by a Westbridge college
-
-**14. [`W7_P4_Q14`]** What will be available on Crestline Toolworks' Web site this Friday?
-- (A) Architectural drawings of the new factory wing
-- (B) A recording of the CEO's press conference
-- (C) Listings for upcoming technical job openings
-- (D) A catalog of aerospace machining equipment
-
-**15. [`W7_P4_Q15`]** What does the speaker mean when he says, "the existing facility has been bursting at the seams"?
-- (A) The building's exterior walls need urgent structural repairs.
-- (B) Several newly hired technicians have resigned since autumn.
-- (C) The plant's shipping containers are arriving damaged.
-- (D) The current plant does not have enough space for its growing orders.
-
----
-
-## PHẦN 3 — Part 6: Điền câu (3) — Dạng Email & Article tốc độ `≤ 40s/câu` (16 câu)
+## PHẦN 2 — Part 6: Điền câu (3) — Dạng Email & Article tốc độ `≤ 40s/câu` (16 câu)
 *Bấm giờ: **10 phút** (4 đoạn × 4 câu = 16 câu · mục tiêu `≤ 37,5 giây/câu`, mỗi đoạn tối đa **2 phút 30 giây**).*  
 *Chiến thuật: Với câu điền từ/ngữ pháp, quét nhanh cấu trúc câu chứa chỗ trống (15–20s). Với câu điền cả câu, đọc kỹ **câu ngay trước + câu ngay sau** chỗ trống để bắt đại từ quy chiếu (`this, these, the software, such`) và mạch logic nhân quả/tương phản.*
 

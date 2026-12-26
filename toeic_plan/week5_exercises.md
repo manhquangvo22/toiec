@@ -1,8 +1,7 @@
-# BỘ ĐỀ LUYỆN TẬP TOEIC TUẦN 5 — FILE ĐỀ RIÊNG (51 CÂU)
+# BỘ ĐỀ LUYỆN TẬP TOEIC TUẦN 5 — FILE ĐỀ RIÊNG (36 CÂU READING)
 
-> **Nguyên tắc làm bài (Giai đoạn 2 — Tuần 5: `25/01 – 31/01`):** File này **CHỈ CHỨA ĐỀ BÀI (không có đáp án, gợi ý hay transcript)** để bạn làm bài bấm giờ nghiêm túc đúng chuẩn phòng thi.
-> - Sau khi hoàn thành từng phần và chốt đáp án, mở file **[Đáp án, Transcript & Giải thích chi tiết Tuần 5](week5_answers_and_explanations.md)** để chấm điểm, nghe lại/soi transcript Part 4 và chữa sâu từng phương án nhiễu.
-> - **Nguyên tắc Listening (Phần 2 — Part 4):** Trước khi nghe mỗi tin nhắn thoại, tận dụng 15–20 giây để đọc lướt 3 câu hỏi và gạch chân từ khóa (*ai / tại sao / mấy giờ / thay đổi gì / yêu cầu gì*). **Nghe đúng 1 lần liên tục, tuyệt đối không dừng hay tua lại audio** (bạn có thể nhờ công cụ TTS đọc phần transcript ở file đáp án mà không nhìn chữ, hoặc nhờ người đọc 1 lần với tốc độ tự nhiên ~140–150 từ/phút).
+> **Nguyên tắc làm bài (Giai đoạn 2 — Tuần 5: `25/01 – 31/01`):** File này **CHỈ CHỨA ĐỀ BÀI (không có đáp án hay gợi ý)** để bạn làm bài bấm giờ nghiêm túc đúng chuẩn phòng thi.
+> - Sau khi hoàn thành từng phần và chốt đáp án, mở file **[Đáp án & Giải thích chi tiết Tuần 5](week5_answers_and_explanations.md)** để chấm điểm và chữa sâu từng phương án nhiễu.
 > - **Nguyên tắc Reading (Phần 1 & Phần 3):** Bấm đồng hồ đếm ngược đúng ngưỡng mục tiêu Giai đoạn 2 (**Part 5 ≤ 24s/câu**, **Part 6 ≤ 45s/câu**). Quá giờ phải dừng bút và khoanh chốt.
 > - Mọi câu làm sai hãy ghi nhận ngay bằng skill `toeic-error-tracker` (`sr_engine.py log`) để đưa vào hàng đợi lặp lại ngắt quãng `1–3–7–14` ngày.
 
@@ -11,9 +10,8 @@
 | Phần | Lịch theo `study_plan.md` | Nội dung trọng tâm | Số câu | Thời gian bấm giờ | Ngưỡng tốc độ mục tiêu |
 |---|---|---|---:|---|---|
 | **Phần 1** | T2 & T3 (`25–26/01`) + Trộn dạng T7 | **Part 5 — Từ vựng & Collocation:** Mua sắm, Đơn hàng, Vận chuyển | 20 | **8 phút** | ≤ 24 giây/câu |
-| **Phần 2** | T4 & T5 (`27–28/01`) + Trộn dạng T7 | **Part 4 — Telephone Message (2):** Chi tiết & Thay đổi lịch *(5 tin nhắn thoại × 3 câu)* | 15 | **8 phút** *(nghe 1 lần)* | Nghe liên tục 100%, không tua |
 | **Phần 3** | T6 (`29/01`) + Trộn dạng T7 | **Part 6 — Điền câu (2):** Dạng Memo nội bộ *(4 đoạn Memo × 4 câu)* | 16 | **12 phút** | ≤ 45 giây/câu |
-| **TỔNG** | **Tuần 5 (`25/01 – 31/01`)** | **100% câu biên soạn mới chuẩn format ETS TOEIC** | **51** | **28 phút làm bài** | *(+ ~22 phút chữa bài)* |
+| **TỔNG** | **Tuần 5 (`25/01 – 31/01`)** | **100% câu Reading (Part 5 & Part 6) biên soạn mới chuẩn format ETS TOEIC** | **36** | **20 phút làm bài** | *(+ ~15 phút chữa bài)* |
 
 ---
 
@@ -139,113 +137,6 @@
 - (B) doubt
 - (C) bulk
 - (D) transit
-
----
-
-## PHẦN 2 — Part 4: Telephone Message (2) — Chi tiết & Thay đổi lịch
-*Bấm giờ: **8 phút** (5 bài tin nhắn thoại × 3 câu = 15 câu · **Nghe 1 lần liên tục, không dừng/tua lại**)*
-
-> **Hướng dẫn thực chiến:** File đề chỉ hiển thị câu hỏi và 4 phương án A/B/C/D đúng như tờ đề thi thật. Đọc nhanh 3 câu hỏi trước khi bật âm thanh cho từng tin nhắn thoại (sử dụng bản ghi âm/TTS tạo từ phần Transcript trong file đáp án mà không nhìn chữ). Sau khi hoàn thành cả 15 câu mới mở file đáp án để đối chiếu và soi transcript.
-
-### Tin nhắn thoại 1 — Questions 1–3 refer to the following telephone message.
-
-**1. [`W5_P4_Q01`]** Why is the speaker calling?
-- (A) To confirm the color of twelve chairs
-- (B) To request payment for a recent delivery
-- (C) To inform the listener of a changed delivery date
-- (D) To complain about a locked loading dock
-
-**2. [`W5_P4_Q02`]** What caused the schedule adjustment?
-- (A) Utility construction on a nearby road
-- (B) A mechanical issue with a delivery truck
-- (C) A request from the listener's building manager
-- (D) A delay at the furniture warehouse
-
-**3. [`W5_P4_Q03`]** What is Ms. Alvarez asked to do if Thursday at 10:00 A.M. is inconvenient?
-- (A) Pick up the chairs at the warehouse
-- (B) Send an e-mail to Brian Cho
-- (C) Meet the driver on Alderbrook Avenue
-- (D) Contact the dispatch office before 5:00 P.M.
-
-### Tin nhắn thoại 2 — Questions 4–6 refer to the following telephone message.
-
-**4. [`W5_P4_Q04`]** According to the message, when will the catering staff now arrange the food?
-- (A) At 10:00 A.M.
-- (B) At 12:30 P.M.
-- (C) At 12:00 P.M.
-- (D) At 1:00 P.M.
-
-**5. [`W5_P4_Q05`]** What change is the speaker making to the order?
-- (A) Replacing one type of bread with another
-- (B) Charging an extra fee for specialty items
-- (C) Removing vegetarian dishes from the buffet
-- (D) Reducing the number of serving tables
-
-**6. [`W5_P4_Q06`]** What does the speaker ask Mr. Kapoor to send?
-- (A) A revised schedule for the keynote speech
-- (B) A signed catering invoice
-- (C) An updated number of vegetarian guests
-- (D) Directions to the luncheon venue
-
-### Tin nhắn thoại 3 — Questions 7–9 refer to the following telephone message.
-
-**7. [`W5_P4_Q07`]** What kind of company does the speaker most likely work for?
-- (A) An architectural design studio
-- (B) A medical equipment supplier
-- (C) A commercial moving service
-- (D) A printing-machine service provider
-
-**8. [`W5_P4_Q08`]** Why is the speaker proposing a 9:30 A.M. appointment?
-- (A) The listener requested an earlier morning visit.
-- (B) The originally assigned technician is delayed on another job.
-- (C) A replacement part will not arrive until the afternoon.
-- (D) The service center closes at two o'clock tomorrow.
-
-**9. [`W5_P4_Q09`]** What should the listener's staff do before the technician arrives?
-- (A) Remove items from the space surrounding the plotter
-- (B) Turn off the building's main power switch
-- (C) Print a test page for the technician to inspect
-- (D) Reserve a parking spot outside the hospital
-
-### Tin nhắn thoại 4 — Questions 10–12 refer to the following telephone message.
-
-**10. [`W5_P4_Q10`]** Why was the event moved to Ballroom B?
-- (A) The Cedar Room is undergoing floor renovations.
-- (B) The projector in the original room stopped working.
-- (C) More people registered than originally planned.
-- (D) Dr. Kowalski requested a room closer to the lobby.
-
-**11. [`W5_P4_Q11`]** What will be completed by 7:30 A.M. on Monday?
-- (A) Attendee badge registration
-- (B) Audiovisual equipment setup
-- (C) Placement of lobby directional signs
-- (D) Breakfast catering delivery
-
-**12. [`W5_P4_Q12`]** What does the speaker ask Dr. Kowalski to provide by Friday afternoon?
-- (A) A revised list of 110 attendee names
-- (B) Extra wireless microphones for the speakers
-- (C) Confirmation of the second-floor room rate
-- (D) The final names of the conference sessions
-
-### Tin nhắn thoại 5 — Questions 13–15 refer to the following telephone message.
-
-**13. [`W5_P4_Q13`]** What problem is the speaker experiencing?
-- (A) Bad weather has postponed her flight.
-- (B) Her suitcase was misplaced at the Denver airport.
-- (C) A client canceled the evening dinner.
-- (D) Traffic in Vancouver is heavier than normal.
-
-**14. [`W5_P4_Q14`]** What time is the dinner with Pacific BioLabs now scheduled to begin?
-- (A) At 5:15 P.M.
-- (B) At 6:30 P.M.
-- (C) At 7:30 P.M.
-- (D) At 7:00 P.M.
-
-**15. [`W5_P4_Q15`]** What does the speaker tell Kevin to do?
-- (A) Call Pacific BioLabs to confirm the reservation
-- (B) Wait for her at the hotel instead of driving to the airport
-- (C) Pick her up at the Vancouver arrivals gate at 5:15 P.M.
-- (D) Book a taxi for her from the hotel to the restaurant
 
 ---
 
@@ -416,4 +307,4 @@
 
 ---
 
-*Hết đề Tuần 5 (51 câu). Sau khi bấm giờ và khoanh chốt toàn bộ đáp án, mở file **[week5_answers_and_explanations.md](week5_answers_and_explanations.md)** để chấm điểm, đọc transcript Part 4 và chữa chi tiết.*
+*Hết đề Tuần 5 (36 câu Reading). Sau khi bấm giờ và khoanh chốt toàn bộ đáp án, mở file **[week5_answers_and_explanations.md](week5_answers_and_explanations.md)** để chấm điểm và chữa chi tiết.*

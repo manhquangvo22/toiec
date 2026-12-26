@@ -4,7 +4,7 @@
   "title": "ETS Summer 2021 — Test 01 (Listening Part 3–4)",
   "category": "Kho đề ETS 2021",
   "source": "ETS SUMMER 2021/LC-scipt.pdf (Test 01)",
-  "intro_md": "Bộ đề Nghe Part 3–4 chuẩn ETS Summer 2021 Test 01 (60 câu · Part 3: 39 câu, Part 4: 21 câu). Đáp án khóa 100% theo bảng Answer Key gốc ETS 2021 kèm transcript tiếng Anh chuẩn và giải thích chi tiết tiếng Việt.",
+  "intro_md": "Bộ đề Nghe Part 3–4 chuẩn ETS Summer 2021 Test 01 (51 câu · Part 3: 39 câu, Part 4: 12 câu). Đáp án khóa 100% theo bảng Answer Key gốc ETS 2021 kèm transcript tiếng Anh chuẩn và giải thích chi tiết tiếng Việt.",
   "sections": [
     {
       "title": "Part 3 — Conversations (Hội thoại) (Câu 32–70)",
@@ -754,7 +754,7 @@
       ]
     },
     {
-      "title": "Part 4 — Talks (Bài nói ngắn) (Câu 71–100)",
+      "title": "Part 4 — Talks (Bài nói ngắn) (Câu 71–82)",
       "part_hint": "Part 4",
       "questions": [
         {
@@ -983,177 +983,6 @@
           "dang_cau": "Chi tiết (Nhắc nhở mang theo)",
           "explanation_md": "- **Dịch nghĩa:** Người nói nhắc nhở người nghe mang theo thứ gì? (A) Một chiếc ô (B) Một đôi giày thoải mái (C) Một thẻ định danh (D) Một biên lai thanh toán.\n- **Giải thích:** Ở câu cuối, hướng dẫn viên dặn dò: *\"Finally, don't forget to bring your tour ID card with you everywhere we go, so that you can get the discounts and perks...\"* (đừng quên mang theo thẻ nhận diện đoàn du lịch ở mọi nơi để được hưởng ưu đãi). *\"Tour ID card\"* tương ứng với *\"An identification card\"*.\n- **Loại trừ:** (A) ô/dù, (B) giày êm chân, và (D) hóa đơn thanh toán đều không được nhắc đến trong lời dặn.",
           "transcript_md": "**Speakers:** Woman (UK)\n#### Transcript\nIt's almost the end of our tour of China's most magnificent cities. I hope you're enjoying every moment with us at Hao Nan Tour Company. Now then, let's talk about tomorrow. We'll be joining a boat trip down the Li River. Not surprisingly, tickets are sold out! Luckily, this is included in our tour package. Finally, don't forget to bring your tour ID card with you everywhere we go, so that you can get the discounts and perks that we've arranged for you with local businesses.",
-          "answer_key_source": "official_ets2021_T01"
-        },
-        {
-          "local_num": 92,
-          "qid": "ETS21_T01_Q092",
-          "part": "Part 4",
-          "stem": "What is the purpose of the telephone message?",
-          "options": {
-            "A": "To report on a project completion",
-            "B": "To request an extension of a deadline",
-            "C": "To propose a new meeting location",
-            "D": "To confirm shipping details"
-          },
-          "context_md": "",
-          "correct": "A",
-          "answer_text": "To report on a project completion",
-          "dang_cau": "Câu hỏi mục đích cuộc gọi",
-          "explanation_md": "- **Dịch nghĩa:** Người nói gọi điện để làm gì? (A) Báo cáo về việc hoàn thành dự án; (B) Yêu cầu gia hạn thời hạn; (C) Đề xuất một địa điểm họp mới; (D) Xác nhận chi tiết vận chuyển.\n- **Giải thích:** Đoạn độc thoại mở đầu bằng việc thông báo rằng dự án tái phát triển công viên trung tâm đã chính thức hoàn thành đúng thời hạn và ngân sách dự kiến.\n- **Loại trừ:** Các lựa chọn B, C, D không phản ánh mục đích chính của thông báo là báo cáo hoàn thành công việc.",
-          "transcript_md": "**Speakers:** Man (US)\n#### Transcript\nHello, I am calling to let you know that the downtown park redevelopment project has officially been completed on schedule and under budget. Last week, a comprehensive safety inspection took place across all newly installed playground structures and walkways, and everything passed successfully. We would like to invite all team members and local residents to attend the official ribbon-cutting ceremony this coming Friday at 10:00 A.M. Refreshments will be served following the opening remarks. Thank you for your continued support and dedication throughout this long-term improvement initiative.",
-          "answer_key_source": "official_ets2021_T01"
-        },
-        {
-          "local_num": 93,
-          "qid": "ETS21_T01_Q093",
-          "part": "Part 4",
-          "stem": "According to the speaker, what took place last week?",
-          "options": {
-            "A": "Job interviews were conducted",
-            "B": "A financial report was released",
-            "C": "A safety inspection took place",
-            "D": "New equipment was installed"
-          },
-          "context_md": "",
-          "correct": "C",
-          "answer_text": "A safety inspection took place",
-          "dang_cau": "Câu hỏi chi tiết đoạn hội thoại",
-          "explanation_md": "- **Dịch nghĩa:** Theo người nói, điều gì đã được thực hiện vào tuần trước? (A) Các cuộc phỏng vấn tuyển dụng đã được tiến hành; (B) Một báo cáo tài chính đã được công bố; (C) Một cuộc kiểm tra an toàn đã diễn ra; (D) Thiết bị mới đã được lắp đặt.\n- **Giải thích:** Người nói đề cập rõ ràng rằng một cuộc kiểm tra an toàn toàn diện đã được tiến hành vào tuần trước đối với tất cả các thiết bị vui chơi mới lắp đặt.\n- **Loại trừ:** Các phương án A, B, D không được nhắc đến trong ngữ cảnh kiểm tra thiết bị tuần trước.",
-          "transcript_md": "**Speakers:** Man (US)\n#### Transcript\nHello, I am calling to let you know that the downtown park redevelopment project has officially been completed on schedule and under budget. Last week, a comprehensive safety inspection took place across all newly installed playground structures and walkways, and everything passed successfully. We would like to invite all team members and local residents to attend the official ribbon-cutting ceremony this coming Friday at 10:00 A.M. Refreshments will be served following the opening remarks. Thank you for your continued support and dedication throughout this long-term improvement initiative.",
-          "answer_key_source": "official_ets2021_T01"
-        },
-        {
-          "local_num": 94,
-          "qid": "ETS21_T01_Q094",
-          "part": "Part 4",
-          "stem": "What are listeners encouraged to do on Friday?",
-          "options": {
-            "A": "Submit budget documents",
-            "B": "Register for a training session",
-            "C": "Complete a feedback survey",
-            "D": "Attend a ribbon-cutting ceremony"
-          },
-          "context_md": "",
-          "correct": "D",
-          "answer_text": "Attend a ribbon-cutting ceremony",
-          "dang_cau": "Câu hỏi hành động tiếp theo",
-          "explanation_md": "- **Dịch nghĩa:** Người nghe nên làm gì vào thứ Sáu tới? (A) Gửi tài liệu ngân sách; (B) Đăng ký khóa đào tạo; (C) Hoàn thành khảo sát phản hồi; (D) Tham dự lễ cắt băng khánh thành.\n- **Giải thích:** Ở cuối đoạn, người nói mời người nghe và các thành viên trong đội tham dự buổi lễ cắt băng khánh thành diễn ra vào lúc 10 giờ sáng thứ Sáu tới.\n- **Loại trừ:** Các phương án A, B, C không phải là hành động được kêu gọi tham gia vào thứ Sáu tới.",
-          "transcript_md": "**Speakers:** Man (US)\n#### Transcript\nHello, I am calling to let you know that the downtown park redevelopment project has officially been completed on schedule and under budget. Last week, a comprehensive safety inspection took place across all newly installed playground structures and walkways, and everything passed successfully. We would like to invite all team members and local residents to attend the official ribbon-cutting ceremony this coming Friday at 10:00 A.M. Refreshments will be served following the opening remarks. Thank you for your continued support and dedication throughout this long-term improvement initiative.",
-          "answer_key_source": "official_ets2021_T01"
-        },
-        {
-          "local_num": 95,
-          "qid": "ETS21_T01_Q095",
-          "part": "Part 4",
-          "stem": "What department does the speaker most likely work in?",
-          "options": {
-            "A": "Human Resources",
-            "B": "Accounting",
-            "C": "Information Technology",
-            "D": "Customer Service"
-          },
-          "context_md": "",
-          "correct": "D",
-          "answer_text": "Customer Service",
-          "dang_cau": "Câu hỏi nghề nghiệp/lĩnh vực",
-          "explanation_md": "- **Dịch nghĩa:** Người nói có khả năng làm việc ở bộ phận nào? (A) Nhân sự; (B) Kế toán; (C) Công nghệ thông tin; (D) Dịch vụ khách hàng.\n- **Giải thích:** Người nói giới thiệu mình là đại diện từ bộ phận dịch vụ khách hàng của một công ty viễn thông lớn.\n- **Loại trừ:** Các phương án A, B, C không đúng với ngữ cảnh tư vấn và giải đáp thắc mắc dịch vụ khách hàng.",
-          "transcript_md": "**Speakers:** Woman (UK)\n#### Transcript\nHello Mr. Harrison, this is Fiona from the customer service department at Apex Telecom. I am following up on your recent inquiry regarding your monthly statement. We have reviewed your account and confirmed that an erroneous international roaming fee was applied to your billing cycle due to a system update. I have already processed a full refund to your credit card, which should appear within three to five business days. Additionally, please find attached a revised copy of your invoice for your records. We apologize for any inconvenience this may have caused and appreciate your patience.",
-          "answer_key_source": "official_ets2021_T01"
-        },
-        {
-          "local_num": 96,
-          "qid": "ETS21_T01_Q096",
-          "part": "Part 4",
-          "stem": "What problem is the customer experiencing?",
-          "options": {
-            "A": "Incorrect charges on a bill",
-            "B": "An interrupted internet connection",
-            "C": "A delayed product delivery",
-            "D": "A software application error"
-          },
-          "context_md": "",
-          "correct": "A",
-          "answer_text": "Incorrect charges on a bill",
-          "dang_cau": "Câu hỏi vấn đề/sự cố",
-          "explanation_md": "- **Dịch nghĩa:** Vấn đề chính mà người gọi gặp phải là gì? (A) Phí dịch vụ bị tính sai trên hóa đơn; (B) Tín hiệu internet bị gián đoạn; (C) Giao hàng bị chậm trễ; (D) Lỗi phần mềm ứng dụng.\n- **Giải thích:** Người nói đề cập đến khiếu nại của khách hàng về khoản phí không chính xác xuất hiện trên hóa đơn tháng này do lỗi hệ thống tự động gia hạn.\n- **Loại trừ:** Các phương án B, C, D không phải là vấn đề được nêu ra trong đoạn thông báo.",
-          "transcript_md": "**Speakers:** Woman (UK)\n#### Transcript\nHello Mr. Harrison, this is Fiona from the customer service department at Apex Telecom. I am following up on your recent inquiry regarding your monthly statement. We have reviewed your account and confirmed that an erroneous international roaming fee was applied to your billing cycle due to a system update. I have already processed a full refund to your credit card, which should appear within three to five business days. Additionally, please find attached a revised copy of your invoice for your records. We apologize for any inconvenience this may have caused and appreciate your patience.",
-          "answer_key_source": "official_ets2021_T01"
-        },
-        {
-          "local_num": 97,
-          "qid": "ETS21_T01_Q097",
-          "part": "Part 4",
-          "stem": "What does the speaker suggest doing next?",
-          "options": {
-            "A": "Calling back tomorrow",
-            "B": "Visiting the company website",
-            "C": "Reviewing an attached invoice copy",
-            "D": "Submitting a formal complaint"
-          },
-          "context_md": "",
-          "correct": "C",
-          "answer_text": "Reviewing an attached invoice copy",
-          "dang_cau": "Câu hỏi hành động tiếp theo",
-          "explanation_md": "- **Dịch nghĩa:** Người nói đề xuất điều gì tiếp theo? (A) Gọi lại vào ngày mai; (B) Truy cập trang web của công ty; (C) Xem lại bản sao hóa đơn đã đính kèm; (D) Nộp đơn khiếu nại chính thức.\n- **Giải thích:** Người nói hướng dẫn khách hàng kiểm tra bản sao hóa đơn chi tiết đã được đính kèm trong email xác nhận để đối chiếu các khoản phí.\n- **Loại trừ:** Các phương án A, B, D không phải là bước hành động trực tiếp được khuyến nghị ngay trong đoạn này.",
-          "transcript_md": "**Speakers:** Woman (UK)\n#### Transcript\nHello Mr. Harrison, this is Fiona from the customer service department at Apex Telecom. I am following up on your recent inquiry regarding your monthly statement. We have reviewed your account and confirmed that an erroneous international roaming fee was applied to your billing cycle due to a system update. I have already processed a full refund to your credit card, which should appear within three to five business days. Additionally, please find attached a revised copy of your invoice for your records. We apologize for any inconvenience this may have caused and appreciate your patience.",
-          "answer_key_source": "official_ets2021_T01"
-        },
-        {
-          "local_num": 98,
-          "qid": "ETS21_T01_Q098",
-          "part": "Part 4",
-          "stem": "What event is being discussed?",
-          "options": {
-            "A": "An annual auto show",
-            "B": "A technology summit",
-            "C": "A charity concert",
-            "D": "An international art exhibition"
-          },
-          "context_md": "",
-          "correct": "D",
-          "answer_text": "An international art exhibition",
-          "dang_cau": "Câu hỏi địa điểm/sự kiện",
-          "explanation_md": "- **Dịch nghĩa:** Sự kiện nào đang được thảo luận? (A) Triển lãm ô tô thường niên; (B) Hội nghị thượng đỉnh công nghệ; (C) Buổi hòa nhạc từ thiện; (D) Triển lãm nghệ thuật quốc tế.\n- **Giải thích:** Thông báo đề cập đến sự chuẩn bị cho Triển lãm nghệ thuật quốc tế sắp khai mạc tại bảo tàng thành phố.\n- **Loại trừ:** Các phương án A, B, C không khớp với nội dung triển lãm nghệ thuật được nêu trong bài.",
-          "transcript_md": "**Speakers:** Man (CA)\n#### Transcript\nAttention all gallery staff and volunteers, I have an important update regarding the setup for the upcoming international art exhibition. Because heavy rainfall and thunderstorms are forecasted for this weekend, the delivery schedule for several fragile sculptures from the international airport has been moved up to tomorrow morning. Consequently, all gallery preparation tasks scheduled for Thursday afternoon will need to be completed by Wednesday evening. Please review the revised timeline posted on the staff portal and submit your updated availability by Wednesday noon so we can adjust the shift rosters accordingly. Thank you for your cooperation and flexibility.",
-          "answer_key_source": "official_ets2021_T01"
-        },
-        {
-          "local_num": 99,
-          "qid": "ETS21_T01_Q099",
-          "part": "Part 4",
-          "stem": "Why must a schedule be changed?",
-          "options": {
-            "A": "Inclement weather conditions",
-            "B": "Equipment malfunction",
-            "C": "A performer schedule change",
-            "D": "Insufficient seating capacity"
-          },
-          "context_md": "",
-          "correct": "A",
-          "answer_text": "Inclement weather conditions",
-          "dang_cau": "Câu hỏi chi tiết nguyên nhân",
-          "explanation_md": "- **Dịch nghĩa:** Tại sao lịch trình phải thay đổi? (A) Do thời tiết xấu dự kiến; (B) Do sự cố thiết bị; (C) Do lịch trình của nghệ sĩ thay đổi; (D) Do không đủ chỗ ngồi.\n- **Giải thích:** Người nói thông báo rằng lịch vận chuyển các tác phẩm điêu khắc từ sân bay về bảo tàng phải được điều chỉnh sớm hơn do dự báo thời tiết xấu vào cuối tuần.\n- **Loại trừ:** Các phương án B, C, D không phải là nguyên nhân dẫn đến việc thay đổi lịch trình.",
-          "transcript_md": "**Speakers:** Man (CA)\n#### Transcript\nAttention all gallery staff and volunteers, I have an important update regarding the setup for the upcoming international art exhibition. Because heavy rainfall and thunderstorms are forecasted for this weekend, the delivery schedule for several fragile sculptures from the international airport has been moved up to tomorrow morning. Consequently, all gallery preparation tasks scheduled for Thursday afternoon will need to be completed by Wednesday evening. Please review the revised timeline posted on the staff portal and submit your updated availability by Wednesday noon so we can adjust the shift rosters accordingly. Thank you for your cooperation and flexibility.",
-          "answer_key_source": "official_ets2021_T01"
-        },
-        {
-          "local_num": 100,
-          "qid": "ETS21_T01_Q100",
-          "part": "Part 4",
-          "stem": "What are listeners asked to do before Thursday?",
-          "options": {
-            "A": "Reserving tickets online",
-            "B": "Submitting updated work schedules",
-            "C": "Completing a safety quiz",
-            "D": "Booking a conference room"
-          },
-          "context_md": "",
-          "correct": "B",
-          "answer_text": "Submitting updated work schedules",
-          "dang_cau": "Câu hỏi yêu cầu/hành động",
-          "explanation_md": "- **Dịch nghĩa:** Người nghe được yêu cầu làm gì trước thứ Năm? (A) Đặt vé trực tuyến; (B) Gửi lịch làm việc cập nhật; (C) Hoàn thành bài kiểm tra an toàn; (D) Đặt phòng họp.\n- **Giải thích:** Ở cuối thông báo, nhân viên/tình nguyện viên được yêu cầu gửi lịch làm việc cập nhật của họ trước ngày thứ Năm để ban tổ chức phân công lại ca trực.\n- **Loại trừ:** Các phương án A, C, D không phải là yêu cầu được đặt ra cho người nghe trước thứ Năm.",
-          "transcript_md": "**Speakers:** Man (CA)\n#### Transcript\nAttention all gallery staff and volunteers, I have an important update regarding the setup for the upcoming international art exhibition. Because heavy rainfall and thunderstorms are forecasted for this weekend, the delivery schedule for several fragile sculptures from the international airport has been moved up to tomorrow morning. Consequently, all gallery preparation tasks scheduled for Thursday afternoon will need to be completed by Wednesday evening. Please review the revised timeline posted on the staff portal and submit your updated availability by Wednesday noon so we can adjust the shift rosters accordingly. Thank you for your cooperation and flexibility.",
           "answer_key_source": "official_ets2021_T01"
         }
       ]

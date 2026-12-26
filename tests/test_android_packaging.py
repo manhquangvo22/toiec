@@ -124,7 +124,7 @@ class TestAndroidPackagingAndBoot(unittest.TestCase):
 
                 self.assertEqual(summary["variant"], variant)
                 self.assertTrue(summary["fingerprint"].startswith(f"{variant}:"))
-                self.assertGreater(summary["bundle_files"], 150)
+                self.assertGreater(summary["bundle_files"], 100)
                 self.assertGreater(summary["python_files"], 10)
                 self.assertEqual(summary["icons_written"], 10)
 
@@ -140,6 +140,7 @@ class TestAndroidPackagingAndBoot(unittest.TestCase):
                 # Verify staged Python runtime modules exist
                 py_dir = staged_android / "app" / "src" / "main" / "python"
                 self.assertTrue((py_dir / "toeic_android_boot.py").is_file())
+                self.assertTrue((py_dir / "toeic_ota_loader.py").is_file())
                 self.assertTrue((py_dir / "toeic_web" / "server.py").is_file())
                 self.assertTrue((py_dir / "toeic_web" / "sr_engine.py").is_file())
 
@@ -180,10 +181,14 @@ class TestAndroidPackagingAndBoot(unittest.TestCase):
                         json_packs = [p for p in packs if str(p.get("filename") or "").startswith("packs/")]
                         self.assertEqual(len(json_packs), expected_json_packs)
 
-                        # Verify Part 1 image & MP3 audio clip served from extracted Android bundle
-                        with opener.open(f"{url}/static/part1_images/P1_Q01.svg", timeout=5) as resp:
-                            self.assertEqual(resp.status, 200)
-                            self.assertGreater(len(resp.read()), 100)
+                        # Verify ETS Listening JSON pack loads from extracted Android bundle with zero AI TTS
+                        ets_listening = _get_json("/api/packs/ets2023_t01_listening")
+                        self.assertGreater(len(ets_listening.get("sections") or []), 0)
+                        for sec in ets_listening["sections"]:
+                            for q in sec.get("questions") or []:
+                                aud = q.get("audio")
+                                if isinstance(aud, dict):
+                                    self.assertNotIn(aud.get("mode"), {"tts_segments", "mp3_sequence"})
 
                         sources = _get_json("/api/sources")["sources"]
                         pdf_count = sum(1 for s in sources if str(s.get("filename") or "").endswith(".pdf"))

@@ -56,7 +56,9 @@
     srsOverviewRoot: document.getElementById("vocab-srs-overview-root"),
     modalBackdrop: document.getElementById("vocab-modal-backdrop"),
     modalDialog: document.getElementById("vocab-modal-dialog"),
-    selectionPill: document.getElementById("vocab-selection-pill"),
+    selectionBar: document.getElementById("vocab-selection-bar"),
+    btnSelectionTranslate: document.getElementById("btn-selection-translate"),
+    btnSelectionAdd: document.getElementById("btn-selection-add"),
     quickAddPopover: document.getElementById("vocab-quick-add-popover"),
     toast: document.getElementById("vocab-toast"),
     chkAutoAdd: document.getElementById("chk-auto-add-vocab"),
@@ -85,6 +87,9 @@
     audioCtx: null,
     toastTimer: null,
     pendingSelection: null,
+    selectionTimerId: null,
+    translateReqSeq: 0,
+    lastTranslation: null,
     keyHandler: null,
     activeTimerId: null,
     autoAdvanceTimerId: null,
@@ -3098,21 +3103,49 @@
   // Flow 2: Auto-extract & auto-add from wrong answers on `toeic:quizGraded`
   // ---------------------------------------------------------------------------
 
-  function isInsidePracticeReadableArea(node) {
+  const MAX_HIGHLIGHT_TRANSLATE_LEN = 300;
+  const MAX_VOCAB_WORD_LEN = 140;
+
+  function isSelectableHighlightNode(node) {
     const target = node && node.nodeType === 3 ? node.parentElement : node;
     if (!target || typeof target.closest !== "function") return false;
-    return Boolean(
-      target.closest("#quiz-body") ||
-        target.closest("#doc-content") ||
-        target.closest("#source-md-content")
-    );
+    if (
+      target.closest(
+        'input, textarea, select, option, [contenteditable="true"], [contenteditable=""], #vocab-selection-bar, #vocab-quick-add-popover, #vocab-toast, #app-sync-toast, header.topbar'
+      )
+    ) {
+      return false;
+    }
+    return true;
+  }
+
+  function cleanHighlightedText(raw) {
+    const collapsed = String(raw || "")
+      .replace(/\s+/g, " ")
+      .trim()
+      .replace(/^[\s.,!?;:"'()\[\]{}<>«»“”‘’•·–—-]+|[\s.,!?;:"'()\[\]{}<>«»“”‘’•·–—-]+$/g, "")
+      .trim();
+    if (!collapsed || collapsed.length < 2 || collapsed.length > MAX_HIGHLIGHT_TRANSLATE_LEN) {
+      return "";
+    }
+    let hasLetters = false;
+    try {
+      hasLetters = /\p{L}{2,}/u.test(collapsed);
+    } catch {
+      hasLetters = /[A-Za-zÀ-ỹ]{2,}/.test(collapsed);
+    }
+    return hasLetters ? collapsed : "";
   }
 
   function extractSentenceAroundSelection(sel) {
     try {
       const anchor = sel.anchorNode;
       if (!anchor) return "";
-      const block = (anchor.nodeType === 3 ? anchor.parentElement : anchor).closest("p, li, .question-stem, .option-label, .explanation-box, td");
+      const baseEl = anchor.nodeType === 3 ? anchor.parentElement : anchor;
+      const block =
+        baseEl && typeof baseEl.closest === "function"
+          ? baseEl.closest("p, li, .question-stem, .option-label, .explanation-box, td, .vfc-example, .sr-item-stem")
+          : null;
       const full = (block ? block.textContent : anchor.textContent || "").replace(/\s+/g, " ").trim();
       if (!full) return "";
       return full.length > 260 ? full.slice(0, 257) + "..." : full;
@@ -3121,83 +3154,463 @@
     }
   }
 
+  function isAndroidTouchViewport() {
+    if (
+      typeof window !== "undefined" &&
+      window.TOEICBridge &&
+      typeof window.TOEICBridge.isAndroidApp === "function" &&
+      window.TOEICBridge.isAndroidApp()
+    ) {
+      return true;
+    }
+    return Boolean(typeof window !== "undefined" && window.innerWidth <= 680);
+  }
+
+  function positionFloatingBar(rect) {
+    if (!els.selectionBar || !rect) return;
+    const vw = Number(window.innerWidth) || 1024;
+    const vh = Number(window.innerHeight) || 768;
+    const barW = els.selectionBar.offsetWidth || 220;
+    const barH = els.selectionBar.offsetHeight || 40;
+
+    const centeredLeft = rect.left + (rect.width || 0) / 2 - barW / 2;
+    const left = Math.max(10, Math.min(vw - barW - 10, centeredLeft));
+
+    const preferBelow = isAndroidTouchViewport() || rect.top < 76;
+    let top;
+    if (preferBelow) {
+      top = rect.bottom + 12;
+      if (top + barH > vh - 12 && rect.top - barH - 10 >= 62) {
+        top = rect.top - barH - 10;
+      }
+    } else {
+      top = rect.top - barH - 10;
+      if (top < 62) {
+        top = rect.bottom + 12;
+      }
+    }
+    top = Math.max(60, Math.min(vh - barH - 10, top));
+    els.selectionBar.style.left = `${Math.round(left)}px`;
+    els.selectionBar.style.top = `${Math.round(top)}px`;
+  }
+
+  function positionQuickPopover(rect) {
+    if (!els.quickAddPopover || !rect) return;
+    const vw = Number(window.innerWidth) || 1024;
+    const vh = Number(window.innerHeight) || 768;
+    const popW = Math.min(372, Math.max(240, vw - 24));
+    const popH = els.quickAddPopover.offsetHeight || 320;
+
+    const left = Math.max(12, Math.min(vw - popW - 12, rect.left));
+    let top = rect.bottom + 12;
+    if (top + popH > vh - 16 && rect.top - popH - 12 >= 64) {
+      top = rect.top - popH - 12;
+    }
+    top = Math.max(64, Math.min(Math.max(64, vh - popH - 16), top));
+    els.quickAddPopover.style.left = `${Math.round(left)}px`;
+    els.quickAddPopover.style.top = `${Math.round(top)}px`;
+  }
+
+  function clearSelectionTimer() {
+    if (state.selectionTimerId) {
+      window.clearTimeout(state.selectionTimerId);
+      state.selectionTimerId = null;
+    }
+  }
+
+  function hideSelectionBar() {
+    if (els.selectionBar) setVisible(els.selectionBar, false);
+  }
+
   function hideSelectionQuickAdd() {
-    if (els.selectionPill) setVisible(els.selectionPill, false);
+    clearSelectionTimer();
+    state.translateReqSeq += 1;
+    hideSelectionBar();
     if (els.quickAddPopover) setVisible(els.quickAddPopover, false);
   }
 
+  function scheduleSelectionCheck(delayMs) {
+    clearSelectionTimer();
+    state.selectionTimerId = window.setTimeout(() => {
+      state.selectionTimerId = null;
+      handleSelectionChange();
+    }, delayMs);
+  }
+
   function handleSelectionChange() {
-    if (!els.selectionPill) return;
+    if (!els.selectionBar) return;
     const sel = window.getSelection ? window.getSelection() : null;
     if (!sel || sel.isCollapsed || sel.rangeCount === 0) {
-      setVisible(els.selectionPill, false);
+      hideSelectionBar();
       return;
     }
-    if (!isInsidePracticeReadableArea(sel.anchorNode)) {
-      setVisible(els.selectionPill, false);
+    if (!isSelectableHighlightNode(sel.anchorNode)) {
+      hideSelectionBar();
       return;
     }
-    const rawText = sel.toString().replace(/\s+/g, " ").trim().replace(/^[^A-Za-z]+|[^A-Za-z']+$/g, "");
-    if (!rawText || rawText.length < 2 || rawText.length > 60) {
-      setVisible(els.selectionPill, false);
-      return;
-    }
-    if (!/[A-Za-z]{2,}/.test(rawText) || rawText.split(" ").length > 5) {
-      setVisible(els.selectionPill, false);
+    if (sel.focusNode && !isSelectableHighlightNode(sel.focusNode)) {
+      hideSelectionBar();
       return;
     }
 
-    const rect = sel.getRangeAt(0).getBoundingClientRect();
+    const cleaned = cleanHighlightedText(sel.toString());
+    if (!cleaned) {
+      hideSelectionBar();
+      return;
+    }
+
+    let rect = null;
+    try {
+      rect = sel.getRangeAt(0).getBoundingClientRect();
+    } catch {
+      rect = null;
+    }
     if (!rect || (rect.width === 0 && rect.height === 0)) {
-      setVisible(els.selectionPill, false);
+      hideSelectionBar();
       return;
     }
 
     state.pendingSelection = {
-      word: rawText,
+      word: cleaned,
       example: extractSentenceAroundSelection(sel),
-      x: Math.min(window.innerWidth - 160, Math.max(12, rect.left)),
-      y: Math.max(12, rect.top - 42),
+      rect: {
+        left: Number(rect.left) || 0,
+        top: Number(rect.top) || 0,
+        right: Number(rect.right) || 0,
+        bottom: Number(rect.bottom) || 0,
+        width: Number(rect.width) || 0,
+        height: Number(rect.height) || 0,
+      },
     };
-    els.selectionPill.style.left = `${Math.round(state.pendingSelection.x)}px`;
-    els.selectionPill.style.top = `${Math.round(state.pendingSelection.y)}px`;
-    els.selectionPill.textContent = `+ Lưu "${rawText.length > 20 ? rawText.slice(0, 18) + "…" : rawText}"`;
-    setVisible(els.selectionPill, true);
+
+    setVisible(els.selectionBar, true);
+    positionFloatingBar(state.pendingSelection.rect);
   }
 
-  async function openQuickAddPopover() {
-    if (!els.quickAddPopover || !state.pendingSelection) return;
-    const picked = state.pendingSelection;
-    setVisible(els.selectionPill, false);
+  async function requestTranslation(text) {
+    return apiJson("/api/vocab/translate", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ text }),
+    });
+  }
 
-    if (!state.loaded) await refreshOverview(true);
+  function deriveVocabDraft(picked, tr) {
+    const rawWord = String((picked && picked.word) || "").trim();
+    const exampleFromContext = String((picked && picked.example) || "").trim();
+    if (tr && tr.translated && tr.source_lang === "vi" && tr.target_lang === "en" && tr.translation) {
+      return {
+        word: String(tr.translation).trim().slice(0, MAX_VOCAB_WORD_LEN),
+        meaning: rawWord,
+        phonetic: String(tr.phonetic || "").trim(),
+        pos: String(tr.pos || "").trim(),
+        example: exampleFromContext || String(tr.example || "").trim(),
+      };
+    }
+    const existing = tr && tr.existing_word ? tr.existing_word : null;
+    const firstSugg = tr && Array.isArray(tr.suggestions) && tr.suggestions[0] ? tr.suggestions[0] : null;
+    return {
+      word: rawWord.slice(0, MAX_VOCAB_WORD_LEN),
+      meaning: String((tr && tr.translated && tr.translation) || (existing && existing.meaning) || (firstSugg && firstSugg.meaning) || "").trim(),
+      phonetic: String((tr && tr.phonetic) || (existing && existing.phonetic) || (firstSugg && firstSugg.phonetic) || "").trim(),
+      pos: String((tr && tr.pos) || (existing && existing.pos) || (firstSugg && firstSugg.pos) || "").trim(),
+      example: exampleFromContext || String((tr && tr.example) || (existing && existing.example) || (firstSugg && firstSugg.example) || "").trim(),
+    };
+  }
 
-    let hint = null;
-    try {
-      hint = await apiJson(`/api/vocab/lookup?term=${encodeURIComponent(picked.word)}`);
-    } catch {
-      hint = null;
+  function renderTranslationPopoverBody(picked, tr, isLoading, errMessage) {
+    const reqWord = picked.word;
+    const dirLabel = tr
+      ? `${String(tr.source_lang || "en").toUpperCase()} → ${String(tr.target_lang || "vi").toUpperCase()}`
+      : isLoading
+        ? "Đang dịch..."
+        : "Dịch nhanh";
+
+    const speakTarget =
+      tr && tr.source_lang === "vi" && tr.target_lang === "en" && tr.translation
+        ? tr.translation
+        : reqWord;
+
+    const nodes = [
+      el(
+        "div",
+        { className: "vocab-modal-header" },
+        el(
+          "div",
+          { className: "vocab-tr-head-left" },
+          el("strong", null, "Dịch nhanh"),
+          el("span", { className: "vocab-tr-lang-pill" }, dirLabel)
+        ),
+        el("button", { type: "button", className: "btn btn-secondary btn-sm", onClick: hideSelectionQuickAdd, "aria-label": "Đóng" }, "×")
+      ),
+      el(
+        "div",
+        { className: "vocab-tr-word-row" },
+        el(
+          "div",
+          { className: "vocab-tr-term-block" },
+          el("div", { className: "vocab-tr-term" }, reqWord),
+          tr && (tr.phonetic || tr.pos)
+            ? el(
+                "div",
+                { className: "vocab-tr-meta-row" },
+                tr.phonetic ? el("span", { className: "vocab-tr-ipa" }, tr.phonetic) : null,
+                tr.pos ? el("span", { className: "vocab-tr-pos" }, tr.pos) : null
+              )
+            : null
+        ),
+        hasSpeechSupport()
+          ? el(
+              "button",
+              {
+                type: "button",
+                className: "vocab-tr-speak-btn",
+                title: "Nghe phát âm",
+                onClick: () => speakText(speakTarget),
+              },
+              "🔊 Nghe"
+            )
+          : null
+      ),
+    ];
+
+    if (tr && tr.found_in_deck && tr.existing_word) {
+      const ew = tr.existing_word;
+      nodes.push(
+        el(
+          "div",
+          { className: "badge badge-ok", style: { marginBottom: "10px", display: "inline-block" } },
+          `✓ Đã có trong "${ew.set_title}" (${ew.mastered ? "Đã thuộc" : `Chưa thuộc · Lv${Number(ew.srs_level || 0)}`})`
+        )
+      );
     }
 
-    const best = (hint && (hint.existing_word || (hint.suggestions && hint.suggestions[0]))) || null;
+    if (isLoading) {
+      nodes.push(el("div", { className: "vocab-tr-loading" }, "Đang tra nghĩa và phiên âm..."));
+    } else if (errMessage) {
+      nodes.push(
+        el(
+          "div",
+          { className: "vocab-tr-offline-box" },
+          `Không tra được bản dịch (${errMessage}). Bạn vẫn có thể bấm "+ Thêm vào từ mới" để tự nhập nghĩa.`
+        )
+      );
+    } else if (tr) {
+      if (tr.translated && tr.translation) {
+        nodes.push(
+          el(
+            "div",
+            { className: "vocab-tr-main-box" },
+            el("div", { className: "vocab-tr-main-text" }, tr.translation)
+          )
+        );
+      } else {
+        nodes.push(
+          el(
+            "div",
+            { className: "vocab-tr-offline-box" },
+            tr.error || "Chưa có kết nối mạng và chưa có trong từ điển cục bộ. Bạn vẫn có thể thêm từ mới thủ công."
+          )
+        );
+      }
+
+      // Extra POS-grouped definitions when richer than single translation line
+      const defs = Array.isArray(tr.definitions) ? tr.definitions : [];
+      const hasExtraDefs =
+        defs.length > 1 ||
+        (defs.length === 1 && Array.isArray(defs[0].meanings) && defs[0].meanings.length > 1);
+      if (hasExtraDefs) {
+        nodes.push(
+          el(
+            "div",
+            { className: "vocab-tr-defs" },
+            defs.map((d) =>
+              el(
+                "div",
+                { className: "vocab-tr-def-row" },
+                d.pos ? el("span", { className: "vocab-tr-pos" }, d.pos) : null,
+                el("span", null, Array.isArray(d.meanings) ? d.meanings.join(", ") : "")
+              )
+            )
+          )
+        );
+      }
+
+      if (Array.isArray(tr.english_definitions) && tr.english_definitions.length > 0) {
+        const firstEn = tr.english_definitions[0];
+        if (firstEn && firstEn.definition) {
+          nodes.push(el("div", { className: "vocab-tr-en-def" }, firstEn.definition));
+        }
+      }
+
+      if (!tr.translated && Array.isArray(tr.suggestions) && tr.suggestions.length > 0) {
+        nodes.push(
+          el(
+            "div",
+            { className: "vocab-tr-sugg-list" },
+            tr.suggestions.slice(0, 3).map((s) =>
+              el("div", { className: "vocab-tr-sugg-item" }, el("strong", null, s.word), ` — ${s.meaning}`)
+            )
+          )
+        );
+      }
+
+      const showExample = picked.example && picked.example.toLowerCase() !== reqWord.toLowerCase();
+      if (showExample) {
+        nodes.push(el("div", { className: "vocab-tr-example" }, `“${picked.example}”`));
+      }
+
+      if (tr.source_label) {
+        nodes.push(el("div", { className: "vocab-tr-source" }, `Nguồn: ${tr.source_label}`));
+      }
+    }
+
+    const addBtnLabel =
+      tr && tr.found_in_deck ? "+ Cập nhật / Lưu từ mới" : "+ Thêm vào từ mới";
+
+    nodes.push(
+      el(
+        "div",
+        { className: "vocab-modal-footer" },
+        el("button", { type: "button", className: "btn btn-secondary btn-sm", onClick: hideSelectionQuickAdd }, "Đóng"),
+        el(
+          "button",
+          {
+            type: "button",
+            className: "btn btn-primary btn-sm",
+            onClick: () => openQuickAddPopover(tr || null, picked),
+          },
+          addBtnLabel
+        )
+      )
+    );
+
+    return el("div", { className: "vocab-quick-pop-inner" }, ...nodes);
+  }
+
+  async function openTranslatePopover(pickedOverride) {
+    if (!els.quickAddPopover) return;
+    const picked = pickedOverride || state.pendingSelection;
+    if (!picked || !picked.word) return;
+    clearSelectionTimer();
+    hideSelectionBar();
+
+    const reqId = ++state.translateReqSeq;
+    clearEl(els.quickAddPopover);
+    els.quickAddPopover.appendChild(renderTranslationPopoverBody(picked, null, true, ""));
+    setVisible(els.quickAddPopover, true);
+    positionQuickPopover(picked.rect);
+
+    try {
+      const tr = await requestTranslation(picked.word);
+      if (reqId !== state.translateReqSeq || els.quickAddPopover.hidden) return;
+      state.lastTranslation = { word: picked.word, data: tr };
+      clearEl(els.quickAddPopover);
+      els.quickAddPopover.appendChild(renderTranslationPopoverBody(picked, tr, false, ""));
+      positionQuickPopover(picked.rect);
+    } catch (err) {
+      if (reqId !== state.translateReqSeq || els.quickAddPopover.hidden) return;
+      clearEl(els.quickAddPopover);
+      els.quickAddPopover.appendChild(
+        renderTranslationPopoverBody(picked, null, false, (err && err.message) || "Lỗi kết nối")
+      );
+      positionQuickPopover(picked.rect);
+    }
+  }
+
+  async function openQuickAddPopover(prefetchedTranslation = null, pickedOverride = null) {
+    if (!els.quickAddPopover) return;
+    const picked = pickedOverride || state.pendingSelection;
+    if (!picked || !picked.word) return;
+    clearSelectionTimer();
+    hideSelectionBar();
+
+    const reqId = ++state.translateReqSeq;
+    if (!state.loaded) await refreshOverview(true);
+    if (reqId !== state.translateReqSeq) return;
+
+    const cachedTr =
+      prefetchedTranslation ||
+      (state.lastTranslation && state.lastTranslation.word === picked.word ? state.lastTranslation.data : null);
+
+    const draft = deriveVocabDraft(picked, cachedTr);
     const sets = (state.overview && state.overview.sets) || [];
 
-    const inpWord = el("input", { type: "text", className: "vocab-input", value: picked.word });
+    let wordDirty = false;
+    let meaningDirty = false;
+    let phoneticDirty = false;
+    let posDirty = false;
+
+    const inpWord = el("input", {
+      type: "text",
+      className: "vocab-input",
+      maxlength: String(MAX_VOCAB_WORD_LEN),
+      value: draft.word,
+      onInput: () => {
+        wordDirty = true;
+      },
+    });
     const inpMeaning = el("input", {
       type: "text",
       className: "vocab-input",
-      placeholder: "Nhập nghĩa tiếng Việt (hoặc để trống tự đánh dấu)...",
-      value: (best && best.meaning) || "",
+      placeholder: cachedTr ? "Nhập nghĩa tiếng Việt..." : "Đang tự động dịch nghĩa...",
+      value: draft.meaning,
+      onInput: () => {
+        meaningDirty = true;
+      },
     });
-    const inpPhon = el("input", { type: "text", className: "vocab-input", placeholder: "/IPA/", value: (best && best.phonetic) || "" });
-    const inpPos = el("input", { type: "text", className: "vocab-input", placeholder: "Loại từ", value: (best && best.pos) || "" });
-    const inpEx = el("textarea", { className: "vocab-textarea", rows: "2" }, picked.example || (best && best.example) || "");
+    const inpPhon = el("input", {
+      type: "text",
+      className: "vocab-input",
+      placeholder: "/IPA/",
+      value: draft.phonetic,
+      onInput: () => {
+        phoneticDirty = true;
+      },
+    });
+    const inpPos = el("input", {
+      type: "text",
+      className: "vocab-input",
+      placeholder: "Loại từ",
+      value: draft.pos,
+      onInput: () => {
+        posDirty = true;
+      },
+    });
+    const inpEx = el("textarea", { className: "vocab-textarea", rows: "2" }, draft.example);
     const selSet = el(
       "select",
       { className: "select-input" },
       el("option", { value: AUTO_PRACTICE_SET_ID }, "✨ Từ mới khi làm bài (Mặc định)"),
       sets.filter((s) => s.id !== AUTO_PRACTICE_SET_ID).map((s) => el("option", { value: s.id }, `${s.emoji || "📚"} ${s.title}`))
     );
+
+    const deckBadgeSlot = el("div");
+    const autoHintSlot = el(
+      "div",
+      { className: "vocab-tr-hint-status" },
+      cachedTr
+        ? cachedTr.translated
+          ? `Đã điền sẵn nghĩa từ ${cachedTr.source_label || "bản dịch"}.`
+          : cachedTr.error || ""
+        : "Đang tự động dịch nghĩa & phiên âm..."
+    );
+
+    function renderDeckBadge(trData) {
+      clearEl(deckBadgeSlot);
+      if (trData && trData.found_in_deck && trData.existing_word) {
+        const ew = trData.existing_word;
+        deckBadgeSlot.appendChild(
+          el(
+            "div",
+            { className: "badge badge-ok", style: { marginBottom: "8px", display: "inline-block" } },
+            `Đã có trong "${ew.set_title}" (${ew.mastered ? "Đã thuộc" : "Chưa thuộc"})`
+          )
+        );
+      }
+    }
+
+    renderDeckBadge(cachedTr);
 
     clearEl(els.quickAddPopover);
     els.quickAddPopover.appendChild(
@@ -3207,37 +3620,77 @@
         el(
           "div",
           { className: "vocab-modal-header" },
-          el("strong", null, "Lưu từ mới từ bài làm"),
-          el("button", { type: "button", className: "btn btn-secondary btn-sm", onClick: hideSelectionQuickAdd }, "×")
+          el("strong", null, "Thêm từ mới để học"),
+          el(
+            "div",
+            { className: "vocab-tr-footer-left" },
+            el(
+              "button",
+              {
+                type: "button",
+                className: "btn btn-secondary btn-sm",
+                title: "Xem bản dịch đầy đủ",
+                onClick: () => openTranslatePopover({ ...picked, word: inpWord.value.trim() || picked.word }),
+              },
+              "🌐 Dịch"
+            ),
+            el("button", { type: "button", className: "btn btn-secondary btn-sm", onClick: hideSelectionQuickAdd, "aria-label": "Đóng" }, "×")
+          )
         ),
-        hint && hint.found_in_deck
-          ? el("div", { className: "badge badge-ok", style: { marginBottom: "8px" } }, `Đã có trong "${hint.existing_word.set_title}" (${hint.existing_word.mastered ? "Đã thuộc" : "Chưa thuộc"})`)
-          : null,
+        deckBadgeSlot,
+        autoHintSlot,
         el(
           "div",
           { className: "vocab-form-grid" },
           el("label", { className: "vocab-field" }, el("span", null, "Từ / Cụm từ"), inpWord),
           el("label", { className: "vocab-field" }, el("span", null, "Nghĩa tiếng Việt"), inpMeaning),
-          el("div", { className: "vocab-two-col" }, el("label", { className: "vocab-field" }, el("span", null, "Phiên âm"), inpPhon), el("label", { className: "vocab-field" }, el("span", null, "Loại từ"), inpPos)),
-          el("label", { className: "vocab-field" }, el("span", null, "Câu ví dụ từ đề"), inpEx),
+          el(
+            "div",
+            { className: "vocab-two-col" },
+            el("label", { className: "vocab-field" }, el("span", null, "Phiên âm"), inpPhon),
+            el("label", { className: "vocab-field" }, el("span", null, "Loại từ"), inpPos)
+          ),
+          el("label", { className: "vocab-field" }, el("span", null, "Câu ví dụ ngữ cảnh"), inpEx),
           el("label", { className: "vocab-field" }, el("span", null, "Lưu vào bộ"), selSet)
         ),
         el(
           "div",
           { className: "vocab-modal-footer" },
-          el("button", { type: "button", className: "btn btn-secondary btn-sm", onClick: hideSelectionQuickAdd }, "Đóng"),
+          el(
+            "div",
+            { className: "vocab-tr-footer-left" },
+            hasSpeechSupport()
+              ? el(
+                  "button",
+                  {
+                    type: "button",
+                    className: "btn btn-secondary btn-sm",
+                    title: "Nghe phát âm",
+                    onClick: () => speakText(inpWord.value.trim() || picked.word),
+                  },
+                  "🔊 Nghe"
+                )
+              : null,
+            el("button", { type: "button", className: "btn btn-secondary btn-sm", onClick: hideSelectionQuickAdd }, "Đóng")
+          ),
           el(
             "button",
             {
               type: "button",
               className: "btn btn-primary btn-sm",
               onClick: async () => {
+                const wordVal = inpWord.value.trim();
+                if (!wordVal) {
+                  showToast("Vui lòng nhập từ vựng cần lưu.", "err");
+                  inpWord.focus();
+                  return;
+                }
                 try {
                   const res = await apiJson("/api/vocab/quick-add", {
                     method: "POST",
                     headers: { "Content-Type": "application/json" },
                     body: JSON.stringify({
-                      word: inpWord.value.trim(),
+                      word: wordVal,
                       meaning: inpMeaning.value.trim(),
                       phonetic: inpPhon.value.trim(),
                       pos: inpPos.value.trim(),
@@ -3247,9 +3700,18 @@
                   });
                   hideSelectionQuickAdd();
                   await refreshOverview(true);
+                  if (
+                    typeof window !== "undefined" &&
+                    typeof window.dispatchEvent === "function" &&
+                    typeof CustomEvent === "function"
+                  ) {
+                    window.dispatchEvent(
+                      new CustomEvent("toeic:vocabSubmitted", { detail: { action: "quick_add", word: res.word } })
+                    );
+                  }
                   showToast(
                     res.status === "added"
-                      ? `Đã lưu "${res.word.word}" vào bộ từ mới!`
+                      ? `Đã thêm "${res.word.word}" vào bộ từ mới để học!`
                       : `Đã cập nhật "${res.word.word}" trong bộ từ.`
                   );
                 } catch (err) {
@@ -3257,18 +3719,39 @@
                 }
               },
             },
-            "Lưu từ mới"
+            "Lưu để học"
           )
         )
       )
     );
 
-    const left = Math.min(window.innerWidth - 360, Math.max(12, picked.x));
-    const top = Math.min(window.innerHeight - 360, Math.max(60, picked.y + 38));
-    els.quickAddPopover.style.left = `${Math.round(left)}px`;
-    els.quickAddPopover.style.top = `${Math.round(top)}px`;
     setVisible(els.quickAddPopover, true);
-    inpMeaning.focus();
+    positionQuickPopover(picked.rect);
+    if (typeof inpMeaning.focus === "function") inpMeaning.focus();
+
+    if (!cachedTr) {
+      try {
+        const tr = await requestTranslation(picked.word);
+        if (reqId !== state.translateReqSeq || els.quickAddPopover.hidden) return;
+        state.lastTranslation = { word: picked.word, data: tr };
+        renderDeckBadge(tr);
+        const autoDraft = deriveVocabDraft(picked, tr);
+        if (!wordDirty && autoDraft.word) inpWord.value = autoDraft.word;
+        if (!meaningDirty && !inpMeaning.value.trim() && autoDraft.meaning) inpMeaning.value = autoDraft.meaning;
+        if (!phoneticDirty && !inpPhon.value.trim() && autoDraft.phonetic) inpPhon.value = autoDraft.phonetic;
+        if (!posDirty && !inpPos.value.trim() && autoDraft.pos) inpPos.value = autoDraft.pos;
+        if (!inpEx.value.trim() && autoDraft.example) inpEx.value = autoDraft.example;
+        inpMeaning.placeholder = "Nhập nghĩa tiếng Việt...";
+        autoHintSlot.textContent = tr.translated
+          ? `Đã tự động điền từ ${tr.source_label || "bản dịch"}.`
+          : tr.error || "Chưa dịch được tự động — bạn có thể nhập nghĩa thủ công.";
+        positionQuickPopover(picked.rect);
+      } catch {
+        if (reqId !== state.translateReqSeq || els.quickAddPopover.hidden) return;
+        inpMeaning.placeholder = "Nhập nghĩa tiếng Việt...";
+        autoHintSlot.textContent = "Không tự dịch được lúc này — bạn có thể nhập nghĩa thủ công.";
+      }
+    }
   }
 
   async function handleQuizGradedAutoExtract(evt) {
@@ -3534,23 +4017,68 @@
       });
     }
 
-    if (els.selectionPill) {
-      els.selectionPill.addEventListener("mousedown", (e) => e.preventDefault());
-      els.selectionPill.addEventListener("click", openQuickAddPopover);
+    if (els.btnSelectionTranslate) {
+      els.btnSelectionTranslate.addEventListener("mousedown", (e) => e.preventDefault());
+      els.btnSelectionTranslate.addEventListener("click", () => openTranslatePopover());
+    }
+    if (els.btnSelectionAdd) {
+      els.btnSelectionAdd.addEventListener("mousedown", (e) => e.preventDefault());
+      els.btnSelectionAdd.addEventListener("click", () => openQuickAddPopover(null));
     }
 
-    document.addEventListener("mouseup", () => {
-      window.setTimeout(handleSelectionChange, 10);
-    });
-    document.addEventListener("mousedown", (evt) => {
-      if (
+    const isInsideFloatingUi = (target) => {
+      if (!target) return false;
+      const inPopover = Boolean(
         els.quickAddPopover &&
-        !els.quickAddPopover.hidden &&
-        !els.quickAddPopover.contains(evt.target) &&
-        evt.target !== els.selectionPill
-      ) {
-        setVisible(els.quickAddPopover, false);
+          typeof els.quickAddPopover.contains === "function" &&
+          els.quickAddPopover.contains(target)
+      );
+      const inBar = Boolean(
+        els.selectionBar &&
+          typeof els.selectionBar.contains === "function" &&
+          els.selectionBar.contains(target)
+      );
+      return inPopover || inBar;
+    };
+
+    document.addEventListener("mouseup", (evt) => {
+      if (isInsideFloatingUi(evt && evt.target)) return;
+      scheduleSelectionCheck(16);
+    });
+    document.addEventListener("keydown", (evt) => {
+      if (evt && evt.key === "Escape") {
+        if (
+          (els.quickAddPopover && !els.quickAddPopover.hidden) ||
+          (els.selectionBar && !els.selectionBar.hidden)
+        ) {
+          evt.preventDefault();
+          hideSelectionQuickAdd();
+        }
       }
+    });
+    document.addEventListener("keyup", (evt) => {
+      if (evt && evt.key === "Escape") return;
+      if (isInsideFloatingUi(evt && evt.target)) return;
+      scheduleSelectionCheck(30);
+    });
+    document.addEventListener("selectionchange", () => {
+      scheduleSelectionCheck(180);
+    });
+    const outsideEvent = typeof window !== "undefined" && "PointerEvent" in window ? "pointerdown" : "mousedown";
+    document.addEventListener(outsideEvent, (evt) => {
+      if (els.quickAddPopover && !els.quickAddPopover.hidden && !isInsideFloatingUi(evt && evt.target)) {
+        hideSelectionQuickAdd();
+      }
+    });
+    window.addEventListener(
+      "scroll",
+      () => {
+        if (els.selectionBar && !els.selectionBar.hidden) hideSelectionBar();
+      },
+      { passive: true }
+    );
+    window.addEventListener("resize", () => {
+      if (els.selectionBar && !els.selectionBar.hidden) hideSelectionBar();
     });
 
     window.addEventListener("toeic:quizGraded", handleQuizGradedAutoExtract);
@@ -3571,7 +4099,11 @@
       return true;
     }
     if (els.quickAddPopover && !els.quickAddPopover.hidden) {
-      setVisible(els.quickAddPopover, false);
+      hideSelectionQuickAdd();
+      return true;
+    }
+    if (els.selectionBar && !els.selectionBar.hidden) {
+      hideSelectionBar();
       return true;
     }
     if (els.arena && !els.arena.hidden) {
@@ -3592,6 +4124,7 @@
     handleBack,
     refreshOverview,
     launchPracticeSession,
+    handleSelectionChange,
   };
 
   if (document.readyState === "loading") {

@@ -321,15 +321,13 @@ class TestDesktopLauncherAndWindowsAssets(unittest.TestCase):
         static_dir = _REPO_ROOT / "toeic_web" / "static"
 
         expected_json_packs = {p.name for p in (plan_dir / "packs").glob("*.json")}
-        expected_part1_imgs = {p.name for p in (static_dir / "part1_images").iterdir() if p.is_file()}
-        expected_audio = {p.name for p in (plan_dir / "audio_players").glob("*.html")}
         expected_md_sources = {p.name for p in (plan_dir / "sources").glob("*.md")}
         expected_pdf_sources = {p.name for p in (plan_dir / "sources").glob("*.pdf")}
         expected_root_md = {p.name for p in plan_dir.glob("*.md")}
 
-        self.assertGreaterEqual(len(expected_json_packs), 63)
-        self.assertGreaterEqual(len(expected_part1_imgs), 18)
-        self.assertGreaterEqual(len(expected_audio), 7)
+        self.assertGreaterEqual(len(expected_json_packs), 55)
+        self.assertFalse((static_dir / "part1_images").exists())
+        self.assertFalse((plan_dir / "audio_players").exists())
         self.assertGreaterEqual(len(expected_pdf_sources), 1)
 
         for variant in ("full", "lite"):
@@ -340,8 +338,8 @@ class TestDesktopLauncherAndWindowsAssets(unittest.TestCase):
                 by_dest.setdefault(dest_posix, set()).add(src.name)
 
             self.assertEqual(by_dest.get("toeic_plan/packs", set()), expected_json_packs)
-            self.assertEqual(by_dest.get("toeic_web/static/part1_images", set()), expected_part1_imgs)
-            self.assertEqual(by_dest.get("toeic_plan/audio_players", set()), expected_audio)
+            self.assertNotIn("toeic_web/static/part1_images", by_dest)
+            self.assertNotIn("toeic_plan/audio_players", by_dest)
             self.assertTrue(expected_root_md.issubset(by_dest.get("toeic_plan", set())))
             self.assertIn("error_log.json", by_dest.get("toeic_plan", set()))
             self.assertIn("vocab_data.json", by_dest.get("toeic_web", set()))
@@ -390,8 +388,7 @@ class TestDesktopLauncherAndWindowsAssets(unittest.TestCase):
                 checks = report["checks"]
                 self.assertEqual(checks["total_packs"], expected_total_packs)
                 self.assertEqual(checks["json_packs"], expected_json_packs)
-                self.assertTrue(checks["part1_image_url"].startswith("/static/part1_images/"))
-                self.assertTrue(checks["mp3_clip_url"].startswith("/api/audio/clip/"))
+                self.assertTrue(str(checks.get("sample_listening_pack") or "").startswith("ets"))
                 self.assertEqual(checks["source_pdf"], expected_pdfs if variant == "full" else 0)
                 self.assertGreater(checks["vocab_total_words"], 0)
                 self.assertGreater(checks["sr_total_items"], 0)
@@ -399,21 +396,16 @@ class TestDesktopLauncherAndWindowsAssets(unittest.TestCase):
                 written = json.loads(report_path.read_text(encoding="utf-8"))
                 self.assertEqual(written, report)
 
-    def test_runtime_paths_bundle_root_env_and_dynamic_part1_images(self) -> None:
+    def test_runtime_paths_bundle_root_env_relocation(self) -> None:
         with tempfile.TemporaryDirectory(prefix="toeic_broot_") as tmp:
             fake_root = Path(tmp) / "relocated_bundle"
-            img_dir = fake_root / "toeic_web" / "static" / "part1_images"
-            img_dir.mkdir(parents=True)
+            static_dir = fake_root / "toeic_web" / "static"
+            static_dir.mkdir(parents=True)
             (fake_root / "toeic_plan").mkdir(parents=True)
-            (img_dir / "CUSTOM_P1_Q99.svg").write_text("<svg/>", encoding="utf-8")
 
             with mock.patch.dict(os.environ, {"TOEIC_BUNDLE_ROOT": str(fake_root)}, clear=False):
                 self.assertEqual(runtime_paths.get_bundle_root(), fake_root.resolve())
-                self.assertEqual(runtime_paths.get_static_dir(), (fake_root / "toeic_web" / "static").resolve())
-                self.assertEqual(
-                    parser._resolve_question_image_url("CUSTOM_P1_Q99", "Part 1"),
-                    "/static/part1_images/CUSTOM_P1_Q99.svg",
-                )
+                self.assertEqual(runtime_paths.get_static_dir(), static_dir.resolve())
 
     def test_pywebview_enables_downloads_and_gracefully_falls_back(self) -> None:
         class FakeWebViewError(Exception):

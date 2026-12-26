@@ -12,7 +12,6 @@
     tabAnalytics: document.getElementById("tab-analytics"),
     tabSr: document.getElementById("tab-sr"),
     tabDocs: document.getElementById("tab-docs"),
-    tabAudio: document.getElementById("tab-audio"),
     tabSources: document.getElementById("tab-sources"),
     btnTopbarSync: document.getElementById("btn-topbar-sync"),
     topbarSyncLabel: document.getElementById("topbar-sync-label"),
@@ -29,7 +28,6 @@
     viewAnalytics: document.getElementById("view-analytics"),
     viewSr: document.getElementById("view-sr"),
     viewDocs: document.getElementById("view-docs"),
-    viewAudio: document.getElementById("view-audio"),
     viewSources: document.getElementById("view-sources"),
     packEmpty: document.getElementById("pack-empty"),
     btnEmptyOpenAnalytics: document.getElementById("btn-empty-open-analytics"),
@@ -111,6 +109,7 @@
     otaMetaLine: document.getElementById("ota-meta-line"),
     btnOtaCheck: document.getElementById("btn-ota-check"),
     btnOtaApply: document.getElementById("btn-ota-apply"),
+    btnOtaRestart: document.getElementById("btn-ota-restart"),
     btnOtaRollback: document.getElementById("btn-ota-rollback"),
     otaStatus: document.getElementById("ota-status"),
     srSummaryCards: document.getElementById("sr-summary-cards"),
@@ -121,11 +120,6 @@
     docTitle: document.getElementById("doc-title"),
     docToc: document.getElementById("doc-toc"),
     docContent: document.getElementById("doc-content"),
-    audioList: document.getElementById("audio-list"),
-    audioFrameWrap: document.getElementById("audio-frame-wrap"),
-    audioFrame: document.getElementById("audio-frame"),
-    audioFrameTitle: document.getElementById("audio-frame-title"),
-    audioOpenNew: document.getElementById("audio-open-new"),
     sourcesList: document.getElementById("sources-list"),
     sourceFrameWrap: document.getElementById("source-frame-wrap"),
     sourceFrame: document.getElementById("source-frame"),
@@ -189,7 +183,6 @@
     audioPosMap: new Map(),
     etsAudioElements: new Map(),
     etsAudioSession: 0,
-    cachedVoices: [],
     pendingBackupBundle: null,
     backupInFlight: false,
     syncConfig: null,
@@ -214,11 +207,6 @@
     docsError: null,
     currentDocId: null,
     docCache: new Map(),
-
-    audioPlayers: [],
-    audioLoaded: false,
-    audioError: null,
-    currentAudioId: null,
 
     sources: [],
     sourcesLoaded: false,
@@ -730,7 +718,7 @@
   // ---------------------------------------------------------------------------
 
   function switchTab(tabName) {
-    const validTabs = ["packs", "vocab", "analytics", "sr", "docs", "audio", "sources"];
+    const validTabs = ["packs", "vocab", "analytics", "sr", "docs", "sources"];
     if (!validTabs.includes(tabName)) return;
 
     if (state.activeTab === "packs" && tabName !== "packs") {
@@ -756,7 +744,6 @@
       analytics: [els.tabAnalytics, els.viewAnalytics],
       sr: [els.tabSr, els.viewSr],
       docs: [els.tabDocs, els.viewDocs],
-      audio: [els.tabAudio, els.viewAudio],
       sources: [els.tabSources, els.viewSources],
     };
 
@@ -779,7 +766,6 @@
         analytics: "Tìm nhanh bộ đề hoặc chế độ luyện...",
         sr: "Lọc nhanh Part hoặc bộ đề...",
         docs: "Tìm nhanh tài liệu / sổ tay...",
-        audio: "Tìm nhanh trình phát audio...",
       };
       els.sidebarSearch.placeholder =
         placeholders[tabName] || "Tìm nhanh bộ đề / tài liệu...";
@@ -798,8 +784,6 @@
       loadSrDashboard();
     } else if (tabName === "docs" && !state.docsLoaded) {
       loadDocsList(true);
-    } else if (tabName === "audio" && !state.audioLoaded) {
-      loadAudioList();
     } else if (tabName === "sources" && !state.sourcesLoaded && !state.sourcesLoading) {
       loadSourcesList();
     }
@@ -842,8 +826,6 @@
       renderAnalyticsSidebar(query);
     } else if (state.activeTab === "docs") {
       renderDocsSidebar(query);
-    } else if (state.activeTab === "audio") {
-      renderAudioSidebar(query);
     } else if (state.activeTab === "sr") {
       renderSrSidebar(query);
     }
@@ -1403,64 +1385,6 @@
     }
   }
 
-  function renderAudioSidebar(query) {
-    if (!state.audioLoaded && !state.audioError) {
-      els.sidebarList.appendChild(createLoadingBox("Đang tải danh sách audio..."));
-      return;
-    }
-    if (state.audioError) {
-      els.sidebarList.appendChild(
-        createErrorBanner(state.audioError, () => loadAudioList())
-      );
-      return;
-    }
-
-    const filtered = state.audioPlayers.filter((p) =>
-      matchesSearch([p.title, p.filename, p.id], query)
-    );
-
-    els.sidebarList.appendChild(
-      el("div", { className: "sidebar-group-title" }, "Trình phát Audio Listening")
-    );
-
-    if (filtered.length === 0) {
-      els.sidebarList.appendChild(
-        el(
-          "div",
-          { className: "sidebar-group-title" },
-          query ? "Không tìm thấy trình phát phù hợp." : "Chưa có file audio nào."
-        )
-      );
-      return;
-    }
-
-    for (const player of filtered) {
-      const isActive = player.id === state.currentAudioId;
-      const sizeStr = formatBytes(player.size_bytes);
-      const btn = el(
-        "button",
-        {
-          type: "button",
-          className: `sidebar-item${isActive ? " active" : ""}`,
-          dataset: { audioId: player.id },
-          onClick: () => {
-            selectAudioPlayer(player);
-            closeSidebarOnMobile();
-          },
-        },
-        el("span", { className: "sidebar-item-title" }, player.title || player.filename),
-        sizeStr
-          ? el(
-              "span",
-              { className: "sidebar-item-meta" },
-              el("span", { className: "badge badge-muted" }, sizeStr)
-            )
-          : null
-      );
-      els.sidebarList.appendChild(btn);
-    }
-  }
-
   function renderSrSidebar(query) {
     const selectedPart = els.srPartFilter ? els.srPartFilter.value : "";
     const parts = [
@@ -1994,7 +1918,7 @@
   }
 
   // ---------------------------------------------------------------------------
-  // Inline Audio Player (Studio MP3 clips + Multi-Speaker Web Speech for P1-P4)
+  // Inline Audio Player (Original ETS MP3 Segments Only for Parts 2-4)
   // ---------------------------------------------------------------------------
 
   function stopInlineAudio() {
@@ -2010,258 +1934,6 @@
     } else {
       state.audioActiveId = null;
     }
-    if (
-      typeof window !== "undefined" &&
-      window.TOEICBridge &&
-      typeof window.TOEICBridge.stopSpeech === "function"
-    ) {
-      window.TOEICBridge.stopSpeech();
-    } else if (
-      typeof window !== "undefined" &&
-      "speechSynthesis" in window &&
-      window.speechSynthesis
-    ) {
-      try {
-        window.speechSynthesis.cancel();
-      } catch {
-        // Ignore speechSynthesis cancel error
-      }
-    }
-  }
-
-  function pickEnglishVoice(gender, accent, speakerIndex) {
-    if (
-      typeof window === "undefined" ||
-      !("speechSynthesis" in window) ||
-      !window.speechSynthesis
-    ) {
-      return null;
-    }
-    const voices =
-      (window.speechSynthesis.getVoices() || []).length > 0
-        ? window.speechSynthesis.getVoices()
-        : state.cachedVoices || [];
-    if (voices.length === 0) return null;
-
-    const enVoices = voices.filter((v) =>
-      String(v.lang || "").toLowerCase().startsWith("en")
-    );
-    if (enVoices.length === 0) return null;
-
-    const normAccent = String(accent || "en-US").toLowerCase();
-    const accentPrefix = normAccent.slice(0, 5);
-    const exactAccent = enVoices.filter((v) =>
-      String(v.lang || "").toLowerCase().replace("_", "-").startsWith(accentPrefix)
-    );
-    const pool = exactAccent.length > 0 ? exactAccent : enVoices;
-
-    const femaleHint = /\b(female|zira|samantha|victoria|karen|serena|susan|hazel|libby|aria|jenny|ava|sonia|natasha|amy|emma|woman|girl)\b/i;
-    const maleHint = /\b(male|david|mark|daniel|george|alex|fred|guy|ryan|andrew|brian|arthur|oliver|man|boy)\b/i;
-    const wantFemale = String(gender || "").toLowerCase() === "female";
-
-    const genderMatches = pool.filter((v) => {
-      const n = String(v.name || "");
-      return wantFemale
-        ? femaleHint.test(n) && !maleHint.test(n)
-        : maleHint.test(n) && !femaleHint.test(n);
-    });
-    if (genderMatches.length > 0) {
-      return genderMatches[speakerIndex % genderMatches.length];
-    }
-    return pool[speakerIndex % pool.length];
-  }
-
-  function playMp3Sequence(sequence, rate, onProgress, onDone, onFallback) {
-    let cancelled = false;
-    let activeAudio = null;
-    let timerId = null;
-
-    const stop = () => {
-      cancelled = true;
-      if (timerId !== null) {
-        window.clearTimeout(timerId);
-        timerId = null;
-      }
-      if (activeAudio) {
-        try {
-          activeAudio.pause();
-          activeAudio.src = "";
-        } catch {
-          // Ignore pause error
-        }
-        activeAudio = null;
-      }
-    };
-
-    const runStep = (idx) => {
-      if (cancelled) return;
-      if (idx >= sequence.length) {
-        onDone();
-        return;
-      }
-      const step = sequence[idx];
-      const url = String(step.url || "");
-      if (!isSafeUrl(url)) {
-        onFallback("Đường dẫn audio không hợp lệ");
-        return;
-      }
-      onProgress(idx, sequence.length, step.label || `Đoạn ${idx + 1}`);
-      const audioEl = new Audio(url);
-      activeAudio = audioEl;
-      audioEl.playbackRate = rate;
-
-      audioEl.addEventListener(
-        "ended",
-        () => {
-          if (cancelled) return;
-          activeAudio = null;
-          const pauseMs = Math.max(0, Math.round((Number(step.pause_ms) || 300) / rate));
-          timerId = window.setTimeout(() => runStep(idx + 1), pauseMs);
-        },
-        { once: true }
-      );
-      audioEl.addEventListener(
-        "error",
-        () => {
-          if (cancelled) return;
-          stop();
-          onFallback("Không phát được clip MP3 — chuyển sang giọng đọc trình duyệt");
-        },
-        { once: true }
-      );
-
-      const playPromise = audioEl.play();
-      if (playPromise && typeof playPromise.catch === "function") {
-        playPromise.catch(() => {
-          if (cancelled) return;
-          stop();
-          onFallback("Trình duyệt chặn phát MP3 — chuyển sang giọng đọc trình duyệt");
-        });
-      }
-    };
-
-    runStep(0);
-    return stop;
-  }
-
-  function playTtsSegments(segments, rate, onProgress, onDone, onError) {
-    const bridge =
-      typeof window !== "undefined" && window.TOEICBridge ? window.TOEICBridge : null;
-    const canSpeak = bridge
-      ? bridge.hasSpeechSupport()
-      : typeof window !== "undefined" &&
-        "speechSynthesis" in window &&
-        Boolean(window.speechSynthesis) &&
-        typeof window.SpeechSynthesisUtterance === "function";
-
-    if (!canSpeak) {
-      onError("Thiết bị chưa hỗ trợ giọng đọc tự động — bạn có thể bấm 'Hiện chữ/script' để xem nội dung nghe.");
-      return () => {};
-    }
-
-    let cancelled = false;
-    let timerId = null;
-    let activeCancelUtter = null;
-    const speakerIndexMap = new Map();
-
-    const stop = () => {
-      cancelled = true;
-      if (timerId !== null) {
-        window.clearTimeout(timerId);
-        timerId = null;
-      }
-      if (typeof activeCancelUtter === "function") {
-        const cancelFn = activeCancelUtter;
-        activeCancelUtter = null;
-        cancelFn();
-      }
-      if (bridge) {
-        bridge.stopSpeech();
-      } else {
-        try {
-          window.speechSynthesis.cancel();
-        } catch {
-          // Ignore cancel error
-        }
-      }
-    };
-
-    if (bridge) {
-      bridge.stopSpeech();
-    } else {
-      try {
-        window.speechSynthesis.cancel();
-      } catch {
-        // Ignore cancel error
-      }
-    }
-
-    const runStep = (idx) => {
-      if (cancelled) return;
-      if (idx >= segments.length) {
-        onDone();
-        return;
-      }
-      const seg = segments[idx];
-      const speakerName = String(seg.speaker || "Speaker");
-      if (!speakerIndexMap.has(speakerName)) {
-        speakerIndexMap.set(speakerName, speakerIndexMap.size);
-      }
-      const spkIdx = speakerIndexMap.get(speakerName);
-      onProgress(
-        idx,
-        segments.length,
-        `${speakerName}${seg.accent ? ` (${seg.accent})` : ""}`
-      );
-
-      const onStepEnd = () => {
-        if (cancelled) return;
-        activeCancelUtter = null;
-        const pauseMs = Math.max(0, Math.round((Number(seg.pause_ms) || 350) / rate));
-        timerId = window.setTimeout(() => runStep(idx + 1), pauseMs);
-      };
-      const onStepErr = () => {
-        if (cancelled) return;
-        activeCancelUtter = null;
-        stop();
-        onError("Không thể phát giọng đọc lúc này — bấm 'Hiện chữ/script' để xem nội dung nghe.");
-      };
-
-      const voice =
-        bridge && bridge.hasNativeTts()
-          ? null
-          : pickEnglishVoice(seg.gender, seg.accent, spkIdx);
-
-      if (bridge) {
-        activeCancelUtter = bridge.speakUtterance({
-          text: String(seg.text || ""),
-          lang: seg.accent || "en-US",
-          rate,
-          pitch: String(seg.gender || "").toLowerCase() === "male" ? 0.92 : 1.04,
-          gender: String(seg.gender || ""),
-          voice,
-          onEnd: onStepEnd,
-          onError: onStepErr,
-        });
-      } else {
-        const utter = new window.SpeechSynthesisUtterance(String(seg.text || ""));
-        utter.lang = seg.accent || "en-US";
-        utter.rate = rate;
-        if (voice) {
-          utter.voice = voice;
-        }
-        utter.onend = onStepEnd;
-        utter.onerror = (evt) => {
-          if (cancelled) return;
-          if (evt && (evt.error === "canceled" || evt.error === "interrupted")) return;
-          onStepErr();
-        };
-        window.speechSynthesis.speak(utter);
-      }
-    };
-
-    runStep(0);
-    return stop;
   }
 
   function formatAudioClock(sec) {
@@ -2312,11 +1984,6 @@
       Number.isFinite(startSec) &&
       Number.isFinite(endSec) &&
       endSec > startSec;
-    const hasMp3Seq =
-      audioSpec.mode === "mp3_sequence" &&
-      Array.isArray(audioSpec.mp3_sequence) &&
-      audioSpec.mp3_sequence.length > 0;
-    const hasMp3 = hasMp3Segment || hasMp3Seq;
     const segDur = hasMp3Segment ? Math.max(0.5, endSec - startSec) : 0;
     const dlgStartSec = Number(audioSpec.dialogue_start_sec);
     const hasDlgJump =
@@ -2325,26 +1992,23 @@
       Number.isFinite(dlgStartSec) &&
       dlgStartSec > startSec + 1.0 &&
       dlgStartSec < endSec - 1.0;
-    const segments = Array.isArray(audioSpec.segments) ? audioSpec.segments : [];
-    const totalSteps = hasMp3Seq ? audioSpec.mp3_sequence.length : segments.length;
+    const scriptLines = Array.isArray(audioSpec.script_lines) ? audioSpec.script_lines : [];
 
     const statusEl = el(
       "span",
       { className: "inline-audio-status" },
-      hasMp3Segment
-        ? `Sẵn sàng · ${formatAudioClock(segDur)}`
-        : hasMp3Seq
-          ? "Sẵn sàng · Studio MP3"
-          : `Sẵn sàng · ${totalSteps} lượt đọc`
+      hasMp3Segment ? `Sẵn sàng · ${formatAudioClock(segDur)}` : "Chưa có file MP3 gốc ETS"
     );
-    const progressFill = el("div", { className: "inline-audio-progress-fill" });
 
     let savedRel = hasMp3Segment
       ? Math.max(0, Math.min(segDur, Number(state.audioPosMap.get(playerKey)) || 0))
       : 0;
 
     const playBtnLabel = (rel) => {
-      if (hasMp3Segment && rel > 0.3 && rel < segDur - 0.3) {
+      if (!hasMp3Segment) {
+        return "Chưa có MP3 gốc ETS";
+      }
+      if (rel > 0.3 && rel < segDur - 0.3) {
         return `▶ Tiếp tục (${formatAudioClock(rel)})`;
       }
       return isGroup ? "▶ Nghe hội thoại / bài nói" : "▶ Nghe audio";
@@ -2355,38 +2019,43 @@
       {
         type: "button",
         className: "btn btn-primary btn-sm inline-audio-play-btn",
+        disabled: !hasMp3Segment,
       },
       playBtnLabel(savedRel)
     );
 
-    const speedGroup = el("div", {
-      className: "inline-audio-controls",
-      role: "group",
-      "aria-label": "Tốc độ phát audio",
-    });
-    for (const rateVal of [0.75, 0.85, 1.0, 1.15, 1.25]) {
-      const sBtn = el(
-        "button",
-        {
-          type: "button",
-          className: `inline-audio-speed-btn${
-            state.audioPlaybackRate === rateVal ? " active" : ""
-          }`,
-          dataset: { rate: String(rateVal) },
-          onClick: () => {
-            state.audioPlaybackRate = rateVal;
-            const allSpeedBtns = document.querySelectorAll(".inline-audio-speed-btn");
-            for (const b of allSpeedBtns) {
-              b.classList.toggle("active", Number(b.dataset.rate) === rateVal);
-            }
-            for (const audioEl of state.etsAudioElements.values()) {
-              audioEl.playbackRate = rateVal;
-            }
+    const speedGroup = hasMp3Segment
+      ? el("div", {
+          className: "inline-audio-controls",
+          role: "group",
+          "aria-label": "Tốc độ phát audio",
+        })
+      : null;
+    if (speedGroup) {
+      for (const rateVal of [0.75, 0.85, 1.0, 1.15, 1.25]) {
+        const sBtn = el(
+          "button",
+          {
+            type: "button",
+            className: `inline-audio-speed-btn${
+              state.audioPlaybackRate === rateVal ? " active" : ""
+            }`,
+            dataset: { rate: String(rateVal) },
+            onClick: () => {
+              state.audioPlaybackRate = rateVal;
+              const allSpeedBtns = document.querySelectorAll(".inline-audio-speed-btn");
+              for (const b of allSpeedBtns) {
+                b.classList.toggle("active", Number(b.dataset.rate) === rateVal);
+              }
+              for (const audioEl of state.etsAudioElements.values()) {
+                audioEl.playbackRate = rateVal;
+              }
+            },
           },
-        },
-        `${rateVal}×`
-      );
-      speedGroup.appendChild(sBtn);
+          `${rateVal}×`
+        );
+        speedGroup.appendChild(sBtn);
+      }
     }
 
     // Optional blind-listening / script reveal toggle (before grading)
@@ -2394,19 +2063,19 @@
     let scriptPreviewEl = null;
 
     if (!isGraded) {
-      if (isGroup && segments.length > 0) {
+      if (isGroup && scriptLines.length > 0) {
         const isShown = state.audioRevealMap.get(playerKey) === true;
         scriptPreviewEl = el("div", {
           className: "inline-audio-script-preview",
           hidden: !isShown,
         });
-        for (const seg of segments) {
+        for (const line of scriptLines) {
           scriptPreviewEl.appendChild(
             el(
               "p",
               { className: "inline-audio-script-line" },
-              el("strong", null, `${seg.speaker || "Speaker"}: `),
-              seg.text || ""
+              el("strong", null, `${line.speaker || "Speaker"}: `),
+              line.text || ""
             )
           );
         }
@@ -2425,21 +2094,14 @@
           isShown ? "Ẩn script" : "Hiện script"
         );
       } else if (!isGroup && targetNode) {
-        const blindClass = audioSpec.hide_options_only
-          ? "is-blind-options"
-          : "is-blind-listening";
+        const blindClass = "is-blind-listening";
         const defaultBlind = Boolean(audioSpec.hide_text_default);
         const curBlind = state.audioRevealMap.has(playerKey)
           ? Boolean(state.audioRevealMap.get(playerKey))
           : defaultBlind;
         targetNode.classList.toggle(blindClass, curBlind);
 
-        const labelFor = (blind) => {
-          if (audioSpec.hide_options_only) {
-            return blind ? "Hiện chữ A–D" : "Ẩn chữ A–D (Nghe thuần)";
-          }
-          return blind ? "Hiện chữ" : "Ẩn chữ (Nghe thuần)";
-        };
+        const labelFor = (blind) => (blind ? "Hiện chữ" : "Ẩn chữ (Nghe thuần)");
 
         revealBtn = el(
           "button",
@@ -2554,43 +2216,13 @@
       const setIdleSegUi = (msg, relForLabel) => {
         box.classList.remove("is-playing");
         const r = typeof relForLabel === "number" ? relForLabel : savedRel;
-        playBtn.textContent = r > 0.3 && r < segDur - 0.3 ? `▶ Tiếp tục (${formatAudioClock(r)})` : isGroup ? "▶ Nghe lại hội thoại / bài nói" : "▶ Nghe lại";
+        playBtn.textContent =
+          r > 0.3 && r < segDur - 0.3
+            ? `▶ Tiếp tục (${formatAudioClock(r)})`
+            : isGroup
+              ? "▶ Nghe lại hội thoại / bài nói"
+              : "▶ Nghe lại";
         if (msg) statusEl.textContent = msg;
-      };
-
-      const startTtsFallback = (fallbackMsg) => {
-        statusEl.textContent = fallbackMsg;
-        if (segments.length === 0) return;
-        state.audioActiveId = playerKey;
-        box.classList.add("is-playing");
-        playBtn.textContent = "⏹ Dừng";
-        const stopTts = playTtsSegments(
-          segments,
-          state.audioPlaybackRate,
-          (idx, total, label) => {
-            statusEl.textContent = `Đang đọc dự phòng ${idx + 1}/${total} · ${label}`;
-          },
-          () => {
-            if (state.audioActiveId === playerKey) {
-              state.audioActiveId = null;
-              state.audioStopFn = null;
-            }
-            setIdleSegUi("Đã đọc xong", 0);
-          },
-          (errMsg) => {
-            if (state.audioActiveId === playerKey) {
-              state.audioActiveId = null;
-              state.audioStopFn = null;
-            }
-            setIdleSegUi(errMsg, 0);
-          }
-        );
-        if (state.audioActiveId === playerKey) {
-          state.audioStopFn = () => {
-            stopTts();
-            setIdleSegUi("Đã dừng", 0);
-          };
-        }
       };
 
       const detachListeners = (audioEl) => {
@@ -2705,8 +2337,7 @@
         };
         activeErrHandler = () => {
           if (mySession !== state.etsAudioSession || state.audioActiveId !== playerKey) return;
-          stopSelf(false, "Lỗi nạp MP3 gốc");
-          startTtsFallback("Không phát được MP3 gốc — chuyển giọng đọc trình duyệt");
+          stopSelf(false, "Không tải được file MP3 gốc ETS (không dùng giọng đọc AI)");
         };
 
         audioEl.addEventListener("timeupdate", activeTimeUpdate);
@@ -2844,111 +2475,21 @@
           "span",
           { className: "inline-audio-title" },
           audioSpec.group_label
-            ? `${audioSpec.group_label} · ${audioSpec.source_label || "Audio"}`
-            : audioSpec.source_label || "Audio luyện nghe"
+            ? `${audioSpec.group_label} · ${audioSpec.source_label || "Audio ETS"}`
+            : audioSpec.source_label || "Giọng gốc ETS"
         ),
-        hasMp3
-          ? el("span", { className: "badge badge-ok" }, hasMp3Segment ? "Giọng gốc ETS" : "Studio MP3")
-          : el("span", { className: "badge badge-primary" }, "Audio trực tiếp"),
+        hasMp3Segment
+          ? el("span", { className: "badge badge-ok" }, "Giọng gốc ETS")
+          : el("span", { className: "badge badge-muted" }, "Thiếu MP3 ETS"),
         speedGroup,
         revealBtn,
         statusEl
       ),
-      hasMp3Segment
-        ? seekRow
-        : el("div", { className: "inline-audio-progress-track" }, progressFill),
+      seekRow,
       jumpRow,
       noteEl,
       scriptPreviewEl
     );
-
-    if (hasMp3Segment) {
-      return box;
-    }
-
-    const setIdleUi = (msg) => {
-      box.classList.remove("is-playing");
-      playBtn.textContent = isGroup ? "▶ Nghe lại hội thoại / bài nói" : "▶ Nghe lại";
-      if (msg) statusEl.textContent = msg;
-    };
-
-    playBtn.addEventListener("click", () => {
-      if (state.audioActiveId === playerKey) {
-        stopInlineAudio();
-        setIdleUi("Đã dừng");
-        return;
-      }
-
-      stopInlineAudio();
-      if (!state.timerRunning && state.currentPack) {
-        startTimer();
-      }
-
-      state.audioActiveId = playerKey;
-      box.classList.add("is-playing");
-      playBtn.textContent = "⏹ Dừng";
-      progressFill.style.width = "0%";
-
-      const onProgress = (idx, total, label) => {
-        const pct = total > 0 ? Math.round(((idx + 1) / total) * 100) : 0;
-        progressFill.style.width = `${pct}%`;
-        statusEl.textContent = `Đang phát ${idx + 1}/${total} · ${label}`;
-      };
-      const onDone = () => {
-        if (state.audioActiveId === playerKey) {
-          state.audioActiveId = null;
-          state.audioStopFn = null;
-        }
-        progressFill.style.width = "100%";
-        setIdleUi("Đã phát xong");
-      };
-      const onError = (errMsg) => {
-        if (state.audioActiveId === playerKey) {
-          state.audioActiveId = null;
-          state.audioStopFn = null;
-        }
-        setIdleUi(errMsg);
-      };
-
-      const startTts = () => {
-        if (segments.length === 0) {
-          onError("Không có nội dung audio cho câu này.");
-          return;
-        }
-        const stopTts = playTtsSegments(
-          segments,
-          state.audioPlaybackRate,
-          onProgress,
-          onDone,
-          onError
-        );
-        if (state.audioActiveId === playerKey) {
-          state.audioStopFn = () => {
-            stopTts();
-            setIdleUi("Đã dừng");
-          };
-        }
-      };
-
-      if (hasMp3Seq) {
-        const stopMp3 = playMp3Sequence(
-          audioSpec.mp3_sequence,
-          state.audioPlaybackRate,
-          onProgress,
-          onDone,
-          (fallbackMsg) => {
-            statusEl.textContent = fallbackMsg;
-            startTts();
-          }
-        );
-        state.audioStopFn = () => {
-          stopMp3();
-          setIdleUi("Đã dừng");
-        };
-      } else {
-        startTts();
-      }
-    });
 
     return box;
   }
@@ -3064,21 +2605,6 @@
       )
     );
 
-    const hasPart1Photo = Boolean(q.part === "Part 1" && q.image_url && isSafeUrl(q.image_url));
-    let part1PhotoWrap = null;
-    if (hasPart1Photo) {
-      part1PhotoWrap = el(
-        "figure",
-        { className: "part1-photo-wrap" },
-        el("img", {
-          className: "part1-photo-img",
-          src: q.image_url,
-          alt: `Ảnh minh họa TOEIC Part 1 (${q.qid})`,
-          loading: "lazy",
-        })
-      );
-    }
-
     const stemEl = el("div", { className: "question-stem" });
     if (q.stem_html) {
       mountTrustedHtml(stemEl, q.stem_html);
@@ -3086,15 +2612,7 @@
       stemEl.textContent = q.stem;
     }
 
-    let stemNodeToMount = q.stem_html || q.stem ? stemEl : null;
-    if (hasPart1Photo && stemNodeToMount) {
-      stemNodeToMount = el(
-        "details",
-        { className: "part1-desc-toggle", open: Boolean(gradeRes) },
-        el("summary", { className: "part1-desc-summary" }, "Xem mô tả chữ (gợi ý / kiểm tra sau khi làm)"),
-        stemEl
-      );
-    }
+    const stemNodeToMount = q.stem_html || q.stem ? stemEl : null;
 
     const optionListEl = el("div", {
       className: "option-list",
@@ -3162,7 +2680,6 @@
         },
       },
       headerEl,
-      part1PhotoWrap,
       stemNodeToMount,
       optionListEl
     );
@@ -4421,23 +3938,6 @@
   }
 
   const FALLBACK_PART_SPECS = {
-    "Part 1": {
-      part: "Part 1",
-      short_label: "P1 Ảnh",
-      name: "Mô tả hình ảnh",
-      is_listening: true,
-      unit: "questions",
-      unit_label: "câu",
-      default_count: 6,
-      supports_passage_type: false,
-      total_questions: 18,
-      total_groups: 18,
-      studio_mp3_questions: 0,
-      presets: [
-        { count: 3, unit: "questions", label: "3 câu", estimated_minutes: 2 },
-        { count: 6, unit: "questions", label: "6 câu", estimated_minutes: 3 },
-      ],
-    },
     "Part 2": {
       part: "Part 2",
       short_label: "P2 Hỏi-Đáp",
@@ -4447,9 +3947,9 @@
       unit_label: "câu",
       default_count: 10,
       supports_passage_type: false,
-      total_questions: 162,
-      total_groups: 162,
-      studio_mp3_questions: 25,
+      total_questions: 375,
+      total_groups: 375,
+      ets_mp3_questions: 375,
       presets: [
         { count: 5, unit: "questions", label: "5 câu", estimated_minutes: 2 },
         { count: 10, unit: "questions", label: "10 câu", estimated_minutes: 4 },
@@ -4465,9 +3965,9 @@
       unit_label: "đoạn",
       default_count: 1,
       supports_passage_type: false,
-      total_questions: 78,
-      total_groups: 26,
-      studio_mp3_questions: 0,
+      total_questions: 555,
+      total_groups: 185,
+      ets_mp3_questions: 555,
       presets: [
         { count: 1, unit: "groups", label: "1 đoạn (3 câu)", estimated_minutes: 1 },
         { count: 2, unit: "groups", label: "2 đoạn (6 câu)", estimated_minutes: 3 },
@@ -4483,9 +3983,9 @@
       unit_label: "bài",
       default_count: 1,
       supports_passage_type: false,
-      total_questions: 171,
-      total_groups: 57,
-      studio_mp3_questions: 0,
+      total_questions: 381,
+      total_groups: 127,
+      ets_mp3_questions: 381,
       presets: [
         { count: 1, unit: "groups", label: "1 bài (3 câu)", estimated_minutes: 2 },
         { count: 2, unit: "groups", label: "2 bài (6 câu)", estimated_minutes: 3 },
@@ -4501,9 +4001,9 @@
       unit_label: "câu",
       default_count: 10,
       supports_passage_type: false,
-      total_questions: 518,
-      total_groups: 518,
-      studio_mp3_questions: 0,
+      total_questions: 1518,
+      total_groups: 1518,
+      ets_mp3_questions: 0,
       presets: [
         { count: 5, unit: "questions", label: "5 câu", estimated_minutes: 2 },
         { count: 10, unit: "questions", label: "10 câu", estimated_minutes: 4 },
@@ -4520,9 +4020,9 @@
       unit_label: "đoạn",
       default_count: 1,
       supports_passage_type: false,
-      total_questions: 128,
-      total_groups: 32,
-      studio_mp3_questions: 0,
+      total_questions: 512,
+      total_groups: 128,
+      ets_mp3_questions: 0,
       presets: [
         { count: 1, unit: "groups", label: "1 đoạn (4 câu)", estimated_minutes: 2 },
         { count: 2, unit: "groups", label: "2 đoạn (8 câu)", estimated_minutes: 5 },
@@ -4538,11 +4038,11 @@
       unit_label: "bài",
       default_count: 1,
       supports_passage_type: true,
-      total_questions: 179,
-      total_groups: 50,
-      single_groups: 31,
-      multi_groups: 16,
-      studio_mp3_questions: 0,
+      total_questions: 897,
+      total_groups: 247,
+      single_groups: 197,
+      multi_groups: 50,
+      ets_mp3_questions: 0,
       presets: [
         { count: 1, unit: "groups", label: "1 bài", estimated_minutes: 4 },
         { count: 2, unit: "groups", label: "2 bài", estimated_minutes: 7 },
@@ -4597,13 +4097,16 @@
   function renderOnePerPartLauncher(target) {
     if (!target.partsEl || !target.sizesEl || !target.ctaBtn) return;
     const partMap = getQuickDrillPartMap();
-    const partsOrder = ["Part 1", "Part 2", "Part 3", "Part 4", "Part 5", "Part 6", "Part 7"];
+    const partsOrder = ["Part 2", "Part 3", "Part 4", "Part 5", "Part 6", "Part 7"];
+    if (!partMap[state.qdPart] || Number(partMap[state.qdPart].total_questions || 0) <= 0) {
+      state.qdPart = "Part 5";
+    }
     const activeSpec = partMap[state.qdPart] || partMap["Part 5"];
 
     clearEl(target.partsEl);
     for (const partName of partsOrder) {
       const spec = partMap[partName];
-      if (!spec) continue;
+      if (!spec || Number(spec.total_questions || 0) <= 0) continue;
       const isSelected = partName === state.qdPart;
       const metaText =
         spec.unit === "groups"
@@ -4709,26 +4212,16 @@
     if (target.noteEl) {
       clearEl(target.noteEl);
       if (activeSpec.is_listening) {
+        const etsCnt = Number(activeSpec.ets_mp3_questions || 0);
         const mp3Hint =
-          activeSpec.studio_mp3_questions > 0
-            ? ` (gồm ${activeSpec.studio_mp3_questions} câu Studio MP3 + giọng đọc đa giọng cho toàn bộ kho).`
-            : " (phát trực tiếp từng câu/hội thoại với tốc độ 0.85×–1.15× và chế độ ẩn chữ).";
+          etsCnt > 0
+            ? ` (${etsCnt} câu giọng gốc ETS MP3 · tua ±3s/±5s, tốc độ 0.75×–1.25×, chế độ ẩn chữ).`
+            : " (dùng file MP3 gốc ETS khi có sẵn trong toeic_plan/ets_audio — không dùng giọng đọc AI).";
         target.noteEl.appendChild(
-          el("span", { className: "badge badge-ok" }, "🎧 Có audio trực tiếp")
+          el("span", { className: "badge badge-ok" }, "🎧 Giọng gốc ETS")
         );
         target.noteEl.appendChild(
-          el("span", null, `${state.qdPart} có trình phát audio ngay trong bài${mp3Hint}`)
-        );
-        target.noteEl.appendChild(
-          el(
-            "button",
-            {
-              type: "button",
-              className: "btn btn-secondary btn-sm",
-              onClick: () => switchTab("audio"),
-            },
-            "Mở kho Audio Studio"
-          )
+          el("span", null, `${state.qdPart} lấy 100% từ kho đề ETS${mp3Hint}`)
         );
       } else {
         target.noteEl.appendChild(
@@ -6042,124 +5535,6 @@
   }
 
   // ---------------------------------------------------------------------------
-  // Audio Listening Players
-  // ---------------------------------------------------------------------------
-
-  async function loadAudioList() {
-    state.audioError = null;
-    if (els.audioList) {
-      clearEl(els.audioList);
-      els.audioList.appendChild(createLoadingBox("Đang tải danh sách audio..."));
-    }
-    if (state.activeTab === "audio") {
-      renderSidebar();
-    }
-
-    try {
-      const data = await fetchJson("/api/audio");
-      const players = Array.isArray(data && data.players) ? data.players : [];
-      state.audioPlayers = players;
-      state.audioLoaded = true;
-      renderAudioList();
-      renderSidebar();
-    } catch (err) {
-      console.error("Failed to load /api/audio:", err);
-      state.audioError = err.message || "Không thể tải danh sách trình phát audio.";
-      state.audioLoaded = true;
-      if (els.audioList) {
-        clearEl(els.audioList);
-        els.audioList.appendChild(
-          createErrorBanner(state.audioError, () => loadAudioList())
-        );
-      }
-      renderSidebar();
-    }
-  }
-
-  function renderAudioList() {
-    if (!els.audioList) return;
-    clearEl(els.audioList);
-
-    if (state.audioPlayers.length === 0) {
-      els.audioList.appendChild(
-        el(
-          "div",
-          { className: "audio-card" },
-          "Chưa có trình phát audio offline nào."
-        )
-      );
-      return;
-    }
-
-    for (const player of state.audioPlayers) {
-      const isActive = player.id === state.currentAudioId;
-      const sizeStr = formatBytes(player.size_bytes);
-      const card = el(
-        "button",
-        {
-          type: "button",
-          className: `audio-card${isActive ? " active" : ""}`,
-          dataset: { audioId: player.id },
-          onClick: () => selectAudioPlayer(player),
-        },
-        el("strong", null, player.title || player.filename || player.id),
-        el(
-          "div",
-          {
-            style: {
-              display: "flex",
-              gap: "0.4rem",
-              flexWrap: "wrap",
-              marginTop: "0.4rem",
-            },
-          },
-          player.filename
-            ? el("span", { className: "badge badge-muted" }, player.filename)
-            : null,
-          sizeStr ? el("span", { className: "badge badge-muted" }, sizeStr) : null,
-          isActive
-            ? el("span", { className: "badge badge-ok" }, "Đang mở")
-            : null
-        )
-      );
-      els.audioList.appendChild(card);
-    }
-  }
-
-  function selectAudioPlayer(player) {
-    if (!player || !isSafeUrl(player.url)) {
-      if (els.audioList) {
-        els.audioList.prepend(
-          createErrorBanner("Đường dẫn trình phát audio không hợp lệ.")
-        );
-      }
-      return;
-    }
-
-    state.currentAudioId = player.id;
-
-    if (els.audioFrameTitle) {
-      els.audioFrameTitle.textContent =
-        player.title || player.filename || "TOEIC Audio Player";
-    }
-    if (els.audioOpenNew) {
-      els.audioOpenNew.href = player.url;
-    }
-    if (els.audioFrame) {
-      els.audioFrame.src = player.url;
-    }
-    setVisible(els.audioFrameWrap, true);
-
-    renderAudioList();
-    if (state.activeTab === "audio") {
-      renderSidebar();
-    }
-
-    if (els.audioFrameWrap) {
-      els.audioFrameWrap.scrollIntoView({ behavior: "smooth", block: "nearest" });
-    }
-  }
-
   // ---------------------------------------------------------------------------
   // Reference Source Materials (Nguồn đề)
   // ---------------------------------------------------------------------------
@@ -6613,9 +5988,6 @@
     }
     if (els.tabDocs) {
       els.tabDocs.addEventListener("click", () => switchTab("docs"));
-    }
-    if (els.tabAudio) {
-      els.tabAudio.addEventListener("click", () => switchTab("audio"));
     }
     if (els.tabSources) {
       els.tabSources.addEventListener("click", () => switchTab("sources"));
@@ -7210,10 +6582,16 @@
       state.otaStatusData = st || null;
       const supported = Boolean(st && st.supported);
       const hasOverride = Boolean(st && st.has_override);
+      const pendingRestart = Boolean(st && st.pending_restart);
+      const restartSupported = Boolean(st && st.restart_supported);
+      const isFullMode = Boolean(st && st.mode === "full");
       if (els.otaBadge) {
         if (!supported) {
           els.otaBadge.textContent = "Chế độ mã nguồn";
           els.otaBadge.className = "badge badge-muted";
+        } else if (pendingRestart) {
+          els.otaBadge.textContent = `Chờ khởi động lại ${st.applied_short_sha || ""}`.trim();
+          els.otaBadge.className = "badge badge-warn";
         } else if (hasOverride) {
           els.otaBadge.textContent = `Đã cập nhật ${st.applied_short_sha || ""}`.trim();
           els.otaBadge.className = "badge badge-ok";
@@ -7224,25 +6602,54 @@
       }
       if (els.otaMetaLine && st) {
         if (!supported) {
-          els.otaMetaLine.textContent = `Đang chạy trực tiếp từ thư mục mã nguồn Linux (${st.repo}). Trên Windows/Android, nút này sẽ tự tải giao diện mới từ GitHub.`;
+          els.otaMetaLine.textContent = `Đang chạy trực tiếp từ thư mục mã nguồn Linux (${st.repo}). Trên Windows/Android, nút này sẽ tự tải mã Python, giao diện & bộ đề mới từ GitHub.`;
+        } else if (pendingRestart) {
+          const hint = restartSupported
+            ? "Bấm 'Khởi động lại để áp dụng' để nạp bản mới."
+            : "Hãy đóng hoàn toàn và mở lại app để kích hoạt toàn bộ tính năng mới.";
+          els.otaMetaLine.textContent = `Đã tải sẵn bản ${st.applied_short_sha || ""} (${st.repo}@${st.branch}) · ${hint}`;
         } else if (hasOverride) {
           const parts = [`Nguồn: ${st.repo}@${st.branch}`];
+          if (isFullMode && st.runtime_active) parts.push("Full-OTA đang chạy");
           if (st.updated_at) parts.push(`Cập nhật: ${formatDateShort(st.updated_at)}`);
           if (st.commit_message) parts.push(st.commit_message);
           els.otaMetaLine.textContent = parts.join(" · ");
         } else {
-          els.otaMetaLine.textContent = `Nguồn: ${st.repo}@${st.branch} · Bấm 'Kiểm tra cập nhật' hoặc 'Cập nhật ngay' để nhận giao diện & tính năng mới mà không cần cài lại app.`;
+          els.otaMetaLine.textContent = `Nguồn: ${st.repo}@${st.branch} · Bấm 'Kiểm tra cập nhật' hoặc 'Cập nhật ngay' để nhận mã Python, giao diện & bộ đề mới mà không cần cài lại app.`;
         }
+      }
+      if (st && st.last_boot_error && els.otaStatus && !els.otaStatus.textContent) {
+        setOtaStatus(
+          `Bản OTA trước gặp lỗi khi khởi động nên app đã tự quay về bản gốc an toàn (${st.last_boot_error}).`,
+          "error"
+        );
       }
       if (els.btnOtaCheck) els.btnOtaCheck.disabled = state.otaInFlight;
       if (els.btnOtaApply) els.btnOtaApply.disabled = !supported || state.otaInFlight;
+      if (els.btnOtaRestart) {
+        setVisible(els.btnOtaRestart, supported && pendingRestart && restartSupported);
+        els.btnOtaRestart.disabled = state.otaInFlight;
+      }
       if (els.btnOtaRollback) {
-        setVisible(els.btnOtaRollback, supported && hasOverride);
+        setVisible(els.btnOtaRollback, supported && (hasOverride || Boolean(st && st.runtime_active)));
         els.btnOtaRollback.disabled = state.otaInFlight;
       }
     };
 
     window._toeicRenderOtaState = renderOtaState;
+
+    const formatOtaChangeBreakdown = (res) => {
+      const pyCount = Array.isArray(res.changed_python_files) ? res.changed_python_files.length : 0;
+      const uiCount = Array.isArray(res.changed_ui_files) ? res.changed_ui_files.length : 0;
+      const contentCount = Array.isArray(res.changed_content_files) ? res.changed_content_files.length : 0;
+      const removedCount = Array.isArray(res.removed_files) ? res.removed_files.length : 0;
+      const parts = [];
+      if (pyCount > 0) parts.push(`${pyCount} Python`);
+      if (uiCount > 0) parts.push(`${uiCount} giao diện`);
+      if (contentCount > 0) parts.push(`${contentCount} bộ đề/tài liệu`);
+      if (removedCount > 0) parts.push(`-${removedCount} tệp cũ`);
+      return parts.join(", ");
+    };
 
     if (els.btnOtaCheck) {
       els.btnOtaCheck.addEventListener("click", async () => {
@@ -7258,17 +6665,18 @@
           });
           renderOtaState(res.status);
           if (res.up_to_date) {
-            const note = res.backend_changed
-              ? " (Lưu ý: có thay đổi ở lõi Python/Android — tải bản cài mới từ GitHub Actions nếu cần)."
+            const note = res.native_changed
+              ? " (Lưu ý: có thay đổi ở vỏ native Android/Windows — tải bản cài mới từ GitHub Actions nếu cần)."
               : "";
-            setOtaStatus(`Đang ở bản giao diện mới nhất (${res.latest_short_sha}).${note}`, "ok");
+            setOtaStatus(`Đang ở phiên bản mới nhất (${res.latest_short_sha}).${note}`, "ok");
           } else {
-            const changed = Array.isArray(res.changed_ui_files) ? res.changed_ui_files.join(", ") : "";
-            const note = res.backend_changed
-              ? " Có thêm thay đổi ở lõi backend."
-              : "";
+            const breakdown =
+              formatOtaChangeBreakdown(res) ||
+              (Array.isArray(res.changed_ui_files) ? res.changed_ui_files.join(", ") : "");
+            const restartNote = res.requires_restart ? " (Cần mở lại app sau khi tải)." : "";
+            const nativeNote = res.native_changed ? " Có thêm thay đổi ở vỏ native." : "";
             setOtaStatus(
-              `Có bản mới ${res.latest_short_sha} (${res.latest_message || "cập nhật giao diện"}) · Tệp đổi: ${changed}.${note}`,
+              `Có bản mới ${res.latest_short_sha} (${res.latest_message || "cập nhật mới"}) · Đổi: ${breakdown}.${restartNote}${nativeNote}`,
               "ok"
             );
           }
@@ -7287,7 +6695,7 @@
         state.otaInFlight = true;
         if (els.btnOtaApply) els.btnOtaApply.textContent = "Đang tải...";
         renderOtaState(state.otaStatusData);
-        setOtaStatus("Đang tải & xác thực checksum các tệp giao diện mới...", "");
+        setOtaStatus("Đang tải tăng dần, kiểm tra SHA-1 & cú pháp Python...", "");
         try {
           const res = await fetchJson("/api/update/apply", {
             method: "POST",
@@ -7295,11 +6703,26 @@
             body: JSON.stringify({}),
           });
           renderOtaState(res.status);
-          setOtaStatus(
-            `Cập nhật thành công bản ${res.applied_short_sha}! Đang tải lại giao diện...`,
-            "ok"
-          );
-          window.setTimeout(() => window.location.reload(), 650);
+          const dlNote =
+            typeof res.downloaded_count === "number"
+              ? ` (tải ${res.downloaded_count} tệp, giữ lại ${res.reused_count || 0} tệp không đổi)`
+              : "";
+          if (res.requires_restart) {
+            const canRestart = Boolean(res.status && res.status.restart_supported);
+            const actionHint = canRestart
+              ? " Bấm 'Khởi động lại để áp dụng' ngay bên trên để kích hoạt."
+              : " Hãy đóng hoàn toàn và mở lại ứng dụng để kích hoạt toàn bộ tính năng mới.";
+            setOtaStatus(
+              `Đã cập nhật bản ${res.applied_short_sha}${dlNote}!${actionHint}`,
+              "ok"
+            );
+          } else {
+            setOtaStatus(
+              `Cập nhật thành công bản ${res.applied_short_sha}${dlNote}! Đang tải lại giao diện...`,
+              "ok"
+            );
+            window.setTimeout(() => window.location.reload(), 650);
+          }
         } catch (err) {
           setOtaStatus(`Cập nhật chưa thành công: ${err.message || "lỗi mạng"}`, "error");
         } finally {
@@ -7310,12 +6733,32 @@
       });
     }
 
+    if (els.btnOtaRestart) {
+      els.btnOtaRestart.addEventListener("click", async () => {
+        if (state.otaInFlight) return;
+        state.otaInFlight = true;
+        renderOtaState(state.otaStatusData);
+        setOtaStatus("Đang khởi động lại ứng dụng để kích hoạt phiên bản mới...", "ok");
+        try {
+          await fetchJson("/api/update/restart", {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify({}),
+          });
+        } catch (err) {
+          state.otaInFlight = false;
+          setOtaStatus(`Không thể tự khởi động lại: ${err.message || "hãy tắt mở lại app"}`, "error");
+          renderOtaState(state.otaStatusData);
+        }
+      });
+    }
+
     if (els.btnOtaRollback) {
       els.btnOtaRollback.addEventListener("click", async () => {
         if (state.otaInFlight) return;
         state.otaInFlight = true;
         renderOtaState(state.otaStatusData);
-        setOtaStatus("Đang khôi phục giao diện gốc đóng sẵn trong app...", "");
+        setOtaStatus("Đang khôi phục bản gốc đóng sẵn trong app...", "");
         try {
           const res = await fetchJson("/api/update/rollback", {
             method: "POST",
@@ -7323,8 +6766,16 @@
             body: JSON.stringify({}),
           });
           renderOtaState(res.status);
-          setOtaStatus("Đã khôi phục bản mặc định! Đang tải lại giao diện...", "ok");
-          window.setTimeout(() => window.location.reload(), 600);
+          if (res.requires_restart) {
+            const canRestart = Boolean(res.status && res.status.restart_supported);
+            const hint = canRestart
+              ? " Bấm 'Khởi động lại để áp dụng' để trở về bản mặc định."
+              : " Hãy đóng hoàn toàn và mở lại ứng dụng để quay về bản mặc định.";
+            setOtaStatus(`Đã xóa gói OTA!${hint}`, "ok");
+          } else {
+            setOtaStatus("Đã khôi phục bản mặc định! Đang tải lại giao diện...", "ok");
+            window.setTimeout(() => window.location.reload(), 600);
+          }
         } catch (err) {
           setOtaStatus(`Không thể khôi phục: ${err.message || "lỗi không xác định"}`, "error");
         } finally {
@@ -7420,26 +6871,6 @@
         window._toeicScheduleSilentAutoSync(1200);
       }
     });
-    if (
-      typeof window !== "undefined" &&
-      "speechSynthesis" in window &&
-      window.speechSynthesis
-    ) {
-      const refreshVoices = () => {
-        try {
-          const list = window.speechSynthesis.getVoices() || [];
-          if (list.length > 0) state.cachedVoices = list;
-        } catch {
-          // Ignore browser voice preload error
-        }
-      };
-      refreshVoices();
-      if (typeof window.speechSynthesis.addEventListener === "function") {
-        window.speechSynthesis.addEventListener("voiceschanged", refreshVoices);
-      } else {
-        window.speechSynthesis.onvoiceschanged = refreshVoices;
-      }
-    }
   }
 
   if (document.readyState === "loading") {

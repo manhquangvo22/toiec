@@ -1,19 +1,17 @@
-# BỘ ĐỀ KIỂM TRA TỔNG HỢP CUỐI GIAI ĐOẠN 2 — TUẦN 10 (`01/03–07/03`) — FILE ĐỀ RIÊNG (61 CÂU)
+# BỘ ĐỀ KIỂM TRA TỔNG HỢP READING CUỐI GIAI ĐOẠN 2 — TUẦN 10 (`01/03–07/03`) — FILE ĐỀ RIÊNG (46 CÂU)
 
-> **Nguyên tắc làm bài chuẩn phòng thi (Phase-2 Capstone Test):**
-> - File này **CHỈ CHỨA ĐỀ BÀI (không có đáp án, không có gợi ý, không có transcript Part 4)** để bạn kiểm tra năng lực thực chiến cuối Giai đoạn 2 theo đúng `study_plan.md` Tuần 10 (`01/03–07/03` — Kiểm tra đạt tiêu chí **P2 `≥ 75%`**, **P6 `≥ 80%`** & **P4 Lần 2 `≥ 75%`**).
+> **Nguyên tắc làm bài chuẩn phòng thi (Phase-2 Capstone Reading Test):**
+> - File này **CHỈ CHỨA ĐỀ BÀI (không có đáp án, không có gợi ý)** để bạn kiểm tra năng lực thực chiến Reading cuối Giai đoạn 2 theo đúng `study_plan.md` Tuần 10 (`01/03–07/03` — Kiểm tra đạt tiêu chí **P5 `≥ 75%`** & **P6 `≥ 80%`**).
 > - **Reading (Phần 1 & Phần 2):** Bấm đồng hồ đếm ngược nghiêm ngặt. Hết giờ phải dừng bút và khoanh chốt toàn bộ câu còn lại.
-> - **Listening (Phần 3 — Part 4):** Đọc trước 3 câu hỏi của mỗi bài nói trong ~15–20 giây, sau đó bật công cụ đọc văn bản (TTS giọng Anh–Mỹ tốc độ `1.0×` lấy kịch bản từ người hỗ trợ hoặc nhờ đọc hộ) **nghe 1 lần liên tục, tuyệt đối không dừng/tua lại**.
-> - Sau khi hoàn thành trọn bộ 61 câu, mở file **[Đáp án, Transcript & Giải thích chi tiết Tuần 10](week10_answers_and_explanations.md)** để chấm điểm, đối chiếu tiêu chí đạt Giai đoạn 2 và nạp câu sai vào `toeic-error-tracker`.
+> - Sau khi hoàn thành trọn bộ 46 câu, mở file **[Đáp án & Giải thích chi tiết Tuần 10](week10_answers_and_explanations.md)** để chấm điểm, đối chiếu tiêu chí đạt Giai đoạn 2 và nạp câu sai vào `toeic-error-tracker`.
 
-## Bảng cấu trúc & Thời gian bấm giờ Tuần 10 (Capstone Test — 61 câu)
+## Bảng cấu trúc & Thời gian bấm giờ Tuần 10 (Capstone Reading Test — 46 câu)
 
 | Phần | Định dạng theo `study_plan.md` Tuần 10 | Trọng tâm đánh giá | Số câu | Thời gian bấm giờ |
 |---|---|---|---:|---|
 | **Phần 1** | **Full Part 5 Tổng hợp Giai đoạn 2** (`W10_P5_Q01`–`Q30`) | 18 câu Từ vựng/Collocation (đủ 6 chủ điểm GĐ2) + 12 câu Bẫy Ngữ pháp | 30 | **12 phút** *(24 giây/câu)* |
 | **Phần 2** | **Full Part 6 Tốc độ chuẩn** (`W10_P6_Q01`–`Q16`) | 4 đoạn: Memo, Email, Notice, Article (mỗi đoạn có 1 câu Điền câu) | 16 | **9 phút** *(~34 giây/câu)* |
-| **Phần 3** | **Part 4 Tổng hợp** (`W10_P4_Q01`–`Q15`) | 3 Telephone Messages + 1 Meeting Excerpt + 1 Graphic Talk (ưu tiên Paraphrase & Hàm ý) | 15 | **8 phút** *(nghe 1 lần không tua)* |
-| **TỔNG** | **Kiểm tra tổng hợp cuối Giai đoạn 2** | **100% biên soạn mới chuẩn ETS** | **61** | **29 phút làm bài** |
+| **TỔNG** | **Kiểm tra tổng hợp Reading cuối Giai đoạn 2** | **100% biên soạn mới chuẩn ETS** | **46** | **21 phút làm bài** |
 
 ---
 
@@ -366,130 +364,3 @@
 - (B) salaries
 - (C) venues
 - (D) vacancies
-
----
-
-## PHẦN 3 — PART 4 TỔNG HỢP: TELEPHONE MESSAGE, PARAPHRASE & BẢNG BIỂU (5 BÀI NÓI × 3 CÂU = 15 CÂU)
-*Bấm giờ: **8 phút nghe 1 lần liên tục** (5 bài nói × ~45 giây audio + ~40 giây đọc trước/trả lời mỗi bài — tuyệt đối không dừng hay tua lại audio)*
-
-> **Quy trình luyện nghe chuẩn phòng thi cho Phần 3:**
-> 1. Toàn bộ kịch bản âm thanh (Transcript) của 5 bài nói nằm ở **file đáp án riêng** (`week10_answers_and_explanations.md`) để tránh lộ chữ khi nghe.
-> 2. Trước khi nghe, nhờ người hỗ trợ (hoặc tạo trước file audio bằng TTS tốc độ `1.0×` từ phần Transcript trong file đáp án mà **không đọc lướt nội dung**).
-> 3. Đọc trước 3 câu hỏi của mỗi bài trong ~15 giây, gạch từ khóa (ai/lý do/sự cố/hành động yêu cầu), bấm nghe **đúng 1 lần liên tục** cả 5 bài và khoanh chốt toàn bộ 15 câu trước khi mở file đáp án.
-
-### Bài nói 1 (Câu 1–3) — Telephone Message #1
-
-**1. [`W10_P4_Q01`]** Why is the speaker calling?
-- (A) To confirm a catering invoice payment
-- (B) To report a change affecting a food order
-- (C) To advertise a new bakery location
-- (D) To reschedule an architectural site visit
-
-**2. [`W10_P4_Q02`]** What caused the menu problem?
-- (A) A kitchen oven stopped working unexpectedly.
-- (B) The firm increased its guest count at the last minute.
-- (C) A vendor shipment of ingredients was delayed.
-- (D) The baker misread the original order form.
-
-**3. [`W10_P4_Q03`]** What does the speaker ask Ms. Halvorsen to do?
-- (A) Submit a written complaint to the supplier
-- (B) Pick up the desserts directly from the bakery
-- (C) Pay an additional fee for elevator access
-- (D) Verify an earlier arrival time for the delivery
-
----
-
-### Bài nói 2 (Câu 4–6) — Telephone Message #2
-
-**4. [`W10_P4_Q04`]** What problem did the print shop discover on the brochure proofs?
-- (A) An outdated room number was printed on the back.
-- (B) Several product photographs appeared blurry.
-- (C) The brochures were folded in the wrong direction.
-- (D) The paper stock was unavailable in the requested color.
-
-**5. [`W10_P4_Q05`]** What does the speaker imply when she says, "we're already booked solid on Friday afternoon"?
-- (A) The print shop will close early on Friday for staff training.
-- (B) She wants Trevor to visit the shop in person on Friday morning.
-- (C) There will not be enough time to print the brochures if the revised file is sent late.
-- (D) The marketing team should postpone its trade expo until next month.
-
-**6. [`W10_P4_Q06`]** How should Trevor send the updated document?
-- (A) By dropping off a USB drive at the shop
-- (B) By submitting it through an online platform
-- (C) By attaching it to a reply email
-- (D) By faxing a marked-up paper copy
-
----
-
-### Bài nói 3 (Câu 7–9) — Telephone Message #3
-
-**7. [`W10_P4_Q07`]** Who most likely is the speaker?
-- (A) A dental clinic receptionist
-- (B) A medical warehouse dispatcher
-- (C) An equipment repair technician
-- (D) A hospital insurance specialist
-
-**8. [`W10_P4_Q08`]** Why is the speaker relieved about the diagnosis?
-- (A) The repair will be less complicated than a sensor replacement.
-- (B) The scanner is still covered under an extended warranty.
-- (C) The clinic already keeps backup cables in storage.
-- (D) Another technician can handle the problem remotely.
-
-**9. [`W10_P4_Q09`]** What does the speaker ask Dr. Kapoor to do before 2:30 P.M.?
-- (A) Send the scanner's error code by email
-- (B) Purchase a replacement imaging sensor
-- (C) Move the X-ray machine to the reception area
-- (D) Keep the examination room unoccupied
-
----
-
-### Bài nói 4 (Câu 10–12) — Excerpt from a Meeting
-
-**10. [`W10_P4_Q10`]** What was one positive outcome of the pilot program at the Riverside branch?
-- (A) Store clerks worked fewer evening shifts.
-- (B) Customers spent less time waiting to pay.
-- (C) Autumn inventory arrived ahead of schedule.
-- (D) Phone sales increased by forty percent.
-
-**11. [`W10_P4_Q11`]** What concern did some shoppers raise about the mobile feature?
-- (A) The Wi-Fi signal near the registers was unstable.
-- (B) Scanning barcodes took too many steps.
-- (C) Discount coupons could not be applied automatically.
-- (D) Words on the checkout display were difficult to see.
-
-**12. [`W10_P4_Q12`]** What does the speaker mean when she says, "let's walk before we run"?
-- (A) The company should expand the feature gradually instead of all at once.
-- (B) Employees should test the app while walking through the aisles.
-- (C) Store managers must finish reviewing autumn inventory before leaving.
-- (D) The developer should cancel the mobile checkout project permanently.
-
----
-
-### Bài nói 5 (Câu 13–15) — Announcement with Graphic
-
-**Pacific Logistics Forum — Day 2 Workshop Schedule**
-
-| Time | Workshop Title | Room | Presenter |
-|---|---|---|---|
-| 9:00 A.M. | Sustainable Supply Chains | Willow Hall | Dr. Elena Vasquez |
-| 10:30 A.M. | AI Tools for Cost Forecasting | Maple Room | Daiki Morimoto |
-| 1:15 P.M. | International Customs Compliance | Oak Room | Martin Okafor |
-| 2:45 P.M. | Warehouse Automation Trends | Birch Hall | Sarah Kowalski |
-
-**13. [`W10_P4_Q13`]** Look at the graphic. Which room will NOT be used for its originally scheduled workshop?
-- (A) Willow Hall
-- (B) Maple Room
-- (C) Oak Room
-- (D) Birch Hall
-
-**14. [`W10_P4_Q14`]** Why was the room change necessary?
-- (A) Audio equipment in the original room malfunctioned.
-- (B) Too many attendees registered for the workshop.
-- (C) Hotel staff needed to set up lunch tables there.
-- (D) The presenter requested a room near the main lobby.
-
-**15. [`W10_P4_Q15`]** Why are attendees encouraged to submit evaluation forms?
-- (A) To receive a certificate of attendance
-- (B) To reserve a seat at the afternoon keynote
-- (C) To get complimentary access to the exhibitor booths
-- (D) To qualify for a chance to win a prize

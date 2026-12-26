@@ -1,18 +1,16 @@
-# BỘ ĐỀ LUYỆN TẬP TOEIC TUẦN 6 — FILE ĐỀ RIÊNG (51 CÂU)
+# BỘ ĐỀ LUYỆN TẬP TOEIC TUẦN 6 — FILE ĐỀ RIÊNG (36 CÂU)
 
-> **Nguyên tắc làm bài (Giai đoạn 2 — Tuần 6: `01/02–07/02`):** File này **CHỈ CHỨA ĐỀ BÀI (không có đáp án, gợi ý hay transcript)** để bạn bấm giờ làm bài nghiêm túc đúng chuẩn thi thật.
-> - **Listening (Part 4):** Đọc trước 3 câu hỏi của mỗi bài nói trong ~15 giây, sau đó **nghe 1 lần liên tục, tuyệt đối không dừng/tua** (bạn có thể nhờ người đọc hoặc dùng công cụ Text-to-Speech đọc phần Audio Script ở file đáp án sau khi bật đồng hồ, rồi mới mở chấm bài).
+> **Nguyên tắc làm bài (Giai đoạn 2 — Tuần 6: `01/02–07/02`):** File này **CHỈ CHỨA ĐỀ BÀI (không có đáp án hay gợi ý)** để bạn bấm giờ làm bài nghiêm túc đúng chuẩn thi thật.
 > - **Reading (Part 5 & Part 6):** Bấm đồng hồ đếm ngược, ép tốc độ **Part 5 ≤ 24 giây/câu** và **Part 6 ≤ 45 giây/câu** (mục tiêu Tuần 6 trong `study_plan.md`). Quá giờ là khoanh chốt và đi tiếp!
-> - Sau khi hoàn tất, mở file **[Đáp án & Giải thích chi tiết Tuần 6](week6_answers_and_explanations.md)** để chấm điểm, đọc transcript Part 4 và chữa từng phương án nhiễu.
+> - Sau khi hoàn tất, mở file **[Đáp án & Giải thích chi tiết Tuần 6](week6_answers_and_explanations.md)** để chấm điểm và chữa từng phương án nhiễu.
 
 ## Bảng cấu trúc & Thời gian bấm giờ Tuần 6
 
 | Phần | Lịch theo `study_plan.md` (T6: `01/02–07/02`) | Nội dung trọng tâm | Số câu | Thời gian bấm giờ |
 |---|---|---|---:|---|
 | **Phần 1** | T2 & T3 (P2 — Vocab/Collocation P5) | Part 5 — Hợp đồng, Tài chính, Thanh toán (12 câu) & Phrasal Verbs công sở (8 câu) | 20 | **8 phút** (~24s/câu) |
-| **Phần 2** | T4 & T5 (P4 — Part 4 nghe 1 lần) | Part 4 — Danh tính / Địa điểm / Đối tượng nghe (bắt từ khóa 10 giây đầu · 5 bài × 3 câu) | 15 | **8 phút** (nghe 1 lần liên tục) |
-| **Phần 3** | T6 (P6 — Part 6 tốc độ ≤ 45s/câu) | Part 6 — Ngữ pháp, Từ vựng ngữ cảnh & Điền câu (Email, Notice, Letter, Memo · 4 đoạn × 4 câu) | 16 | **11 phút** (~41s/câu) |
-| **TỔNG** | **Tuần 6** | **100% câu biên soạn mới chuẩn format ETS TOEIC** | **51** | **27 phút thực làm** |
+| **Phần 2** | T6 (P6 — Part 6 tốc độ ≤ 45s/câu) | Part 6 — Ngữ pháp, Từ vựng ngữ cảnh & Điền câu (Email, Notice, Letter, Memo · 4 đoạn × 4 câu) | 16 | **11 phút** (~41s/câu) |
+| **TỔNG** | **Tuần 6** | **100% câu Reading (Part 5 & Part 6) biên soạn mới chuẩn format ETS TOEIC** | **36** | **19 phút thực làm** |
 
 ---
 
@@ -141,121 +139,7 @@
 
 ---
 
-## PHẦN 2 — Part 4: Danh tính / Địa điểm / Đối tượng nghe — Bắt từ khóa 10 giây đầu (15 câu)
-*Bấm giờ: **8 phút** (5 bài nói × 3 câu = 15 câu · **nghe 1 lần liên tục, tuyệt đối không dừng/tua**)*
-*Hướng dẫn thực chiến: Dùng 15 giây trước mỗi bài nói để gạch chân từ khóa của câu hỏi đầu tiên (`business / where / who`) và dự đoán ngữ cảnh. Tập trung cao độ vào **10 giây đầu** để nhận diện vai trò thực của người nói và tránh bẫy từ khóa liên tưởng.*
-
-### Bài nói 1 (`W6_P4_Q01`–`W6_P4_Q03`) — Questions 1–3 refer to the following telephone message.
-
-**1. [`W6_P4_Q01`]** What type of business does the speaker most likely work for?
-- (A) A conference hotel
-- (B) A paper manufacturer
-- (C) A commercial printing shop
-- (D) A graphic design academy
-
-**2. [`W6_P4_Q02`]** What caused a delay in completing the order?
-- (A) A shortage of specific materials
-- (B) A malfunction in a printing press
-- (C) A last-minute change to the brochure layout
-- (D) A delay in receiving the customer's deposit
-
-**3. [`W6_P4_Q03`]** What does the speaker ask the listener to do by 4:00 P.M.?
-- (A) Approve a digital color proof
-- (B) Pay the remaining invoice balance
-- (C) Pick up the vinyl banners in person
-- (D) Specify a delivery entrance
-
----
-
-### Bài nói 2 (`W6_P4_Q04`–`W6_P4_Q06`) — Questions 4–6 refer to the following announcement.
-
-**4. [`W6_P4_Q04`]** Where is this announcement most likely being made?
-- (A) At a retail flower shop
-- (B) At a botanical garden
-- (C) At a university lecture hall
-- (D) At a downtown art museum
-
-**5. [`W6_P4_Q05`]** Why is the West Greenhouse currently closed?
-- (A) A private reception is being hosted inside.
-- (B) Several roof glass panels are being cleaned.
-- (C) New watering equipment is being installed.
-- (D) Rare plants are being moved to another wing.
-
-**6. [`W6_P4_Q06`]** What are listeners invited to do near the main exit?
-- (A) Pick up a complimentary item at a desk
-- (B) Register for an annual membership discount
-- (C) Complete a visitor satisfaction survey
-- (D) Return borrowed audio-guide headsets
-
----
-
-### Bài nói 3 (`W6_P4_Q07`–`W6_P4_Q09`) — Questions 7–9 refer to the following excerpt from a meeting.
-
-**7. [`W6_P4_Q07`]** Who most likely are the listeners?
-- (A) Building security guards
-- (B) Bank tellers
-- (C) Hotel receptionists
-- (D) Software developers
-
-**8. [`W6_P4_Q08`]** What policy change takes effect today?
-- (A) The lobby will open thirty minutes earlier than usual.
-- (B) Daily cash-withdrawal limits will be lowered to one thousand dollars.
-- (C) Paper transaction receipts will no longer be printed.
-- (D) Additional identification is required for large cash withdrawals.
-
-**9. [`W6_P4_Q09`]** What will the speaker distribute after the briefing?
-- (A) Printed reference guides
-- (B) New employee identification badges
-- (C) Updated shift schedules for lunch hours
-- (D) Replacement keyboards for counter terminals
-
----
-
-### Bài nói 4 (`W6_P4_Q10`–`W6_P4_Q12`) — Questions 10–12 refer to the following radio broadcast.
-
-**10. [`W6_P4_Q10`]** Where is the Millbrook Market Hall located?
-- (A) In an open-air riverside plaza
-- (B) Inside a newly constructed office tower
-- (C) Next to a regional train station
-- (D) In a converted industrial building
-
-**11. [`W6_P4_Q11`]** What is mentioned about parking during opening weekend?
-- (A) The adjacent garage will offer half-price validation.
-- (B) Free shuttle service will run from a nearby lot.
-- (C) Street parking on Bridge Street will be reserved for vendors.
-- (D) Visitors must reserve parking spaces online in advance.
-
-**12. [`W6_P4_Q12`]** According to the speaker, what can listeners obtain on the station's Web site?
-- (A) A schedule of live cooking demonstrations
-- (B) Applications to lease a vendor booth
-- (C) A list of vendors and a discount voucher
-- (D) Tickets to a private opening-night dinner
-
----
-
-### Bài nói 5 (`W6_P4_Q13`–`W6_P4_Q15`) — Questions 13–15 refer to the following telephone message.
-
-**13. [`W6_P4_Q13`]** What kind of company does the speaker most likely work for?
-- (A) A commercial real estate agency
-- (B) A freight trucking company
-- (C) A building renovation contractor
-- (D) A corporate law firm
-
-**14. [`W6_P4_Q14`]** What feature do both recommended properties have?
-- (A) A refrigerated storage wing
-- (B) Recently repaved employee parking
-- (C) Flexible lease terms
-- (D) Twenty-four-hour security guards
-
-**15. [`W6_P4_Q15`]** What does the speaker ask the listener to do by Wednesday evening?
-- (A) Sign a preliminary lease agreement
-- (B) Choose a site to visit
-- (C) Transfer a refundable security deposit
-- (D) Meet with a warehouse architect
-
----
-
-## PHẦN 3 — Part 6: Ngữ pháp, Từ vựng ngữ cảnh & Điền câu tốc độ ≤ 45s/câu (16 câu)
+## PHẦN 2 — Part 6: Ngữ pháp, Từ vựng ngữ cảnh & Điền câu tốc độ ≤ 45s/câu (16 câu)
 *Bấm giờ: **11 phút** (4 đoạn × 4 câu = 16 câu · mục tiêu ≤ 45 giây/câu, trung bình ~2 phút 45 giây/đoạn)*
 
 ### Đoạn 1 — Email (`W6_P6_Q01`–`W6_P6_Q04`)

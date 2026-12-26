@@ -7,8 +7,8 @@ Pure Python 3.12 standard library. Consumed by:
 
 Build variants:
 - ``full``: includes all study assets plus reference PDFs in ``toeic_plan/sources/*.pdf``.
-- ``lite``: includes 100% of interactive packs (Markdown + all JSON ETS packs),
-  Part 1 images, embedded MP3 audio players, Markdown sources, docs, and seed metadata,
+- ``lite``: includes 100% of interactive packs (Markdown Reading + all JSON ETS packs),
+  Markdown sources, docs, and seed metadata,
   excluding only large reference PDFs (``sources/*.pdf``).
 """
 
@@ -48,7 +48,7 @@ def collect_bundle_entries(
 
     entries: list[tuple[Path, str]] = []
 
-    # 1. Static web UI assets (HTML/CSS/JS/icons + part1_images/*)
+    # 1. Static web UI assets (HTML/CSS/JS/icons)
     static_dir = root / "toeic_web" / "static"
     if not static_dir.is_dir():
         raise FileNotFoundError(f"Missing static assets directory: {static_dir}")
@@ -57,7 +57,7 @@ def collect_bundle_entries(
             rel_parent = path.relative_to(root).parent.as_posix()
             entries.append((path, rel_parent))
 
-    # 2. Bundled TOEIC curriculum, exercises, answers, JSON packs, audio players & sources
+    # 2. Bundled TOEIC curriculum, Reading exercises/answers, ETS JSON packs & sources
     plan_dir = root / "toeic_plan"
     if not plan_dir.is_dir():
         raise FileNotFoundError(f"Missing study plan directory: {plan_dir}")
@@ -73,12 +73,6 @@ def collect_bundle_entries(
         for path in sorted(packs_dir.glob("*.json")):
             if path.is_file():
                 entries.append((path, "toeic_plan/packs"))
-
-    audio_dir = plan_dir / "audio_players"
-    if audio_dir.is_dir():
-        for path in sorted(audio_dir.glob("*.html")):
-            if path.is_file():
-                entries.append((path, "toeic_plan/audio_players"))
 
     sources_dir = plan_dir / "sources"
     if sources_dir.is_dir():

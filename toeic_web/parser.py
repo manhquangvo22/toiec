@@ -19,8 +19,6 @@ from . import runtime_paths
 from .markdown_render import render_inline, render_markdown
 
 PLAN_DIR: Path = Path(__file__).resolve().parent.parent / "toeic_plan"
-_DEFAULT_PART1_IMAGES_DIR: Path = Path(__file__).resolve().parent / "static" / "part1_images"
-PART1_IMAGES_DIR: Path = _DEFAULT_PART1_IMAGES_DIR
 
 ETS_TARGETS: dict[str, int] = {
     "Part 1": 30,
@@ -166,9 +164,6 @@ _TRANSCRIPT_CONTENT_RE = re.compile(
     r"Bối\s+cảnh|\*\*Woman|\*\*Man|\*\*Speaker",
     re.IGNORECASE,
 )
-
-# Audio player HTML title extraction
-_HTML_TITLE_RE = re.compile(r"<title[^>]*>(.*?)</title>", re.IGNORECASE | re.DOTALL)
 
 # Source document listing & validation helpers
 _ALLOWED_SOURCE_SUFFIXES: frozenset[str] = frozenset({".pdf", ".md"})
@@ -1310,28 +1305,6 @@ def list_packs(plan_dir: Path = PLAN_DIR) -> list[dict[str, Any]]:
     return [item for _, item in rows]
 
 
-def _get_part1_images_dir() -> Path:
-    """Resolve Part 1 images directory dynamically for frozen/relocated bundles."""
-    if PART1_IMAGES_DIR != _DEFAULT_PART1_IMAGES_DIR:
-        return PART1_IMAGES_DIR
-    candidate = runtime_paths.get_static_dir() / "part1_images"
-    if candidate.is_dir():
-        return candidate
-    return PART1_IMAGES_DIR
-
-
-def _resolve_question_image_url(qid: str, part: str) -> str | None:
-    """Return static image URL for Part 1 questions when a local photo/illustration exists."""
-    if part != "Part 1" or not qid or not _PACK_ID_RE.fullmatch(qid):
-        return None
-    img_dir = _get_part1_images_dir()
-    for ext in (".jpg", ".jpeg", ".png", ".webp", ".svg"):
-        cand = img_dir / f"{qid}{ext}"
-        if cand.is_file() and not cand.is_symlink():
-            return f"/static/part1_images/{qid}{ext}"
-    return None
-
-
 def load_pack(pack_id: str, plan_dir: Path = PLAN_DIR) -> dict[str, Any]:
     """Load an exercise pack for interactive practice (STRICTLY zero answers or transcripts).
 
@@ -1367,7 +1340,6 @@ def load_pack(pack_id: str, plan_dir: Path = PLAN_DIR) -> dict[str, Any]:
             else:
                 context_id, context_html = "", ""
 
-            image_url = _resolve_question_image_url(q.qid, q.part)
             qs_out.append(
                 {
                     "global_num": q.global_num,
@@ -1377,7 +1349,6 @@ def load_pack(pack_id: str, plan_dir: Path = PLAN_DIR) -> dict[str, Any]:
                     "ets_target": ETS_TARGETS.get(q.part, 30),
                     "stem": q.stem,
                     "stem_html": render_inline(q.stem) if q.stem else "",
-                    "image_url": image_url,
                     "options": [
                         {
                             "key": opt_key,
@@ -1659,44 +1630,6 @@ def load_doc(doc_id: str, plan_dir: Path = PLAN_DIR) -> dict[str, Any]:
     }
 
 
-def list_audio_players(plan_dir: Path = PLAN_DIR) -> list[dict[str, Any]]:
-    """Scan ``plan_dir / 'audio_players' / '*.html'`` and return player metadata.
-
-    Reads only the header portion of each HTML file to extract ``<title>``
-    efficiently without loading multi-megabyte embedded base64 audio payloads.
-
-    Returns:
-        Sorted list of dicts with keys: ``id``, ``filename``, ``title``,
-        ``size_bytes``, ``url``.
-    """
-    audio_dir = plan_dir.resolve() / "audio_players"
-    if not audio_dir.is_dir():
-        return []
-
-    players: list[dict[str, Any]] = []
-    for html_path in sorted(audio_dir.glob("*.html")):
-        if not html_path.is_file():
-            continue
-        with html_path.open("r", encoding="utf-8", errors="replace") as fh:
-            head = fh.read(8192)
-        m_title = _HTML_TITLE_RE.search(head)
-        if m_title:
-            title = re.sub(r"\s+", " ", html.unescape(m_title.group(1))).strip()
-        else:
-            title = html_path.stem
-
-        players.append(
-            {
-                "id": html_path.stem,
-                "filename": html_path.name,
-                "title": title or html_path.stem,
-                "size_bytes": html_path.stat().st_size,
-                "url": f"/audio/{html_path.name}",
-            }
-        )
-    return players
-
-
 def _classify_source_metadata(
     filename: str,
     kind: str,
@@ -1773,8 +1706,16 @@ def _resolve_sources_dir(plan_dir: Path) -> Path | None:
     return sources_dir
 
 
-def list_sources(plan_dir: Path = PLAN_DIR) -> list[dict[str, Any]]:
+def list_sources(
+    plan_dir: Path = PLAN_DIR,
+    *,
+    fallback_plan_dir: Path | None = None,
+) -> list[dict[str, Any]]:
     """Scan ``plan_dir / 'sources'`` for regular ``.pdf`` and ``.md`` source files.
+
+    When ``fallback_plan_dir`` is provided and differs from ``plan_dir`` (e.g., Full-OTA
+    runtime override), bundled ``.pdf`` reference files from ``fallback_plan_dir / 'sources'``
+    are also included without duplicating them on disk.
 
     Skips directories, symbolic links, unsupported extensions, and any file
     whose resolved path escapes ``sources``.
@@ -1782,48 +1723,57 @@ def list_sources(plan_dir: Path = PLAN_DIR) -> list[dict[str, Any]]:
     Returns:
         List of source metadata dicts sorted by logical group order and filename.
     """
-    try:
-        sources_dir = _resolve_sources_dir(plan_dir)
-    except ValueError:
-        return []
-    if sources_dir is None:
-        return []
-
     rows: list[tuple[tuple[int, str], dict[str, Any]]] = []
-    for entry in sources_dir.iterdir():
-        if entry.is_symlink():
-            continue
-        if not entry.is_file():
-            continue
-        suffix = entry.suffix.lower()
-        if suffix not in _ALLOWED_SOURCE_SUFFIXES:
-            continue
-        resolved = entry.resolve()
-        if resolved.parent != sources_dir or resolved.suffix.lower() not in _ALLOWED_SOURCE_SUFFIXES:
-            continue
+    seen_filenames: set[str] = set()
 
-        filename = entry.name
-        quoted_name = quote(filename, safe="")
-        kind = "pdf" if suffix == ".pdf" else "md"
-        group, title, description, primary = _classify_source_metadata(
-            filename,
-            kind,
-            resolved,
-        )
-        item: dict[str, Any] = {
-            "id": filename,
-            "filename": filename,
-            "title": title,
-            "description": description,
-            "group": group,
-            "kind": kind,
-            "primary": primary,
-            "size_bytes": resolved.stat().st_size,
-            "url": f"/source/{quoted_name}",
-            "preview_api_url": f"/api/sources/{quoted_name}" if kind == "md" else None,
-        }
-        sort_key = (_SOURCE_GROUP_ORDER.get(group, 99), filename)
-        rows.append((sort_key, item))
+    def _scan_dir(base_plan_dir: Path, allowed_suffixes: frozenset[str]) -> None:
+        try:
+            sources_dir = _resolve_sources_dir(base_plan_dir)
+        except ValueError:
+            return
+        if sources_dir is None:
+            return
+        for entry in sources_dir.iterdir():
+            if entry.is_symlink():
+                continue
+            if not entry.is_file():
+                continue
+            suffix = entry.suffix.lower()
+            if suffix not in allowed_suffixes:
+                continue
+            resolved = entry.resolve()
+            if resolved.parent != sources_dir or resolved.suffix.lower() not in allowed_suffixes:
+                continue
+
+            filename = entry.name
+            if filename in seen_filenames:
+                continue
+            seen_filenames.add(filename)
+            quoted_name = quote(filename, safe="")
+            kind = "pdf" if suffix == ".pdf" else "md"
+            group, title, description, primary = _classify_source_metadata(
+                filename,
+                kind,
+                resolved,
+            )
+            item: dict[str, Any] = {
+                "id": filename,
+                "filename": filename,
+                "title": title,
+                "description": description,
+                "group": group,
+                "kind": kind,
+                "primary": primary,
+                "size_bytes": resolved.stat().st_size,
+                "url": f"/source/{quoted_name}",
+                "preview_api_url": f"/api/sources/{quoted_name}" if kind == "md" else None,
+            }
+            sort_key = (_SOURCE_GROUP_ORDER.get(group, 99), filename)
+            rows.append((sort_key, item))
+
+    _scan_dir(plan_dir, _ALLOWED_SOURCE_SUFFIXES)
+    if fallback_plan_dir is not None and fallback_plan_dir.resolve() != plan_dir.resolve():
+        _scan_dir(fallback_plan_dir, frozenset({".pdf"}))
 
     rows.sort(key=lambda pair: pair[0])
     return [item for _, item in rows]

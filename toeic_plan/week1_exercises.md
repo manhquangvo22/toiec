@@ -1,4 +1,4 @@
-# BỘ ĐỀ LUYỆN TẬP TOEIC TUẦN 1 — FILE ĐỀ RIÊNG (108 CÂU)
+# BỘ ĐỀ LUYỆN TẬP TOEIC TUẦN 1 — FILE ĐỀ RIÊNG (83 CÂU READING PART 5)
 
 > **Nguyên tắc làm bài:** File này **CHỈ CHỨA ĐỀ BÀI (không có đáp án hay giải thích)** để bạn làm bài bấm giờ nghiêm túc đúng chuẩn phòng thi.
 > - Sau khi làm xong từng buổi, mở file **[Đáp án & Giải thích chi tiết](week1_answers_and_explanations.md)** để chấm điểm và chữa bài.
@@ -12,13 +12,9 @@
 | **Phần 2** | Ngày 2 (T3 `29/12`) | Part 5 — Từ loại: Tính từ vs Trạng từ (`-ly`) | 12 | 6 phút (+4p rà) |
 | **Phần 3** | Ngày 3 (T4 `30/12`) | Part 5 — Đại từ & Mệnh đề quan hệ | 12 | 6 phút (+4p rà) |
 | **Phần 4** | Ngày 4 (T5 `31/12`) | Part 5 — Giới từ cốt lõi | 12 | 6 phút (+4p rà) |
-| **Phần 5** | Ngày 5 (T6 `01/01`) | Part 2 — Phá bẫy lặp từ, đa nghĩa & Câu trần thuật (A/B/C) | 10 | ~4 phút (nghe 1 lần) |
 | **Phần 6A** | Ngày 6 (T7 `02/01`) | Bài kiểm tra trộn dạng Tuần 1 — Reading Part 5 | 20 | 10 phút |
-| **Phần 6B** | Ngày 6 (T7 `02/01`) | Bài kiểm tra trộn dạng Tuần 1 — Listening Part 2 (A/B/C) | 15 | ~6 phút (nghe 1 lần) |
 | **Phần 6C** | Ngày 6 (T7 `02/01`) | Mini-Test Chẩn đoán `<10` câu Ngữ pháp (So sánh / Phân từ / V-ing & to-V) | 15 | 8 phút |
-| **TỔNG** | **Tuần 1** | **100% câu biên soạn mới chuẩn format TOEIC** | **108** | — |
-
-*(Ghi chú cho Ngày 6: phần chẩn đoán **12 câu Part 1 có hình ảnh** làm trực tiếp bằng đề chưa làm trên STUDY4 để có ảnh & giọng bản xứ chuẩn.)*
+| **TỔNG** | **Tuần 1** | **100% câu Reading Part 5 biên soạn mới chuẩn format TOEIC** | **83** | — |
 
 ---
 
@@ -330,63 +326,6 @@
 
 ---
 
-## PHẦN 5 — NGÀY 5 (T6 01/01): Part 2 — Phá bẫy lặp từ, đa nghĩa & Câu trần thuật (3 phương án A/B/C)
-*Bấm giờ: **~4 phút nghe 1 lần liên tục** (10 câu — đọc bằng công cụ TTS/giọng đọc 1 lần không tua lại; không nhìn trước phương án khi nghe)*
-
-> **Cách luyện chuẩn cho Part 2:** Copy khối câu tiếng Anh vào công cụ đọc văn bản (TTS giọng Anh–Mỹ tốc độ `1.0×`) hoặc nhờ người đọc to **1 lần duy nhất**, chỉ ghi lại A / B / C mà không nhìn chữ.
-
-**1. [`W1_D5_Q01`]** The projector in conference room B won't connect to my laptop.
-- (A) He projected a five percent increase in annual sales.
-- (B) Let me grab a spare HDMI cable from the supply closet.
-- (C) I left my laptop case at the downtown hotel.
-
-**2. [`W1_D5_Q02`]** It's getting quite cold in this open-plan office today.
-- (A) The pharmacy opens at eight on weekday mornings.
-- (B) I can ask building maintenance to adjust the thermostat.
-- (C) No, she caught a bad cold during her trip.
-
-**3. [`W1_D5_Q03`]** Ms. Patel asked us to move tomorrow's design review to Thursday.
-- (A) Should I notify the graphics team about the schedule change?
-- (B) The moving truck arrived outside the warehouse at noon.
-- (C) I really enjoyed reading her review of that new restaurant.
-
-**4. [`W1_D5_Q04`]** The visitor parking garage is completely full this afternoon.
-- (A) Thank you, I'm already full from the buffet lunch.
-- (B) We visited the new public park near the river.
-- (C) There are still plenty of spaces behind the north annex.
-
-**5. [`W1_D5_Q05`]** Do you know how much the hotel charges for airport shuttle service?
-- (A) My phone battery takes two hours to fully charge.
-- (B) The shuttle driver changed his uniform before the shift.
-- (C) It's complimentary as long as you reserve a seat beforehand.
-
-**6. [`W1_D5_Q06`]** Did Daniel already book our airline tickets for the Boston trade show?
-- (A) Yes, he forwarded the confirmation numbers earlier today.
-- (B) That mystery book became a bestseller last summer.
-- (C) The flight of stairs leads straight to the mezzanine.
-
-**7. [`W1_D5_Q07`]** Where should I leave these signed copies of the lease agreement?
-- (A) The interior designer chose lighter curtains for the lounge.
-- (B) Just hand them to Claire at the reception desk.
-- (C) I'd love a cup of black coffee without sugar.
-
-**8. [`W1_D5_Q08`]** When will the regional branch start using the new payroll software?
-- (A) The IT department hasn't finalized the rollout schedule yet.
-- (B) In the conference center across from the train station.
-- (C) Yes, the software includes an automatic tax calculator.
-
-**9. [`W1_D5_Q09`]** Who is responsible for approving travel expense claims this month?
-- (A) It was a three-day trip to Seattle.
-- (B) Because airfare prices increased sharply in July.
-- (C) I'd check with Hannah in accounting.
-
-**10. [`W1_D5_Q10`]** Where can I pick up my security badge before orientation starts?
-- (A) Right after the director finishes her welcome speech.
-- (B) Didn't human resources send you the check-in instructions?
-- (C) No, I've already secured the side entrance door.
-
----
-
 ## PHẦN 6A — NGÀY 6 (T7 02/01): Bài kiểm tra trộn dạng Tuần 1 — Reading Part 5
 *Bấm giờ: **10 phút** (20 câu · 30 giây/câu — gồm 16 câu trọng tâm Tuần 1 + 4 câu trọng số duy trì/phát triển)*
 
@@ -509,88 +448,6 @@
 - (B) proficient
 - (C) proficiently
 - (D) proficiency
-
----
-
-## PHẦN 6B — NGÀY 6 (T7 02/01): Bài kiểm tra trộn dạng Tuần 1 — Listening Part 2 (3 phương án A/B/C)
-*Bấm giờ: **~6 phút nghe 1 lần liên tục** (15 câu trộn dạng Part 2 — không dừng/tua lại)*
-
-> **Cách luyện chuẩn cho Part 2:** Copy khối câu tiếng Anh vào công cụ đọc văn bản (TTS giọng Anh–Mỹ tốc độ `1.0×`) hoặc nhờ người đọc to **1 lần duy nhất**, chỉ ghi lại A / B / C mà không nhìn chữ.
-
-**1. [`W1_D6L_Q01`]** The catering company still hasn't delivered the refreshments for the workshop.
-- (A) The repair shop closes at six on Saturdays.
-- (B) The keynote speaker gave a very refreshing talk.
-- (C) I'll call the caterer's office right now to check.
-
-**2. [`W1_D6L_Q02`]** How long will the bridge renovation disrupt morning commuter traffic?
-- (A) City officials expect the repairs to last six weeks.
-- (B) About four miles south of the central bus terminal.
-- (C) A new commuter ticket machine was installed near the stairs.
-
-**3. [`W1_D6L_Q03`]** Didn't you submit the updated floor plan to the contractor yesterday?
-- (A) The fourth floor has two spacious meeting rooms.
-- (B) I'm waiting on final measurements from the electrical engineer.
-- (C) She plans to visit the construction site next Friday.
-
-**4. [`W1_D6L_Q04`]** Where are we storing the extra promotional banners for the exhibition?
-- (A) Inside the locked cabinet near the loading bay.
-- (B) The department store is opening a new branch downtown.
-- (C) Congratulations on getting promoted to senior manager.
-
-**5. [`W1_D6L_Q05`]** The quarterly audit report is due by five o'clock today, isn't it?
-- (A) No, the weather forecast predicts heavy rain tonight.
-- (B) She reported a broken hinge on the cabinet door.
-- (C) Actually, Mr. Kim extended the deadline until noon on Monday.
-
-**6. [`W1_D6L_Q06`]** Would you rather meet at the café downstairs or in my office?
-- (A) Yes, I met the new sales director yesterday.
-- (B) Your office is quieter, so let's go there.
-- (C) The office chairs were delivered two weeks ago.
-
-**7. [`W1_D6L_Q07`]** The shipping label on this fragile package looks completely smudged.
-- (A) I'll print a replacement label before the courier arrives.
-- (B) Our cruise ship departs from the harbor on Sunday.
-- (C) He looked through the window to check the traffic.
-
-**8. [`W1_D6L_Q08`]** How often does the facilities team inspect the warehouse fire alarms?
-- (A) For about forty-five minutes after closing time.
-- (B) The inspector praised our updated safety manual.
-- (C) Once every quarter, usually on a Friday morning.
-
-**9. [`W1_D6L_Q09`]** Has the board of directors approved the overseas expansion budget yet?
-- (A) Passengers may begin boarding at gate fourteen now.
-- (B) They're still reviewing the cost estimates from the legal team.
-- (C) The bulletin board outside the cafeteria was repainted.
-
-**10. [`W1_D6L_Q10`]** Why was the afternoon staff seminar relocated to the West Wing?
-- (A) On the second floor right beside the elevators.
-- (B) Yes, the guest trainer arrived from Chicago this morning.
-- (C) More people registered than the original hall could hold.
-
-**11. [`W1_D6L_Q11`]** Could you proofread this press release before I email the journalists?
-- (A) Press the green button to restart the copier.
-- (B) Sure, leave a copy on my desk after lunch.
-- (C) The new album will be released next autumn.
-
-**12. [`W1_D6L_Q12`]** The architects already submitted the revised lobby blueprints, didn't they?
-- (A) Only the first draft; the final version arrives tomorrow.
-- (B) The hotel lobby looks much brighter after the remodel.
-- (C) No, I didn't buy any blue folders this week.
-
-**13. [`W1_D6L_Q13`]** How did your team finish the annual inventory ahead of schedule?
-- (A) We brought in two temporary clerks to help scan items.
-- (B) The wooden finish on these desks resists scratches well.
-- (C) By five-thirty on Thursday afternoon at the latest.
-
-**14. [`W1_D6L_Q14`]** My express train into the city was delayed by forty minutes.
-- (A) She expressed her gratitude to everyone on the committee.
-- (B) The training workshop covers advanced spreadsheet shortcuts.
-- (C) Don't worry, we'll hold the opening briefing until you arrive.
-
-**15. [`W1_D6L_Q15`]** Is there a quiet corner where I can take a client call?
-- (A) She called the travel agency to confirm her flight.
-- (B) Booth three by the east staircase is free right now.
-- (C) Turn left at the corner pharmacy to reach the station.
 
 ---
 

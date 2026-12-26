@@ -17,7 +17,6 @@ from toeic_web.parser import (
     ETS_TARGETS,
     PLAN_DIR,
     grade_pack,
-    list_audio_players,
     list_docs,
     list_packs,
     list_sources,
@@ -287,9 +286,9 @@ class TestPackAndDocParser(unittest.TestCase):
         self.assertIn("phase2_part4_part6", pack_ids)
 
         by_id = {p["id"]: p for p in packs}
-        self.assertEqual(by_id["week1"]["question_count"], 108)
+        self.assertEqual(by_id["week1"]["question_count"], 83)
         self.assertTrue(by_id["week1"]["has_answers"])
-        self.assertEqual(by_id["phase2_part4_part6"]["question_count"], 46)
+        self.assertEqual(by_id["phase2_part4_part6"]["question_count"], 16)
         self.assertTrue(by_id["phase2_part4_part6"]["has_answers"])
 
     def test_load_pack_all_packs_valid_and_zero_answer_leaks(self) -> None:
@@ -480,23 +479,17 @@ class TestPackAndDocParser(unittest.TestCase):
                 f"Expected non-empty explanation_html for week1/{qid}",
             )
 
-        # Verify phase2_part4_part6 (H5 headers + transcripts) grades with explanations
-        # Talk 1 key: P2_P4_Q01=C, P2_P4_Q02=A, P2_P4_Q03=D
-        p4_loaded = load_pack("phase2_part4_part6", PLAN_DIR)
-        p4_questions = _extract_questions(p4_loaded)
-        p4_answers = {q["qid"]: "A" for q in p4_questions}
-        p4_answers["P2_P4_Q01"] = "C"  # correct
-        p4_answers["P2_P4_Q02"] = "B"  # wrong (A)
-        p4_answers["P2_P4_Q03"] = "D"  # correct
-
-        p4_res = grade_pack("phase2_part4_part6", p4_answers, plan_dir=PLAN_DIR)
-        p4_items = {item["qid"]: item for item in _extract_graded_items(p4_res)}
-        self.assertEqual(len(p4_items), 46)
-        self.assertTrue(p4_items["P2_P4_Q01"]["is_correct"])
-        self.assertFalse(p4_items["P2_P4_Q02"]["is_correct"])
-        self.assertTrue(p4_items["P2_P4_Q03"]["is_correct"])
-        for qid in ("P2_P4_Q01", "P2_P4_Q02", "P2_P4_Q03"):
-            expl = p4_items[qid].get("explanation_html", "")
+        # Verify phase2_part4_part6 (Reading Part 6 after Part 4 AI-TTS removal) grades with explanations
+        p6_loaded = load_pack("phase2_part4_part6", PLAN_DIR)
+        p6_questions = _extract_questions(p6_loaded)
+        self.assertEqual(len(p6_questions), 16)
+        self.assertTrue(all(q.get("part") == "Part 6" for q in p6_questions))
+        p6_answers = {q["qid"]: "A" for q in p6_questions}
+        p6_res = grade_pack("phase2_part4_part6", p6_answers, plan_dir=PLAN_DIR)
+        p6_items = {item["qid"]: item for item in _extract_graded_items(p6_res)}
+        self.assertEqual(len(p6_items), 16)
+        for qid in ("P2_P6_Q01", "P2_P6_Q02", "P2_P6_Q03"):
+            expl = p6_items[qid].get("explanation_html", "")
             self.assertTrue(
                 isinstance(expl, str) and expl.strip(),
                 f"Expected non-empty explanation_html for phase2_part4_part6/{qid}",
@@ -521,31 +514,20 @@ class TestPackAndDocParser(unittest.TestCase):
                 self.assertGreater(len(toc), 0)
                 self.assertNotIn("<script", html.lower())
 
-    def test_list_audio_players(self) -> None:
-        players = list_audio_players(PLAN_DIR)
-        self.assertIsInstance(players, list)
-        self.assertGreater(len(players), 0, "Expected offline HTML audio players")
-
-        audio_dir = PLAN_DIR / "audio_players"
-        for player in players:
-            self.assertIsInstance(player, dict)
-            url = player.get("url", "")
-            self.assertIsInstance(url, str)
-            self.assertTrue(
-                url.startswith("/audio/"),
-                f"Audio player URL must start with '/audio/': {player!r}",
-            )
-            self.assertTrue(
-                url.endswith(".html"),
-                f"Audio player URL must end with '.html': {player!r}",
-            )
-            filename = url[len("/audio/") :]
-            self.assertNotIn("/", filename)
-            self.assertNotIn("..", filename)
-            self.assertTrue(
-                (audio_dir / filename).is_file(),
-                f"Audio player file missing on disk: {audio_dir / filename}",
-            )
+    def test_no_ai_voice_audio_players_or_part1_images_remain(self) -> None:
+        self.assertFalse((PLAN_DIR / "audio_players").exists())
+        self.assertFalse((PLAN_DIR.parent / "toeic_web" / "static" / "part1_images").exists())
+        pack_ids = {p["id"] for p in list_packs(PLAN_DIR)}
+        for removed_id in (
+            "part1_diagnostic",
+            "part2_traps_bootcamp",
+            "phase2_part3",
+            "part3_advanced",
+            "part4_telephone_bootcamp",
+            "ets2020_t03_part2",
+            "ets2020_t10_part2",
+        ):
+            self.assertNotIn(removed_id, pack_ids)
 
     def test_path_traversal_rejected(self) -> None:
         for bad_pack_id in ("../study_plan", "../../etc/passwd", "subdir/week1"):
@@ -736,7 +718,7 @@ class TestPackAndDocParser(unittest.TestCase):
             with self.assertRaises(FileNotFoundError):
                 load_source_markdown("missing.md", tmp_plan)
 
-    def test_cross_pack_qid_uniqueness_and_part1_to_4_audio_coverage(self) -> None:
+    def test_cross_pack_qid_uniqueness_and_ets_only_listening_audio(self) -> None:
         import re
         from toeic_web import analytics, audio_bank
 
@@ -746,6 +728,7 @@ class TestPackAndDocParser(unittest.TestCase):
             if not pack_meta.get("has_answers"):
                 continue
             pack = load_pack(pack_meta["id"], PLAN_DIR)
+            is_json_pack = str(pack_meta.get("filename") or "").startswith("packs/")
             for q in _extract_questions(pack):
                 qid = q["qid"]
                 self.assertNotIn(
@@ -754,6 +737,12 @@ class TestPackAndDocParser(unittest.TestCase):
                     f"Duplicate qid '{qid}' across packs '{global_qids.get(qid)}' and '{pack_meta['id']}'",
                 )
                 global_qids[qid] = pack_meta["id"]
+                if not is_json_pack:
+                    self.assertNotIn(
+                        q.get("part"),
+                        {"Part 1", "Part 2", "Part 3", "Part 4"},
+                        f"Markdown pack '{pack_meta['id']}' must not contain AI-voice Listening Q '{qid}'",
+                    )
 
         vi_leak_re = re.compile(
             r"đáp\s+án\s+đúng|bản\s+dịch|dịch\s+nghĩa|giải\s+thích|"
@@ -789,42 +778,52 @@ class TestPackAndDocParser(unittest.TestCase):
         )
 
         groups = analytics._collect_question_groups(PLAN_DIR)
-        min_group_counts = {"Part 1": 18, "Part 2": 162, "Part 3": 26, "Part 4": 57}
-        mp3_count = 0
-        for part_name, min_g in min_group_counts.items():
+        self.assertEqual(len(groups["Part 1"]), 0, "Part 1 AI-TTS questions must be removed")
+
+        expected_group_counts = {"Part 2": 375, "Part 3": 185, "Part 4": 127}
+        has_local_ets_mp3 = (PLAN_DIR / "ets_audio" / "ets2023_t01.mp3").is_file()
+
+        for part_name, expected_g in expected_group_counts.items():
             gs = groups[part_name]
-            self.assertGreaterEqual(len(gs), min_g, f"Too few groups for {part_name}")
+            self.assertEqual(len(gs), expected_g, f"Unexpected ETS group count for {part_name}")
             for grp in gs:
                 qs = [dict(q) for q in grp]
+                self.assertTrue(
+                    str(qs[0].get("source_pack") or "").startswith(("ets2021_", "ets2023_")),
+                    f"Non-ETS listening pack leaked into {part_name}: {qs[0].get('source_pack')}",
+                )
                 audio_bank.attach_audio_to_questions(qs, PLAN_DIR)
                 aud = qs[0].get("audio")
                 self.assertIsInstance(aud, dict, f"Missing audio on {part_name} {qs[0]['qid']}")
-                segs = aud.get("segments") or []
-                self.assertGreater(len(segs), 0, f"Empty audio segments on {part_name} {qs[0]['qid']}")
-                if part_name == "Part 1":
+                mode = str(aud.get("mode") or "")
+                self.assertNotIn(
+                    mode,
+                    {"tts_segments", "mp3_sequence"},
+                    f"AI voice mode '{mode}' disallowed on {part_name} {qs[0]['qid']}",
+                )
+                self.assertNotIn("segments", aud, f"TTS segments disallowed on {qs[0]['qid']}")
+                if has_local_ets_mp3:
                     self.assertEqual(
-                        len(segs),
-                        5,
-                        f"Part 1 {qs[0]['qid']} must read narrator + 4 options A-D",
+                        mode,
+                        "mp3_segment",
+                        f"Expected real ETS mp3_segment on {part_name} {qs[0]['qid']}, got {mode!r}",
                     )
-                elif part_name == "Part 2":
-                    self.assertEqual(
-                        len(segs),
-                        5,
-                        f"Part 2 {qs[0]['qid']} must read narrator + prompt + 3 options A-C",
-                    )
-                    if aud.get("mode") == "mp3_sequence":
-                        mp3_count += 1
-                        self.assertGreaterEqual(len(aud.get("mp3_sequence") or []), 6)
-                for seg in segs:
-                    txt = str(seg.get("text") or "")
-                    for src_w, dst_w in loanword_norm:
-                        txt = txt.replace(src_w, dst_w)
-                    self.assertIsNone(
-                        vi_leak_re.search(txt),
-                        f"Vietnamese/answer leak in {part_name} {qs[0]['qid']}: {txt[:120]!r}",
-                    )
-        self.assertEqual(mp3_count, 25, "Expected 25 Week 1 Part 2 Studio MP3 questions")
+                    self.assertTrue(str(aud.get("mp3_url") or "").startswith("/api/audio/ets/"))
+                    self.assertGreater(float(aud.get("end_sec") or 0), float(aud.get("start_sec") or 0))
+                else:
+                    self.assertEqual(mode, "ets_audio_missing")
+
+                if part_name in {"Part 3", "Part 4"}:
+                    script_lines = aud.get("script_lines") or []
+                    self.assertGreater(len(script_lines), 0, f"Empty script_lines on {part_name} {qs[0]['qid']}")
+                    for line in script_lines:
+                        txt = str(line.get("text") or "")
+                        for src_w, dst_w in loanword_norm:
+                            txt = txt.replace(src_w, dst_w)
+                        self.assertIsNone(
+                            vi_leak_re.search(txt),
+                            f"Vietnamese/answer leak in {part_name} {qs[0]['qid']}: {txt[:120]!r}",
+                        )
 
     def test_json_pack_loading_grading_zero_leak_and_security(self) -> None:
         import json
@@ -917,7 +916,8 @@ class TestPackAndDocParser(unittest.TestCase):
 
             audio_bank.attach_audio_to_pack(loaded, tmp_plan)
             p2_q = loaded["sections"][0]["questions"][0]
-            self.assertEqual(len(p2_q["audio"]["segments"]), 5)
+            self.assertEqual(p2_q["audio"]["mode"], "ets_audio_missing")
+            self.assertNotIn("segments", p2_q["audio"])
 
             graded = grade_pack(
                 "ets2023_test01_sample",

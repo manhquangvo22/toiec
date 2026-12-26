@@ -1,6 +1,6 @@
-# ĐÁP ÁN, GIẢI THÍCH CHI TIẾT & LỆNH CẬP NHẬT SR (24 CÂU — BỘ BIẾN THỂ)
+# ĐÁP ÁN, GIẢI THÍCH CHI TIẾT & LỆNH CẬP NHẬT SR (22 CÂU — BỘ BIẾN THỂ)
 
-> **Xác minh chất lượng:** Toàn bộ **24/24 câu biến thể** đều được biên soạn mới 100%, bám sát đúng quy tắc ngữ pháp/collocation/bẫy của lỗi gốc trong `error_log.json`, **đảo 24/24 chữ cái đáp án** khác với đề gốc để chống học vẹt, và đã kiểm định duy nhất 1 đáp án đúng.
+> **Xác minh chất lượng:** Toàn bộ **22/22 câu biến thể** đều được biên soạn mới 100%, bám sát đúng quy tắc ngữ pháp/collocation/bẫy của lỗi gốc trong `error_log.json`, **đảo 22/22 chữ cái đáp án** khác với đề gốc để chống học vẹt, và đã kiểm định duy nhất 1 đáp án đúng.
 > - File đề bài riêng (không có đáp án): **[sr_review_pack_exercises.md](sr_review_pack_exercises.md)**
 > - Sau khi chấm xong, kéo xuống **Mục III** cuối file để chạy lệnh `sr_engine.py log` cập nhật ngay tiến độ SR & mở khóa `needs_sister_question` cho `A1_Q112`.
 
@@ -33,16 +33,14 @@
 | 16 | `SR_DUE_13` | `A3_Q123` (`★`, chọn `A`) | **B** (`Despite`) | D | Giới từ nhượng bộ `Despite + Cụm N` |
 | 17 | `SR_DUE_14` | `A3_Q124` (`★`, chọn `B`) | **D** (`protective`) | A | Từ loại `several + Adj + N` (tránh `-ly`) |
 
-### Phần 3 — 7 câu biến thể phòng tái phạm cho kho cũ Part 2 & Part 7 (7 câu)
+### Phần 3 — 5 câu biến thể phòng tái phạm cho kho cũ Part 7 (5 câu)
 | STT | Mã câu biến thể | Lỗi kho cũ liên kết | Part | Đáp án | Đáp án gốc (đã đảo) | Bẫy / Kỹ năng cốt lõi |
 |---:|---|---|---|---:|---:|---|
-| 18 | `SR_HIST_01` | `A23_Q8` (`★★`, sai 2 lần: `C→C`) | Part 2 | **C** | B | Câu hỏi `WHO` + bẫy lặp từ (`counter`) |
-| 19 | `SR_HIST_02` | `A23_Q9` (`★★`, sai 2 lần: `B→C`) | Part 2 | **B** | A | Câu hỏi `OR` + paraphrase (`individually` = `on my own`) |
-| 20 | `SR_HIST_03` | `A21_Q147` (`★★`, sai 2 lần: `A→A`) | Part 7 | **A** | D | Suy luận đối tượng mục tiêu + bẫy tên diễn giả bị thay |
-| 21 | `SR_HIST_04` | `A21_Q148` (`★★`, sai 2 lần: `D→D`) | Part 7 | **D** | B | Cộng ngày (`Date: March 4` + `10 days` = `March 14`) |
-| 22 | `SR_HIST_05` | `A21_Q149` (`★★`, sai 2 lần: `B→A`) | Part 7 | **B** | C | Theo dõi vị trí người nói qua mốc giờ chat + từ `"here"` |
-| 23 | `SR_HIST_06` | `A21_Q153` (kho cũ P7 Inference) | Part 7 | **C** | B | Suy luận loại hình doanh nghiệp từ danh mục hàng đặt mua |
-| 24 | `SR_HIST_07` | `A20_Q155` & `A20_Q157` (kho cũ P7) | Part 7 | **D** | C | Chống bẫy đảo chủ thể + kiểm tra chi tiết trái nghĩa |
+| 18 | `SR_HIST_03` | `A21_Q147` (`★★`, sai 2 lần: `A→A`) | Part 7 | **A** | D | Suy luận đối tượng mục tiêu + bẫy tên diễn giả bị thay |
+| 19 | `SR_HIST_04` | `A21_Q148` (`★★`, sai 2 lần: `D→D`) | Part 7 | **D** | B | Cộng ngày (`Date: March 4` + `10 days` = `March 14`) |
+| 20 | `SR_HIST_05` | `A21_Q149` (`★★`, sai 2 lần: `B→A`) | Part 7 | **B** | C | Theo dõi vị trí người nói qua mốc giờ chat + từ `"here"` |
+| 21 | `SR_HIST_06` | `A21_Q153` (kho cũ P7 Inference) | Part 7 | **C** | B | Suy luận loại hình doanh nghiệp từ danh mục hàng đặt mua |
+| 22 | `SR_HIST_07` | `A20_Q155` & `A20_Q157` (kho cũ P7) | Part 7 | **D** | C | Chống bẫy đảo chủ thể + kiểm tra chi tiết trái nghĩa |
 
 ---
 
@@ -243,37 +241,9 @@
 
 ---
 
-### PHẦN 3 — 7 CÂU BIẾN THỂ PHÒNG TÁI PHẠM (KHO CŨ PART 2 & PART 7)
+### PHẦN 3 — 5 CÂU BIẾN THỂ PHÒNG TÁI PHẠM (KHO CŨ PART 7)
 
-#### 18. `SR_HIST_01` (Part 2) — Đáp án đúng: **(C)**
-- **Liên kết lỗi kho cũ:** `A23_Q8` (`★★` kho cũ — sai lặp cùng 1 đáp án `C→C` vì dính bẫy lặp từ `desk`).
-- **Dạng câu:** Part 2 — Câu hỏi `WHO` + Bẫy lặp từ nguyên văn.
-- **Transcript & Dịch nghĩa:**
-  - **Prompt:** *Who's covering the reception counter during lunch today?* (Hôm nay ai trực quầy lễ tân vào giờ ăn trưa thế?)
-  - **(A)** *You can leave the brochure on the counter.* (Bạn có thể để tờ rơi ở trên quầy.)
-  - **(B)** *Around twelve-thirty, right after the meeting.* (Khoảng 12 giờ rưỡi, ngay sau cuộc họp.)
-  - **(C)** *Devon from human resources volunteered.* (Devon bên phòng nhân sự đã xung phong trực.)
-- **Giải thích đáp án đúng:** Câu hỏi bắt đầu bằng **`Who`** (hỏi người). Phương án **(C)** đưa ra trực tiếp tên người + phòng ban (`Devon from human resources`) và trả lời đúng hành động thay trực (`volunteered`).
-- **Loại trừ phương án nhiễu:**
-  - **(A):** Bẫy **lặp từ nguyên văn (`counter`)** — giống hệt bẫy `desk → desk` từng khiến bạn sai 2 lần ở `A23_Q8`!
-  - **(B):** Bẫy **lệch từ để hỏi** — bị từ `during lunch` đánh lạc hướng nên trả lời giờ giấc (`WHEN`) thay vì trả lời người (`WHO`).
-- **Bẫy / Mẹo ghi nhớ:** Nghe rõ **1 chữ đầu tiên** của câu hỏi (`WHO`). Đáp án nào lặp lại danh từ cuối câu hỏi (`counter`) thường là mồi nhử!
-
-#### 19. `SR_HIST_02` (Part 2) — Đáp án đúng: **(B)**
-- **Liên kết lỗi kho cũ:** `A23_Q9` (`★★` kho cũ — sai 2 lần `B→C` ở câu hỏi lựa chọn `together or separately` → `working alone`).
-- **Dạng câu:** Part 2 — Câu hỏi lựa chọn (`OR`) trả lời bằng từ đồng nghĩa (Paraphrase).
-- **Transcript & Dịch nghĩa:**
-  - **Prompt:** *Would you rather review the quarterly slides individually or as a group?* (Bạn muốn xem lại các slide báo cáo quý một mình hay theo nhóm hơn?)
-  - **(A)** *Before Thursday afternoon, if possible.* (Trước chiều thứ Năm, nếu có thể.)
-  - **(B)** *Actually, I'd prefer going through them on my own.* (Thực ra tôi thích tự xem qua chúng một mình hơn.)
-  - **(C)** *Let's update the quarterly budget figures.* (Hãy cập nhật số liệu ngân sách quý đi.)
-- **Giải thích đáp án đúng:** Câu hỏi đưa ra 2 lựa chọn (`individually` **or** `as a group`). Phương án **(B)** chọn vế 1 nhưng **diễn đạt lại (paraphrase)** cực chuẩn: `review` → `going through`, `individually` → **`on my own`**!
-- **Loại trừ phương án nhiễu:**
-  - **(A):** Bẫy trả lời mốc thời gian (`WHEN`), lệch hoàn toàn câu hỏi lựa chọn (giống phương án `Before next Friday` từng đánh lừa bạn ở `A23_Q9`).
-  - **(C):** Bẫy lặp từ **`quarterly`** kết hợp từ liên tưởng gần (`budget figures`).
-- **Bẫy / Mẹo ghi nhớ:** Câu hỏi lựa chọn **`A or B`** trong đề TOEIC rất hay đổi từ sang đồng nghĩa (`individually/separately` ↔ `alone / on my own`; `rather` ↔ `prefer`). Không bao giờ chọn đáp án `Yes/No` hoặc mốc thời gian rời rạc!
-
-#### 20. `SR_HIST_03` (Part 7) — Đáp án đúng: **(A) It is intended for newly hired analysts.**
+#### 18. `SR_HIST_03` (Part 7) — Đáp án đúng: **(A) It is intended for newly hired analysts.**
 - **Liên kết lỗi kho cũ:** `A21_Q147` (`★★` kho cũ — sai lặp `A→A` do dính bẫy tên diễn giả và bỏ qua đối tượng nhận thư).
 - **Dạng câu:** Part 7 — Suy luận (Inference) đối tượng mục tiêu từ Email nội bộ.
 - **Dịch nghĩa câu hỏi & dẫn chứng:** *Điều gì được chỉ ra về buổi hội thảo?* — Email gửi tới `All Junior Staff`, lời chào **`Dear First-Year Analysts`** và câu 2 nêu rõ: *"This full-day training session is provided at no cost to all **first-year analysts** at Veridian Bank"* (= dành cho các chuyên viên phân tích năm nhất / mới vào nghề).
@@ -284,7 +254,7 @@
   - **(D) `It takes place twice every year`:** Không có thông tin — bài chỉ ghi tên `Spring Financial Modeling Workshop`, không hề đề cập tổ chức mấy lần một năm.
 - **Bẫy / Mẹo ghi nhớ:** Trong Email thông báo sự kiện, luôn soi kỹ **3 vị trí vàng**: dòng **`To:` / lời chào (`Dear...`)**, cụm **`free / at no cost`**, và các từ đổi chiều như **`originally ... replaced by`**!
 
-#### 21. `SR_HIST_04` (Part 7) — Đáp án đúng: **(D) On March 14**
+#### 19. `SR_HIST_04` (Part 7) — Đáp án đúng: **(D) On March 14**
 - **Liên kết lỗi kho cũ:** `A21_Q148` (`★★` kho cũ — sai lặp `D→D` vì chọn ngày diễn ra sự kiện thay vì cộng ngày ra hạn đóng đăng ký).
 - **Dạng câu:** Part 7 — Chi tiết (Detail) có phép cộng thời gian.
 - **Dịch nghĩa câu hỏi & dẫn chứng:** *Khi nào đăng ký cho hội thảo sẽ đóng lại?* — Đầu email ghi **`Date: March 4`**; câu đầu tiên viết: **`Only ten days remain until registration closes`**.
@@ -295,7 +265,7 @@
   - **(C) `On March 26`:** Là ngày **diễn ra hội thảo** (`will be held on March 26`), chính là loại bẫy từng khiến bạn chọn sai 2 lần ở `A21_Q148`!
 - **Bẫy / Mẹo ghi nhớ:** Gặp câu hỏi `When will registration close / offer end?`, tuyệt đối **không chọn vội ngày đầu tiên đập vào mắt** — hãy luôn kiểm tra dòng **`Date:` trên đầu email** xem có cần cộng thêm `one week (+7)` hay `ten days (+10)` không!
 
-#### 22. `SR_HIST_05` (Part 7) — Đáp án đúng: **(B) At the second-floor security desk**
+#### 20. `SR_HIST_05` (Part 7) — Đáp án đúng: **(B) At the second-floor security desk**
 - **Liên kết lỗi kho cũ:** `A21_Q149` (`★★` kho cũ — sai 2 lần `B→A` do nhầm vị trí của người gửi tin nhắn đầu tiên với người đang đi tìm đồ).
 - **Dạng câu:** Part 7 — Suy luận vị trí trong chuỗi tin nhắn (Text Message Chain).
 - **Dịch nghĩa câu hỏi & dẫn chứng:** *Lúc 10:21 sáng, anh Vargas nhiều khả năng đang ở đâu?*
@@ -309,7 +279,7 @@
   - **(D) `In the auditors' conference room`:** Không có phòng họp nào được nhắc tới trong đoạn chat.
 - **Bẫy / Mẹo ghi nhớ:** Với chuỗi tin nhắn hỏi `Where is [X]?`, luôn kẻ nhanh lộ trình theo mốc thời gian cho **đúng tên người được hỏi**, và đặc biệt chú ý các từ chỉ vị trí **`there / here / up to me`**!
 
-#### 23. `SR_HIST_06` (Part 7) — Đáp án đúng: **(C) A flower shop**
+#### 21. `SR_HIST_06` (Part 7) — Đáp án đúng: **(C) A flower shop**
 - **Liên kết lỗi kho cũ:** `A21_Q153` (kho cũ P7 Inference — suy luận loại hình cửa hàng từ bảng vật tư đặt mua trong Order Confirmation).
 - **Dạng câu:** Part 7 — Suy luận (Inference) loại hình doanh nghiệp từ danh mục hàng hóa.
 - **Dịch nghĩa câu hỏi & dẫn chứng:** *Cô Morales nhiều khả năng đang điều hành loại hình doanh nghiệp nào?* — Bảng đơn hàng gồm: `Floral stem-cutting shears` (kéo cắt cành hoa), `Wet foam bouquet bricks` (xốp ẩm cắm bó hoa), `Waterproof ribbon rolls` (cuộn ruy-băng chống thấm), `Clear glass cylinder vases` (bình thủy tinh cắm hoa).
@@ -320,7 +290,7 @@
   - **(D) `A courier agency`:** Bẫy bám cụm `Express Courier: $18.00` — đây là phí giao hàng của đơn đặt, không phải ngành nghề của khách mua.
 - **Bẫy / Mẹo ghi nhớ:** Khi câu hỏi suy luận loại hình doanh nghiệp dựa trên hóa đơn/đơn hàng, **tổng hợp cả 3–4 dòng mặt hàng** chứ không bám vào 1 từ đơn lẻ (như `glass` hay `courier`)!
 
-#### 24. `SR_HIST_07` (Part 7) — Đáp án đúng: **(D) It may eventually be used as a cultural or historical venue.**
+#### 22. `SR_HIST_07` (Part 7) — Đáp án đúng: **(D) It may eventually be used as a cultural or historical venue.**
 - **Liên kết lỗi kho cũ:** `A20_Q155` & `A20_Q157` (kho cũ P7 — bẫy đảo chủ thể đề xuất phá dỡ vs bảo tồn & bẫy đọc ngược chi tiết gây quỹ).
 - **Dạng câu:** Part 7 — Suy luận & Chi tiết (Article / Local News Brief).
 - **Dịch nghĩa câu hỏi & dẫn chứng:** *Điều gì được chỉ ra về Ga tàu lịch sử Oakridge?* — Câu cuối nêu: *"Council members will meet next month to decide whether the restored depot will serve as a **regional history museum** or a **community arts center**."*
@@ -373,8 +343,8 @@ python3 $SR log --log $LOG --id A3_Q123 --result correct --sister --date 2026-12
 python3 $SR log --log $LOG --id A3_Q124 --result correct --sister --date 2026-12-24  # SR_DUE_14
 ```
 
-### 3. Ghi chú về Phần 3 (`SR_HIST_01..07` — Kho lưu trữ cũ `2024–2025`)
-- 7 lỗi kho cũ này hiện đang ở trạng thái **lưu trữ (`active: false`)** để không làm nhiễu trọng số 2026.
+### 3. Ghi chú về Phần 3 (`SR_HIST_03..07` — Kho lưu trữ cũ `2024–2025`)
+- 5 lỗi kho cũ này hiện đang ở trạng thái **lưu trữ (`active: false`)** để không làm nhiễu trọng số 2026.
 - Nếu bạn làm **đúng**, **không cần** chạy `log` để tránh đưa lại kho cũ vào hàng đợi 2026.
 - Nếu bạn làm **sai** câu nào ở Phần 3, hãy nạp chính mã biến thể `SR_HIST_0x` thành một lỗi mới trong hệ thống SR (ví dụ nếu sai `SR_HIST_04`):
 ```bash

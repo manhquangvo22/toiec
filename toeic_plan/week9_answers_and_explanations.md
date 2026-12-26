@@ -1,8 +1,7 @@
-# ĐÁP ÁN & GIẢI THÍCH CHI TIẾT TUẦN 9 (51 CÂU)
+# ĐÁP ÁN & GIẢI THÍCH CHI TIẾT TUẦN 9 (36 CÂU)
 
-> **Xác minh chất lượng:** Toàn bộ **51/51 câu** (Tuần 9: `22/02 – 28/02` theo `study_plan.md`) được biên soạn mới 100% chuẩn định dạng ETS TOEIC L&R, đối chiếu độc lập từng phương án nhiễu, không sao chép đề bản quyền và đảm bảo mỗi câu chỉ có **duy nhất 1 đáp án đúng**.
-> - File đề bài riêng (không có đáp án hay transcript): **[week9_exercises.md](week9_exercises.md)**
-> - **Nguyên tắc dùng file này cho Part 4:** Nếu bạn dùng công cụ TTS (đọc văn bản sang giọng nói tốc độ `1.0×`) hoặc nhờ người đọc hộ, hãy chỉ cho đọc phần **Transcript tiếng Anh** của từng bài nói **1 lần duy nhất**, không nhìn trước phần giải thích; sau khi chốt đủ 15 đáp án mới mở lời giải chi tiết để soi paraphrase và gạch lỗi sai.
+> **Xác minh chất lượng:** Toàn bộ **36/36 câu Reading (Part 5 & Part 6)** (Tuần 9: `22/02 – 28/02` theo `study_plan.md`) được biên soạn mới 100% chuẩn định dạng ETS TOEIC L&R, đối chiếu độc lập từng phương án nhiễu, không sao chép đề bản quyền và đảm bảo mỗi câu chỉ có **duy nhất 1 đáp án đúng**.
+> - File đề bài riêng (không có đáp án): **[week9_exercises.md](week9_exercises.md)**
 
 ---
 
@@ -10,12 +9,10 @@
 
 - **PHẦN 1 — Part 5: Marketing, Quảng cáo, Khảo sát & Collocation Tính từ–Danh từ (20 câu · `W9_P5_Q01`–`W9_P5_Q20`):**
   1. **C** · 2. **A** · 3. **D** · 4. **B** · 5. **B** · 6. **A** · 7. **D** · 8. **C** · 9. **A** · 10. **D** · 11. **C** · 12. **B** · 13. **D** · 14. **A** · 15. **C** · 16. **B** · 17. **B** · 18. **C** · 19. **A** · 20. **D**
-- **PHẦN 2 — Part 4: News Report, Public Announcement & Guided Tour (15 câu · `W9_P4_Q01`–`W9_P4_Q15`):**
-  1. **B** · 2. **D** · 3. **A** · 4. **C** · 5. **A** · 6. **B** · 7. **C** · 8. **B** · 9. **D** · 10. **A** · 11. **C** · 12. **A** · 13. **B** · 14. **C** · 15. **D**
-- **PHẦN 3 — Part 6: Tốc độ chuẩn ETS — 16 câu trong 9 phút (16 câu · `W9_P6_Q01`–`W9_P6_Q16`):**
+- **PHẦN 2 — Part 6: Tốc độ chuẩn ETS — 16 câu trong 9 phút (16 câu · `W9_P6_Q01`–`W9_P6_Q16`):**
   1. **C** · 2. **A** · 3. **D** · 4. **B** · 5. **B** · 6. **A** · 7. **D** · 8. **C** · 9. **D** · 10. **B** · 11. **A** · 12. **C** · 13. **A** · 14. **C** · 15. **D** · 16. **B**
 
-*(Phân bổ đáp án chuẩn cân bằng toàn bộ 51 câu: **13 A · 13 B · 13 C · 12 D**.)*
+*(Phân bổ đáp án chuẩn cân bằng toàn bộ 36 câu: **9 A · 9 B · 9 C · 9 D**.)*
 
 ---
 
@@ -225,225 +222,7 @@
 
 ---
 
-### PHẦN 2 — PART 4: News Report, Public Announcement & Guided Tour (15 câu)
-
----
-
-#### Bài nói 1 (`W9_P4_Q01` – `W9_P4_Q03`) — News Report #1
-
-> **Transcript tiếng Anh:**
-> Good evening, and welcome to Metro Business Watch. In local retail news, the historic Harborfront Warehouse on East Pier will reopen this Saturday as a year-round indoor food hall featuring twenty-four independent bakeries, coffee roasters, and regional produce stalls. Originally built in 1928 as a wool storage facility, the brick structure underwent an eighteen-month renovation funded jointly by the city council and private investors. To celebrate Saturday's grand opening, local chefs will host live cooking demonstrations every hour, and parking in the adjacent municipal garage will be free all weekend. Stay tuned—coming up after a short commercial break, we'll speak with the project's lead architect about how the historic windows were preserved.
-
-> **Bản dịch tiếng Việt:**
-> Chào buổi tối và chào mừng quý vị đến với chương trình Metro Business Watch. Trong tin tức bán lẻ địa phương, Nhà kho lịch sử Harborfront tại Bến tàu Phía Đông sẽ mở cửa trở lại vào thứ Bảy này với vai trò là khu ẩm thực trong nhà hoạt động quanh năm, quy tụ 24 tiệm bánh độc lập, xưởng rang cà phê và quầy nông sản vùng miền. Ban đầu được xây dựng vào năm 1928 làm cơ sở lưu trữ len, công trình bằng gạch này đã trải qua 18 tháng cải tạo do hội đồng thành phố và các nhà đầu tư tư nhân cùng tài trợ. Để chào mừng lễ khai trương thứ Bảy, các đầu bếp địa phương sẽ tổ chức trình diễn nấu ăn trực tiếp mỗi giờ, và bãi đỗ xe tại nhà xe thành phố kế bên sẽ miễn phí suốt cả cuối tuần. Hãy tiếp tục theo dõi — ngay sau một khoảng quảng cáo ngắn, chúng tôi sẽ trò chuyện với kiến trúc sư trưởng của dự án về cách những ô cửa sổ lịch sử được bảo tồn.
-
-##### 1. `W9_P4_Q01` — Đáp án đúng: **(B) The reopening of a renovated building as a food market**
-- **Dạng câu:** Chủ đề / Mục đích bài nói (Main Topic — News Report)
-- **Dịch câu hỏi & phương án đúng:** Bản tin chủ yếu nói về điều gì? → Việc mở cửa trở lại của một tòa nhà đã được cải tạo thành khu chợ ẩm thực.
-- **Bằng chứng trong Transcript & Giải thích đáp án đúng:** Ngay 2 câu đầu tiên nêu rõ chủ đề chính: *"the historic Harborfront Warehouse ... will reopen this Saturday as a year-round indoor food hall"* và *"underwent an eighteen-month renovation"*. Cụm `indoor food hall` được paraphrase chuẩn ETS thành **`food market`**, còn `reopen ... underwent an eighteen-month renovation` được gom thành **`reopening of a renovated building`**.
-- **Loại trừ phương án nhiễu:**
-  - **(A) `The closure of a municipal parking garage`:** Bẫy lặp từ (`municipal garage`) — nhà xe thành phố kế bên không đóng cửa mà ngược lại đang cho đỗ xe miễn phí cuối tuần.
-  - **(C) `A city council vote on commercial rent limits`:** Bẫy lặp từ (`city council`) — hội đồng thành phố chỉ tham gia đồng tài trợ dự án cải tạo, không bỏ phiếu giới hạn tiền thuê.
-  - **(D) `A new trade agreement for wool exporters`:** Bẫy lặp từ (`wool`) — tòa nhà chỉ từng là kho chứa len vào năm 1928, không nói về hiệp định xuất khẩu len.
-- **Bẫy / Mẹo ghi nhớ:** Ở dạng **News Report**, câu hỏi chủ đề chính luôn nằm trong **10–15 giây đầu tiên** (ngay sau câu chào chương trình). Bắt ý tổng quát thay vì chạy theo 1 từ rời (`wool`, `city council`, `municipal garage`)!
-
-##### 2. `W9_P4_Q02` — Đáp án đúng: **(D) Complimentary parking nearby**
-- **Dạng câu:** Chi tiết bài nói (Detail — Paraphrase)
-- **Dịch câu hỏi & phương án đúng:** Quyền lợi đặc biệt nào được nhắc đến cho khách tham quan vào thứ Bảy và Chủ Nhật? → Bãi đỗ xe miễn phí ở gần đó.
-- **Bằng chứng trong Transcript & Giải thích đáp án đúng:** Transcript nói rõ: *"parking in the adjacent municipal garage will be free all weekend."* Hai cặp paraphrase kinh điển TOEIC xuất hiện cùng lúc: **`free` = `complimentary`** (miễn phí), **`adjacent` = `nearby`** (kế bên/gần đó), và **`all weekend` = `Saturday and Sunday`**.
-- **Loại trừ phương án nhiễu:**
-  - **(A) `Discounted coupons from all twenty-four vendors`:** Bẫy con số (`twenty-four`) — bài chỉ nhắc có 24 gian hàng ẩm thực, hoàn toàn không có phiếu giảm giá.
-  - **(B) `Guided walking tours of East Pier`:** Bẫy địa danh (`East Pier`) — không nhắc đến tour đi bộ có hướng dẫn.
-  - **(C) `Extended evening hours until midnight`:** Không đề cập trong bài nói.
-- **Bẫy / Mẹo ghi nhớ:** Thuộc lòng bộ 3 cặp paraphrase siêu hay gặp trong Part 4: **`free` ↔ `complimentary`**, **`adjacent` ↔ `nearby`**, **`weekend` ↔ `Saturday and Sunday`**.
-
-##### 3. `W9_P4_Q03` — Đáp án đúng: **(A) An interview with the lead architect**
-- **Dạng câu:** Chi tiết cuối bài / Hành động tiếp theo (Next Event)
-- **Dịch câu hỏi & phương án đúng:** Điều gì có khả năng diễn ra ngay sau khoảng nghỉ quảng cáo? → Một cuộc phỏng vấn với kiến trúc sư trưởng.
-- **Bằng chứng trong Transcript & Giải thích đáp án đúng:** Câu cuối bài nói: *"coming up after a short commercial break, we'll speak with the project's lead architect about how the historic windows were preserved."* Cụm **`speak with`** trong bản tin phát thanh được paraphrase trực tiếp thành **`an interview with`**.
-- **Loại trừ phương án nhiễu:**
-  - **(B) `A weather forecast for the harbor area`:** Bẫy suy diễn theo tên `Harborfront` — không có dự báo thời tiết.
-  - **(C) `A profile of a local bakery owner`:** Bẫy lặp từ ở đầu bài (`independent bakeries`), không phải nội dung sau quảng cáo.
-  - **(D) `An announcement of ticket prices for cooking classes`:** Bẫy liên tưởng từ `live cooking demonstrations`, nhưng đây là trình diễn nấu ăn trực tiếp miễn phí và không xuất hiện sau quảng cáo.
-- **Bẫy / Mẹo ghi nhớ:** Trong **News Report**, câu hỏi thứ 3 gần như luôn nằm ở **câu chốt cuối cùng** (*"Coming up next..."*, *"After the break..."*, *"Stay tuned for..."*). Hãy căng tai bắt 2 từ khóa cuối: **ai** (`lead architect`) và **chủ đề gì**!
-
----
-
-#### Bài nói 2 (`W9_P4_Q04` – `W9_P4_Q06`) — News Report #2
-
-> **Transcript tiếng Anh:**
-> This is Carlos Mendez with your seven-thirty morning traffic update on WBRN Radio. Drivers heading north on Highway 14 should expect delays of up to forty minutes near the Oakridge exit, where crews are repairing a damaged water main in the right two lanes. Repairs are not scheduled to wrap up until early afternoon. Because of the backup, commuter buses along Route 22 have been rerouted onto Mill Street, bypassing the Oakridge Mall stop completely. And if you were planning to take the express ferry from North Dock instead—well, those tickets sold out before seven o'clock. For the fastest trip downtown this morning, transit officials recommend taking the Blue Line train, which is running extra cars every six minutes.
-
-> **Bản dịch tiếng Việt:**
-> Tôi là Carlos Mendez với bản tin giao thông buổi sáng lúc 7 giờ 30 trên đài WBRN Radio. Các tài xế đi về hướng bắc trên Cao tốc 14 nên dự trù bị chậm tới 40 phút gần lối ra Oakridge, nơi các đội thi công đang sửa chữa một đường ống nước chính bị hỏng trên hai làn bên phải. Công việc sửa chữa dự kiến phải đến đầu giờ chiều mới hoàn tất. Do tình trạng ùn tắc, các xe buýt đi làm dọc Tuyến 22 đã được chuyển hướng sang phố Mill, bỏ qua hoàn toàn trạm dừng Oakridge Mall. Và nếu bạn đang định đi phà cao tốc từ Bến phía Bắc để thay thế — thì vé chuyến đó đã bán hết trước 7 giờ rồi. Để có chuyến đi vào trung tâm thành phố nhanh nhất sáng nay, các quan chức giao thông khuyên nên đi tàu tuyến Blue Line, hiện đang tăng cường thêm toa cứ mỗi 6 phút một chuyến.
-
-##### 4. `W9_P4_Q04` — Đáp án đúng: **(C) Maintenance work on an underground pipe**
-- **Dạng câu:** Chi tiết nguyên nhân (Detail / Cause — Paraphrase)
-- **Dịch câu hỏi & phương án đúng:** Điều gì đang gây ra tình trạng chậm trễ trên Cao tốc 14? → Công việc bảo trì/sửa chữa trên một đường ống ngầm.
-- **Bằng chứng trong Transcript & Giải thích đáp án đúng:** Bản tin nêu rõ: *"delays of up to forty minutes near the Oakridge exit, where crews are repairing a damaged water main in the right two lanes."* Cụm **`repairing a damaged water main`** (sửa chữa đường ống dẫn nước chính bị hỏng) được paraphrase thành **`maintenance work on an underground pipe`**.
-- **Loại trừ phương án nhiễu:**
-  - **(A) `A multi-vehicle traffic collision`:** Bẫy kiến thức nền — bản tin giao thông hay có tai nạn, nhưng bài này hoàn toàn không đề cập tai nạn xe.
-  - **(B) `Heavy rain flooding the exit ramp`:** Bẫy liên tưởng từ `water` (trong `water main`) và `exit` (trong `Oakridge exit`) để đánh lừa thành ngập lụt do mưa lớn!
-  - **(D) `Road paving near Oakridge Mall`:** Bẫy ghép từ `Oakridge Mall` (trạm xe buýt bị bỏ qua) và sửa đường, nhưng thực tế là sửa đường ống nước trên Cao tốc 14.
-- **Bẫy / Mẹo ghi nhớ:** Cảnh giác bẫy liên tưởng `water main → rain/flooding`! **`Water main`** trong tiếng Anh hạ tầng nghĩa là **đường ống nước chính (chạy ngầm dưới lòng đường)**, không phải ngập nước mưa.
-
-##### 5. `W9_P4_Q05` — Đáp án đúng: **(A) Listeners will not be able to use the express ferry as an alternative.**
-- **Dạng câu:** Hàm ý câu nói (Implied Meaning — Nhóm `<10` câu Quang sai 3/4)
-- **Dịch câu hỏi & phương án đúng:** Người nói ngụ ý gì khi nói *"well, those tickets sold out before seven o'clock"*? → Người nghe sẽ không thể sử dụng phà cao tốc làm phương án thay thế được nữa.
-- **Bằng chứng trong Transcript & Giải thích đáp án đúng:** Ghép câu trước, câu trích dẫn và câu sau:
-  - Giờ phát sóng là **7:30 sáng** (`seven-thirty morning traffic update`).
-  - Câu trước: *"And if you were planning to take the express ferry from North Dock instead—"* (Nếu bạn định đi phà cao tốc thay thế...).
-  - Câu trích: *"well, those tickets sold out before seven o'clock."* (vé đã bán hết trước 7 giờ rồi).
-  - Câu sau: *"For the fastest trip downtown this morning, transit officials recommend taking the Blue Line train..."*
-  → Ngụ ý rõ ràng: phương án đi phà cao tốc đã **không còn khả dụng** cho sáng nay, hãy chuyển sang phương án khác (tàu Blue Line).
-- **Loại trừ phương án nhiễu:**
-  - **(B) `The ferry service has canceled all morning departures.`:** Bẫy suy diễn quá đà — phà không bị hủy chuyến mà chỉ là đã bán hết sạch vé.
-  - **(C) `Ticket prices for the ferry recently decreased.`:** Không hề nhắc tới giá vé.
-  - **(D) `Commuters should arrive at North Dock earlier tomorrow.`:** Bản tin đang xử lý tình huống kẹt xe **sáng hôm nay** (vốn sẽ sửa xong vào đầu chiều) và ngay câu sau đề xuất tàu Blue Line cho hôm nay, không khuyên ngày mai đến bến phà sớm hơn.
-- **Bẫy / Mẹo ghi nhớ:** Chiến thuật phá câu **Implied Meaning** trong Part 4: Luôn nghe **câu ngay TRƯỚC và câu ngay SAU** câu trích dẫn. Câu trước nêu phương án thay thế (`take the express ferry instead`), câu trích phủ định tính khả thi (`sold out before 7:00`) → đáp án đúng phản ánh đúng chức năng giao tiếp (gạch bỏ lựa chọn thay thế đó).
-
-##### 6. `W9_P4_Q06` — Đáp án đúng: **(B) Riding the Blue Line train**
-- **Dạng câu:** Khuyến nghị / Gợi ý (Recommendation)
-- **Dịch câu hỏi & phương án đúng:** Theo người nói, cách nhanh nhất để vào trung tâm thành phố sáng nay là gì? → Đi tàu tuyến Blue Line.
-- **Bằng chứng trong Transcript & Giải thích đáp án đúng:** Câu cuối nói trực tiếp: *"For the fastest trip downtown this morning, transit officials recommend taking the Blue Line train, which is running extra cars every six minutes."* (`fastest trip` = `quickest way`, `taking` = `riding`).
-- **Loại trừ phương án nhiễu:**
-  - **(A) `Boarding a Route 22 commuter bus`:** Bẫy — xe buýt tuyến 22 đang phải đi vòng vì ùn tắc và bỏ qua trạm Oakridge Mall, không phải cách nhanh nhất.
-  - **(C) `Driving along Mill Street`:** Bẫy lặp từ (`Mill Street`) — đó là tuyến đường xe buýt đi vòng, không khuyên người lái xe đi vào đó.
-  - **(D) `Waiting until early afternoon to leave`:** Bẫy lặp từ (`early afternoon`) — đó là mốc dự kiến sửa xong đường ống, không phải khuyến nghị đi làm sáng nay.
-- **Bẫy / Mẹo ghi nhớ:** Khi câu hỏi có từ **`recommend / advise / quickest way`**, chờ đúng các tín hiệu lời khuyên ở phần cuối bài nói như **`officials recommend ... / your best option is ...`**.
-
----
-
-#### Bài nói 3 (`W9_P4_Q07` – `W9_P4_Q09`) — Public Announcement #1 (Kết hợp Bảng biểu)
-
-> **Transcript tiếng Anh:**
-> Attention, all Westgate Station passengers. Please listen carefully to an important boarding update. Due to a routine signal inspection near the north junction, the ten-thirty express service to Greenfield has been reassigned from its original boarding area and will now depart from Platform 1 instead. Again, passengers traveling to Greenfield should proceed immediately to Platform 1, located next to the main ticket office. All other scheduled departures remain unchanged at this time. Also, please be aware that the station café on the upper concourse is closing early today at noon for kitchen equipment upgrades, so travelers wishing to purchase hot drinks or sandwiches should stop by before then. Thank you for traveling with Meridian Rail.
-
-> **Bản dịch tiếng Việt:**
-> Xin lưu ý toàn thể hành khách tại Ga Westgate. Vui lòng lắng nghe kỹ một cập nhật lên tàu quan trọng. Do cuộc kiểm tra tín hiệu định kỳ gần nút giao phía bắc, chuyến tàu tốc hành lúc 10 giờ 30 đi Greenfield đã được điều chuyển khỏi khu vực lên tàu ban đầu và giờ sẽ khởi hành từ Sân ga số 1. Xin nhắc lại, hành khách đi Greenfield vui lòng di chuyển ngay tới Sân ga số 1, nằm cạnh phòng bán vé chính. Tất cả các chuyến khởi hành theo lịch khác hiện giữ nguyên không thay đổi. Ngoài ra, xin lưu ý rằng quán cà phê trong ga ở sảnh tầng trên sẽ đóng cửa sớm hôm nay vào buổi trưa (12 giờ) để nâng cấp thiết bị nhà bếp, vì vậy hành khách muốn mua đồ uống nóng hoặc bánh mì kẹp nên ghé qua trước giờ đó. Cảm ơn quý khách đã đồng hành cùng Meridian Rail.
-
-> **Đối chiếu nhanh bảng biểu (trong đề):**
-> `Train 415` | `Greenfield` | `10:30 A.M.` | `Platform 5` (sân ga ban đầu → nay đổi sang **Platform 1**).
-
-##### 7. `W9_P4_Q07` — Đáp án đúng: **(C) Railway staff are checking signal equipment**
-- **Dạng câu:** Chi tiết nguyên nhân (Detail / Cause — Public Announcement)
-- **Dịch câu hỏi & phương án đúng:** Tại sao việc thay đổi sân ga lại được thông báo? → Nhân viên đường sắt đang kiểm tra thiết bị tín hiệu.
-- **Bằng chứng trong Transcript & Giải thích đáp án đúng:** Bài nói nêu nguyên nhân ngay sau cụm chỉ lý do `Due to`: *"Due to a routine signal inspection near the north junction..."* Cụm **`signal inspection`** (kiểm tra tín hiệu) được paraphrase thành **`checking signal equipment`**.
-- **Loại trừ phương án nhiễu:**
-  - **(A) `A train arrived late from Brighton`:** Bẫy bảng biểu (`Brighton` là đích đến của Train 431 trong bảng, không hề được nhắc là trễ).
-  - **(B) `Track repairs are underway near Platform 1`:** Bẫy lặp từ `Platform 1` — Platform 1 là sân ga mới đang hoạt động bình thường, còn kiểm tra tín hiệu diễn ra ở `north junction`.
-  - **(D) `The main ticket office is being renovated`:** Bẫy ghép hai chi tiết rời (`main ticket office` chỉ để định vị Platform 1, còn nâng cấp là ở quán cà phê `kitchen equipment upgrades`).
-- **Bẫy / Mẹo ghi nhớ:** Trong các thông báo nhà ga/sân bay, hễ nghe thấy cụm **`Due to ...`** hoặc **`Because of ...`**, tập trung tuyệt đối vào danh từ ngay sau đó (`signal inspection`) vì câu hỏi *Why* sẽ đánh thẳng vào cụm này!
-
-##### 8. `W9_P4_Q08` — Đáp án đúng: **(B) Train 415**
-- **Dạng câu:** Kết hợp bảng biểu (Graphic — Nhóm `<10` câu Quang sai 2/4)
-- **Dịch câu hỏi & phương án đúng:** Nhìn vào bảng biểu. Chuyến tàu nào sẽ khởi hành từ Sân ga số 1 hôm nay? → Chuyến tàu 415.
-- **Bằng chứng trong Transcript & Giải thích đáp án đúng:** Đây là câu nối 2 cột chuẩn ETS — người nói **không bao giờ đọc số hiệu tàu (`415`)** mà đọc hai cột còn lại trong bảng: *"the **ten-thirty** express service to **Greenfield** ... will now depart from **Platform 1** instead."* Đối chiếu dòng `10:30 A.M.` / `Greenfield` trên bảng biểu → cột `Train #` là **`415`**.
-- **Loại trừ phương án nhiễu:**
-  - **(A) `Train 402`:** Đi Lakeside lúc 10:15 (giữ nguyên sân ga 2 — *"All other scheduled departures remain unchanged"*).
-  - **(C) `Train 428`:** Đi Riverport lúc 10:45 (giữ nguyên sân ga 7).
-  - **(D) `Train 431`:** Đi Brighton lúc 11:00 (giữ nguyên sân ga 9).
-- **Bẫy / Mẹo ghi nhớ:** Mẹo ăn chắc 100% câu **Graphic Part 4**: Câu hỏi hỏi cột nào (`Train #`) thì trước khi nghe hãy nhìn kỹ **các cột còn lại** (`Destination` & `Scheduled Departure`) — audio chắc chắn sẽ đọc 1 trong các cột bên cạnh chứ hiếm khi đọc thẳng cột đáp án!
-
-##### 9. `W9_P4_Q09` — Đáp án đúng: **(D) Buy refreshments from the station café**
-- **Dạng câu:** Chi tiết / Khuyến nghị (Detail — Public Announcement)
-- **Dịch câu hỏi & phương án đúng:** Hành khách được khuyên làm gì trước buổi trưa? → Mua đồ ăn nhẹ/thức uống tại quán cà phê nhà ga.
-- **Bằng chứng trong Transcript & Giải thích đáp án đúng:** Transcript nói: *"the station café on the upper concourse is closing early today at noon ... so travelers wishing to purchase hot drinks or sandwiches should stop by before then."* Cụm **`purchase hot drinks or sandwiches`** được paraphrase gọn thành **`buy refreshments`**, còn **`before then`** quy chiếu trực tiếp về **`at noon`** (`before noon`).
-- **Loại trừ phương án nhiễu:**
-  - **(A) `Validate their rail passes at the ticket office`:** Bẫy lặp từ `ticket office` — không đề cập xác nhận vé.
-  - **(B) `Board their trains ten minutes early`:** Không có thông tin này trong bài.
-  - **(C) `Move to the lower concourse waiting area`:** Bẫy ngược chi tiết (`upper concourse`, không phải `lower concourse`, và không yêu cầu chuyển sang khu chờ).
-- **Bẫy / Mẹo ghi nhớ:** Ghi nhớ từ tổng quát siêu hay dùng để paraphrase trong TOEIC Listening: **`hot drinks, coffee, tea, sandwiches, pastries, snacks` → `refreshments`**!
-
----
-
-#### Bài nói 4 (`W9_P4_Q10` – `W9_P4_Q12`) — Public Announcement #2
-
-> **Transcript tiếng Anh:**
-> Good afternoon, shoppers, and thank you for visiting Alden Home & Garden. This is a quick reminder that our complimentary balcony gardening workshop starts in fifteen minutes in the Greenhouse Pavilion on the second floor. Space is limited to thirty guests, and participants will each receive a starter herb pot to take home. Also, our spring clearance on outdoor patio furniture ends at six o'clock tonight. Wait until tomorrow, and those discounts are gone! If you have already selected heavy items such as dining sets or lounge chairs, please ask any associate wearing a green apron to arrange curb-side pickup at the north loading bay or home delivery for a flat fee.
-
-> **Bản dịch tiếng Việt:**
-> Chào buổi chiều quý khách mua sắm, và cảm ơn quý vị đã ghé thăm Alden Home & Garden. Đây là lời nhắc nhanh rằng hội thảo trồng cây ban công miễn phí của chúng tôi sẽ bắt đầu sau 15 phút nữa tại Khu Nhà Kính trên tầng hai. Chỗ ngồi giới hạn cho 30 khách, và mỗi người tham gia sẽ nhận được một chậu cây gia vị giống mang về nhà. Ngoài ra, đợt xả hàng mùa xuân cho nội thất sân vườn ngoài trời sẽ kết thúc lúc 6 giờ tối nay. Để tới ngày mai là những mức giảm giá đó không còn nữa đâu! Nếu quý vị đã chọn những món đồ nặng như bộ bàn ăn hay ghế nằm thư giãn, vui lòng nhờ bất kỳ nhân viên nào mặc tạp dề màu xanh lá cây sắp xếp việc nhận hàng bên lề đường tại khu bốc hàng phía bắc hoặc giao hàng tận nhà với một mức phí cố định.
-
-##### 10. `W9_P4_Q10` — Đáp án đúng: **(A) At a home and garden retail store**
-- **Dạng câu:** Địa điểm / Bối cảnh (Location — nhóm Quang sai 30,8%)
-- **Dịch câu hỏi & phương án đúng:** Thông báo này nhiều khả năng đang được phát ở đâu? → Tại một cửa hàng bán lẻ đồ gia dụng và làm vườn.
-- **Bằng chứng trong Transcript & Giải thích đáp án đúng:** Hàng loạt từ khóa ngay 10 giây đầu và xuyên suốt bài khẳng định rõ đây là cửa hàng bán lẻ đồ gia dụng & sân vườn: **`shoppers`**, **`Alden Home & Garden`**, **`spring clearance on outdoor patio furniture`**, **`associate wearing a green apron`**, **`curb-side pickup / home delivery`**.
-- **Loại trừ phương án nhiễu:**
-  - **(B) `At a public botanical park`:** Bẫy lặp từ `gardening workshop` và `Greenhouse Pavilion`, nhưng công viên thực vật công cộng không gọi khách là `shoppers` hay bán xả kho bàn ghế sân vườn!
-  - **(C) `At a neighborhood farmers' market`:** Bẫy liên tưởng từ `herb pot` (chậu cây gia vị) — chợ nông sản không có tầng 2 (`second floor`), khu bốc hàng hay bán bộ bàn ăn/ghế thư giãn.
-  - **(D) `At a furniture manufacturing warehouse`:** Bẫy lặp từ `furniture` và `loading bay`, nhưng nhà máy sản xuất không mở cửa đón `shoppers` với hội thảo trồng cây ban công và giảm giá lẻ.
-- **Bẫy / Mẹo ghi nhớ:** Câu hỏi *Where / Who is the speaker / Who is the audience* luôn lộ đáp án trong **3 câu đầu tiên** — đặc biệt chú ý từ xưng hô người nghe (**`shoppers`** → cửa hàng bán lẻ, không phải công viên hay nhà máy!).
-
-##### 11. `W9_P4_Q11` — Đáp án đúng: **(C) Shoppers should buy sale items today before prices return to normal.**
-- **Dạng câu:** Hàm ý câu nói (Implied Meaning — Nhóm `<10` câu tăng cường)
-- **Dịch câu hỏi & phương án đúng:** Người nói có ý gì khi nói *"Wait until tomorrow, and those discounts are gone!"*? → Khách mua sắm nên mua các mặt hàng giảm giá ngay hôm nay trước khi giá quay lại mức bình thường.
-- **Bằng chứng trong Transcript & Giải thích đáp án đúng:** Câu ngay trước đó đặt bối cảnh rõ ràng: *"our spring clearance on outdoor patio furniture ends at six o'clock tonight."* Tiếp nối bằng câu cảm thán mang tính thúc giục: *"Wait until tomorrow, and those discounts are gone!"* → Hàm ý của nhân viên bán hàng là **tạo cảm giác khẩn trương, khuyến khích khách chốt mua ngay hôm nay** để không lỡ ưu đãi.
-- **Loại trừ phương án nhiễu:**
-  - **(A) `New patio furniture models will arrive tomorrow morning.`:** Tự suy diễn, bài không hề nhắc đến mẫu hàng mới.
-  - **(B) `The store will be closed for inventory tomorrow.`:** Hiểu sai nghĩa câu — hết giảm giá (`discounts are gone`) không có nghĩa là cửa hàng đóng cửa kiểm kê.
-  - **(D) `Clearance merchandise cannot be returned after purchase.`:** Không hề đề cập chính sách đổi trả.
-- **Bẫy / Mẹo ghi nhớ:** Khi gặp giọng điệu quảng bá khẩn trương (*"Wait until tomorrow, and..."*, *"They won't last long!"*, *"Don't miss out!"*), hàm ý gần như luôn là **thúc giục người nghe hành động/mua ngay lập tức**!
-
-##### 12. `W9_P4_Q12` — Đáp án đúng: **(A) By speaking to a staff member in a green apron**
-- **Dạng câu:** Chi tiết / Hướng dẫn (Detail)
-- **Dịch câu hỏi & phương án đúng:** Theo thông báo, khách mua sắm có thể sắp xếp hỗ trợ cho các món hàng cồng kềnh bằng cách nào? → Bằng cách nói chuyện với nhân viên mặc tạp dề màu xanh lá cây.
-- **Bằng chứng trong Transcript & Giải thích đáp án đúng:** Câu cuối nói rõ: *"If you have already selected heavy items such as dining sets or lounge chairs, please ask any associate wearing a green apron to arrange curb-side pickup ... or home delivery..."* Paraphrase chuẩn: **`heavy items` = `bulky purchases`**, **`ask any associate` = `speaking to a staff member`**.
-- **Loại trừ phương án nhiễu:**
-  - **(B) `By filling out a delivery card at the Greenhouse Pavilion`:** Bẫy ghép địa điểm — Greenhouse Pavilion trên tầng 2 là nơi diễn ra hội thảo trồng cây, không phải quầy điền phiếu giao hàng.
-  - **(C) `By registering at the north loading bay entrance`:** Bẫy lặp từ `north loading bay` — đó là điểm nhận hàng sau khi nhân viên sắp xếp xong, không phải nơi đăng ký.
-  - **(D) `By calling customer service before six o'clock`:** Bẫy giờ giấc (`six o'clock` là giờ kết thúc đợt giảm giá, không nhắc việc gọi tổng đài).
-- **Bẫy / Mẹo ghi nhớ:** Thuộc ngay cặp từ vựng bán lẻ hay hoán đổi trong TOEIC: **`associate / representative / attendant` ↔ `staff member / employee`**, và **`heavy / large items` ↔ `bulky purchases`**.
-
----
-
-#### Bài nói 5 (`W9_P4_Q13` – `W9_P4_Q15`) — Guided Tour #1 (Kết hợp Bảng biểu)
-
-> **Transcript tiếng Anh:**
-> Welcome, everyone, to the Portside Maritime Museum. My name is Hannah, and I'll be leading our forty-five-minute guided tour this afternoon. Before we begin, please make sure your audio headsets are switched to channel three so you can hear me clearly over the gallery crowds. We're starting right here among the nineteenth-century wooden fishing vessels built by local shipwrights. From there, we'll ride the elevator up to inspect our rare collection of brass compasses and hand-drawn sea charts. Please note that the exhibit featuring vintage lighthouse lenses is temporarily closed while our conservators install new climate controls. Afterward, you're welcome to spend as much time as you like on the top floor enjoying the harbor view. Let's head over to our first boat!
-
-> **Bản dịch tiếng Việt:**
-> Chào mừng tất cả mọi người đến với Bảo tàng Hàng hải Portside. Tôi tên là Hannah và chiều nay tôi sẽ dẫn dắt chuyến tham quan có hướng dẫn kéo dài 45 phút của chúng ta. Trước khi bắt đầu, vui lòng đảm bảo tai nghe thuyết minh của quý vị đã được chuyển sang kênh số 3 để có thể nghe rõ giọng tôi giữa đám đông trong phòng trưng bày. Chúng ta sẽ bắt đầu ngay tại đây giữa những con tàu đánh cá bằng gỗ từ thế kỷ 19 do các thợ đóng tàu địa phương chế tác. Từ đây, chúng ta sẽ đi thang máy lên trên để chiêm ngưỡng bộ sưu tập quý hiếm gồm la bàn bằng đồng thau và hải đồ vẽ tay. Xin lưu ý rằng khu trưng bày các thấu kính hải đăng cổ hiện đang tạm đóng cửa trong khi đội ngũ bảo tồn lắp đặt hệ thống điều hòa độ ẩm – nhiệt độ mới. Sau đó, quý vị có thể thoải mái dành bao nhiêu thời gian tùy thích trên tầng cao nhất để ngắm toàn cảnh bến cảng. Nào, hãy cùng đi tới con tàu đầu tiên của chúng ta!
-
-> **Đối chiếu nhanh bảng biểu (trong đề):**
-> - **Floor 1** — Boatbuilding Hall (`Historic wooden fishing vessels`) → Điểm bắt đầu tour ngay lúc này.
-> - **Floor 2** — Navigation Gallery (`Antique compasses & sea charts`) → Điểm dừng kế tiếp sau khi đi thang máy.
-> - **Floor 3** — Lighthouse Archive (`Glass lenses & coastal photography`) → **Đang tạm đóng cửa** (`vintage lighthouse lenses is temporarily closed`).
-> - **Floor 4** — Harbor Observation Deck (`Panoramic port view & café`) → Tham quan tự do sau tour.
-
-##### 13. `W9_P4_Q13` — Đáp án đúng: **(B) Tune their headsets to a specific channel**
-- **Dạng câu:** Yêu cầu / Hướng dẫn (Request / Instruction — Guided Tour)
-- **Dịch câu hỏi & phương án đúng:** Người nói yêu cầu người nghe làm gì trước khi chuyến tham quan bắt đầu? → Chỉnh tai nghe của họ sang một kênh cụ thể.
-- **Bằng chứng trong Transcript & Giải thích đáp án đúng:** Transcript nêu rõ ngay sau cụm thời gian `Before we begin`: *"Before we begin, please make sure your audio headsets are switched to channel three so you can hear me clearly over the gallery crowds."* (`switched to channel three` → **`tune their headsets to a specific channel`**).
-- **Loại trừ phương án nhiễu:**
-  - **(A) `Store bulky bags in the lobby lockers`:** Không đề cập tủ gửi đồ (bẫy kiến thức nền của bảo tàng).
-  - **(C) `Pick up printed museum maps at the desk`:** Bẫy liên tưởng từ `hand-drawn sea charts` (hải đồ cổ trưng bày ở tầng 2), không phải bản đồ bảo tàng phát ở quầy.
-  - **(D) `Turn off camera flashes inside the galleries`:** Bẫy kinh điển của dạng Guided Tour — rất tự nhiên trong bảo tàng nhưng hoàn toàn không xuất hiện trong bài nói này!
-- **Bẫy / Mẹo ghi nhớ:** Ở dạng **Guided Tour**, đáp án nhiễu rất hay gài những quy định bảo tàng quen thuộc (*no flash photography, store bags, stay behind ropes*). Tuyệt đối chỉ chọn chi tiết **thực sự nghe được** (`headsets ... channel three`), không chọn theo thói quen đoán!
-
-##### 14. `W9_P4_Q14` — Đáp án đúng: **(C) Floor 3**
-- **Dạng câu:** Kết hợp bảng biểu (Graphic — Nhóm `<10` câu tăng cường)
-- **Dịch câu hỏi & phương án đúng:** Nhìn vào bảng biểu. Tầng nào hiện không cho khách tham quan tiếp cận? → Tầng 3.
-- **Bằng chứng trong Transcript & Giải thích đáp án đúng:** Người nói hoàn toàn không nhắc số tầng (`Floor 3`) hay tên khu (`Lighthouse Archive`), mà dùng cột `Highlights`: *"Please note that the exhibit featuring **vintage lighthouse lenses** is **temporarily closed** while our conservators install new climate controls."* Đối chiếu `Glass lenses` trên bảng biểu → **`Floor 3`**; và **`temporarily closed`** được paraphrase thành **`currently inaccessible`**.
-- **Loại trừ phương án nhiễu:**
-  - **(A) `Floor 1`:** Khu tàu đánh cá bằng gỗ — nơi đoàn đang đứng bắt đầu chuyến tham quan.
-  - **(B) `Floor 2`:** Khu la bàn và hải đồ — điểm dừng thứ hai đoàn sẽ lên bằng thang máy.
-  - **(D) `Floor 4`:** Đài quan sát cảng ở tầng trên cùng — mở cửa tự do cho khách ngắm cảnh sau tour.
-- **Bẫy / Mẹo ghi nhớ:** Nhớ cặp paraphrase cực hay xuất hiện trong câu hỏi Graphic về đóng cửa/bảo trì: **`temporarily closed / out of service / under repair` ↔ `currently inaccessible / unavailable`**.
-
-##### 15. `W9_P4_Q15` — Đáp án đúng: **(D) Examine a historic wooden boat**
-- **Dạng câu:** Trình tự sự kiện / Hành động ngay tiếp theo (Next Action — Sequence Trap)
-- **Dịch câu hỏi & phương án đúng:** Nhóm tham quan nhiều khả năng sẽ làm gì ngay sau phần giới thiệu này? → Xem một con tàu gỗ lịch sử.
-- **Bằng chứng trong Transcript & Giải thích đáp án đúng:** Hai câu đầu và cuối phần lộ trình khóa chặt trình tự: *"We're starting right here among the nineteenth-century wooden fishing vessels..."* và câu chốt cuối bài: *"Let's head over to our first boat!"* → Hành động diễn ra **ngay lập tức** là đi xem con tàu gỗ lịch sử đầu tiên tại tầng 1.
-- **Loại trừ phương án nhiễu:**
-  - **(A) `Visit the museum café for refreshments`:** Bẫy trình tự — tầng 4 (`Harbor Observation Deck & café`) chỉ dành cho thời gian tự do *sau khi kết thúc tour* (`Afterward`).
-  - **(B) `Watch a documentary about local shipwrights`:** Bẫy lặp từ `local shipwrights` — bài không hề nhắc đến phim tài liệu.
-  - **(C) `Take the elevator to the second floor`:** **Bẫy trình tự nguy hiểm nhất!** Họ sẽ đi thang máy lên tầng 2 *sau khi* xem xong khu tàu gỗ ở tầng 1 (`From there, we'll ride the elevator up...`), KHÔNG phải hành động ngay lập tức sau lời mở đầu (`Let's head over to our first boat!`).
-- **Bẫy / Mẹo ghi nhớ:** Với dạng **Guided Tour**, đề ETS rất thích hỏi *"What will the group do FIRST / immediately after?"* để bẫy thí sinh chọn nhầm điểm dừng thứ 2. Luôn bám câu **`We're starting right here...`** và câu chốt kết thúc **`Let's head over to...`**!
-
----
-
-### PHẦN 3 — PART 6: Tốc độ chuẩn ETS (16 câu trong đúng 9 phút = 34 giây/câu)
+### PHẦN 2 — PART 6: Tốc độ chuẩn ETS (16 câu trong đúng 9 phút = 34 giây/câu)
 
 ---
 
@@ -670,10 +449,7 @@
 - **Phần 1 — Part 5 Marketing & Collocation (20 câu / 8 phút):**
   - **Đạt chuẩn GĐ 2 (P2 Vocab):** `≥ 15/20 (75%)` trong `≤ 8 phút` (`≤ 24s/câu`).
   - Dưới `14/20` → Chép toàn bộ cụm Adj–N sai (`target audience`, `constructive feedback`, `competitive pricing`, `measurable impact`, `widespread appeal`, `compelling message`...) vào sổ collocation nguyên khối và nạp SR `+1 ngày`.
-- **Phần 2 — Part 4 News Report, Announcement & Guided Tour (15 câu / 8 phút nghe 1 lần):**
-  - **Đạt chuẩn P4 Lần 1:** `≥ 11–12/15 (75%)` khi **nghe 1 lần liên tục không dừng/tua**.
-  - Kiểm tra riêng 2 nhóm `<10` câu tăng cường: **Hàm ý (`Q05, Q11`)** và **Bảng biểu (`Q08, Q14`)** — nếu sai bất kỳ câu nào trong 4 câu này, nghe lại đúng đoạn chứa bằng chứng kèm transcript 2 lần ở Chặng 4!
-- **Phần 3 — Part 6 Tốc độ chuẩn ETS (16 câu / đúng 9 phút = 34s/câu):**
+- **Phần 2 — Part 6 Tốc độ chuẩn ETS (16 câu / đúng 9 phút = 34s/câu):**
   - **Đạt chuẩn P6:** `≥ 13/16 (81%)` **VÀ** đạt **`≥ 3/4` câu Điền câu (`Q03, Q06, Q10, Q14`)** trong **≤ 9 phút**.
   - Nếu vẫn sai câu `W9_P6_Q11` (`whose` vs `who` — lỗi tái phạm từ `A1_Q119`) hoặc `W9_P6_Q02` / `W9_P6_Q13` (giới từ), đánh dấu ưu tiên cao (`★★`) khi nạp vào tracker!
 
@@ -687,13 +463,7 @@ python3 ~/.gemini/config/skills/toeic-error-tracker/scripts/sr_engine.py log \
   --id W9_P5_Q14 --result wrong --part "Part 5" \
   --dang-cau "Từ vựng (nghĩa / collocation)" --chosen B --answer A --cause "thiếu từ vựng"
 
-# Ví dụ 2: Ghi câu sai Part 4 Hàm ý / Bảng biểu
-python3 ~/.gemini/config/skills/toeic-error-tracker/scripts/sr_engine.py log \
-  --log "/home/quang/toeic_study/toeic_plan/error_log.json" \
-  --id W9_P4_Q05 --result wrong --part "Part 4" \
-  --dang-cau "Hàm ý câu nói (Implied meaning)" --chosen B --answer A --cause "nghe không ra"
-
-# Ví dụ 3: Ghi câu sai Part 6 Điền câu
+# Ví dụ 2: Ghi câu sai Part 6 Điền câu
 python3 ~/.gemini/config/skills/toeic-error-tracker/scripts/sr_engine.py log \
   --log "/home/quang/toeic_study/toeic_plan/error_log.json" \
   --id W9_P6_Q14 --result wrong --part "Part 6" \

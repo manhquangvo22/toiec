@@ -61,6 +61,11 @@ class TestMobileBridgeAndResponsiveContract(unittest.TestCase):
         self.assertIn("exportUrlAsFile", vocab_js)
         self.assertIn("handleBack", vocab_js)
         self.assertIn("toeic:vocabSubmitted", vocab_js)
+        self.assertIn('id="vocab-selection-bar"', index_html)
+        self.assertIn('id="btn-selection-translate"', index_html)
+        self.assertIn('id="btn-selection-add"', index_html)
+        self.assertIn(".vocab-selection-bar", style_css)
+        self.assertIn("/api/vocab/translate", vocab_js)
 
         # Included in both Full and Lite bundle manifests
         for variant in ("full", "lite"):
@@ -553,6 +558,362 @@ function fireKey(opts) {
         parsed = json.loads(proc.stdout.strip())
         self.assertTrue(parsed.get("ok"))
         self.assertEqual(parsed.get("results"), {"w1": False, "w2": True})
+
+    def test_vocab_highlight_two_option_bar_translate_and_quick_add(self) -> None:
+        node_bin = shutil.which("node")
+        if not node_bin:
+            self.skipTest("node binary not available in test environment")
+
+        harness = r"""
+const assert = require("assert");
+const fs = require("fs");
+const vm = require("vm");
+const { createPlatformBridge } = require(process.argv[1]);
+const vocabCode = fs.readFileSync(process.argv[2], "utf8");
+
+class FakeClassList {
+  constructor() { this.set = new Set(); }
+  add(...xs) { for (const x of xs) if (x) this.set.add(x); }
+  remove(...xs) { for (const x of xs) this.set.delete(x); }
+  toggle(x, force) {
+    if (force === undefined) {
+      if (this.set.has(x)) { this.set.delete(x); return false; }
+      this.set.add(x); return true;
+    }
+    if (force) this.set.add(x); else this.set.delete(x);
+    return Boolean(force);
+  }
+  contains(x) { return this.set.has(x); }
+}
+
+class FakeElement {
+  constructor(tag, id = "") {
+    this.nodeType = 1;
+    this.tagName = String(tag || "div").toUpperCase();
+    this.id = id;
+    this.children = [];
+    this.parentElement = null;
+    this.listeners = {};
+    this.style = {};
+    this.dataset = {};
+    this.classList = new FakeClassList();
+    this.hidden = false;
+    this.disabled = false;
+    this.value = "";
+    this.textContent = "";
+    this.offsetWidth = 220;
+    this.offsetHeight = 40;
+  }
+  set className(v) {
+    this.classList = new FakeClassList();
+    for (const tok of String(v || "").split(/\s+/)) if (tok) this.classList.add(tok);
+  }
+  get className() { return Array.from(this.classList.set).join(" "); }
+  appendChild(ch) {
+    if (ch && typeof ch === "object") ch.parentElement = this;
+    this.children.push(ch);
+    return ch;
+  }
+  replaceChildren(...nodes) {
+    this.children = [];
+    for (const n of nodes) this.appendChild(n);
+  }
+  setAttribute(k, v) { this[k] = v; }
+  addEventListener(evt, fn) { (this.listeners[evt] = this.listeners[evt] || []).push(fn); }
+  removeEventListener(evt, fn) {
+    if (!this.listeners[evt]) return;
+    this.listeners[evt] = this.listeners[evt].filter((f) => f !== fn);
+  }
+  contains(target) {
+    let cur = target;
+    while (cur) {
+      if (cur === this) return true;
+      cur = cur.parentElement;
+    }
+    return false;
+  }
+  closest(selector) {
+    const parts = String(selector).split(",").map((s) => s.trim()).filter(Boolean);
+    let cur = this;
+    while (cur) {
+      for (const p of parts) {
+        if (p.startsWith("#") && cur.id === p.slice(1)) return cur;
+        if (p.startsWith(".") && cur.classList && cur.classList.contains(p.slice(1))) return cur;
+        if (p === "header.topbar" && cur.tagName === "HEADER" && cur.classList.contains("topbar")) return cur;
+        if (/^[a-z]+$/i.test(p) && cur.tagName === p.toUpperCase()) return cur;
+      }
+      cur = cur.parentElement;
+    }
+    return null;
+  }
+  focus() {}
+  click() {
+    for (const fn of (this.listeners.click || [])) fn({ preventDefault() {}, stopPropagation() {}, target: this });
+  }
+  findAll(pred, out = []) {
+    if (pred(this)) out.push(this);
+    for (const ch of this.children) {
+      if (ch && typeof ch.findAll === "function") ch.findAll(pred, out);
+    }
+    return out;
+  }
+  collectText() {
+    let out = this.textContent || "";
+    for (const ch of this.children) {
+      if (!ch) continue;
+      if (typeof ch.collectText === "function") out += " " + ch.collectText();
+      else if (ch.textContent) out += " " + ch.textContent;
+    }
+    return out.replace(/\s+/g, " ").trim();
+  }
+}
+
+const byId = new Map();
+function getEl(id, tag = "div") {
+  if (!byId.has(id)) byId.set(id, new FakeElement(tag, id));
+  return byId.get(id);
+}
+const selectionBar = getEl("vocab-selection-bar", "div");
+selectionBar.hidden = true;
+const btnTranslate = getEl("btn-selection-translate", "button");
+const btnAdd = getEl("btn-selection-add", "button");
+selectionBar.appendChild(btnTranslate);
+selectionBar.appendChild(btnAdd);
+const popover = getEl("vocab-quick-add-popover", "div");
+popover.hidden = true;
+const modalBackdrop = getEl("vocab-modal-backdrop", "div");
+modalBackdrop.hidden = true;
+const arena = getEl("vocab-arena", "div");
+arena.hidden = true;
+const setDetail = getEl("vocab-set-detail", "div");
+setDetail.hidden = true;
+
+let currentSelection = null;
+const translateCalls = [];
+const quickAddCalls = [];
+const dispatchedEvents = [];
+const spoken = [];
+
+const fakeDoc = {
+  readyState: "complete",
+  activeElement: null,
+  documentElement: new FakeElement("html"),
+  body: new FakeElement("body"),
+  getElementById: (id) => getEl(id),
+  createElement: (tag) => new FakeElement(tag),
+  createTextNode: (t) => ({ nodeType: 3, textContent: String(t) }),
+  addEventListener: () => {},
+  querySelectorAll: () => [],
+};
+
+class FakeCustomEvent {
+  constructor(type, init) {
+    this.type = type;
+    this.detail = init && init.detail;
+  }
+}
+
+const fakeWin = {
+  document: fakeDoc,
+  Node: FakeElement,
+  CustomEvent: FakeCustomEvent,
+  innerWidth: 1200,
+  innerHeight: 800,
+  getSelection: () => currentSelection,
+  dispatchEvent: (ev) => { dispatchedEvents.push(ev.type); return true; },
+  setTimeout,
+  clearTimeout,
+  setInterval,
+  clearInterval,
+  requestAnimationFrame: () => 0,
+  cancelAnimationFrame: () => {},
+  addEventListener: () => {},
+  removeEventListener: () => {},
+  AndroidTTS: { speak: (_id, text) => spoken.push(text), stop: () => {} },
+  fetch: async (url, opts) => {
+    const u = String(url);
+    if (u.startsWith("/api/vocab/overview")) {
+      return {
+        ok: true,
+        status: 200,
+        json: async () => ({
+          profile: { settings: { auto_play_audio: true, sound_effects: false, volume: 70, tts_rate: 1.0, accent: "en-US" } },
+          stats: { total_sets: 1, total_words: 1, mastered_words: 0, unmastered_words: 1, due_words: 1, mastery_pct: 0, srs_levels: {} },
+          sets: [{ id: "auto_practice", title: "Từ mới khi làm bài", total_words: 1, mastered_count: 0, unmastered_count: 1, due_count: 1 }],
+          sessions: [],
+        }),
+      };
+    }
+    if (u === "/api/vocab/translate") {
+      const payload = JSON.parse(opts.body);
+      translateCalls.push(payload);
+      return {
+        ok: true,
+        status: 200,
+        json: async () => ({
+          text: payload.text,
+          source_lang: "en",
+          target_lang: "vi",
+          translated: true,
+          offline: false,
+          cached: false,
+          provider: "google_translate",
+          source: "online",
+          source_label: "Google Translate",
+          translation: "tỉ mỉ, kỹ lưỡng",
+          phonetic: "/məˈtɪk.jə.ləs/",
+          pos: "adjective",
+          example: "She is meticulous about details.",
+          definitions: [{ pos: "adjective", meanings: ["tỉ mỉ", "kỹ lưỡng"] }],
+          english_definitions: [{ pos: "adjective", definition: "Showing great attention to detail." }],
+          found_in_deck: false,
+          existing_word: null,
+          suggestions: [],
+          error: "",
+        }),
+      };
+    }
+    if (u === "/api/vocab/quick-add") {
+      const payload = JSON.parse(opts.body);
+      quickAddCalls.push(payload);
+      return {
+        ok: true,
+        status: 201,
+        json: async () => ({ status: "added", word: { id: "w_new", ...payload } }),
+      };
+    }
+    return { ok: true, status: 200, json: async () => ({}) };
+  },
+};
+
+fakeWin.TOEICBridge = createPlatformBridge(fakeWin);
+
+const ctx = vm.createContext({
+  window: fakeWin,
+  document: fakeDoc,
+  Node: FakeElement,
+  CustomEvent: FakeCustomEvent,
+  fetch: fakeWin.fetch,
+  setTimeout,
+  clearTimeout,
+  setInterval,
+  clearInterval,
+  console,
+  URLSearchParams,
+  encodeURIComponent,
+  decodeURIComponent,
+});
+vm.runInContext(vocabCode, ctx);
+
+function makeSelection(text, parentEl) {
+  const txtNode = { nodeType: 3, textContent: parentEl.textContent || text, parentElement: parentEl };
+  return {
+    isCollapsed: false,
+    rangeCount: 1,
+    anchorNode: txtNode,
+    focusNode: txtNode,
+    toString: () => text,
+    getRangeAt: () => ({
+      getBoundingClientRect: () => ({ left: 200, top: 240, right: 310, bottom: 262, width: 110, height: 22 }),
+    }),
+  };
+}
+
+(async () => {
+  await new Promise((r) => setTimeout(r, 20));
+
+  // 1. Highlighting inside an <input> must NOT show the 2-option bar
+  const inpNode = new FakeElement("input");
+  currentSelection = makeSelection("meticulous", inpNode);
+  fakeWin.TOEICVocab.handleSelectionChange();
+  assert.strictEqual(selectionBar.hidden, true, "Selection inside <input> must be ignored");
+
+  // 2. Highlighting inside arbitrary readable area (e.g. SR review paragraph) shows 2-option bar
+  const srView = new FakeElement("section", "view-sr");
+  const srPara = new FakeElement("p");
+  srPara.textContent = "The inspector conducted a meticulous review of the warehouse.";
+  srView.appendChild(srPara);
+  currentSelection = makeSelection("meticulous", srPara);
+  fakeWin.TOEICVocab.handleSelectionChange();
+  assert.strictEqual(selectionBar.hidden, false, "2-option bar must appear on any readable highlight");
+
+  // 3. Option 1: Click "Dịch" -> calls /api/vocab/translate and renders translation + IPA + "+ Thêm vào từ mới"
+  btnTranslate.click();
+  await new Promise((r) => setTimeout(r, 30));
+  assert.strictEqual(selectionBar.hidden, true);
+  assert.strictEqual(popover.hidden, false);
+  assert.strictEqual(translateCalls.length, 1);
+  assert.strictEqual(translateCalls[0].text, "meticulous");
+  const popText = popover.collectText();
+  assert.ok(popText.includes("tỉ mỉ, kỹ lưỡng"), "Translation must render in popover");
+  assert.ok(popText.includes("/məˈtɪk.jə.ləs/"), "IPA must render in popover");
+
+  // Speak button works
+  const speakBtn = popover.findAll((n) => n.tagName === "BUTTON" && n.collectText().includes("Nghe"))[0];
+  assert.ok(speakBtn, "Speak button must exist in translation popover");
+  speakBtn.click();
+  assert.deepStrictEqual(spoken, ["meticulous"]);
+
+  // 4. Transition from translation popover -> "+ Thêm vào từ mới" (reuses prefetched translation, zero extra API call!)
+  const toAddBtn = popover.findAll((n) => n.tagName === "BUTTON" && n.collectText().includes("Thêm vào từ mới"))[0];
+  assert.ok(toAddBtn, "Add button must exist in translation popover");
+  toAddBtn.click();
+  await new Promise((r) => setTimeout(r, 20));
+  assert.strictEqual(translateCalls.length, 1, "Must reuse prefetched translation without re-fetching");
+  const inputs = popover.findAll((n) => n.tagName === "INPUT");
+  assert.strictEqual(inputs[0].value, "meticulous");
+  assert.strictEqual(inputs[1].value, "tỉ mỉ, kỹ lưỡng");
+  assert.strictEqual(inputs[2].value, "/məˈtɪk.jə.ləs/");
+  assert.strictEqual(inputs[3].value, "adjective");
+
+  // 5. Save to vocabulary -> POST /api/vocab/quick-add + dispatch toeic:vocabSubmitted
+  const saveBtn = popover.findAll((n) => n.tagName === "BUTTON" && n.collectText().includes("Lưu để học"))[0];
+  assert.ok(saveBtn, "Save button must exist in quick-add form");
+  saveBtn.click();
+  await new Promise((r) => setTimeout(r, 30));
+  assert.strictEqual(quickAddCalls.length, 1);
+  assert.strictEqual(quickAddCalls[0].word, "meticulous");
+  assert.strictEqual(quickAddCalls[0].meaning, "tỉ mỉ, kỹ lưỡng");
+  assert.strictEqual(quickAddCalls[0].set_id, "auto_practice");
+  assert.ok(dispatchedEvents.includes("toeic:vocabSubmitted"), "Must dispatch toeic:vocabSubmitted for sync");
+  assert.strictEqual(popover.hidden, true);
+
+  // 6. Option 2 directly: Highlight a fresh word -> click "+ Thêm từ mới" -> auto-translates & handleBack closes it
+  currentSelection = makeSelection("follow-up", srPara);
+  fakeWin.TOEICVocab.handleSelectionChange();
+  assert.strictEqual(selectionBar.hidden, false);
+  btnAdd.click();
+  await new Promise((r) => setTimeout(r, 30));
+  assert.strictEqual(popover.hidden, false);
+  assert.strictEqual(translateCalls.length, 2);
+  assert.strictEqual(translateCalls[1].text, "follow-up");
+  assert.strictEqual(fakeWin.TOEICVocab.handleBack(), true, "handleBack must close popover");
+  assert.strictEqual(popover.hidden, true);
+
+  console.log(JSON.stringify({ ok: true, translateCalls: translateCalls.length, quickAddWord: quickAddCalls[0].word }));
+})();
+"""
+        proc = subprocess.run(
+            [
+                node_bin,
+                "-e",
+                harness,
+                str(_STATIC_DIR / "platform_bridge.js"),
+                str(_STATIC_DIR / "vocab.js"),
+            ],
+            capture_output=True,
+            text=True,
+            timeout=15,
+        )
+        self.assertEqual(
+            proc.returncode,
+            0,
+            f"vocab.js highlight translate/add test failed:\nSTDOUT: {proc.stdout}\nSTDERR: {proc.stderr}",
+        )
+        parsed = json.loads(proc.stdout.strip())
+        self.assertTrue(parsed.get("ok"))
+        self.assertEqual(parsed.get("translateCalls"), 2)
+        self.assertEqual(parsed.get("quickAddWord"), "meticulous")
 
 
 if __name__ == "__main__":

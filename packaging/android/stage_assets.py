@@ -144,6 +144,12 @@ def stage_android_project(
     shutil.copy2(boot_src, py_dest_dir / "toeic_android_boot.py")
     py_files_copied += 1
 
+    ota_loader_src = root / "toeic_ota_loader.py"
+    if not ota_loader_src.is_file():
+        raise FileNotFoundError(f"Missing OTA bootstrap loader: {ota_loader_src}")
+    shutil.copy2(ota_loader_src, py_dest_dir / "toeic_ota_loader.py")
+    py_files_copied += 1
+
     # 2. Build deterministic toeic_bundle.zip from shared bundle_manifest
     entries = collect_bundle_entries(root, variant=norm_variant)
     bundle_zip = assets_dir / "toeic_bundle.zip"

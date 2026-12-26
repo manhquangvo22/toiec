@@ -35,7 +35,6 @@
       <button id="tab-analytics" class="nav-tab" data-tab="analytics" type="button" aria-controls="view-analytics">Tiến độ &amp; Đề xuất</button>
       <button id="tab-sr" class="nav-tab" data-tab="sr" type="button" aria-controls="view-sr">Ôn tập SR</button>
       <button id="tab-docs" class="nav-tab" data-tab="docs" type="button" aria-controls="view-docs">Tài liệu &amp; Sổ tay</button>
-      <button id="tab-audio" class="nav-tab" data-tab="audio" type="button" aria-controls="view-audio">Audio Listening</button>
       <button id="tab-sources" class="nav-tab" data-tab="sources" type="button" aria-controls="view-sources">Nguồn đề</button>
     </nav>
 
@@ -101,7 +100,7 @@
             <div class="part-drill-header">
               <div>
                 <h2 id="home-part-drill-title" class="part-drill-title">Luyện nhanh theo từng Part</h2>
-                <p class="part-drill-subtitle">Chia nhỏ bài tập cho lúc rảnh — chọn riêng Part 1–7, số câu/bài vừa sức, có audio trực tiếp cho Part 1–4.</p>
+                <p class="part-drill-subtitle">Chia nhỏ bài tập cho lúc rảnh — chọn riêng Part 2–7, số câu/bài vừa sức, phát giọng gốc ETS cho Part 2–4.</p>
               </div>
               <span class="badge badge-primary">Chia nhỏ · Không lặp câu</span>
             </div>
@@ -249,10 +248,10 @@
               <div class="qd-field">
                 <label class="qd-label" for="qd-mode-select">Chế độ:</label>
                 <select id="qd-mode-select" class="select-input">
-                  <option value="balanced">Đủ 7 Part (Trộn chuẩn)</option>
+                  <option value="balanced">Đủ các Part (Trộn chuẩn)</option>
                   <option value="weakness">Củng cố điểm yếu</option>
                   <option value="reading">Đọc nhanh (Part 5–7)</option>
-                  <option value="listening">Nghe nhanh (Part 1–4)</option>
+                  <option value="listening">Nghe nhanh (Part 2–4 ETS)</option>
                 </select>
               </div>
               <button id="btn-start-quick-drill" class="btn btn-primary" type="button">Bắt đầu luyện nhanh</button>
@@ -349,14 +348,15 @@
             <div class="cloud-sync-head">
               <div>
                 <div class="cloud-sync-title-row">
-                  <strong class="cloud-sync-title">⬇ Tự cập nhật giao diện &amp; tính năng (OTA)</strong>
+                  <strong class="cloud-sync-title">⬇ Tự cập nhật toàn bộ ứng dụng (Full-OTA)</strong>
                   <span id="ota-badge" class="badge badge-muted">Bản gốc</span>
                 </div>
-                <p id="ota-meta-line" class="cloud-sync-meta">Cập nhật trực tiếp giao diện, phím tắt &amp; tính năng mới từ GitHub mà không cần cài lại .exe / .apk (vẫn chạy 100% offline sau khi tải).</p>
+                <p id="ota-meta-line" class="cloud-sync-meta">Cập nhật trực tiếp mã Python, giao diện &amp; bộ đề mới từ GitHub mà không cần cài lại .exe / .apk (tự quay về bản gốc nếu lỗi, chạy 100% offline sau khi tải).</p>
               </div>
               <div class="cloud-sync-actions">
                 <button id="btn-ota-check" class="btn btn-secondary btn-sm" type="button">Kiểm tra cập nhật</button>
                 <button id="btn-ota-apply" class="btn btn-primary btn-sm" type="button">⬇ Cập nhật ngay</button>
+                <button id="btn-ota-restart" class="btn btn-primary btn-sm" type="button" hidden>🔄 Khởi động lại để áp dụng</button>
                 <button id="btn-ota-rollback" class="btn btn-secondary btn-sm" type="button" hidden>↩ Về bản mặc định</button>
               </div>
             </div>
@@ -404,24 +404,6 @@
         </div>
         <nav id="doc-toc" class="doc-toc" aria-label="Mục lục tài liệu"></nav>
         <article id="doc-content" class="doc-content prose"></article>
-      </section>
-
-      <!-- View 4: Offline Audio Listening Players -->
-      <section id="view-audio" class="view-panel view-audio" hidden aria-label="Audio Listening">
-        <div class="panel-header">
-          <h2 class="panel-title">Audio Listening</h2>
-          <p class="panel-subtitle">Chọn một trình phát âm thanh offline bên dưới để luyện nghe trực tiếp.</p>
-        </div>
-
-        <div id="audio-list" class="audio-list"></div>
-
-        <div id="audio-frame-wrap" class="audio-frame-wrap" hidden>
-          <div class="audio-frame-header">
-            <h3 id="audio-frame-title" class="audio-frame-title"></h3>
-            <a id="audio-open-new" class="btn btn-secondary btn-sm" href="#" target="_blank" rel="noopener noreferrer">Mở tab mới</a>
-          </div>
-          <iframe id="audio-frame" class="audio-frame" title="TOEIC Audio Player"></iframe>
-        </div>
       </section>
 
       <!-- Reference TOEIC source PDFs and Markdown -->
@@ -619,9 +601,13 @@
     <div id="vocab-modal-dialog" class="vocab-modal-dialog" role="dialog" aria-modal="true" aria-label="Hộp thoại từ vựng"></div>
   </div>
 
-  <!-- Floating Quick-Add Pill & Popover when highlighting words during TOEIC practice -->
-  <button id="vocab-selection-pill" class="vocab-selection-pill" type="button" hidden>+ Lưu từ mới</button>
-  <div id="vocab-quick-add-popover" class="vocab-quick-add-popover" hidden role="dialog" aria-label="Lưu nhanh từ mới"></div>
+  <!-- Floating 2-Option Selection Bar (Translate / Add to Vocab) & Popover -->
+  <div id="vocab-selection-bar" class="vocab-selection-bar" hidden role="toolbar" aria-label="Tùy chọn từ đã bôi đen">
+    <button id="btn-selection-translate" class="vocab-sel-btn vocab-sel-btn-translate" type="button" title="Dịch từ hoặc cụm từ đã bôi đen">🌐 Dịch</button>
+    <span class="vocab-sel-divider" aria-hidden="true"></span>
+    <button id="btn-selection-add" class="vocab-sel-btn vocab-sel-btn-add" type="button" title="Thêm từ này vào danh sách từ mới để học">+ Thêm từ mới</button>
+  </div>
+  <div id="vocab-quick-add-popover" class="vocab-quick-add-popover" hidden role="dialog" aria-label="Dịch và lưu nhanh từ mới"></div>
   <div id="vocab-toast" class="vocab-toast" hidden role="status" aria-live="polite"></div>
   <div id="app-sync-toast" class="app-sync-toast" hidden role="status" aria-live="polite"></div>
 

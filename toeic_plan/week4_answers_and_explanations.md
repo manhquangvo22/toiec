@@ -1,7 +1,7 @@
-# ĐÁP ÁN & GIẢI THÍCH CHI TIẾT TUẦN 4 (68 CÂU — CHUNG 1 FILE)
+# ĐÁP ÁN & GIẢI THÍCH CHI TIẾT TUẦN 4 (49 CÂU READING — CHUNG 1 FILE)
 
-> **Xác minh chất lượng:** Toàn bộ **68/68 câu** đã được biên soạn mới 100% (0 câu chép từ đề bản quyền, 0 câu trùng với Tuần 1), rà soát độc lập từng câu để đảm bảo **chỉ có 1 đáp án đúng duy nhất** và phân bổ đáp án cân bằng chuẩn ETS.
-> - File đề bài riêng (không có đáp án, không có transcript Part 4): **[week4_exercises.md](week4_exercises.md)**
+> **Xác minh chất lượng:** Toàn bộ **49/49 câu Reading (Part 5 & Part 6)** đã được biên soạn mới 100% (0 câu chép từ đề bản quyền, 0 câu trùng với Tuần 1), rà soát độc lập từng câu để đảm bảo **chỉ có 1 đáp án đúng duy nhất** và phân bổ đáp án cân bằng chuẩn ETS.
+> - File đề bài riêng (không có đáp án): **[week4_exercises.md](week4_exercises.md)**
 > - Sau khi chấm bài từng buổi, ghi ngay mọi câu sai vào `toeic-error-tracker` để hệ thống xếp lịch lặp lại ngắt quãng `1–3–7–14` ngày và cập nhật trọng số động 7 Part trước **Full Test Mốc 2 (T7 23/01)**.
 
 ---
@@ -10,9 +10,7 @@
 
 - **PHẦN 1 — NGÀY 22 (T2 18/01): Part 5 — Collocation & Từ vựng Nhân sự & Vận hành văn phòng (12 câu):** 1. **C** · 2. **A** · 3. **D** · 4. **B** · 5. **C** · 6. **A** · 7. **D** · 8. **B** · 9. **A** · 10. **C** · 11. **D** · 12. **B**
 - **PHẦN 2 — NGÀY 23 (T3 19/01): Part 6 — Điền câu vào đoạn văn & Liên kết logic (2 đoạn = 8 câu):** 1. **C** · 2. **A** · 3. **B** · 4. **D** · 5. **A** · 6. **B** · 7. **C** · 8. **D**
-- **PHẦN 3 — NGÀY 24 (T4 20/01): Part 4 — Giải mã Telephone Message (3 tin nhắn thoại = 9 câu):** 1. **B** · 2. **C** · 3. **A** · 4. **C** · 5. **A** · 6. **B** · 7. **D** · 8. **C** · 9. **D**
 - **PHẦN 4 — NGÀY 25 (T5 21/01): Mini-Test Tốc độ Reading (15 câu Part 5 + 4 câu Part 6 = 19 câu):** 1. **B** · 2. **C** · 3. **A** · 4. **D** · 5. **A** · 6. **C** · 7. **D** · 8. **B** · 9. **C** · 10. **B** · 11. **D** · 12. **A** · 13. **B** · 14. **C** · 15. **A** · 16. **D** · 17. **B** · 18. **C** · 19. **A**
-- **PHẦN 5A — NGÀY 26 (T6 22/01): Tổng ôn giữ nhịp — Listening Part 2 (10 câu, A/B/C):** 1. **C** · 2. **A** · 3. **B** · 4. **A** · 5. **C** · 6. **B** · 7. **B** · 8. **A** · 9. **C** · 10. **B**
 - **PHẦN 5B — NGÀY 26 (T6 22/01): Tổng ôn giữ nhịp — Reading Part 5 Ngữ pháp (10 câu):** 1. **C** · 2. **A** · 3. **D** · 4. **B** · 5. **A** · 6. **C** · 7. **B** · 8. **D** · 9. **C** · 10. **A**
 
 ---
@@ -258,154 +256,6 @@
 
 ---
 
-### PHẦN 3 — NGÀY 24 (T4 20/01): Part 4 — Giải mã Telephone Message (3 tin nhắn thoại = 9 câu)
-
-> **Lưu ý luyện nghe 1 lần:** Chỉ đọc transcript và bản dịch bên dưới ở **Chặng 4 (Chữa bài)** sau khi bạn đã nghe 1 lần và chốt hết 9 đáp án. Trong lúc chữa bài, hãy gạch chân các cụm **paraphrase** giữa lời nói trong audio và đáp án đúng!
-
----
-
-#### TIN NHẮN THOẠI 1 (`W4_D24_Q01` – `W4_D24_Q03`)
-
-**Audio Script (101 từ — chuẩn tốc độ ETS ~35–40 giây):**
-> Hello, Ms. Kowalski. This is Devon Brooks calling from Cedar Street Catering regarding the luncheon order for your department's quarterly seminar this Thursday. We've already prepared the sandwiches and salad trays for forty-five guests as planned. However, our bakery supplier just notified us that their main oven broke down this morning, so we won't be able to deliver the assorted fruit tarts you requested for dessert. Instead, we can substitute chocolate brownies or lemon bars at no extra charge. Could you call me back at 555-0148 before two o'clock today to let me know which option you prefer? Thanks so much.
-
-**Bản dịch tiếng Việt:**
-> Xin chào cô Kowalski. Tôi là Devon Brooks gọi từ Cedar Street Catering về đơn đặt tiệc trưa cho buổi hội thảo hằng quý của phòng cô vào Thứ Năm tuần này. Chúng tôi đã chuẩn bị sẵn các khay bánh mì kẹp và salad cho bốn mươi lăm khách đúng như kế hoạch. Tuy nhiên, nhà cung cấp bánh nướng của chúng tôi vừa báo rằng lò nướng chính của họ bị hỏng sáng nay, nên chúng tôi sẽ không thể giao món bánh tart trái cây thập cẩm mà cô đã yêu cầu cho phần tráng miệng. Thay vào đó, chúng tôi có thể đổi sang bánh brownie sô-cô-la hoặc bánh chanh mà không tính thêm phí. Cô có thể gọi lại cho tôi theo số 555-0148 trước hai giờ chiều nay để báo tôi biết cô chọn phương án nào không? Cảm ơn cô rất nhiều.
-
-**Phân tích bố cục 3 phần ETS:**
-1. *Người gọi & lý do:* Devon Brooks (Cedar Street Catering) gọi về đơn tiệc trưa cho hội thảo Thứ Năm (`Q01`).
-2. *Sự cố/thay đổi:* Lò nướng của bên cung cấp bánh bị hỏng → không có món tráng miệng `assorted fruit tarts` → đề xuất đổi sang brownies/lemon bars miễn phí (`Q02`).
-3. *Yêu cầu gọi lại:* Gọi lại trước 2 giờ chiều nay báo chọn món tráng miệng nào (`Q03`).
-
-#### 1. `W4_D24_Q01` — Đáp án đúng: **(B) To discuss a change to a catering order**
-- **Dạng câu:** Part 4 — Mục đích cuộc gọi (Purpose — 10 giây đầu)
-- **Dịch nghĩa:** Tại sao người nói lại gọi điện? → **(B) Để trao đổi về một thay đổi đối với đơn đặt tiệc.**
-- **Giải thích đáp án đúng:** Ngay phần mở đầu, người gọi tự giới thiệu từ `Cedar Street Catering` gọi về `the luncheon order`, sau đó trình bày sự cố không giao được món bánh tart và đề nghị thay thế món tráng miệng (`substitute chocolate brownies or lemon bars`). Đây chính là cách diễn đạt paraphrase của `a change to a catering order`.
-- **Loại trừ phương án nhiễu:**
-  - **(A) `To confirm the number of seminar attendees`:** Số lượng 45 khách đã được xác nhận sẵn (`for forty-five guests as planned`), không phải mục đích cuộc gọi.
-  - **(C) `To request payment for an overdue invoice`:** Không hề nhắc đến hóa đơn quá hạn; ngược lại còn nhấn mạnh `at no extra charge`.
-  - **(D) `To reschedule a kitchen equipment repair`:** Bẫy từ khóa `oven broke down` — lò nướng bị hỏng là của nhà cung cấp bánh nướng, không phải người nói gọi cho cô Kowalski để hẹn sửa thiết bị bếp.
-- **Bẫy / Mẹo ghi nhớ:** Luôn tập trung 100% ở **2 câu đầu tiên** của Telephone Message để bắt tên công ty (`Catering`) và đối tượng cuộc gọi (`the luncheon order`), tránh bỏ lỡ như lỗi `A11_Q80`.
-
-#### 2. `W4_D24_Q02` — Đáp án đúng: **(C) A requested dessert item is unavailable.**
-- **Dạng câu:** Part 4 — Chi tiết sự cố & Paraphrase (Detail)
-- **Dịch nghĩa:** Người nói nhắc đến vấn đề gì? → **(C) Một món tráng miệng được yêu cầu hiện không có sẵn.**
-- **Giải thích đáp án đúng:** Audio nói: *"we won't be able to deliver the assorted fruit tarts you requested for dessert."* Cụm `won't be able to deliver the assorted fruit tarts` được paraphrase gọn lại thành **`A requested dessert item is unavailable`**.
-- **Loại trừ phương án nhiễu:**
-  - **(A) `A delivery vehicle broke down on the highway.`:** Bẫy lặp cụm `broke down` kết hợp `deliver` — thứ bị hỏng là **lò nướng (`main oven`)** của bên cung cấp bánh, không phải xe tải giao hàng!
-  - **(B) `The seminar room will not be ready on time.`:** Không hề đề cập tới phòng hội thảo.
-  - **(D) `The catering staff made too few sandwiches.`:** Ngược với thông tin bài nói (`We've already prepared the sandwiches and salad trays for forty-five guests as planned`).
-- **Bẫy / Mẹo ghi nhớ:** Đây là dạng bẫy y hệt lỗi `A14_Q72` trước đây của bạn: nghe thấy `won't be able to deliver` + `broke down` rất dễ suy sang xe giao hàng hỏng, trong khi sự cố thực chất chỉ là **1 món không cung cấp được**.
-
-#### 3. `W4_D24_Q03` — Đáp án đúng: **(A) Choose a replacement dessert**
-- **Dạng câu:** Part 4 — Hành động yêu cầu ở cuối tin nhắn (Requested Action)
-- **Dịch nghĩa:** Người nói yêu cầu cô Kowalski làm gì? → **(A) Chọn một món tráng miệng thay thế.**
-- **Giải thích đáp án đúng:** Câu cuối audio nêu rõ: *"Instead, we can substitute chocolate brownies or lemon bars... Could you call me back ... to let me know which option you prefer?"* Cụm `let me know which option you prefer` (giữa hai món thay thế) = **`Choose a replacement dessert`**.
-- **Loại trừ phương án nhiễu:**
-  - **(B) `Pick up the trays at the bakery`:** Bẫy lặp từ `trays` và `bakery` — bên catering sẽ giao hàng, không bảo khách tới tiệm bánh tự lấy.
-  - **(C) `Increase the total order budget`:** Trái ngược trực tiếp với chi tiết `at no extra charge` (không tính thêm phí).
-  - **(D) `Confirm the Thursday seminar address`:** Không nhắc đến địa chỉ buổi hội thảo.
-- **Bẫy / Mẹo ghi nhớ:** Câu hỏi 3 của Telephone Message gần như luôn nằm ở **2 câu cuối** (bắt đầu bằng *Could you... / Please...*). Chú ý cách paraphrase: `substitute` ↔ `replacement`, `which option you prefer` ↔ `choose`.
-
----
-
-#### TIN NHẮN THOẠI 2 (`W4_D24_Q04` – `W4_D24_Q06`)
-
-**Audio Script (104 từ — chuẩn tốc độ ETS ~38–42 giây):**
-> Good morning, Mr. Tanaka. This is Marcus Reid from Summit Air Systems. I'm calling about the air-conditioning maintenance appointment scheduled for your third-floor conference suite tomorrow at ten. I checked the inspection log from our previous visit and noticed your cooling unit requires a specialized pressure valve that isn't stocked in our service van. I can order it directly from our distributor today, and their shipping counter closes at three o'clock sharp. If we miss that cutoff, we'll have to push your appointment back to next week. Please text or call our dispatch desk as soon as possible to approve the replacement part.
-
-**Bản dịch tiếng Việt:**
-> Chào buổi sáng ông Tanaka. Tôi là Marcus Reid từ Summit Air Systems. Tôi gọi về lịch bảo trì máy điều hòa được hẹn cho phòng hội nghị tầng ba của ông vào mười giờ sáng mai. Tôi đã kiểm tra nhật ký kiểm định từ lần ghé trước và nhận thấy bộ phận làm mát của ông cần một van áp suất chuyên dụng vốn không có sẵn trên xe kỹ thuật của chúng tôi. Tôi có thể đặt hàng trực tiếp từ nhà phân phối hôm nay, và quầy giao nhận của họ đóng cửa đúng ba giờ chiều. Nếu chúng tôi lỡ mốc giờ đó, chúng tôi sẽ phải dời lịch hẹn của ông sang tuần sau. Xin vui lòng nhắn tin hoặc gọi cho bộ phận điều phối của chúng tôi càng sớm càng tốt để phê duyệt linh kiện thay thế.
-
-**Phân tích bố cục 3 phần ETS:**
-1. *Người gọi & lý do:* Marcus Reid (Summit Air Systems) gọi về lịch bảo trì điều hòa sáng mai lúc 10h (`Q04`).
-2. *Sự cố & Hàm ý:* Thiếu van áp suất chuyên dụng → *"their shipping counter closes at three o'clock sharp"* + cảnh báo nếu trễ sẽ phải dời sang tuần sau (`Q05`).
-3. *Yêu cầu gọi lại:* Nhắn tin/gọi bộ phận điều phối sớm nhất có thể để duyệt đặt linh kiện (`Q06`).
-
-#### 4. `W4_D24_Q04` — Đáp án đúng: **(C) An air-conditioning service provider**
-- **Dạng câu:** Part 4 — Danh tính công ty người nói (Speaker Identity)
-- **Dịch nghĩa:** Người nói rất có thể làm việc cho loại hình công ty nào? → **(C) Một đơn vị cung cấp dịch vụ điều hòa không khí.**
-- **Giải thích đáp án đúng:** Chuỗi từ khóa dày đặc ngay đầu đoạn khẳng định danh tính: tên công ty `Summit Air Systems`, `air-conditioning maintenance appointment`, `cooling unit`, `service van`.
-- **Loại trừ phương án nhiễu:**
-  - **(A) `A commercial real estate agency`:** Bẫy liên tưởng từ cụm `third-floor` — người nói chỉ tới bảo trì máy lạnh ở tầng ba, không cho thuê bất động sản.
-  - **(B) `A conference planning firm`:** Bẫy từ khóa `conference suite` — phòng hội nghị là nơi đặt thiết bị điều hòa cần bảo trì, không phải nghề của người nói.
-  - **(D) `An office furniture distributor`:** Bẫy lặp từ `distributor` — nhà phân phối ở đây cung cấp linh kiện van áp suất cho công ty của người nói, không phải chính công ty người nói bán nội thất.
-- **Bẫy / Mẹo ghi nhớ:** Với câu hỏi *Where does the speaker work?*, hãy liên kết **tên công ty + động từ công việc** (`Summit Air Systems` + `air-conditioning maintenance`), đừng bị địa điểm của khách hàng (`conference suite`) đánh lừa.
-
-#### 5. `W4_D24_Q05` — Đáp án đúng: **(A) The listener needs to respond promptly to avoid a delay.**
-- **Dạng câu:** Part 4 — Hàm ý câu nói trích dẫn (Implied Meaning)
-- **Dịch nghĩa:** Người nói ngụ ý điều gì khi nói *"quầy giao nhận của họ đóng cửa đúng ba giờ chiều"*? → **(A) Người nghe cần phản hồi sớm để tránh bị chậm trễ/hoãn lịch.**
-- **Giải thích đáp án đúng:** Để giải câu Hàm ý (Quote Question), phải nghe **câu ngay trước và câu ngay sau** câu trích dẫn:
-  - Ngay sau câu *"their shipping counter closes at three o'clock sharp"*, người nói giải thích thẳng hệ quả: *"If we miss that cutoff, we'll have to push your appointment back to next week. Please text or call our dispatch desk as soon as possible..."*
-  - Như vậy, lý do Marcus nhắc mốc đóng cửa đúng 3 giờ là để nhấn mạnh **sự cấp bách**, thúc ông Tanaka xác nhận sớm nếu không muốn lịch bảo trì bị dời sang tuần sau!
-- **Loại trừ phương án nhiễu:**
-  - **(B) `The technician cannot arrive at the office before three o'clock.`:** Hiểu sai nghĩa đen mốc `three o'clock` — lịch hẹn kỹ thuật là 10 giờ sáng mai, còn 3 giờ chiều nay là giờ chốt đơn của nhà phân phối linh kiện.
-  - **(C) `The distributor recently shortened its afternoon business hours.`:** Suy diễn ngoài bài — audio không hề nói nhà phân phối mới rút ngắn giờ làm việc.
-  - **(D) `The repair appointment will take more than three hours to finish.`:** Bẫy số học `three o'clock` (3 giờ chiều) bị đánh tráo thành `three hours` (3 tiếng đồng hồ).
-- **Bẫy / Mẹo ghi nhớ:** Quy tắc vàng câu Hàm ý Part 4: **Đáp án đúng KHÔNG bao giờ chỉ lặp lại con số/từ ngữ trong câu trích dẫn một cách máy móc**, mà phải trả lời câu hỏi *"Người nói nói câu này để người nghe HIỂU hay LÀM gì?"*.
-
-#### 6. `W4_D24_Q06` — Đáp án đúng: **(B) Contact the dispatch office to authorize a part**
-- **Dạng câu:** Part 4 — Hành động yêu cầu & Paraphrase (Requested Action)
-- **Dịch nghĩa:** Người nói yêu cầu ông Tanaka làm gì? → **(B) Liên hệ văn phòng điều phối để phê duyệt một linh kiện.**
-- **Giải thích đáp án đúng:** Câu cuối audio: *"Please text or call our dispatch desk as soon as possible to approve the replacement part."*
-  - Bảng chuyển đổi paraphrase chuẩn ETS:
-    - `text or call` ↔ **`Contact`**
-    - `dispatch desk` ↔ **`dispatch office`**
-    - `approve the replacement part` ↔ **`authorize a part`**
-- **Loại trừ phương án nhiễu:**
-  - **(A) `Unlock the third-floor conference suite early`:** Không hề yêu cầu mở khóa phòng họp sớm.
-  - **(C) `Send a copy of the previous inspection log`:** Chính người nói đã tự xem nhật ký kiểm tra rồi (`I checked the inspection log`), không nhờ khách gửi.
-  - **(D) `Pick up a pressure valve from the distributor`:** Người nói nói `I can order it directly`, không yêu cầu ông Tanaka tự đi lấy van áp suất.
-- **Bẫy / Mẹo ghi nhớ:** Nạp ngay cặp đồng nghĩa kinh điển trong Part 4 & Part 7: `approve` = `authorize` (phê duyệt); `text or call` = `contact` (liên hệ).
-
----
-
-#### TIN NHẮN THOẠI 3 (`W4_D24_Q07` – `W4_D24_Q09`)
-
-**Audio Script (106 từ — chuẩn tốc độ ETS ~38–42 giây):**
-> Hi, Ms. Cho. This is Lauren Gallagher from Brightline Print Studio. I'm calling about the eighty employee welcome folders your human resources team ordered for next Monday's orientation session. Everything is ready for printing, except that the updated company logo file you emailed last Friday is slightly low-resolution, which would make the text around the emblem look blurry on the cover. Our graphic designer can clean up the artwork at no additional cost, or you can send us a higher-resolution version. Either way, could you email me by five o'clock today with your preferred option so we can stay on schedule for Friday delivery?
-
-**Bản dịch tiếng Việt:**
-> Chào cô Cho. Tôi là Lauren Gallagher từ xưởng in Brightline Print Studio. Tôi gọi về tám mươi bìa hồ sơ chào đón nhân viên mà đội nhân sự của cô đã đặt cho buổi định hướng vào Thứ Hai tuần tới. Mọi thứ đều đã sẵn sàng để in, ngoại trừ việc tệp logo công ty mới cập nhật mà cô gửi qua email hôm Thứ Sáu tuần trước có độ phân giải hơi thấp, điều này sẽ khiến phần chữ xung quanh biểu tượng bị mờ trên bìa. Chuyên viên thiết kế đồ họa của chúng tôi có thể chỉnh sắc nét lại hình ảnh hoàn toàn miễn phí, hoặc cô có thể gửi cho chúng tôi phiên bản có độ phân giải cao hơn. Dù chọn cách nào, cô có thể gửi email cho tôi trước năm giờ chiều nay để báo phương án cô muốn nhằm giúp chúng tôi giữ đúng tiến độ giao hàng vào Thứ Sáu không?
-
-**Phân tích bố cục 3 phần ETS:**
-1. *Người gọi & lý do:* Lauren Gallagher (Brightline Print Studio) gọi về đơn in 80 bìa hồ sơ chào đón nhân viên mới (`Q07`).
-2. *Sự cố/thay đổi:* Tệp logo bị `low-resolution` → chữ quanh biểu tượng sẽ bị `blurry` (mờ) khi in; đưa ra 2 giải pháp (`Q08`).
-3. *Yêu cầu phản hồi:* Email trước 5 giờ chiều nay báo chọn phương án nào để kịp giao Thứ Sáu (`Q09`).
-
-#### 7. `W4_D24_Q07` — Đáp án đúng: **(D) To resolve a quality issue with a print order**
-- **Dạng câu:** Part 4 — Mục đích cuộc gọi (Purpose)
-- **Dịch nghĩa:** Tại sao người nói lại gọi cho cô Cho? → **(D) Để giải quyết một vấn đề chất lượng liên quan đến đơn đặt in.**
-- **Giải thích đáp án đúng:** Lauren gọi từ `Brightline Print Studio` về đơn `eighty employee welcome folders` sắp in nhưng gặp sự cố tệp logo độ phân giải thấp sẽ bị mờ (`low-resolution ... look blurry`), và đề xuất cách khắc phục trước khi in. Tóm lại đúng bản chất là `resolve a quality issue with a print order`.
-- **Loại trừ phương án nhiễu:**
-  - **(A) `To confirm the starting time of an orientation workshop`:** Có nhắc `next Monday's orientation session`, nhưng không hề nhắc hay hỏi giờ bắt đầu buổi định hướng.
-  - **(B) `To offer a discount on a bulk folder purchase`:** Bẫy từ cụm `at no additional cost` — đây là miễn phí công chỉnh sửa file đồ họa, không phải giảm giá đơn mua bìa số lượng lớn.
-  - **(C) `To apologize for a late Friday shipment`:** Bẫy từ khóa `Friday delivery` — việc giao hàng Thứ Sáu là kế hoạch tương lai và họ đang cố **giữ đúng lịch (`stay on schedule`)**, không phải xin lỗi vì đã giao trễ.
-- **Bẫy / Mẹo ghi nhớ:** Cẩn thận bẫy thì tương lai vs quá khứ ở các câu có từ `Friday`: trong bài có TỚI HAI mốc Thứ Sáu (`last Friday` = ngày gửi email logo, `Friday delivery` = ngày dự kiến giao hàng sắp tới)!
-
-#### 8. `W4_D24_Q08` — Đáp án đúng: **(C) It is not sharp enough to print clearly.**
-- **Dạng câu:** Part 4 — Chi tiết & Paraphrase từ vựng kỹ thuật (Detail)
-- **Dịch nghĩa:** Người nói nhắc đến vấn đề gì về tệp logo? → **(C) Nó không đủ sắc nét để in rõ ràng.**
-- **Giải thích đáp án đúng:** Audio nêu chi tiết: *"the updated company logo file ... is slightly low-resolution, which would make the text around the emblem look blurry on the cover."*
-  - Paraphrase trực tiếp: `low-resolution` + `look blurry` (mờ nhòe) ↔ **`not sharp enough to print clearly`**!
-- **Loại trừ phương án nhiễu:**
-  - **(A) `It was sent to the wrong email address.`:** Sai — xưởng in đã nhận được tệp cô Cho gửi từ Thứ Sáu tuần trước (`you emailed last Friday`).
-  - **(B) `It uses outdated company colors.`:** Bẫy trái nghĩa từ `updated` — tệp này là bản cập nhật (`updated company logo file`), và không hề phàn nàn về màu sắc.
-  - **(D) `It is missing the human resources emblem.`:** Bẫy lặp từ `human resources` + `emblem` — biểu tượng vẫn có trong file, chỉ bị mờ phần chữ xung quanh biểu tượng khi in.
-- **Bẫy / Mẹo ghi nhớ:** Giống lỗi `mockup` (`A14_Q97`) trước đây, nếu bạn chưa chắc từ `low-resolution`, hãy nghe tiếp mệnh đề giải thích ngay sau đó (`look blurry` = bị mờ) để suy ngay ra đáp án `not sharp enough`.
-
-#### 9. `W4_D24_Q09` — Đáp án đúng: **(D) Reply by email with how she wants to proceed**
-- **Dạng câu:** Part 4 — Hành động yêu cầu (Requested Action)
-- **Dịch nghĩa:** Người nói yêu cầu cô Cho làm gì trước năm giờ chiều nay? → **(D) Trả lời qua email cho biết cô ấy muốn tiếp tục theo phương án nào.**
-- **Giải thích đáp án đúng:** Câu cuối audio: *"could you email me by five o'clock today with your preferred option so we can stay on schedule..."* Cụm `email me ... with your preferred option` (chọn để designer sửa hoặc tự gửi file mới) được paraphrase rất tự nhiên thành **`Reply by email with how she wants to proceed`**.
-- **Loại trừ phương án nhiễu:**
-  - **(A) `Revise the list of eighty new employees`:** Bẫy con số `eighty` — 80 là số lượng bìa hồ sơ (`eighty employee welcome folders`), không hề nhắc danh sách nhân viên.
-  - **(B) `Visit the print studio to inspect a paper sample`:** Không yêu cầu cô Cho tới trực tiếp xưởng in.
-  - **(C) `Pay an extra fee for graphic design services`:** Trái ngược hoàn toàn với lời khẳng định `at no additional cost` (miễn phí).
-- **Bẫy / Mẹo ghi nhớ:** Đáp án đúng ở Part 4 thường gom 2 lựa chọn cụ thể thành 1 cụm khái quát hơn (`your preferred option` ↔ `how she wants to proceed`).
-
----
-
 ### PHẦN 4 — NGÀY 25 (T5 21/01): Mini-Test Tốc độ Reading (15 câu Part 5 + 1 đoạn Part 6 = 19 câu)
 
 #### Phần 4A — Part 5 Tốc độ (`W4_D25_Q01` – `W4_D25_Q15`)
@@ -620,100 +470,6 @@
 
 ### PHẦN 5 — NGÀY 26 (T6 22/01): Tổng ôn giữ nhịp trước Full Test Mốc 2
 
-#### PHẦN 5A — Listening Part 2 giữ nhịp (`W4_D26L_Q01` – `W4_D26L_Q10`)
-
-#### 1. `W4_D26L_Q01` — Đáp án đúng: **(C) I'll submit a maintenance ticket to the IT desk right away.**
-- **Dạng câu:** Part 2 — Câu trần thuật (Statement) nêu sự cố & Bẫy từ đa nghĩa
-- **Dịch nghĩa:** Câu nói: Khay giấy trên máy photocopy ngoài hành lang lại bị kẹt nữa rồi. (A) Vâng, tôi rất thích món mứt mâm xôi vào bữa sáng. (B) Một bản sao hợp đồng đang nằm trên bàn tôi. (C) Tôi sẽ gửi phiếu yêu cầu bảo trì cho bộ phận CNTT ngay lập tức.
-- **Giải thích đáp án đúng:** Khi đồng nghiệp thông báo thiết bị văn phòng bị trục trặc (`jammed`), phản hồi hợp lý và tự nhiên nhất là chủ động đưa ra hành động khắc phục (`submit a maintenance ticket to the IT desk`).
-- **Loại trừ phương án nhiễu:**
-  - **(A) `Yes, I enjoyed the raspberry jam at breakfast.`:** Bẫy từ đa nghĩa kinh điển `jammed` (kẹt giấy) ↔ `jam` (mứt hoa quả), cộng thêm `Yes` vô lý trước câu trần thuật.
-  - **(B) `A copy of the contract is sitting on my desk.`:** Bẫy họ từ `copier` (máy photo) ↔ `copy` (bản sao), lạc hoàn toàn tình huống.
-- **Bẫy / Mẹo ghi nhớ:** Từ `jam` trong TOEIC hay bẫy 3 nghĩa: kẹt máy (`paper jam`), tắc đường (`traffic jam`), và mứt ăn sáng (`jam`).
-
-#### 2. `W4_D26L_Q02` — Đáp án đúng: **(A) They're still comparing quotes from two coastal resorts.**
-- **Dạng câu:** Part 2 — Câu hỏi `WHEN` & Câu trả lời gián tiếp (Chưa quyết định)
-- **Dịch nghĩa:** Câu hỏi: Khi nào ban quản lý sẽ công bố địa điểm tổ chức kỳ nghỉ dưỡng nhân viên năm nay? (A) Họ vẫn đang so sánh báo giá từ hai khu nghỉ dưỡng ven biển. (B) Gần vườn bách thảo trên phố Elm. (C) Vâng, tất cả quản lý phòng ban đều được mời.
-- **Giải thích đáp án đúng:** Câu hỏi `When` được trả lời gián tiếp cực chuẩn ETS: thay vì nói "Chưa biết", người đáp giải thích nguyên nhân chưa có lịch công bố (`still comparing quotes from two coastal resorts` = vẫn đang cân nhắc chọn địa điểm).
-- **Loại trừ phương án nhiễu:**
-  - **(B) `Near the botanical gardens on Elm Street.`:** Bẫy trả lời `Where` (địa điểm) do người nghe bắt nhầm danh từ `location`, quên mất từ để hỏi đầu câu là `When`!
-  - **(C) `Yes, all department managers are invited.`:** Dùng `Yes` cho câu hỏi WH (`When`) kèm bẫy họ từ `management` ↔ `managers`.
-- **Bẫy / Mẹo ghi nhớ:** Chú ý từ để hỏi ở **1 giây đầu tiên (`When`)**! Rất nhiều thí sinh nghe thấy từ `location` ở giữa câu rồi lao vào chọn đáp án địa điểm (B).
-
-#### 3. `W4_D26L_Q03` — Đáp án đúng: **(B) Actually, he asked me to wait until the tax figures are verified.**
-- **Dạng câu:** Part 2 — Câu hỏi phủ định (`Didn't you...?`) & Câu trả lời gián tiếp
-- **Dịch nghĩa:** Câu hỏi: Sáng nay bạn chưa gửi bảng tính ngân sách sửa đổi cho ông Sato sao? (A) Phòng họp sáng sủa và rộng rãi. (B) Thực ra, ông ấy bảo tôi đợi cho đến khi các số liệu thuế được xác minh xong. (C) Không, tôi thường đi tàu điện ngầm vào buổi sáng.
-- **Giải thích đáp án đúng:** Với câu hỏi phủ định `Didn't you...?`, đáp án mở đầu bằng `Actually, ...` (Thực ra thì...) để giải thích lý do chưa làm là mẫu chuẩn mực và rất hay đúng trong Part 2.
-- **Loại trừ phương án nhiễu:**
-  - **(A) `The meeting room is bright and spacious.`:** Nội dung hoàn toàn không liên quan tới việc gửi bảng tính.
-  - **(C) `No, I usually take the subway in the morning.`:** Bẫy lặp nguyên cụm `in the morning`, nói lệch sang phương tiện đi làm.
-- **Bẫy / Mẹo ghi nhớ:** Với câu hỏi phủ định (`Didn't you / Haven't you / Isn't it`), hãy coi như câu hỏi Yes/No thông thường và đặc biệt chú ý đáp án bắt đầu bằng **`Actually, ...`**.
-
-#### 4. `W4_D26L_Q04` — Đáp án đúng: **(A) Wednesday works better since I'm traveling on Tuesday.**
-- **Dạng câu:** Part 2 — Câu hỏi lựa chọn (`A or B`)
-- **Dịch nghĩa:** Câu hỏi: Bạn muốn xếp buổi họp giao ban nhà cung cấp vào chiều Thứ Ba hay sáng Thứ Tư hơn? (A) Thứ Tư thuận tiện hơn vì tôi đi công tác vào Thứ Ba. (B) Vâng, tôi đã từng làm việc với nhà cung cấp đó rồi. (C) Buổi họp giao ban kéo dài khoảng bốn mươi phút.
-- **Giải thích đáp án đúng:** Câu hỏi lựa chọn (`Tuesday afternoon or Wednesday morning`) đòi hỏi chọn một trong hai phương án (hoặc phương án thứ ba/tùy bạn). (A) chọn trực tiếp `Wednesday` và đưa lý do tự nhiên (`traveling on Tuesday`).
-- **Loại trừ phương án nhiễu:**
-  - **(B) `Yes, I've worked with that vendor before.`:** Bẫy dùng `Yes` trả lời câu hỏi lựa chọn `or` (luôn sai!) kết hợp lặp từ `vendor`.
-  - **(C) `The briefing lasted about forty minutes.`:** Bẫy lặp từ `briefing` và dùng thì quá khứ (`lasted`) cho một buổi họp còn chưa xếp lịch.
-- **Bẫy / Mẹo ghi nhớ:** Quy tắc thép cho câu hỏi `OR`: **loại ngay mọi đáp án mở đầu bằng `Yes / No`**!
-
-#### 5. `W4_D26L_Q05` — Đáp án đúng: **(C) Let's ask Vanessa — she usually coordinates summer events.**
-- **Dạng câu:** Part 2 — Câu hỏi `WHO` & Trả lời gián tiếp (Đẩy sang người khác)
-- **Dịch nghĩa:** Câu hỏi: Ai đang tổ chức buổi tiệc chào đón cho các thực tập sinh mới vào? (A) Họ đã đến quầy lễ tân lúc chín giờ. (B) Để giới thiệu họ với đội ngũ kỹ thuật. (C) Hãy hỏi Vanessa xem — cô ấy thường điều phối các sự kiện mùa hè.
-- **Giải thích đáp án đúng:** Thay vì trả lời đích danh người tổ chức, (C) đưa ra mẫu phản hồi gián tiếp rất tự nhiên: gợi ý hỏi người nắm rõ việc (`Let's ask Vanessa`), kèm cụm paraphrase `organizing` ↔ `coordinates`.
-- **Loại trừ phương án nhiễu:**
-  - **(A) `They arrived at the reception desk at nine.`:** Bẫy từ đa nghĩa `welcome reception` (tiệc chào đón) ↔ `reception desk` (quầy lễ tân).
-  - **(B) `To introduce them to the engineering team.`:** Trả lời mục đích (`Why` — `To + V`) thay vì trả lời người (`Who`).
-- **Bẫy / Mẹo ghi nhớ:** Cẩn thận từ đa nghĩa `reception`: có thể là **quầy lễ tân** hoặc **buổi tiệc đón tiếp** (`welcome reception`). Luôn loại đáp án `To + V` khi nghe câu hỏi `Who`!
-
-#### 6. `W4_D26L_Q06` — Đáp án đúng: **(B) Roughly five business days once your manager signs off.**
-- **Dạng câu:** Part 2 — Câu hỏi `HOW LONG` (Khoảng thời gian vs Khoảng cách/Cách thức)
-- **Dịch nghĩa:** Câu hỏi: Mất bao lâu để xử lý đơn đăng ký thẻ tín dụng doanh nghiệp? (A) Khoảng ba dãy nhà qua bưu điện. (B) Chừng năm ngày làm việc sau khi quản lý của bạn ký duyệt. (C) Bạn có thể nộp đơn trực tuyến qua cổng thông tin nhân viên.
-- **Giải thích đáp án đúng:** Câu hỏi `How long` hỏi khoảng thời gian xử lý → (B) đưa ra mốc thời lượng chính xác (`Roughly five business days`) kèm điều kiện thực tế (`once your manager signs off`).
-- **Loại trừ phương án nhiễu:**
-  - **(A) `About three blocks past the post office.`:** Bẫy trả lời `How far` (khoảng cách địa lý) thay vì `How long` (thời lượng).
-  - **(C) `You can apply online through the employee portal.`:** Bẫy trả lời `How` (cách thức nộp đơn) kết hợp bẫy họ từ `application` ↔ `apply`.
-- **Bẫy / Mẹo ghi nhớ:** Tách bạch 3 câu hỏi `HOW`: `How long` → thời lượng (`five days / two hours`), `How far` → khoảng cách (`three blocks / two miles`), `How` (đơn lẻ) → cách thức (`online / by train`).
-
-#### 7. `W4_D26L_Q07` — Đáp án đúng: **(B) That's right — the original room needed audio repairs.**
-- **Dạng câu:** Part 2 — Câu hỏi đuôi (Tag Question `..., wasn't it?`)
-- **Dịch nghĩa:** Câu hỏi: Buổi hội thảo đào tạo khách hàng đã được chuyển sang Phòng 402 phải không? (A) Không, tôi chưa đào tạo nhân viên thu ngân mới. (B) Đúng vậy — phòng ban đầu cần sửa chữa hệ thống âm thanh. (C) Anh ấy đã chuyển tới Chicago sau khi được thăng chức.
-- **Giải thích đáp án đúng:** (B) xác nhận trực tiếp câu hỏi đuôi bằng `That's right` (Đúng vậy) và bổ sung lý do chuyển phòng hoàn toàn logic (`the original room needed audio repairs`).
-- **Loại trừ phương án nhiễu:**
-  - **(A) `No, I haven't trained the new cashier yet.`:** Bẫy họ từ `training` ↔ `trained`, đổi sang chuyện đào tạo thu ngân không liên quan tới đổi phòng họp.
-  - **(C) `He moved to Chicago after his promotion.`:** Bẫy từ đa nghĩa `moved` (chuyển phòng họp ↔ chuyển nhà sang thành phố khác).
-- **Bẫy / Mẹo ghi nhớ:** Trong câu hỏi đuôi, ngoài `Yes/No`, các cụm xác nhận như `That's right / Correct / Actually...` xuất hiện với tần suất cực cao.
-
-#### 8. `W4_D26L_Q08` — Đáp án đúng: **(A) Email me the remaining sections and I'll look them over tonight.**
-- **Dạng câu:** Part 2 — Câu trần thuật (Statement) nêu khó khăn & Phản hồi hỗ trợ
-- **Dịch nghĩa:** Câu nói: Tôi sẽ không thể hiệu đính xong bản báo cáo thường niên trước khi chuyến tàu của tôi khởi hành. (A) Gửi email cho tôi các phần còn lại rồi tối nay tôi sẽ xem qua cho. (B) Chuyến tàu tốc hành khởi hành từ sân ga số Sáu. (C) Cô ấy đã báo cáo vụ mất laptop cho bộ phận an ninh.
-- **Giải thích đáp án đúng:** Người nói bày tỏ không kịp hoàn thành việc hiệu đính (`proofreading`) trước giờ lên tàu → (A) đề nghị hỗ trợ chia sẻ công việc cực kỳ tự nhiên, dùng cụm paraphrase `look them over` = `proofread/review`.
-- **Loại trừ phương án nhiễu:**
-  - **(B) `The express train departs from Platform Six.`:** Bẫy lặp từ `train` + liên tưởng `leaves` → `departs`, không giải quyết nỗi lo trễ báo cáo.
-  - **(C) `She reported the missing laptop to security.`:** Bẫy từ đa nghĩa `report` (danh từ: bản báo cáo ↔ động từ: trình báo mất đồ).
-- **Bẫy / Mẹo ghi nhớ:** Chú ý cặp paraphrase quen thuộc Part 2/3: `proofread / review` ↔ `look over` (xem qua, rà soát).
-
-#### 9. `W4_D26L_Q09` — Đáp án đúng: **(C) The cleaning crew is shampooing the carpets in there right now.**
-- **Dạng câu:** Part 2 — Câu hỏi `WHY` (Trả lời nguyên nhân không dùng `Because`)
-- **Dịch nghĩa:** Câu hỏi: Tại sao ghế phòng họp lại được xếp chồng bên ngoài hành lang thế? (A) Bên cạnh thang máy kính trên tầng ba. (B) Không, vẫn còn rất nhiều ghế dự phòng sẵn có. (C) Đội vệ sinh đang giặt thảm bên trong phòng ngay lúc này.
-- **Giải thích đáp án đúng:** Câu hỏi `Why` trong TOEIC thường trả lời nguyên nhân trực tiếp **không cần chữ `Because`**: ghế phải xếp ra ngoài hành lang vì đội vệ sinh đang giặt thảm bên trong (`in there` = trong phòng họp).
-- **Loại trừ phương án nhiễu:**
-  - **(A) `Beside the glass elevators on the third floor.`:** Trả lời `Where` thay vì `Why`.
-  - **(B) `No, there are plenty of extra chairs available.`:** Dùng `No` cho câu hỏi WH (`Why`) kèm bẫy lặp từ `chairs`.
-- **Bẫy / Mẹo ghi nhớ:** Đừng chờ nghe chữ `Because` mới chọn cho câu `Why`! Thực tế >60% đáp án đúng của câu `Why` bỏ hẳn `Because` và nêu thẳng nguyên nhân thực tế như (C).
-
-#### 10. `W4_D26L_Q10` — Đáp án đúng: **(B) Sure, I'm heading past that floor in a few minutes anyway.**
-- **Dạng câu:** Part 2 — Câu yêu cầu lịch sự (`Could you...?`) & Bẫy đa nghĩa/gần âm
-- **Dịch nghĩa:** Câu hỏi: Bạn có thể mang giúp mấy tờ khai chi phí đã ký này qua phòng kế toán trên đường đi xuống tầng dưới không? (A) Nhiệt độ đã giảm mạnh qua đêm. (B) Chắc chắn rồi, đằng nào vài phút nữa tôi cũng đi ngang qua tầng đó. (C) Nội thất văn phòng khá là đắt đỏ.
-- **Giải thích đáp án đúng:** (B) đồng ý lịch sự (`Sure`) với lời nhờ mang tài liệu và nói thêm rằng tiện đường đi qua tầng đó (`heading past that floor`).
-- **Loại trừ phương án nhiễu:**
-  - **(A) `Temperatures dropped sharply overnight.`:** Bẫy từ đa nghĩa `drop off` (ghé gửi đồ) ↔ `dropped` (giảm nhiệt độ).
-  - **(C) `The office furniture was quite expensive.`:** Bẫy lặp từ `office` kết hợp từ gần âm/họ từ `expense` (chi phí) ↔ `expensive` (đắt đỏ).
-- **Bẫy / Mẹo ghi nhớ:** Cặp bẫy âm thanh cực phổ biến Part 2: `expense` (chi phí) vs `expensive` (đắt tiền), và `drop off` (gửi/đưa đồ) vs `drop` (rơi/giảm).
-
----
-
 #### PHẦN 5B — Reading Part 5 Ngữ pháp giữ nhịp (`W4_D26R_Q01` – `W4_D26R_Q10`)
 
 #### 1. `W4_D26R_Q01` — Đáp án đúng: **(C) reliable**
@@ -824,26 +580,24 @@
 - **Ngày 22 (Part 5 Collocation Nhân sự & Vận hành, 12 câu / 5p):** Đạt **`≥ 9/12 (75%)`** trong `≤ 5 phút` là đạt chuẩn khởi động P2. Ghi ngay các cụm dưới đây vào sổ từ vựng:
   - `onboarding program` · `annual performance appraisal` · `expense reimbursement` · `strict compliance with` · `budget allocation` · `travel itinerary` · `employee turnover` · `delegate [tasks] to [sb]` · `oversee operations` · `expedite requests` · `streamline scheduling` · `bylaws stipulate that...`
 - **Ngày 23 (Part 6 Liên kết & Điền câu, 8 câu / 5p30s):** Đạt **`≥ 6/8 (75%)`** và riêng 2 câu Điền câu (`Q04, Q08`) đạt `2/2` là bước nhảy tốc độ lớn so với mốc cũ `171s/câu`.
-- **Ngày 24 (Part 4 Telephone Message, 9 câu nghe 1 lần):** Đạt **`≥ 7/9 (78%)`** không tua audio là tín hiệu rất tốt để bước vào Giai đoạn 2 (P4).
 - **Ngày 25 (Mini-Test Tốc độ Reading, 19 câu / đúng 8p):** Đạt **`≥ 15/19 (79%)`** và hoàn thành đủ 19 câu trong 8 phút chứng tỏ bạn đã sẵn sàng chia thời gian 75 phút Reading cho Full Test Mốc 2!
-- **Ngày 26 (Tổng ôn giữ nhịp: 10 Part 2 + 10 Part 5):** Mục tiêu nhẹ nhàng giữ phong độ (`≥ 8/10` Part 2 nghe 1 lần, `≥ 9/10` Part 5 trong 4 phút) rồi nghỉ sớm!
+- **Ngày 26 (Tổng ôn giữ nhịp — Reading Part 5, 10 câu / 4p):** Mục tiêu nhẹ nhàng giữ phong độ (`≥ 9/10` Part 5 trong 4 phút) rồi nghỉ sớm!
 
-### 2. Checklist tốc độ 120 phút cho Full Test Mốc 2 (`N27 — T7 23/01: TOEIC LR Collection 1 Test 8`)
-- **Listening (45 phút):** Nghe 1 lần liên tục, **tuyệt đối không dừng/tua**. Nếu lỡ 1 câu ở Part 3/4, bỏ qua ngay để đọc trước 3 câu của đoạn kế tiếp.
+### 2. Checklist tốc độ 75 phút Reading cho Full Test Mốc 2 (`N27 — T7 23/01: TOEIC LR Collection 1 Test 8`)
 - **Reading (75 phút — nguyên tắc phân bổ chuẩn):**
   - `Part 5 (30 câu)`: **Tối đa 12 phút** (`~24s/câu`; câu nào quá 30 giây thì khoanh chốt và đi tiếp).
   - `Part 6 (16 câu)`: **Tối đa 9 phút** (`~34s/câu`; bám đại từ quy chiếu `this/these/such` ở câu điền câu).
   - `Part 7 (54 câu)`: **Dành trọn 54 phút** (`~1 phút/câu`) — mục tiêu cắt mạnh số câu bỏ trống so với Lượt 16 và mốc P0!
 
 ### 3. Lệnh ghi lỗi sai vào `toeic-error-tracker`
-Mỗi khi làm sai câu nào trong Tuần 4 (ví dụ sai `W4_D24_Q05` ở Part 4 Hàm ý), ghi ngay vào `error_log.json` để xếp lịch ôn `1–3–7–14` ngày và cập nhật trọng số động 7 Part cho Giai đoạn 2:
+Mỗi khi làm sai câu nào trong Tuần 4 (ví dụ sai `W4_D23_Q04` ở Part 6 Điền câu), ghi ngay vào `error_log.json` để xếp lịch ôn `1–3–7–14` ngày và cập nhật trọng số động 7 Part cho Giai đoạn 2:
 
 ```bash
 # Ghi 1 câu sai mới vào hàng đợi SR
 python3 ~/.gemini/config/skills/toeic-error-tracker/scripts/sr_engine.py log \
   --log "/home/quang/toeic_study/toeic_plan/error_log.json" \
-  --id W4_D24_Q05 --result wrong --part "Part 4" \
-  --dang-cau "Hàm ý câu nói (Implied meaning)" --chosen B --answer A --cause "bẫy"
+  --id W4_D23_Q04 --result wrong --part "Part 6" \
+  --dang-cau "Điền câu vào đoạn văn (Sentence insertion)" --chosen C --answer D --cause "bẫy"
 
 # Lấy danh sách câu đến hạn ôn hôm nay (ưu tiên câu sai lặp ★★★ -> ★★ -> ★)
 python3 ~/.gemini/config/skills/toeic-error-tracker/scripts/sr_engine.py due \

@@ -8,17 +8,19 @@ from __future__ import annotations
 import json
 import math
 import mimetypes
+import os
 import re
 import stat
 import sys
+import threading
 import traceback
 from http import HTTPStatus
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
-from typing import Any
+from typing import Any, Callable
 from urllib.parse import parse_qs, unquote, urlsplit
 
-from . import analytics, audio_bank, backup, cloud_sync, ota_updater, parser, runtime_paths, sr_bridge, vocab
+from . import analytics, audio_bank, backup, cloud_sync, ota_updater, parser, runtime_paths, sr_bridge, translator, vocab
 
 DEFAULT_STATIC_DIR: Path = runtime_paths.get_static_dir()
 MAX_JSON_BODY_BYTES: int = 5 * 1024 * 1024  # 5 MiB
@@ -251,9 +253,15 @@ class ToeicHTTPServer(ThreadingHTTPServer):
         vocab_path: Path,
         sync_config_path: Path | None = None,
         override_static_dir: Path | None = None,
+        override_runtime_dir: Path | None = None,
+        bundled_plan_dir: Path | None = None,
         ota_state_path: Path | None = None,
+        on_restart_requested: Callable[[], None] | None = None,
     ) -> None:
         self.plan_dir: Path = plan_dir.resolve()
+        self.bundled_plan_dir: Path = (
+            bundled_plan_dir.resolve() if bundled_plan_dir is not None else self.plan_dir
+        )
         self.error_log_path: Path = error_log_path.resolve()
         self.static_dir: Path = static_dir.resolve()
         self.history_path: Path = history_path.resolve()
@@ -266,11 +274,21 @@ class ToeicHTTPServer(ThreadingHTTPServer):
         self.override_static_dir: Path | None = (
             override_static_dir.resolve() if override_static_dir is not None else None
         )
+        self.override_runtime_dir: Path | None = (
+            override_runtime_dir.resolve() if override_runtime_dir is not None else None
+        )
+        env_rt = (os.environ.get("TOEIC_OTA_RUNTIME_ROOT") or "").strip()
+        self.runtime_active_at_boot: bool = bool(
+            self.override_runtime_dir is not None
+            and env_rt
+            and Path(env_rt).expanduser().resolve() == self.override_runtime_dir
+        )
         self.ota_state_path: Path = (
             ota_state_path.resolve()
             if ota_state_path is not None
             else (self.history_path.parent / "ota_state.json").resolve()
         )
+        self.on_restart_requested: Callable[[], None] | None = on_restart_requested
         super().__init__(server_address, request_handler_class)
 
 
@@ -668,7 +686,7 @@ class ToeicRequestHandler(BaseHTTPRequestHandler):
             raise _MethodNotAllowedError(("POST",))
 
     def _resolve_static_asset(self, filename: str) -> Path:
-        """Prefer verified OTA override static asset when present, else built-in bundle static."""
+        """Prefer live UI override, else booted OTA runtime static, else built-in bundle static."""
         ov_dir = self.server.override_static_dir
         if ov_dir is not None and ov_dir.is_dir() and not ov_dir.is_symlink():
             raw_ov = ov_dir.resolve() / filename
@@ -676,6 +694,20 @@ class ToeicRequestHandler(BaseHTTPRequestHandler):
                 ov_candidate = _resolve_contained_file(ov_dir, filename)
                 if ov_candidate.is_file():
                     return ov_candidate
+        rt_dir = self.server.override_runtime_dir
+        if (
+            self.server.runtime_active_at_boot
+            and rt_dir is not None
+            and rt_dir.is_dir()
+            and not rt_dir.is_symlink()
+        ):
+            rt_static = rt_dir / "toeic_web" / "static"
+            if rt_static.is_dir() and not rt_static.is_symlink():
+                raw_rt = rt_static.resolve() / filename
+                if not raw_rt.is_symlink():
+                    rt_candidate = _resolve_contained_file(rt_static, filename)
+                    if rt_candidate.is_file():
+                        return rt_candidate
         return _resolve_contained_file(self.server.static_dir, filename)
 
     def _route(
@@ -699,29 +731,6 @@ class ToeicRequestHandler(BaseHTTPRequestHandler):
             )
             return
 
-        # Part 1 question photos (toeic_web/static/part1_images/<file>)
-        if raw_path.startswith("/static/part1_images/"):
-            self._require_get_or_head(method)
-            raw_name = raw_path[len("/static/part1_images/") :]
-            filename = _validate_safe_segment(raw_name, "part1 image filename")
-            if Path(filename).suffix.lower() not in {".jpg", ".jpeg", ".png", ".webp", ".svg"}:
-                raise _BadRequestError("Only image files are permitted")
-            img_dir = self.server.static_dir / "part1_images"
-            if img_dir.is_symlink():
-                raise _BadRequestError("Symbolic links are not permitted")
-            raw_candidate = img_dir.resolve() / filename
-            if raw_candidate.is_symlink():
-                raise _BadRequestError("Symbolic links are not permitted")
-            file_path = _resolve_contained_file(img_dir, filename)
-            if not file_path.is_file():
-                raise _NotFoundError(f"Part 1 image not found: {filename}")
-            self._serve_file(
-                file_path,
-                _guess_content_type(file_path),
-                send_body=send_body,
-            )
-            return
-
         # Static assets
         if raw_path.startswith("/static/"):
             self._require_get_or_head(method)
@@ -737,26 +746,6 @@ class ToeicRequestHandler(BaseHTTPRequestHandler):
             )
             return
 
-        # Embedded standalone audio player HTML files
-        if raw_path.startswith("/audio/"):
-            self._require_get_or_head(method)
-            raw_name = raw_path[len("/audio/") :]
-            filename = _validate_safe_segment(raw_name, "audio filename")
-            if not filename.lower().endswith(".html"):
-                raise _BadRequestError("Only .html audio player files are permitted")
-            audio_dir = self.server.plan_dir / "audio_players"
-            file_path = _resolve_contained_file(audio_dir, filename)
-            if file_path.suffix.lower() != ".html":
-                raise _BadRequestError("Only .html audio player files are permitted")
-            if not file_path.is_file():
-                raise _NotFoundError(f"Audio player not found: {filename}")
-            self._serve_file(
-                file_path,
-                "text/html; charset=utf-8",
-                send_body=send_body,
-            )
-            return
-
         # Source PDFs and editable Markdown transcriptions bundled with the study plan
         if raw_path.startswith("/source/"):
             self._require_get_or_head(method)
@@ -765,21 +754,34 @@ class ToeicRequestHandler(BaseHTTPRequestHandler):
             suffix = Path(filename).suffix.lower()
             if suffix not in {".pdf", ".md"}:
                 raise _BadRequestError("Only PDF or Markdown source files are permitted")
-            sources_dir = self.server.plan_dir / "sources"
-            if sources_dir.is_symlink():
-                raise _BadRequestError("Symbolic links are not permitted")
-            resolved_sources_dir = sources_dir.resolve()
-            if not resolved_sources_dir.is_relative_to(self.server.plan_dir):
-                raise _BadRequestError("Sources directory escapes allowed directory")
-            raw_candidate = resolved_sources_dir / filename
-            if raw_candidate.is_symlink():
-                raise _BadRequestError("Symbolic links are not permitted")
-            file_path = _resolve_contained_file(resolved_sources_dir, filename)
-            resolved_suffix = file_path.suffix.lower()
-            if resolved_suffix not in {".pdf", ".md"}:
-                raise _BadRequestError("Only PDF or Markdown source files are permitted")
-            if not file_path.is_file():
+
+            candidate_plans: list[Path] = [self.server.plan_dir]
+            if suffix == ".pdf" and self.server.bundled_plan_dir != self.server.plan_dir:
+                candidate_plans.append(self.server.bundled_plan_dir)
+
+            file_path: Path | None = None
+            for base_plan in candidate_plans:
+                sources_dir = base_plan / "sources"
+                if sources_dir.is_symlink():
+                    raise _BadRequestError("Symbolic links are not permitted")
+                if not sources_dir.is_dir():
+                    continue
+                resolved_sources_dir = sources_dir.resolve()
+                if not resolved_sources_dir.is_relative_to(base_plan):
+                    raise _BadRequestError("Sources directory escapes allowed directory")
+                raw_candidate = resolved_sources_dir / filename
+                if raw_candidate.is_symlink():
+                    raise _BadRequestError("Symbolic links are not permitted")
+                resolved_cand = _resolve_contained_file(resolved_sources_dir, filename)
+                if resolved_cand.suffix.lower() not in {".pdf", ".md"}:
+                    raise _BadRequestError("Only PDF or Markdown source files are permitted")
+                if resolved_cand.is_file():
+                    file_path = resolved_cand
+                    break
+
+            if file_path is None:
                 raise _NotFoundError(f"Source file not found: {filename}")
+            resolved_suffix = file_path.suffix.lower()
             content_type = (
                 "text/plain; charset=utf-8"
                 if resolved_suffix == ".md"
@@ -853,34 +855,6 @@ class ToeicRequestHandler(BaseHTTPRequestHandler):
             self._handle_load_doc(doc_id, send_body=send_body)
             return
 
-        # Audio players listing
-        if raw_path == "/api/audio":
-            self._require_get_or_head(method)
-            players = parser.list_audio_players(self.server.plan_dir)
-            self._send_json(HTTPStatus.OK, {"players": players}, send_body=send_body)
-            return
-
-        # Embedded Studio MP3 clip streaming (read-only from audio_players/*.html)
-        if raw_path.startswith("/api/audio/clip/"):
-            self._require_get_or_head(method)
-            rest = raw_path[len("/api/audio/clip/") :]
-            if "/" not in rest:
-                raise _NotFoundError("Missing audio clip path")
-            raw_player_id, raw_clip_name = rest.split("/", 1)
-            player_id = _validate_safe_segment(raw_player_id, "player_id")
-            clip_name = _validate_safe_segment(raw_clip_name, "clip_name")
-            if not clip_name.endswith(".mp3"):
-                raise _NotFoundError("Only .mp3 audio clips are supported")
-            clip_key = clip_name[:-4]
-            if not clip_key:
-                raise _NotFoundError("Missing audio clip key")
-            clip = audio_bank.get_audio_clip_bytes(self.server.plan_dir, player_id, clip_key)
-            if clip is None:
-                raise _NotFoundError(f"Audio clip not found: {player_id}/{clip_key}")
-            mp3_bytes, etag = clip
-            self._serve_bytes(mp3_bytes, "audio/mpeg", etag, send_body=send_body)
-            return
-
         # Original full-test ETS Studio MP3 streaming (HTTP 206 byte ranges for seeking)
         if raw_path.startswith("/api/audio/ets/"):
             self._require_get_or_head(method)
@@ -891,7 +865,11 @@ class ToeicRequestHandler(BaseHTTPRequestHandler):
             track_id = track_file[:-4]
             if not track_id:
                 raise _NotFoundError("Missing ETS track id")
-            mp3_path = audio_bank.resolve_ets_mp3_path(self.server.plan_dir, track_id)
+            mp3_path = audio_bank.resolve_ets_mp3_path(
+                self.server.plan_dir,
+                track_id,
+                fallback_plan_dir=self.server.bundled_plan_dir,
+            )
             if mp3_path is None:
                 raise _NotFoundError(f"ETS audio track not found: {track_id}")
             self._serve_file(mp3_path, "audio/mpeg", send_body=send_body)
@@ -900,7 +878,10 @@ class ToeicRequestHandler(BaseHTTPRequestHandler):
         # Source files listing
         if raw_path == "/api/sources":
             self._require_get_or_head(method)
-            sources = parser.list_sources(self.server.plan_dir)
+            sources = parser.list_sources(
+                self.server.plan_dir,
+                fallback_plan_dir=self.server.bundled_plan_dir,
+            )
             self._send_json(HTTPStatus.OK, {"sources": sources}, send_body=send_body)
             return
 
@@ -986,14 +967,18 @@ class ToeicRequestHandler(BaseHTTPRequestHandler):
             self._handle_sync_now()
             return
 
-        # In-App OTA UI Self-Updater (Windows EXE / Android APK)
+        # In-App Full-OTA Self-Updater (Windows EXE / Android APK)
         if raw_path == "/api/update/status":
             self._require_get_or_head(method)
             st = ota_updater.get_status(
                 bundled_static_dir=self.server.static_dir,
                 override_static_dir=self.server.override_static_dir,
+                override_runtime_dir=self.server.override_runtime_dir,
+                bundled_plan_dir=self.server.bundled_plan_dir,
+                bundle_root=runtime_paths.get_bundle_root(),
                 state_path=self.server.ota_state_path,
             )
+            st["restart_supported"] = self.server.on_restart_requested is not None
             self._send_json(HTTPStatus.OK, st, send_body=send_body)
             return
 
@@ -1010,6 +995,11 @@ class ToeicRequestHandler(BaseHTTPRequestHandler):
         if raw_path == "/api/update/rollback":
             self._require_post(method)
             self._handle_ota_rollback()
+            return
+
+        if raw_path == "/api/update/restart":
+            self._require_post(method)
+            self._handle_ota_restart()
             return
 
         # Vocabulary learning module (luyentu-inspired, zero coins/xu)
@@ -1106,6 +1096,11 @@ class ToeicRequestHandler(BaseHTTPRequestHandler):
             self._handle_vocab_lookup(raw_query, send_body=send_body)
             return
 
+        if raw_path == "/api/vocab/translate":
+            self._require_post(method)
+            self._handle_vocab_translate()
+            return
+
         if raw_path == "/api/vocab/quick-add":
             self._require_post(method)
             self._handle_vocab_quick_add()
@@ -1134,7 +1129,11 @@ class ToeicRequestHandler(BaseHTTPRequestHandler):
 
         if pack is None:
             raise _NotFoundError(f"Pack not found: {pack_id}")
-        audio_bank.attach_audio_to_pack(pack, self.server.plan_dir)
+        audio_bank.attach_audio_to_pack(
+            pack,
+            self.server.plan_dir,
+            fallback_plan_dir=self.server.bundled_plan_dir,
+        )
         self._send_json(HTTPStatus.OK, pack, send_body=send_body)
 
     def _handle_grade_pack(self, pack_id: str) -> None:
@@ -1827,6 +1826,35 @@ class ToeicRequestHandler(BaseHTTPRequestHandler):
             raise _BadRequestError(str(exc)) from exc
         self._send_json(HTTPStatus.OK, data, send_body=send_body)
 
+    def _handle_vocab_translate(self) -> None:
+        body = self._read_json_body()
+        source_lang = body.get("source_lang", "auto")
+        target_lang = body.get("target_lang", "auto")
+        allow_online = body.get("allow_online", True)
+        force_online = body.get("force_online", False)
+        if source_lang is not None and not isinstance(source_lang, str):
+            raise _BadRequestError("Field 'source_lang' must be a string")
+        if target_lang is not None and not isinstance(target_lang, str):
+            raise _BadRequestError("Field 'target_lang' must be a string")
+        if not isinstance(allow_online, bool):
+            raise _BadRequestError("Field 'allow_online' must be a boolean")
+        if not isinstance(force_online, bool):
+            raise _BadRequestError("Field 'force_online' must be a boolean")
+        try:
+            data = translator.translate_text(
+                body.get("text"),
+                source_lang=source_lang or "auto",
+                target_lang=target_lang or "auto",
+                allow_online=allow_online,
+                force_online=force_online,
+                vocab_path=self.server.vocab_path,
+                plan_dir=self.server.plan_dir,
+                cache_path=self.server.vocab_path.parent / translator.CACHE_FILENAME,
+            )
+        except ValueError as exc:
+            raise _BadRequestError(str(exc)) from exc
+        self._send_json(HTTPStatus.OK, data)
+
     def _handle_vocab_quick_add(self) -> None:
         body = self._read_json_body()
         try:
@@ -1928,12 +1956,17 @@ class ToeicRequestHandler(BaseHTTPRequestHandler):
             res = ota_updater.check_update(
                 bundled_static_dir=self.server.static_dir,
                 override_static_dir=self.server.override_static_dir,
+                override_runtime_dir=self.server.override_runtime_dir,
+                bundled_plan_dir=self.server.bundled_plan_dir,
+                bundle_root=runtime_paths.get_bundle_root(),
                 state_path=self.server.ota_state_path,
                 sync_config_path=self.server.sync_config_path,
             )
         except (ota_updater.OtaError, ValueError) as exc:
             status = exc.status_code if isinstance(exc, ota_updater.OtaError) else HTTPStatus.BAD_REQUEST
             raise _HTTPError(status, str(exc)) from exc
+        if isinstance(res.get("status"), dict):
+            res["status"]["restart_supported"] = self.server.on_restart_requested is not None
         self._send_json(HTTPStatus.OK, res)
 
     def _handle_ota_apply(self) -> None:
@@ -1941,33 +1974,57 @@ class ToeicRequestHandler(BaseHTTPRequestHandler):
             res = ota_updater.apply_update(
                 bundled_static_dir=self.server.static_dir,
                 override_static_dir=self.server.override_static_dir,
+                override_runtime_dir=self.server.override_runtime_dir,
+                bundled_plan_dir=self.server.bundled_plan_dir,
+                bundle_root=runtime_paths.get_bundle_root(),
                 state_path=self.server.ota_state_path,
                 sync_config_path=self.server.sync_config_path,
             )
         except (ota_updater.OtaError, ValueError) as exc:
             status = exc.status_code if isinstance(exc, ota_updater.OtaError) else HTTPStatus.BAD_REQUEST
             raise _HTTPError(status, str(exc)) from exc
+        if isinstance(res.get("status"), dict):
+            res["status"]["restart_supported"] = self.server.on_restart_requested is not None
         self._send_json(HTTPStatus.OK, res)
 
     def _handle_ota_rollback(self) -> None:
         res = ota_updater.rollback_update(
             bundled_static_dir=self.server.static_dir,
             override_static_dir=self.server.override_static_dir,
+            override_runtime_dir=self.server.override_runtime_dir,
+            bundled_plan_dir=self.server.bundled_plan_dir,
+            bundle_root=runtime_paths.get_bundle_root(),
             state_path=self.server.ota_state_path,
         )
+        if isinstance(res.get("status"), dict):
+            res["status"]["restart_supported"] = self.server.on_restart_requested is not None
         self._send_json(HTTPStatus.OK, res)
+
+    def _handle_ota_restart(self) -> None:
+        cb = self.server.on_restart_requested
+        if cb is None:
+            raise _BadRequestError(
+                "Môi trường này không hỗ trợ tự khởi động lại — vui lòng tắt và mở lại ứng dụng."
+            )
+        self._send_json(HTTPStatus.OK, {"ok": True, "restarting": True})
+        timer = threading.Timer(0.15, cb)
+        timer.daemon = True
+        timer.start()
 
 
 def create_server(
     host: str = "127.0.0.1",
     port: int = 8765,
     plan_dir: Path | None = None,
+    bundled_plan_dir: Path | None = None,
     error_log_path: Path | None = None,
     history_path: Path | None = None,
     vocab_path: Path | None = None,
     sync_config_path: Path | None = None,
     override_static_dir: Path | None = None,
+    override_runtime_dir: Path | None = None,
     ota_state_path: Path | None = None,
+    on_restart_requested: Callable[[], None] | None = None,
 ) -> ThreadingHTTPServer:
     """Create and bind a configured ThreadingHTTPServer for the TOEIC Web App."""
     if not isinstance(host, str) or not host.strip():
@@ -1979,6 +2036,11 @@ def create_server(
         Path(plan_dir).resolve()
         if plan_dir is not None
         else runtime_paths.get_default_plan_dir()
+    )
+    resolved_bundled_plan = (
+        Path(bundled_plan_dir).resolve()
+        if bundled_plan_dir is not None
+        else resolved_plan_dir
     )
     resolved_error_log = (
         Path(error_log_path).resolve()
@@ -2012,11 +2074,14 @@ def create_server(
         (host.strip(), port),
         ToeicRequestHandler,
         plan_dir=resolved_plan_dir,
+        bundled_plan_dir=resolved_bundled_plan,
         error_log_path=resolved_error_log,
         static_dir=static_dir,
         history_path=resolved_history,
         vocab_path=resolved_vocab,
         sync_config_path=resolved_sync_config,
         override_static_dir=override_static_dir,
+        override_runtime_dir=override_runtime_dir,
         ota_state_path=resolved_ota_state,
+        on_restart_requested=on_restart_requested,
     )

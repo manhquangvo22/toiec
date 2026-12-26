@@ -100,7 +100,7 @@
         "ets2021_t01_part34"
       ],
       "part2_count": 25,
-      "group_count": 20
+      "group_count": 17
     },
     "ets2021_t02": {
       "file": "ets2021_t02.mp3",
@@ -8434,69 +8434,6 @@
       "end_sec": 2249.89,
       "confidence": 1.0,
       "method": "intro+tr_head+tr_tail+q3_stem"
-    },
-    "ets2021_t01_part34:ETS21_T01_Q092": {
-      "track_id": "ets2021_t01",
-      "pack_id": "ets2021_t01_part34",
-      "part": "Part 4",
-      "q_nums": [
-        92,
-        93,
-        94
-      ],
-      "qids": [
-        "ETS21_T01_Q092",
-        "ETS21_T01_Q093",
-        "ETS21_T01_Q094"
-      ],
-      "start_sec": 2514.69,
-      "dialogue_start_sec": 2520.53,
-      "dialogue_end_sec": 2552.46,
-      "end_sec": 2586.07,
-      "confidence": 0.344,
-      "method": "intro+q3_stem"
-    },
-    "ets2021_t01_part34:ETS21_T01_Q095": {
-      "track_id": "ets2021_t01",
-      "pack_id": "ets2021_t01_part34",
-      "part": "Part 4",
-      "q_nums": [
-        95,
-        96,
-        97
-      ],
-      "qids": [
-        "ETS21_T01_Q095",
-        "ETS21_T01_Q096",
-        "ETS21_T01_Q097"
-      ],
-      "start_sec": 2593.95,
-      "dialogue_start_sec": 2598.71,
-      "dialogue_end_sec": 2632.96,
-      "end_sec": 2665.17,
-      "confidence": 0.362,
-      "method": "intro+q3_stem"
-    },
-    "ets2021_t01_part34:ETS21_T01_Q098": {
-      "track_id": "ets2021_t01",
-      "pack_id": "ets2021_t01_part34",
-      "part": "Part 4",
-      "q_nums": [
-        98,
-        99,
-        100
-      ],
-      "qids": [
-        "ETS21_T01_Q098",
-        "ETS21_T01_Q099",
-        "ETS21_T01_Q100"
-      ],
-      "start_sec": 2677.07,
-      "dialogue_start_sec": 2681.63,
-      "dialogue_end_sec": 2716.24,
-      "end_sec": 2753.59,
-      "confidence": 0.344,
-      "method": "intro+q3_stem"
     },
     "ets2021_t02_part34:ETS21_T02_Q032": {
       "track_id": "ets2021_t02",

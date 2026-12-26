@@ -734,7 +734,9 @@ def audit_audio_players(root: Path) -> dict[str, Any]:
     all_defects: list[str] = []
 
     for html_path in html_files:
-        defects: list[str] = []
+        defects: list[str] = [
+            f"Disallowed AI-voice audio_players HTML file present: {html_path.name}"
+        ]
         size_bytes = html_path.stat().st_size
         text = html_path.read_text(encoding="utf-8")
 
@@ -1768,6 +1770,18 @@ def audit_json_packs(
     packs_out: list[dict[str, Any]] = []
     agg_all: Counter[str] = Counter()
     agg_4opt: Counter[str] = Counter()
+
+    ts_by_qid: dict[str, Any] = {}
+    ts_by_group: dict[str, Any] = {}
+    ts_path = root / "ets_audio" / "timestamps.json"
+    if ts_path.is_file() and not ts_path.is_symlink():
+        try:
+            ts_raw = json.loads(ts_path.read_text(encoding="utf-8"))
+            if isinstance(ts_raw, dict):
+                ts_by_qid = ts_raw.get("by_qid") if isinstance(ts_raw.get("by_qid"), dict) else {}
+                ts_by_group = ts_raw.get("by_group") if isinstance(ts_raw.get("by_group"), dict) else {}
+        except (OSError, json.JSONDecodeError):
+            all_defects.append("[ets_audio/timestamps.json] Invalid JSON")
     agg_3opt: Counter[str] = Counter()
 
     for entry in sorted(packs_dir.iterdir(), key=lambda p: p.name):
@@ -1844,6 +1858,17 @@ def audit_json_packs(
                             part = str(q.get("part") or "").strip()
                             if part not in _VALID_PARTS:
                                 defects.append(f"{qid}: invalid part {part!r}")
+                            elif part == "Part 1":
+                                defects.append(f"{qid}: Part 1 AI-TTS pack is disallowed without real ETS audio")
+                            elif part == "Part 2" and ts_by_qid:
+                                ts_entry = ts_by_qid.get(qid)
+                                if not isinstance(ts_entry, dict):
+                                    defects.append(f"{qid}: Part 2 missing ETS audio timestamp in timestamps.json")
+                                elif (
+                                    float(ts_entry.get("confidence") or 0.0) < 0.50
+                                    or float(ts_entry.get("end_sec") or 0.0) <= float(ts_entry.get("start_sec") or 0.0)
+                                ):
+                                    defects.append(f"{qid}: Part 2 ETS audio timestamp below confidence threshold")
 
                             opts = q.get("options")
                             if not isinstance(opts, dict):
@@ -1887,6 +1912,47 @@ def audit_json_packs(
 
                             if not str(q.get("explanation_md") or "").strip():
                                 defects.append(f"{qid}: missing non-empty explanation_md")
+
+                        # Verify every Part 3 / Part 4 listening group has valid ETS audio timestamp (>= 0.50)
+                        if ts_by_group and isinstance(qs, list):
+                            gi = 0
+                            while gi < len(qs):
+                                qg = qs[gi]
+                                gpart = str(qg.get("part") or "").strip() if isinstance(qg, dict) else ""
+                                if gpart not in {"Part 3", "Part 4"}:
+                                    gi += 1
+                                    continue
+                                g_ctx = str(qg.get("context_md") or "").strip()
+                                g_tr = str(qg.get("transcript_md") or "").strip()
+                                first_qid = str(qg.get("qid") or "").strip()
+                                if g_ctx:
+                                    while (
+                                        gi < len(qs)
+                                        and isinstance(qs[gi], dict)
+                                        and str(qs[gi].get("part") or "").strip() == gpart
+                                        and str(qs[gi].get("context_md") or "").strip() == g_ctx
+                                    ):
+                                        gi += 1
+                                elif g_tr:
+                                    while (
+                                        gi < len(qs)
+                                        and isinstance(qs[gi], dict)
+                                        and str(qs[gi].get("part") or "").strip() == gpart
+                                        and not str(qs[gi].get("context_md") or "").strip()
+                                        and str(qs[gi].get("transcript_md") or "").strip() == g_tr
+                                    ):
+                                        gi += 1
+                                else:
+                                    gi += 3
+                                gkey = f"{stem}:{first_qid}"
+                                ts_g = ts_by_group.get(gkey)
+                                if not isinstance(ts_g, dict):
+                                    defects.append(f"{gkey}: {gpart} missing ETS audio timestamp in timestamps.json")
+                                elif (
+                                    float(ts_g.get("confidence") or 0.0) < 0.50
+                                    or float(ts_g.get("end_sec") or 0.0) <= float(ts_g.get("start_sec") or 0.0)
+                                ):
+                                    defects.append(f"{gkey}: {gpart} ETS audio timestamp below confidence threshold")
 
                 if q_count == 0:
                     defects.append("Pack contains 0 questions")

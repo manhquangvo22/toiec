@@ -842,8 +842,8 @@ def cmd_status(args: argparse.Namespace) -> int:
             total_qs += len(parse_exercise_file(f).questions)
         except Exception:
             pass
-    audio_dir = PLAN_DIR / "audio_players"
-    audio_files = sorted(audio_dir.glob("*.html")) if audio_dir.is_dir() else []
+    ets_audio_dir = PLAN_DIR / "ets_audio"
+    ets_mp3_files = sorted(ets_audio_dir.glob("*.mp3")) if ets_audio_dir.is_dir() else []
 
     ta = summary["priority_tiers_active"]
     sister_ids: list[str] = summary.get("needs_sister_question_active_ids", [])
@@ -870,7 +870,7 @@ def cmd_status(args: argparse.Namespace) -> int:
     print(f"7-Part Weights ({int(round(weights['weekly_minutes']))}m/wk): {' '.join(w_tokens)}")
     print(
         f"Library: {len(ex_files)} exercise packs ({total_qs} Qs) | "
-        f"{len(audio_files)} offline audio players"
+        f"{len(ets_mp3_files)} ETS MP3 tracks"
     )
     return 0
 
@@ -921,7 +921,7 @@ def cmd_due(args: argparse.Namespace) -> int:
 
 
 def cmd_list(args: argparse.Namespace) -> int:
-    """List every *_exercises.md (with parsed question count) and audio_players/*.html."""
+    """List every *_exercises.md (with parsed question count) and ETS MP3 tracks."""
     ex_files = sorted(PLAN_DIR.glob("*_exercises.md"))
     print(f"=== BỘ ĐỀ LUYỆN TẬP OFFLINE ({PLAN_DIR}) ===")
     if not ex_files:
@@ -942,25 +942,21 @@ def cmd_list(args: argparse.Namespace) -> int:
         print("  " + "-" * 84)
         print(f"  {'TỔNG (' + str(len(ex_files)) + ' bộ đề)':<42} {total_qs:>7}")
 
-    audio_dir = PLAN_DIR / "audio_players"
-    audio_files = sorted(audio_dir.glob("*.html")) if audio_dir.is_dir() else []
-    print(f"\n=== TRÌNH PHÁT AUDIO OFFLINE ({audio_dir}) ===")
-    if not audio_files:
-        print("  (Chưa có file audio_players/*.html nào)")
+    ets_audio_dir = PLAN_DIR / "ets_audio"
+    ets_mp3_files = sorted(ets_audio_dir.glob("*.mp3")) if ets_audio_dir.is_dir() else []
+    print(f"\n=== AUDIO GỐC ETS ({ets_audio_dir}) ===")
+    if not ets_mp3_files:
+        print("  (Chưa có file ets_audio/*.mp3 nào)")
     else:
-        print(f"  {'File HTML Audio Player':<48} {'Tracks MP3':>11} {'Dung lượng':>12}")
-        print("  " + "-" * 75)
+        print(f"  {'File MP3 gốc ETS':<48} {'Dung lượng':>12}")
+        print("  " + "-" * 62)
         total_bytes = 0
-        total_tracks = 0
-        for f in audio_files:
+        for f in ets_mp3_files:
             size = f.stat().st_size
             total_bytes += size
-            content = f.read_text(encoding="utf-8", errors="ignore")
-            tracks = len(_AUDIO_DATA_URI_RE.findall(content))
-            total_tracks += tracks
-            print(f"  {f.name:<48} {tracks:>11} {_human_size(size):>12}")
-        print("  " + "-" * 75)
-        print(f"  {'TỔNG (' + str(len(audio_files)) + ' player)':<48} {total_tracks:>11} {_human_size(total_bytes):>12}")
+            print(f"  {f.name:<48} {_human_size(size):>12}")
+        print("  " + "-" * 62)
+        print(f"  {'TỔNG (' + str(len(ets_mp3_files)) + ' file MP3 ETS)':<48} {_human_size(total_bytes):>12}")
     return 0
 
 

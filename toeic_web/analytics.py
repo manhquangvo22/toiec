@@ -29,15 +29,13 @@ _HISTORY_LOCK = threading.RLock()
 # Grouped parts (Part 3, 4, 6, 7) are selected in whole intact passage/talk groups.
 _BALANCED_QUOTAS: dict[int, dict[str, int]] = {
     5: {
-        "Part 1": 1,
-        "Part 2": 2,
+        "Part 2": 3,
         "Part 3": 3,
         "Part 5": 3,
         "Part 7": 2,
     },
     10: {
-        "Part 1": 1,
-        "Part 2": 2,
+        "Part 2": 3,
         "Part 3": 3,
         "Part 4": 3,
         "Part 5": 4,
@@ -45,13 +43,12 @@ _BALANCED_QUOTAS: dict[int, dict[str, int]] = {
         "Part 7": 2,
     },
     15: {
-        "Part 1": 2,
-        "Part 2": 4,
+        "Part 2": 5,
         "Part 3": 6,
         "Part 4": 3,
         "Part 5": 6,
         "Part 6": 4,
-        "Part 7": 5,
+        "Part 7": 6,
     },
 }
 
@@ -62,9 +59,9 @@ _READING_QUOTAS: dict[int, dict[str, int]] = {
 }
 
 _LISTENING_QUOTAS: dict[int, dict[str, int]] = {
-    5: {"Part 1": 1, "Part 2": 3, "Part 4": 3},
-    10: {"Part 1": 2, "Part 2": 5, "Part 3": 6, "Part 4": 3},
-    15: {"Part 1": 3, "Part 2": 7, "Part 3": 6, "Part 4": 6},
+    5: {"Part 2": 4, "Part 4": 3},
+    10: {"Part 2": 6, "Part 3": 6, "Part 4": 3},
+    15: {"Part 2": 8, "Part 3": 6, "Part 4": 6},
 }
 
 _VALID_MODES: frozenset[str] = frozenset({"balanced", "weakness", "reading", "listening", "part"})
@@ -670,13 +667,22 @@ def build_analytics(
     top_weak_parts = [r["part"] for r in ranked_parts[:3]]
     top_part = ranked_parts[0]["part"] if ranked_parts else "Part 5"
 
-    # Find best long-milestone pack matching the weakest part
+    # Find best long-milestone pack matching the highest-priority part that has available packs
     packs = parser.list_packs(plan_dir)
-    matching_long_packs = [
-        p for p in packs if p.get("has_answers") and top_part in (p.get("parts") or [])
-    ]
-    matching_long_packs.sort(key=lambda p: -int(p.get("question_count", 0)))
-    recommended_pack = matching_long_packs[0] if matching_long_packs else (packs[0] if packs else None)
+    recommended_pack = None
+    recommended_part = top_part
+    for row in ranked_parts:
+        cand_part = row["part"]
+        matching = [
+            p for p in packs if p.get("has_answers") and cand_part in (p.get("parts") or [])
+        ]
+        if matching:
+            matching.sort(key=lambda p: -int(p.get("question_count", 0)))
+            recommended_pack = matching[0]
+            recommended_part = cand_part
+            break
+    if recommended_pack is None and packs:
+        recommended_pack = packs[0]
 
     recommendations: list[dict[str, Any]] = [
         {
@@ -693,9 +699,9 @@ def build_analytics(
         },
         {
             "id": "rec_10m_balanced",
-            "badge": "10 phút · Đủ 7 Part",
-            "title": "Bài trộn nhanh 10 phút đủ cả 7 Part TOEIC",
-            "reason": "Giữ phản xạ toàn diện cả Nghe & Đọc (Part 1–7) với đồng hồ đếm ngược 10 phút, tránh bỏ quên kỹ năng nào.",
+            "badge": "10 phút · Trộn chuẩn",
+            "title": "Bài trộn nhanh 10 phút cả Nghe ETS & Đọc (Part 2–7)",
+            "reason": "Giữ phản xạ toàn diện cả Nghe gốc ETS (Part 2–4) & Đọc (Part 5–7) với đồng hồ đếm ngược 10 phút.",
             "action_type": "quick_drill",
             "duration_minutes": 10,
             "mode": "balanced",
@@ -709,7 +715,7 @@ def build_analytics(
                 "badge": "Mốc dài · Khi có thời gian",
                 "title": f"Chinh phục mốc dài: {recommended_pack['title']}",
                 "reason": (
-                    f"Bộ đề có {recommended_pack['question_count']} câu chứa nhiều bài {top_part} — "
+                    f"Bộ đề có {recommended_pack['question_count']} câu chứa nhiều bài {recommended_part} — "
                     "phù hợp khi bạn có 30–60 phút để luyện sức bền và tốc độ chuẩn ETS."
                 ),
                 "action_type": "pack",
@@ -809,7 +815,9 @@ def _clean_quick_drill_context_html(html: str) -> str:
 def build_quick_drill_catalog(plan_dir: Path = parser.PLAN_DIR) -> dict[str, Any]:
     """Return fast per-Part question bank inventory and canonical mini-drill presets."""
     groups_by_part = _collect_question_groups(plan_dir)
-    mp3_qids = audio_bank.get_embedded_mp3_qids(plan_dir)
+    ets_cov = audio_bank.get_ets_mp3_coverage(plan_dir)
+    ets_p2_qids: set[str] = ets_cov["part2_qids"]
+    ets_group_keys: set[str] = ets_cov["group_keys"]
 
     by_part: dict[str, dict[str, Any]] = {}
     total_questions = 0
@@ -825,9 +833,18 @@ def build_quick_drill_catalog(plan_dir: Path = parser.PLAN_DIR) -> dict[str, Any
 
         ets_sec = parser.ETS_TARGETS.get(part, 30)
         avg_group_q = (q_count / g_count) if g_count else 1.0
-        studio_mp3_count = sum(
-            1 for g in groups for q in g if str(q.get("qid") or "") in mp3_qids
-        )
+        if part == "Part 2":
+            ets_mp3_count = sum(
+                1 for g in groups for q in g if str(q.get("qid") or "") in ets_p2_qids
+            )
+        elif part in {"Part 3", "Part 4"}:
+            ets_mp3_count = sum(
+                len(g)
+                for g in groups
+                if g and f"{g[0].get('source_pack', '')}:{g[0].get('qid', '')}" in ets_group_keys
+            )
+        else:
+            ets_mp3_count = 0
 
         single_groups = 0
         multi_groups = 0
@@ -875,8 +892,8 @@ def build_quick_drill_catalog(plan_dir: Path = parser.PLAN_DIR) -> dict[str, Any
             "single_groups": single_groups if part == "Part 7" else 0,
             "multi_groups": multi_groups if part == "Part 7" else 0,
             "ets_target_sec": ets_sec,
-            "audio_supported": spec["skill"] == "listening",
-            "studio_mp3_questions": studio_mp3_count,
+            "audio_supported": spec["skill"] == "listening" and q_count > 0,
+            "ets_mp3_questions": ets_mp3_count,
             "presets": presets_out,
         }
 
@@ -1244,7 +1261,7 @@ def generate_quick_drill(
             q["context_html"] = _clean_quick_drill_context_html(str(q["context_html"]))
         part_counts[q["part"]] += 1
 
-    # Attach answer-free inline audio (Studio MP3 clips + multi-speaker Part 1-4 scripts)
+    # Attach original ETS MP3 audio metadata for Part 2-4 questions
     audio_bank.attach_audio_to_questions(selected_questions, plan_dir)
 
     if is_single_part_mode and target_part is not None:
@@ -1281,7 +1298,7 @@ def generate_quick_drill(
             "balanced": "Đủ các phần (Trộn chuẩn)",
             "weakness": "Củng cố điểm yếu",
             "reading": "Đọc nhanh (Part 5–7)",
-            "listening": "Nghe nhanh (Part 1–4)",
+            "listening": "Nghe nhanh (Part 2–4 ETS)",
         }
         weak_top = analytics_data.get("top_weak_parts") or []
         title = (

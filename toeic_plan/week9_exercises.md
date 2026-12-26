@@ -1,19 +1,17 @@
-# BỘ ĐỀ LUYỆN TẬP TOEIC TUẦN 9 — FILE ĐỀ RIÊNG (51 CÂU)
+# BỘ ĐỀ LUYỆN TẬP TOEIC TUẦN 9 — FILE ĐỀ RIÊNG (36 CÂU)
 
 > **Nguyên tắc làm bài (Lịch Tuần 9: `22/02 – 28/02` theo `study_plan.md`):**
-> - File này **CHỈ CHỨA ĐỀ BÀI (không có đáp án, không có gợi ý, không có transcript Listening)** để bạn bấm giờ làm bài nghiêm túc đúng chuẩn phòng thi.
-> - **Listening Part 4:** Đọc trước 3 câu hỏi và bảng biểu (nếu có) trước khi nghe; **nghe 1 lần liên tục không dừng/tua** (có thể dùng công cụ đọc văn bản TTS tốc độ `1.0×` từ phần transcript ở file đáp án hoặc nhờ người đọc 1 lần duy nhất trước khi mở lời giải). Hết giờ phải chốt toàn bộ đáp án.
+> - File này **CHỈ CHỨA ĐỀ BÀI (không có đáp án, không có gợi ý)** để bạn bấm giờ làm bài nghiêm túc đúng chuẩn phòng thi.
 > - **Reading Part 5 & Part 6:** Bấm đồng hồ đếm ngược nghiêm túc. Hết giờ dừng bút ngay, không kéo dài thời gian.
-> - Sau khi hoàn thành và chốt đáp án, mở file **[Đáp án & Giải thích chi tiết Tuần 9](week9_answers_and_explanations.md)** để chấm điểm, soi transcript và chữa bài chi tiết.
+> - Sau khi hoàn thành và chốt đáp án, mở file **[Đáp án & Giải thích chi tiết Tuần 9](week9_answers_and_explanations.md)** để chấm điểm và chữa bài chi tiết.
 
 ## Bảng cấu trúc & Thời gian bấm giờ Tuần 9
 
 | Phần | Trọng tâm theo `study_plan.md` (Tuần 9: `22/02–28/02`) | Mã câu | Số câu | Thời gian bấm giờ |
 |---|---|---|---:|---|
 | **Phần 1** | **Part 5** — Từ vựng Marketing, Quảng cáo, Khảo sát & Collocation Tính từ–Danh từ | `W9_P5_Q01` – `W9_P5_Q20` | 20 | **8 phút** (~24 giây/câu) |
-| **Phần 2** | **Part 4** — News Report, Public Announcement & Guided Tour (`<10` câu tăng cường; 2 News Reports · 2 Announcements · 1 Guided Tour) | `W9_P4_Q01` – `W9_P4_Q15` | 15 | **8 phút** (nghe **1 lần liên tục**, không tua) |
-| **Phần 3** | **Part 6** — Tốc độ chuẩn ETS (4 đoạn: Memo · Email · Notice · Article) | `W9_P6_Q01` – `W9_P6_Q16` | 16 | **Đúng 9 phút** (34 giây/câu) |
-| **TỔNG** | **Bộ luyện Tuần 9 — 100% biên soạn mới chuẩn ETS** | — | **51** | **25 phút làm bài bấm giờ** |
+| **Phần 2** | **Part 6** — Tốc độ chuẩn ETS (4 đoạn: Memo · Email · Notice · Article) | `W9_P6_Q01` – `W9_P6_Q16` | 16 | **Đúng 9 phút** (34 giây/câu) |
+| **TỔNG** | **Bộ luyện Tuần 9 — 100% câu Reading (Part 5 & Part 6) biên soạn mới chuẩn ETS** | — | **36** | **17 phút làm bài bấm giờ** |
 
 ---
 
@@ -143,135 +141,7 @@
 
 ---
 
-## PHẦN 2 — PART 4: News Report, Public Announcement & Guided Tour (`<10` câu tăng cường)
-*Bấm giờ: **8 phút** (5 bài nói × 3 câu = 15 câu · **nghe 1 lần liên tục, không dừng/tua**)*
-*Hướng dẫn: Trước mỗi bài nói, dành khoảng 10–15 giây đọc lướt 3 câu hỏi và bảng biểu (nếu có). Sau đó nghe bài nói một lần duy nhất và chọn phương án đúng nhất **(A), (B), (C), hoặc (D)**.*
-
-### Bài nói 1 (`W9_P4_Q01` – `W9_P4_Q03`) — News Report #1
-
-**1. [`W9_P4_Q01`]** What is the news report mainly about?
-- (A) The closure of a municipal parking garage
-- (B) The reopening of a renovated building as a food market
-- (C) A city council vote on commercial rent limits
-- (D) A new trade agreement for wool exporters
-
-**2. [`W9_P4_Q02`]** What special benefit is mentioned for Saturday and Sunday visitors?
-- (A) Discounted coupons from all twenty-four vendors
-- (B) Guided walking tours of East Pier
-- (C) Extended evening hours until midnight
-- (D) Complimentary parking nearby
-
-**3. [`W9_P4_Q03`]** What will probably follow the commercial break?
-- (A) An interview with the lead architect
-- (B) A weather forecast for the harbor area
-- (C) A profile of a local bakery owner
-- (D) An announcement of ticket prices for cooking classes
-
----
-
-### Bài nói 2 (`W9_P4_Q04` – `W9_P4_Q06`) — News Report #2
-
-**4. [`W9_P4_Q04`]** What is causing delays on Highway 14?
-- (A) A multi-vehicle traffic collision
-- (B) Heavy rain flooding the exit ramp
-- (C) Maintenance work on an underground pipe
-- (D) Road paving near Oakridge Mall
-
-**5. [`W9_P4_Q05`]** What does the speaker imply when he says, "well, those tickets sold out before seven o'clock"?
-- (A) Listeners will not be able to use the express ferry as an alternative.
-- (B) The ferry service has canceled all morning departures.
-- (C) Ticket prices for the ferry recently decreased.
-- (D) Commuters should arrive at North Dock earlier tomorrow.
-
-**6. [`W9_P4_Q06`]** According to the speaker, what is the quickest way to reach downtown this morning?
-- (A) Boarding a Route 22 commuter bus
-- (B) Riding the Blue Line train
-- (C) Driving along Mill Street
-- (D) Waiting until early afternoon to leave
-
----
-
-### Bài nói 3 (`W9_P4_Q07` – `W9_P4_Q09`) — Public Announcement #1
-
-| Train # | Destination | Scheduled Departure | Platform |
-|---|---|---|---|
-| **402** | Lakeside | 10:15 A.M. | Platform 2 |
-| **415** | Greenfield | 10:30 A.M. | Platform 5 |
-| **428** | Riverport | 10:45 A.M. | Platform 7 |
-| **431** | Brighton | 11:00 A.M. | Platform 9 |
-
-**7. [`W9_P4_Q07`]** Why has a platform change been announced?
-- (A) A train arrived late from Brighton
-- (B) Track repairs are underway near Platform 1
-- (C) Railway staff are checking signal equipment
-- (D) The main ticket office is being renovated
-
-**8. [`W9_P4_Q08`]** Look at the graphic. Which train will depart from Platform 1 today?
-- (A) Train 402
-- (B) Train 415
-- (C) Train 428
-- (D) Train 431
-
-**9. [`W9_P4_Q09`]** What are passengers advised to do before noon?
-- (A) Validate their rail passes at the ticket office
-- (B) Board their trains ten minutes early
-- (C) Move to the lower concourse waiting area
-- (D) Buy refreshments from the station café
-
----
-
-### Bài nói 4 (`W9_P4_Q10` – `W9_P4_Q12`) — Public Announcement #2
-
-**10. [`W9_P4_Q10`]** Where is this announcement most likely being made?
-- (A) At a home and garden retail store
-- (B) At a public botanical park
-- (C) At a neighborhood farmers' market
-- (D) At a furniture manufacturing warehouse
-
-**11. [`W9_P4_Q11`]** What does the speaker mean when she says, "Wait until tomorrow, and those discounts are gone!"?
-- (A) New patio furniture models will arrive tomorrow morning.
-- (B) The store will be closed for inventory tomorrow.
-- (C) Shoppers should buy sale items today before prices return to normal.
-- (D) Clearance merchandise cannot be returned after purchase.
-
-**12. [`W9_P4_Q12`]** According to the announcement, how can shoppers arrange assistance with bulky purchases?
-- (A) By speaking to a staff member in a green apron
-- (B) By filling out a delivery card at the Greenhouse Pavilion
-- (C) By registering at the north loading bay entrance
-- (D) By calling customer service before six o'clock
-
----
-
-### Bài nói 5 (`W9_P4_Q13` – `W9_P4_Q15`) — Guided Tour #1
-
-| Museum Floor | Wing / Exhibition Area | Highlights |
-|---|---|---|
-| **Floor 1** | Boatbuilding Hall | Historic wooden fishing vessels |
-| **Floor 2** | Navigation Gallery | Antique compasses & sea charts |
-| **Floor 3** | Lighthouse Archive | Glass lenses & coastal photography |
-| **Floor 4** | Harbor Observation Deck | Panoramic port view & café |
-
-**13. [`W9_P4_Q13`]** What does the speaker ask listeners to do before the tour starts?
-- (A) Store bulky bags in the lobby lockers
-- (B) Tune their headsets to a specific channel
-- (C) Pick up printed museum maps at the desk
-- (D) Turn off camera flashes inside the galleries
-
-**14. [`W9_P4_Q14`]** Look at the graphic. Which floor is currently inaccessible to visitors?
-- (A) Floor 1
-- (B) Floor 2
-- (C) Floor 3
-- (D) Floor 4
-
-**15. [`W9_P4_Q15`]** What will the group probably do immediately after this introduction?
-- (A) Visit the museum café for refreshments
-- (B) Watch a documentary about local shipwrights
-- (C) Take the elevator to the second floor
-- (D) Examine a historic wooden boat
-
----
-
-## PHẦN 3 — PART 6: Tốc độ chuẩn ETS (16 câu / đúng 9 phút = 34 giây/câu)
+## PHẦN 2 — PART 6: Tốc độ chuẩn ETS (16 câu / đúng 9 phút = 34 giây/câu)
 *Bấm giờ: **Đúng 9 phút** (4 đoạn × 4 câu = 16 câu · mục tiêu mỗi đoạn tối đa **2 phút 15 giây**)*
 *Hướng dẫn: Đọc từng đoạn văn dưới đây và chọn từ, cụm từ hoặc câu tốt nhất **(A), (B), (C), hoặc (D)** cho mỗi chỗ trống.*
 
@@ -432,4 +302,4 @@
 
 ---
 
-*Hết đề Tuần 9 (51 câu). Sau khi bấm giờ xong và chốt toàn bộ đáp án, mở file **[Đáp án & Giải thích chi tiết Tuần 9](week9_answers_and_explanations.md)** để chấm bài, đọc transcript Part 4 và nạp câu sai vào hệ thống lặp lại ngắt quãng.*
+*Hết đề Tuần 9 (36 câu Reading). Sau khi bấm giờ xong và chốt toàn bộ đáp án, mở file **[Đáp án & Giải thích chi tiết Tuần 9](week9_answers_and_explanations.md)** để chấm bài và nạp câu sai vào hệ thống lặp lại ngắt quãng.*

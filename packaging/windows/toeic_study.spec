@@ -29,6 +29,7 @@ a = Analysis(
     binaries=[],
     datas=datas,
     hiddenimports=[
+        "toeic_ota_loader",
         "toeic_web.analytics",
         "toeic_web.audio_bank",
         "toeic_web.backup",
@@ -40,6 +41,7 @@ a = Analysis(
         "toeic_web.server",
         "toeic_web.sr_bridge",
         "toeic_web.sr_engine",
+        "toeic_web.translator",
         "toeic_web.vocab",
         "webview",
         "webview.platforms.edgechromium",

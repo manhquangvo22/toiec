@@ -1,8 +1,8 @@
-# ĐÁP ÁN, TRANSCRIPT & GIẢI THÍCH CHI TIẾT TUẦN 10 — BỘ ĐỀ KIỂM TRA TỔNG HỢP CUỐI GIAI ĐOẠN 2 (61 CÂU)
+# ĐÁP ÁN & GIẢI THÍCH CHI TIẾT TUẦN 10 — BỘ ĐỀ KIỂM TRA TỔNG HỢP READING CUỐI GIAI ĐOẠN 2 (46 CÂU)
 
-> **Xác minh chất lượng chuẩn ETS:** Toàn bộ **61/61 câu** (Tuần 10: `01/03–07/03` — Phase-2 Capstone Test theo `study_plan.md`) được giải độc lập 100% từ đề bài gốc, kiểm chứng duy nhất một đáp án đúng không gây tranh cãi, đối chiếu sát từng phương án nhiễu và trích dẫn nguyên văn 100% cho các câu *Hàm ý* và *Bảng biểu* của Part 4.
-> - File đề bài riêng (không có đáp án & không có transcript): **[week10_exercises.md](week10_exercises.md)**
-> - **Hướng dẫn nghe chuẩn phòng thi cho Part 4:** Nếu bạn dùng công cụ TTS (giọng Anh–Mỹ tốc độ `1.0×`) hoặc nhờ người đọc hộ, chỉ đọc riêng 5 khối **Transcript tiếng Anh** bên dưới **đúng 1 lần liên tục** (không nhìn chữ trước khi nghe). Sau khi khoanh chốt trọn bộ 61 câu, mở file này để chấm điểm, soi paraphrase và nạp lỗi sai vào `toeic-error-tracker`.
+> **Xác minh chất lượng chuẩn ETS:** Toàn bộ **46/46 câu** (`30` câu Part 5 + `16` câu Part 6 — Tuần 10: `01/03–07/03` — Phase-2 Capstone Reading Test theo `study_plan.md`) được giải độc lập 100% từ đề bài gốc, kiểm chứng duy nhất một đáp án đúng không gây tranh cãi và đối chiếu sát từng phương án nhiễu.
+> - File đề bài riêng (không có đáp án): **[week10_exercises.md](week10_exercises.md)**
+> - Sau khi khoanh chốt trọn bộ 46 câu, mở file này để chấm điểm, đối chiếu tiêu chí đạt Giai đoạn 2 và nạp lỗi sai vào `toeic-error-tracker`.
 
 ---
 
@@ -12,10 +12,8 @@
   1. **A** · 2. **C** · 3. **B** · 4. **D** · 5. **A** · 6. **D** · 7. **A** · 8. **B** · 9. **C** · 10. **B** · 11. **A** · 12. **D** · 13. **B** · 14. **C** · 15. **B** · 16. **D** · 17. **A** · 18. **C** · 19. **A** · 20. **B** · 21. **C** · 22. **C** · 23. **D** · 24. **B** · 25. **D** · 26. **C** · 27. **A** · 28. **B** · 29. **C** · 30. **D**
 - **PHẦN 2 — Full Part 6 Tốc độ chuẩn (16 câu · `W10_P6_Q01`–`W10_P6_Q16`):**
   1. **B** · 2. **D** · 3. **A** · 4. **C** · 5. **D** · 6. **A** · 7. **C** · 8. **B** · 9. **C** · 10. **A** · 11. **D** · 12. **B** · 13. **C** · 14. **B** · 15. **D** · 16. **A**
-- **PHẦN 3 — Part 4 Tổng hợp: Telephone Message, Meeting & Graphic Talk (15 câu · `W10_P4_Q01`–`W10_P4_Q15`):**
-  1. **B** · 2. **C** · 3. **D** · 4. **B** · 5. **C** · 6. **B** · 7. **C** · 8. **A** · 9. **D** · 10. **B** · 11. **D** · 12. **A** · 13. **A** · 14. **A** · 15. **D**
 
-*(Phân bổ đáp án cân bằng toàn bộ 61 câu: **15 A · 16 B · 15 C · 15 D**.)*
+*(Phân bổ đáp án cân bằng toàn bộ 46 câu: **11 A · 12 B · 12 C · 11 D**.)*
 
 ---
 
@@ -548,213 +546,6 @@
 
 ---
 
-### PHẦN 3 — PART 4 TỔNG HỢP: TELEPHONE MESSAGE, MEETING & GRAPHIC TALK (15 CÂU)
-
-### Bài nói 1 (W10_P4_Q01–Q03) — Transcript
-
-- **Bối cảnh:** Marco Silva (nhân viên tiệm bánh và dịch vụ tiệc Cedar Lane Bakery and Catering) để lại tin nhắn thoại cho cô Halvorsen tại một công ty kiến trúc về việc đổi món tráng miệng do nhà cung cấp giao nguyên liệu trễ và đề nghị giao hàng sớm hơn.
-- **Transcript gốc (113 từ):**
-  > Hello, Ms. Halvorsen. This is Marco Silva calling from Cedar Lane Bakery and Catering about tomorrow's client luncheon at your architecture firm. I'm calling because we need to make a small adjustment to your dessert order. Unfortunately, our supplier's shipment of fresh raspberries was delayed in transit this morning, so our bakers cannot prepare the raspberry tarts you requested. Instead, we can substitute lemon pastries for all forty guests, and your invoice total will stay the same. Also, since your building's service elevator is reserved after eleven-thirty, we'd like to bring the food at eleven instead of eleven-forty-five. Could you call back to confirm that earlier delivery time works for your staff? Thanks.
-- **Dịch nghĩa tiếng Việt:**
-  > Xin chào cô Halvorsen. Tôi là Marco Silva gọi từ Cedar Lane Bakery and Catering liên quan đến bữa tiệc trưa tiếp khách ngày mai tại công ty kiến trúc của cô. Tôi gọi vì chúng tôi cần thực hiện một điều chỉnh nhỏ đối với đơn hàng tráng miệng của cô. Không may là lô hàng quả mâm xôi tươi của nhà cung cấp chúng tôi đã bị chậm trễ trên đường vận chuyển sáng nay, nên các thợ làm bánh của chúng tôi không thể làm món bánh tart mâm xôi như cô yêu cầu. Thay vào đó, chúng tôi có thể đổi sang bánh ngọt chanh cho toàn bộ bốn mươi khách, và tổng hóa đơn của cô sẽ giữ nguyên không đổi. Ngoài ra, vì thang máy chở hàng trong tòa nhà của cô đã được đặt kín sau 11 giờ 30, chúng tôi muốn mang đồ ăn tới lúc 11 giờ thay vì 11 giờ 45. Cô có thể gọi lại để xác nhận khung giờ giao sớm hơn đó có phù hợp với nhân viên của cô không? Cảm ơn cô.
-
-#### 1. `W10_P4_Q01` — Đáp án đúng: **(B) To report a change affecting a food order**
-- **Dạng câu:** Part 4 — Mục đích cuộc gọi (Main Purpose — Telephone Message)
-- **Dịch nghĩa:** Tại sao người nói lại gọi điện? — *(B) Để báo cáo một sự thay đổi ảnh hưởng đến đơn đặt đồ ăn.*
-- **Giải thích đáp án đúng:** Ngay câu thứ ba (10 giây đầu), người gọi nêu thẳng lý do: *"I'm calling because we need to make **a small adjustment to your dessert order**."* Cụm `make a small adjustment to your dessert order` được paraphrase trực tiếp thành **`report a change affecting a food order`**.
-- **Loại trừ phương án nhiễu:**
-  - **(A) `To confirm a catering invoice payment`:** Bẫy lặp từ *"invoice"* — người gọi chỉ trấn an rằng tổng hóa đơn giữ nguyên (`your invoice total will stay the same`), hoàn toàn không gọi để xác nhận thanh toán.
-  - **(C) `To advertise a new bakery location`:** Bẫy lặp từ *"Bakery"* — đó là tên đơn vị người gọi (`Cedar Lane Bakery and Catering`), không phải quảng cáo chi nhánh mới.
-  - **(D) `To reschedule an architectural site visit`:** Bẫy lặp từ *"architecture"* — cô Halvorsen làm ở công ty kiến trúc (`at your architecture firm`) và đang tổ chức tiệc trưa tiếp khách (`client luncheon`), không phải dời lịch khảo sát công trình.
-- **Bẫy / Mẹo ghi nhớ:** Ở dạng Telephone Message, câu hỏi *Why is the speaker calling?* 95% nằm ngay sau tín hiệu **`I'm calling because / calling about / calling to let you know...`** trong 2–3 câu đầu tiên!
-
-#### 2. `W10_P4_Q02` — Đáp án đúng: **(C) A vendor shipment of ingredients was delayed.**
-- **Dạng câu:** Part 4 — Chi tiết nguyên nhân (Detail / Cause — Paraphrase)
-- **Dịch nghĩa:** Điều gì đã gây ra sự cố thực đơn? — *(C) Một lô hàng nguyên liệu từ nhà cung cấp bị chậm trễ.*
-- **Giải thích đáp án đúng:** Transcript nêu trực tiếp nguyên nhân ngay sau từ tín hiệu `Unfortunately`: *"our **supplier's shipment of fresh raspberries was delayed** in transit this morning, so our bakers cannot prepare the raspberry tarts."* Hai cặp paraphrase chuẩn ETS xuất hiện cùng lúc: **`supplier` ↔ `vendor`** và **`fresh raspberries` ↔ `ingredients`**.
-- **Loại trừ phương án nhiễu:**
-  - **(A) `A kitchen oven stopped working unexpectedly.`:** Thông tin không hề có trong bài (bẫy suy diễn theo bối cảnh tiệm bánh).
-  - **(B) `The firm increased its guest count at the last minute.`:** Bẫy liên tưởng từ cụm *"all forty guests"* — số lượng 40 khách giữ nguyên, không hề tăng vào phút chót.
-  - **(D) `The baker misread the original order form.`:** Bẫy lặp từ *"bakers"* và *"order"* — thợ bánh không đọc nhầm đơn mà do thiếu quả mâm xôi tươi.
-- **Bẫy / Mẹo ghi nhớ:** ETS cực kỳ thích thay tên nguyên liệu cụ thể (`fresh raspberries`, `flour`, `olive oil`) bằng danh từ bao quát **`ingredients`**, và đổi **`supplier`** thành **`vendor`**!
-
-#### 3. `W10_P4_Q03` — Đáp án đúng: **(D) Verify an earlier arrival time for the delivery**
-- **Dạng câu:** Part 4 — Yêu cầu hành động (Request / Next Action)
-- **Dịch nghĩa:** Người nói yêu cầu cô Halvorsen làm gì? — *(D) Xác nhận khung giờ giao hàng đến sớm hơn.*
-- **Giải thích đáp án đúng:** Hai câu cuối nêu rõ điều chỉnh giờ giao (`bring the food at eleven instead of eleven-forty-five`) và lời đề nghị: *"Could you call back to **confirm that earlier delivery time** works for your staff?"* Động từ **`confirm`** được paraphrase chuẩn xác thành **`verify`**, và **`earlier delivery time`** = **`earlier arrival time for the delivery`**.
-- **Loại trừ phương án nhiễu:**
-  - **(A) `Submit a written complaint to the supplier`:** Bẫy lặp từ *"supplier"* — không hề yêu cầu khách gửi đơn khiếu nại nhà cung cấp.
-  - **(B) `Pick up the desserts directly from the bakery`:** Sai ngược chủ thể — bên tiệm bánh vẫn trực tiếp mang đồ ăn tới (`we'd like to bring the food`), không yêu cầu khách tự đến lấy.
-  - **(C) `Pay an additional fee for elevator access`:** Bẫy lặp từ *"elevator"* — bài chỉ nói thang máy chở hàng kín lịch sau 11:30 nên cần giao sớm, không hề phát sinh thêm phí.
-- **Bẫy / Mẹo ghi nhớ:** Câu yêu cầu người nghe luôn rơi vào **câu hỏi lịch sự cuối tin nhắn** (`Could you call back to confirm... / Please let me know...`) và hay đổi **`confirm` ↔ `verify`**!
-
----
-
-### Bài nói 2 (W10_P4_Q04–Q06) — Transcript
-
-- **Bối cảnh:** Carla Bennett (nhân viên nhà in MetroPrint Solutions) gọi điện cho Trevor (bộ phận tiếp thị) báo sự cố ảnh bị mờ trên bản in thử tờ gấp hội chợ thương mại và hướng dẫn gửi lại tệp độ phân giải cao.
-- **Transcript gốc (117 từ):**
-  > Hi, Trevor. This is Carla Bennett at MetroPrint Solutions calling about your marketing team's trade expo brochures. Our press operator printed the test proofs this morning, and although the paper color and fold look great, several product images inside came out quite fuzzy because they're low-resolution files. We'll need you to replace those pictures and send a high-resolution version before two o'clock tomorrow afternoon so we can finish the print run in time for Monday's expo. After all, **we're already booked solid on Friday afternoon**. Please don't send the revised PDF by email, as large files often fail to go through. Instead, upload it directly through our online client portal. Call me if you have any questions.
-- **Dịch nghĩa tiếng Việt:**
-  > Chào Trevor. Tôi là Carla Bennett tại MetroPrint Solutions gọi về các tờ gấp hội chợ thương mại của nhóm tiếp thị bên bạn. Thợ vận hành máy in của chúng tôi đã in các bản thử sáng nay, và mặc dù màu giấy và nếp gấp trông rất ổn, một vài hình ảnh sản phẩm bên trong bị in ra khá nhòe vì đó là các tệp độ phân giải thấp. Chúng tôi sẽ cần bạn thay các bức ảnh đó và gửi bản độ phân giải cao trước 2 giờ chiều mai để chúng tôi có thể hoàn tất lượt in kịp cho hội chợ thứ Hai. Xét cho cùng, **chúng tôi đã kín lịch hoàn toàn vào chiều thứ Sáu rồi**. Xin đừng gửi tệp PDF đã sửa qua email, vì các tệp dung lượng lớn thường không thể gửi tới được. Thay vào đó, hãy tải nó lên trực tiếp qua cổng khách hàng trực tuyến của chúng tôi. Gọi tôi nếu bạn có bất kỳ thắc mắc nào nhé.
-
-#### 4. `W10_P4_Q04` — Đáp án đúng: **(B) Several product photographs appeared blurry.**
-- **Dạng câu:** Part 4 — Chi tiết sự cố (Detail / Problem — Paraphrase)
-- **Dịch nghĩa:** Nhà in đã phát hiện vấn đề gì trên các bản in thử tờ gấp? — *(B) Một vài bức ảnh sản phẩm trông bị mờ.*
-- **Giải thích đáp án đúng:** Transcript nêu trực tiếp sau liên từ nhượng bộ `although`: *"**several product images** inside **came out quite fuzzy** because they're low-resolution files."* Cặp paraphrase chuẩn ETS: **`product images` ↔ `product photographs`**, và **`came out quite fuzzy` ↔ `appeared blurry`**.
-- **Loại trừ phương án nhiễu:**
-  - **(A) `An outdated room number was printed on the back.`:** Không hề đề cập số phòng hay mặt sau tờ gấp.
-  - **(C) `The brochures were folded in the wrong direction.`:** **Bẫy trái ngược từ mệnh đề `although`!** Transcript nói rõ *"although the paper color and **fold look great**"* — nếp gấp hoàn toàn đẹp, không bị gấp sai.
-  - **(D) `The paper stock was unavailable in the requested color.`:** **Bẫy trái ngược!** Màu giấy hoàn toàn đạt chuẩn (`the paper color ... look great`), không bị hết hàng.
-- **Bẫy / Mẹo ghi nhớ:** Khi nghe mệnh đề **`although A looks great, B ...`**, mọi yếu tố nằm trong vế `although` (`paper color`, `fold`) đều là **bẫy phương án nhiễu** — sự cố thật luôn nằm ở mệnh đề chính phía sau!
-
-#### 5. `W10_P4_Q05` — Đáp án đúng: **(C) There will not be enough time to print the brochures if the revised file is sent late.**
-- **Dạng câu:** Part 4 — Hàm ý câu nói (Implied Meaning)
-- **Dịch nghĩa:** Người nói ngụ ý gì khi nói *"chúng tôi đã kín lịch hoàn toàn vào chiều thứ Sáu rồi"*? — *(C) Sẽ không có đủ thời gian để in tờ gấp nếu tệp chỉnh sửa bị gửi muộn.*
-- **Giải thích đáp án đúng:** Đặt câu trích dẫn sát ngay câu phía trước: *"We'll need you to replace those pictures and send a high-resolution version **before two o'clock tomorrow afternoon so we can finish the print run in time for Monday's expo**. After all, **we're already booked solid on Friday afternoon**."* Cụm thành ngữ **`booked solid`** nghĩa là "kín lịch hoàn toàn, không còn khung giờ trống". Cô nói câu này để **nhấn mạnh tính cấp bách của hạn chót 2 giờ chiều mai**: nếu Trevor gửi trễ, nhà in sẽ không thể đẩy sang chiều thứ Sáu để in kịp cho hội chợ thứ Hai.
-- **Loại trừ phương án nhiễu:**
-  - **(A) `The print shop will close early on Friday for staff training.`:** Sai nghĩa của `booked solid` — nhà in đang làm việc hết công suất cho đơn hàng khác, không phải đóng cửa sớm để đào tạo.
-  - **(B) `She wants Trevor to visit the shop in person on Friday morning.`:** Không hề yêu cầu gặp trực tiếp (cô hướng dẫn tải tệp trực tuyến).
-  - **(D) `The marketing team should postpone its trade expo until next month.`:** Suy diễn vô căn cứ — cô đang cố hoàn tất kịp cho hội chợ thứ Hai (`in time for Monday's expo`), không khuyên dời hội chợ.
-- **Bẫy / Mẹo ghi nhớ:** Gặp câu hỏi **Implied Meaning**, bám chắc **câu ngay trước câu trích** chứa hạn chót/lý do (`before 2:00 tomorrow ... so we can finish in time`) và thuộc thành ngữ công sở **`be booked solid`** (= hoàn toàn kín lịch).
-
-#### 6. `W10_P4_Q06` — Đáp án đúng: **(B) By submitting it through an online platform**
-- **Dạng câu:** Part 4 — Chi tiết phương thức / Hướng dẫn (Detail — Contrast `Please don't ... Instead`)
-- **Dịch nghĩa:** Trevor nên gửi tài liệu đã cập nhật bằng cách nào? — *(B) Bằng cách nộp nó thông qua một nền tảng trực tuyến.*
-- **Giải thích đáp án đúng:** Câu hướng dẫn chốt quy trình ngay sau từ chuyển hướng `Instead`: *"Instead, **upload it directly through our online client portal**."* Cụm **`upload it ... through our online client portal`** được paraphrase thành **`submitting it through an online platform`**.
-- **Loại trừ phương án nhiễu:**
-  - **(A) `By dropping off a USB drive at the shop`:** Không đề cập ổ USB hay việc đến tận cửa hàng.
-  - **(C) `By attaching it to a reply email`:** **Bẫy phủ định kinh điển!** Người nói cấm rõ ràng ngay câu trước: *"Please **don't** send the revised PDF by email, as large files often fail to go through."*
-  - **(D) `By faxing a marked-up paper copy`:** Không hề nhắc đến máy fax hay bản giấy.
-- **Bẫy / Mẹo ghi nhớ:** Cực kỳ tỉnh táo trước câu phủ định **`Please don't [cách A]... Instead, [cách B]`** — ETS cố tình đọc `email` trước để bẫy thí sinh mất tập trung, còn đáp án thật luôn nằm sau **`Instead`**!
-
----
-
-### Bài nói 3 (W10_P4_Q07–Q09) — Transcript
-
-- **Bối cảnh:** Devon Morales (kỹ thuật viên sửa chữa thiết bị y tế tại MedTech Repair Services) để lại tin nhắn cho bác sĩ Kapoor ở phòng khám nha khoa sau khi chẩn đoán mã lỗi của máy chụp X-quang kỹ thuật số.
-- **Transcript gốc (117 từ):**
-  > Good morning, Dr. Kapoor. This is Devon Morales from MedTech Repair Services calling about your dental clinic's digital X-ray scanner. Your receptionist emailed me the error code earlier today, and after running diagnostics on the log, I have good news. The shutdown is only caused by a worn power cable, not a damaged imaging sensor. That's a huge relief, because replacing a sensor requires hours of recalibration, whereas swapping out a cable is a quick, straightforward twenty-minute fix. I carry a spare cable in my service van, so I can stop by at two-thirty this afternoon. Before I arrive, please make sure the examination room is completely empty of patients so I can start right away. Thanks.
-- **Dịch nghĩa tiếng Việt:**
-  > Chào buổi sáng bác sĩ Kapoor. Tôi là Devon Morales từ MedTech Repair Services gọi về máy chụp X-quang kỹ thuật số tại phòng khám nha khoa của bác sĩ. Lễ tân của bác sĩ đã gửi email cho tôi mã lỗi sớm nay, và sau khi chạy chẩn đoán nhật ký lỗi, tôi có tin tốt. Tình trạng tắt máy chỉ là do dây cáp nguồn bị mòn, chứ không phải hỏng cảm biến hình ảnh. Thật là nhẹ nhõm, vì thay cảm biến cần nhiều giờ hiệu chuẩn lại, trong khi thay dây cáp chỉ là một thao tác sửa chữa nhanh gọn, đơn giản mất hai mươi phút. Tôi có sẵn dây cáp dự phòng trên xe công vụ, nên tôi có thể ghé qua lúc 2 giờ 30 chiều nay. Trước khi tôi tới, vui lòng đảm bảo phòng khám hoàn toàn không có bệnh nhân để tôi có thể bắt tay làm ngay. Cảm ơn bác sĩ.
-
-#### 7. `W10_P4_Q07` — Đáp án đúng: **(C) An equipment repair technician**
-- **Dạng câu:** Part 4 — Danh tính / Nghề nghiệp người nói (Speaker Identity)
-- **Dịch nghĩa:** Người nói rất có thể là ai? — *(C) Một kỹ thuật viên sửa chữa thiết bị.*
-- **Giải thích đáp án đúng:** Ngay câu giới thiệu cùng chuỗi hành động chuyên môn xuyên suốt bài khóa chặt nghề nghiệp: **`MedTech Repair Services`**, **`running diagnostics on the log`**, **`carry a spare cable in my service van`**, và **`twenty-minute fix`**. Rõ ràng người gọi là một kỹ thuật viên sửa chữa thiết bị y tế.
-- **Loại trừ phương án nhiễu:**
-  - **(A) `A dental clinic receptionist`:** Bẫy lặp từ *"dental clinic"* và *"receptionist"* — lễ tân phòng khám nha khoa là người đã gửi email mã lỗi **cho** người nói (`Your receptionist emailed me`), không phải chính người nói.
-  - **(B) `A medical warehouse dispatcher`:** Sai vai trò — anh ta có sẵn dây cáp trên xe công vụ và đích thân đến tận nơi sửa máy, không phải nhân viên điều phối kho hàng.
-  - **(D) `A hospital insurance specialist`:** Không có bất kỳ chi tiết nào liên quan đến bảo hiểm hay bệnh viện.
-- **Bẫy / Mẹo ghi nhớ:** Để không dính bẫy *"Your receptionist..."*, luôn phân biệt **người gọi (`This is [Tên] from [Công ty]`)** với **bên thứ ba được nhắc tới (`Your receptionist...`)**!
-
-#### 8. `W10_P4_Q08` — Đáp án đúng: **(A) The repair will be less complicated than a sensor replacement.**
-- **Dạng câu:** Part 4 — Chi tiết lý do cảm xúc (Detail / Reason — Paraphrase)
-- **Dịch nghĩa:** Tại sao người nói lại cảm thấy nhẹ nhõm về kết quả chẩn đoán? — *(A) Việc sửa chữa sẽ ít phức tạp hơn so với việc thay cảm biến.*
-- **Giải thích đáp án đúng:** Ngay sau cụm tín hiệu cảm xúc `That's a huge relief`, người nói giải thích rõ ràng: *"**because replacing a sensor requires hours of recalibration, whereas swapping out a cable is a quick, straightforward twenty-minute fix.**"* Cụm `quick, straightforward twenty-minute fix` đối lập với `requires hours of recalibration` được paraphrase chuẩn xác thành **`less complicated than a sensor replacement`**.
-- **Loại trừ phương án nhiễu:**
-  - **(B) `The scanner is still covered under an extended warranty.`:** Không hề nhắc đến chế độ bảo hành mở rộng.
-  - **(C) `The clinic already keeps backup cables in storage.`:** **Bẫy đánh tráo địa điểm/chủ sở hữu!** Dây cáp dự phòng nằm trên **xe công vụ của kỹ thuật viên** (`I carry a spare cable in my service van`), không phải trong kho của phòng khám.
-  - **(D) `Another technician can handle the problem remotely.`:** Sai hoàn toàn — chính người nói sẽ trực tiếp ghé phòng khám lúc 2:30 chiều để thay cáp (`stop by at two-thirty`).
-- **Bẫy / Mẹo ghi nhớ:** Khi câu hỏi có tính từ cảm xúc (`Why is the speaker relieved / pleased / concerned?`), hãy căng tai bắt đúng cụm biểu cảm tương ứng trong bài (**`That's a huge relief, because...`**) — câu ngay sau `because` chính là đáp án!
-
-#### 9. `W10_P4_Q09` — Đáp án đúng: **(D) Keep the examination room unoccupied**
-- **Dạng câu:** Part 4 — Yêu cầu hành động trước một mốc giờ (Request / Action before time)
-- **Dịch nghĩa:** Người nói yêu cầu bác sĩ Kapoor làm gì trước 2 giờ 30 chiều? — *(D) Giữ cho phòng khám không có người sử dụng.*
-- **Giải thích đáp án đúng:** Hai câu cuối liên kết chặt mốc giờ `two-thirty this afternoon` với yêu cầu: *"Before I arrive, please make sure **the examination room is completely empty of patients** so I can start right away."* Cụm **`completely empty of patients`** được paraphrase cực chuẩn thành **`unoccupied`**.
-- **Loại trừ phương án nhiễu:**
-  - **(A) `Send the scanner's error code by email`:** **Bẫy thì quá khứ (việc đã làm rồi)!** Lễ tân đã gửi email mã lỗi từ sáng sớm rồi (`emailed me the error code earlier today`), không cần làm lại trước 2:30.
-  - **(B) `Purchase a replacement imaging sensor`:** Sai sự thật — cảm biến không hề hỏng (`not a damaged imaging sensor`), nên không cần mua thay thế.
-  - **(C) `Move the X-ray machine to the reception area`:** Không hề yêu cầu di chuyển máy chụp X-quang ra khu lễ tân.
-- **Bẫy / Mẹo ghi nhớ:** Thuộc ngay cặp paraphrase chuyên dụng về phòng ốc trong TOEIC: **`empty of patients / clear / free / no one inside` ↔ `unoccupied / vacant`**, và luôn kiểm tra xem hành động trong phương án nhiễu là **việc đã xong** (`emailed earlier today`) hay **việc cần làm tới đây**!
-
----
-
-### Bài nói 4 (W10_P4_Q10–Q12) — Transcript
-
-- **Bối cảnh:** Nữ giám đốc vận hành bán lẻ báo cáo trong cuộc họp nội bộ về kết quả chương trình thí điểm tính năng tự thanh toán trên di động tại chi nhánh Riverside và định hướng mở rộng.
-- **Transcript gốc (117 từ):**
-  > Thanks for joining our retail operations meeting. First, I want to share the results from our mobile self-checkout pilot at the Riverside branch. Over the past month, the app cut average checkout wait times by forty percent during busy evening hours, and shoppers loved paying directly from their phones. However, several customers noted that the text on the payment screen was too small to read comfortably, so our developer is enlarging the font next week. I know many of you want to launch this feature across all twenty stores immediately, but **let's walk before we run**. We'll expand to just three more branches next month before considering a nationwide rollout. Next, let's review our autumn inventory schedule.
-- **Dịch nghĩa tiếng Việt:**
-  > Cảm ơn mọi người đã tham gia cuộc họp vận hành bán lẻ của chúng ta. Đầu tiên, tôi muốn chia sẻ kết quả từ chương trình thí điểm tự thanh toán trên di động tại chi nhánh Riverside. Trong tháng vừa qua, ứng dụng đã cắt giảm bốn mươi phần trăm thời gian chờ thanh toán trung bình vào các khung giờ cao điểm buổi tối, và người mua sắm rất thích việc thanh toán trực tiếp từ điện thoại của họ. Tuy nhiên, một số khách hàng phản ánh rằng chữ trên màn hình thanh toán quá nhỏ để đọc thoải mái, vì vậy nhà phát triển của chúng ta sẽ phóng to cỡ chữ vào tuần tới. Tôi biết nhiều người trong các bạn muốn triển khai tính năng này trên toàn bộ hai mươi cửa hàng ngay lập tức, nhưng **hãy đi trước khi chạy**. Chúng ta sẽ chỉ mở rộng thêm ba chi nhánh nữa vào tháng tới trước khi cân nhắc triển khai trên toàn quốc. Tiếp theo, hãy cùng rà soát lịch hàng tồn kho mùa thu của chúng ta.
-
-#### 10. `W10_P4_Q10` — Đáp án đúng: **(B) Customers spent less time waiting to pay.**
-- **Dạng câu:** Part 4 — Chi tiết kết quả tích cực (Detail / Positive Outcome — Paraphrase)
-- **Dịch nghĩa:** Một kết quả tích cực của chương trình thí điểm tại chi nhánh Riverside là gì? — *(B) Khách hàng mất ít thời gian chờ thanh toán hơn.*
-- **Giải thích đáp án đúng:** Transcript nêu rõ kết quả tích cực đầu tiên: *"the app **cut average checkout wait times by forty percent** during busy evening hours."* Cụm **`cut average checkout wait times`** được paraphrase trực tiếp thành **`spent less time waiting to pay`**.
-- **Loại trừ phương án nhiễu:**
-  - **(A) `Store clerks worked fewer evening shifts.`:** Bẫy lặp từ *"evening"* — bài chỉ nhắc đến `busy evening hours` (giờ cao điểm buổi tối đông khách), không hề nói nhân viên làm ít ca tối hơn.
-  - **(C) `Autumn inventory arrived ahead of schedule.`:** Bẫy lặp từ *"autumn inventory"* — đó chỉ là nội dung họp tiếp theo ở câu cuối (`Next, let's review our autumn inventory schedule`), không phải kết quả thí điểm.
-  - **(D) `Phone sales increased by forty percent.`:** **Bẫy ghép hai mảnh từ rời!** Con số `forty percent` là mức **giảm thời gian chờ thanh toán**, còn `phones` là phương tiện khách dùng để thanh toán (`paying directly from their phones`), hoàn toàn không phải doanh số bán điện thoại tăng 40%!
-- **Bẫy / Mẹo ghi nhớ:** Cảnh giác tuyệt đối với kiểu bẫy **"ghép số đúng vào danh từ sai"** (`forty percent` + `phones` → `Phone sales increased by 40%`)! Luôn gắn chặt con số với đúng động từ đi kèm (`cut wait times by 40%`).
-
-#### 11. `W10_P4_Q11` — Đáp án đúng: **(D) Words on the checkout display were difficult to see.**
-- **Dạng câu:** Part 4 — Chi tiết vấn đề / Phản hồi khách hàng (Detail — Contrast `However`)
-- **Dịch nghĩa:** Một số người mua sắm đã nêu lên lo ngại gì về tính năng di động? — *(D) Chữ trên màn hình thanh toán khó nhìn.*
-- **Giải thích đáp án đúng:** Ngay sau từ chuyển mạch tương phản **`However`**, người nói trích phản hồi tiêu cực: *"several customers noted that **the text on the payment screen was too small to read comfortably**."* Ba lớp paraphrase chuẩn mực ETS: **`text` ↔ `words`**, **`payment screen` ↔ `checkout display`**, và **`too small to read comfortably` ↔ `difficult to see`**.
-- **Loại trừ phương án nhiễu:**
-  - **(A) `The Wi-Fi signal near the registers was unstable.`:** Không hề đề cập tín hiệu Wi-Fi (bẫy kiến thức ngoài về ứng dụng tại cửa hàng).
-  - **(B) `Scanning barcodes took too many steps.`:** Không có thông tin về việc quét mã vạch nhiều bước.
-  - **(C) `Discount coupons could not be applied automatically.`:** Không đề cập phiếu giảm giá.
-- **Bẫy / Mẹo ghi nhớ:** Khi câu hỏi hỏi về **mặt hạn chế/lo ngại** (`concern / complaint / drawback`), đợi ngay từ chuyển mạch **`However / Unfortunately / One issue was...`** và chuẩn bị tâm thế nhận diện từ đồng nghĩa (`text ↔ words`, `screen ↔ display`).
-
-#### 12. `W10_P4_Q12` — Đáp án đúng: **(A) The company should expand the feature gradually instead of all at once.**
-- **Dạng câu:** Part 4 — Hàm ý thành ngữ (Implied Meaning — Idiom)
-- **Dịch nghĩa:** Người nói có ý gì khi nói *"hãy đi trước khi chạy"* (`let's walk before we run`)? — *(A) Công ty nên mở rộng tính năng dần dần thay vì đồng loạt cùng lúc.*
-- **Giải thích đáp án đúng:** Thành ngữ **`walk before you run`** mang nghĩa bóng "làm từng bước vững chắc trước khi tiến nhanh/làm lớn". Câu ngay trước và ngay sau giải thích thẳng ý này: *"launch this feature **across all twenty stores immediately**, but **let's walk before we run**. We'll **expand to just three more branches next month before considering a nationwide rollout**."* → Mở rộng từng bước (thêm 3 chi nhánh trước) thay vì ồ ạt cả 20 cửa hàng ngay lập tức.
-- **Loại trừ phương án nhiễu:**
-  - **(B) `Employees should test the app while walking through the aisles.`:** **Bẫy dịch nghĩa đen của thành ngữ!** Tự chế hành động "đi bộ dọc lối đi" dựa trên từ `walk`, sai hoàn toàn ý nghĩa giao tiếp.
-  - **(C) `Store managers must finish reviewing autumn inventory before leaving.`:** Bẫy lặp từ câu cuối (`autumn inventory`), không liên quan tới thành ngữ `let's walk before we run`.
-  - **(D) `The developer should cancel the mobile checkout project permanently.`:** Trái ngược hoàn toàn — công ty vẫn mở rộng thêm 3 chi nhánh tháng tới và tiến tới toàn quốc, không hề hủy dự án.
-- **Bẫy / Mẹo ghi nhớ:** Với mọi câu hỏi **Implied Meaning chứa thành ngữ**, **gạch ngay phương án dịch nghĩa đen** (`walk` → `walking through the aisles`) và đọc câu giải thích đi liền ngay sau thành ngữ để chốt đáp án 100%!
-
----
-
-### Bài nói 5 (W10_P4_Q13–Q15) — Transcript
-
-- **Bối cảnh:** Thông báo buổi sáng tại hội nghị *Pacific Logistics Forum* (Ngày 2) về việc chuyển phòng một hội thảo do lỗi âm thanh và chương trình bốc thăm trúng thưởng cho người nộp phiếu đánh giá.
-- **Transcript gốc (113 từ):**
-  > Good morning, everyone, and welcome to Day Two of the Pacific Logistics Forum. Before our first sessions begin, we have one important schedule update. Due to a microphone and speaker failure discovered during this morning's sound check, Dr. Elena Vasquez's nine o'clock workshop on Sustainable Supply Chains has been relocated to the Harbor Ballroom on the second floor. All other workshops listed in your program will remain in their scheduled rooms, and exhibitor booths are open to all badge holders in the main lobby. Finally, please drop off a completed session evaluation form at the registration desk; every submission enters you into our afternoon drawing for a free travel voucher. Enjoy the forum!
-- **Dịch nghĩa tiếng Việt:**
-  > Chào buổi sáng tất cả mọi người, và chào mừng đến với Ngày thứ Hai của Diễn đàn Hậu cần Thái Bình Dương. Trước khi các phiên đầu tiên bắt đầu, chúng tôi có một cập nhật lịch trình quan trọng. Do sự cố hỏng micrô và loa được phát hiện trong buổi kiểm tra âm thanh sáng nay, hội thảo lúc 9 giờ của Tiến sĩ Elena Vasquez về Chuỗi cung ứng Bền vững đã được chuyển sang Phòng khiêu vũ Harbor trên tầng hai. Tất cả các hội thảo khác có trong chương trình của quý vị vẫn sẽ diễn ra tại các phòng đã lên lịch, và các gian hàng triển lãm mở cửa cho tất cả người đeo thẻ tham dự tại sảnh chính. Cuối cùng, vui lòng nộp phiếu đánh giá phiên hội thảo đã điền đầy đủ tại bàn đăng ký; mỗi phiếu nộp sẽ đưa quý vị vào chương trình bốc thăm buổi chiều để có cơ hội nhận một phiếu du lịch miễn phí. Chúc quý vị có một kỳ diễn đàn vui vẻ!
-- **Đối chiếu nhanh bảng biểu (*Pacific Logistics Forum — Day 2 Workshop Schedule*):**
-  - `9:00 A.M.` | `Sustainable Supply Chains` | **`Willow Hall`** | `Dr. Elena Vasquez` → **Chuyển sang Harbor Ballroom** (Willow Hall KHÔNG được sử dụng cho hội thảo này).
-  - `10:30 A.M.` | `AI Tools for Cost Forecasting` | `Maple Room` | `Daiki Morimoto` → Giữ nguyên phòng.
-  - `1:15 P.M.` | `International Customs Compliance` | `Oak Room` | `Martin Okafor` → Giữ nguyên phòng.
-  - `2:45 P.M.` | `Warehouse Automation Trends` | `Birch Hall` | `Sarah Kowalski` → Giữ nguyên phòng.
-
-#### 13. `W10_P4_Q13` — Đáp án đúng: **(A) Willow Hall**
-- **Dạng câu:** Part 4 — Kết hợp Bảng biểu (Graphic Question — Cross-referencing)
-- **Dịch nghĩa:** Nhìn vào bảng biểu. Phòng nào sẽ KHÔNG được sử dụng cho hội thảo đã lên lịch ban đầu của nó? — *(A) Willow Hall.*
-- **Giải thích đáp án đúng:** Chuẩn phong cách Graphic ETS, người nói **không đọc tên phòng `Willow Hall`**, mà đọc các cột kế bên trong bảng: *"Dr. **Elena Vasquez's nine o'clock workshop on Sustainable Supply Chains** has been **relocated to the Harbor Ballroom** on the second floor."* Tra dòng `9:00 A.M.` / `Sustainable Supply Chains` / `Dr. Elena Vasquez` trong bảng biểu → cột `Room` tương ứng là **`Willow Hall`**! Do hội thảo này đã chuyển sang Harbor Ballroom, `Willow Hall` sẽ không được dùng cho hội thảo ban đầu của nó.
-- **Loại trừ phương án nhiễu:**
-  - **(B) `Maple Room`:** Phòng của hội thảo lúc 10:30 A.M. (Daiki Morimoto) — vẫn giữ nguyên theo câu *"All other workshops listed in your program will remain in their scheduled rooms."*
-  - **(C) `Oak Room`:** Phòng của hội thảo lúc 1:15 P.M. (Martin Okafor) — vẫn giữ nguyên.
-  - **(D) `Birch Hall`:** Phòng của hội thảo lúc 2:45 P.M. (Sarah Kowalski) — vẫn giữ nguyên.
-- **Bẫy / Mẹo ghi nhớ:** Quy tắc vàng cho câu **Graphic Part 4**: Câu hỏi hỏi cột **`Room`** thì trước khi nghe hãy dò nhanh cột **`Time`**, **`Workshop Title`** và **`Presenter`** — audio sẽ đọc tên người trình bày/giờ/tên hội thảo chứ không đọc tên phòng cũ!
-
-#### 14. `W10_P4_Q14` — Đáp án đúng: **(A) Audio equipment in the original room malfunctioned.**
-- **Dạng câu:** Part 4 — Chi tiết nguyên nhân (Detail / Cause — Paraphrase)
-- **Dịch nghĩa:** Tại sao việc đổi phòng lại cần thiết? — *(A) Thiết bị âm thanh trong phòng ban đầu bị hỏng.*
-- **Giải thích đáp án đúng:** Ngay sau cụm chỉ nguyên nhân `Due to`, transcript nói rõ: *"Due to a **microphone and speaker failure** discovered during this morning's **sound check**..."* Cụm **`microphone and speaker failure`** được gộp và paraphrase cực chuẩn thành **`Audio equipment ... malfunctioned`**.
-- **Loại trừ phương án nhiễu:**
-  - **(B) `Too many attendees registered for the workshop.`:** Bẫy suy diễn quen thuộc của việc đổi phòng hội nghị, nhưng bài nói hoàn toàn không nhắc đến quá tải số lượng đăng ký.
-  - **(C) `Hotel staff needed to set up lunch tables there.`:** Không có thông tin về bữa trưa hay nhân viên khách sạn kê bàn.
-  - **(D) `The presenter requested a room near the main lobby.`:** Bẫy lặp từ *"main lobby"* — sảnh chính là nơi đặt các gian hàng triển lãm (`exhibitor booths ... in the main lobby`), không phải lý do diễn giả yêu cầu đổi phòng (mà phòng mới Harbor Ballroom thực tế nằm trên tầng hai!).
-- **Bẫy / Mẹo ghi nhớ:** Thuộc cặp từ khái quát hóa thiết bị siêu hay gặp trong Part 4: **`microphone / speaker / projector / sound system + failure/problem` ↔ `audio (or audiovisual) equipment malfunctioned`**.
-
-#### 15. `W10_P4_Q15` — Đáp án đúng: **(D) To qualify for a chance to win a prize**
-- **Dạng câu:** Part 4 — Chi tiết mục đích / Quyền lợi (Detail / Incentive — Paraphrase)
-- **Dịch nghĩa:** Tại sao người tham dự được khuyến khích nộp phiếu đánh giá? — *(D) Để đủ điều kiện có cơ hội trúng một giải thưởng.*
-- **Giải thích đáp án đúng:** Câu áp chót nêu rõ quyền lợi đi kèm việc nộp phiếu đánh giá: *"please drop off a completed session evaluation form at the registration desk; **every submission enters you into our afternoon drawing for a free travel voucher**."* Cụm **`enters you into our afternoon drawing for a free travel voucher`** (đưa vào lượt bốc thăm trúng phiếu du lịch miễn phí) được paraphrase trực tiếp thành **`qualify for a chance to win a prize`**.
-- **Loại trừ phương án nhiễu:**
-  - **(A) `To receive a certificate of attendance`:** Không hề đề cập chứng nhận tham dự.
-  - **(B) `To reserve a seat at the afternoon keynote`:** Bẫy lặp từ *"afternoon"* — buổi chiều có chương trình bốc thăm (`afternoon drawing`), không phải giữ chỗ bài phát biểu chính.
-  - **(C) `To get complimentary access to the exhibitor booths`:** **Bẫy ghép từ khéo léo (`free` + `exhibitor booths`)!** Gian hàng triển lãm vốn đã mở cửa sẵn cho mọi người đeo thẻ (`open to all badge holders`), không hề yêu cầu nộp phiếu đánh giá để được vào.
-- **Bẫy / Mẹo ghi nhớ:** Nhớ ngay bộ paraphrase phần thưởng/bốc thăm kinh điển trong thông báo hội nghị TOEIC: **`drawing / raffle / sweepstakes for a gift card / travel voucher` ↔ `a chance to win a prize`**!
-
----
-
 ## III. Tiêu chí chấm đạt Cuối Giai đoạn 2 (Tuần 10) & Ghi lỗi vào `toeic-error-tracker`
 
 ### 1. Bảng đối chiếu tiêu chí tốt nghiệp Giai đoạn 2 (theo `study_plan.md` Tuần 10)
@@ -763,8 +554,7 @@
 |---|---|---:|---:|---|
 | **Phần 1 — Part 5** | 30 câu (18 Từ vựng + 12 Ngữ pháp) | ≤ 12 phút (`24s/câu`) | **≥ 23/30 (`≥ 75%`)** | Soát riêng nhóm câu sai *Từ vựng/Collocation* (`undergo/undertake`, `incur/waive`, `perishable`, `discrepancy`) và *Bẫy Ngữ pháp* (`whose`, `Anyone who needs`, `postpone + V-ing`, `Upon + N`) để nạp SR `+1 ngày`. |
 | **Phần 2 — Part 6** | 16 câu (4 đoạn × 4 câu) | ≤ 9 phút (`34s/câu`) | **≥ 13/16 (`≥ 80%`)** & **≥ 3/4 câu Điền câu** | Ôn lại kỹ thuật tìm tiền ngữ quy chiếu (`those collections`, `Those cost savings`, `In addition`) ở 4 câu `Q02, Q07, Q10, Q14` và cặp bẫy `each of / every of` (`Q15`), đảo ngữ `Should` (`Q04`). |
-| **Phần 3 — Part 4** | 15 câu (5 bài nói nghe 1 lần) | ≤ 8 phút (không tua) | **≥ 12/15 (`≥ 75%`)** *(mục tiêu P4 Lần 2)* | Nghe lại đúng 5 câu trọng điểm **Hàm ý (`Q05, Q12`)**, **Bảng biểu (`Q13`)** và **Paraphrase nguyên nhân (`Q02, Q14`)** kèm transcript 2 lần rồi chép cặp đồng nghĩa vào sổ tay. |
-| **TỔNG CAPSTONE** | **61 câu** | **≤ 29 phút** | **≥ 48/61 (`≥ 78.7%`)** | Đạt cả 3 ngưỡng trên → **Chính thức tốt nghiệp Giai đoạn 2**, sẵn sàng bước sang Giai đoạn 3 (Part 3 nâng cao & Part 7 Multi-Passage)! |
+| **TỔNG CAPSTONE READING** | **46 câu** | **≤ 21 phút** | **≥ 36/46 (`≥ 78.3%`)** | Đạt cả 2 ngưỡng trên → **Chính thức tốt nghiệp Reading Giai đoạn 2**, sẵn sàng bước sang Giai đoạn 3 (Part 7 Multi-Passage)! |
 
 ### 2. Lệnh nạp câu sai Tuần 10 vào hệ thống lặp lại ngắt quãng (`sr_engine.py`)
 
@@ -780,12 +570,6 @@ python3 ~/.gemini/config/skills/toeic-error-tracker/scripts/sr_engine.py log \
   --log "/home/quang/toeic_study/toeic_plan/error_log.json" \
   --id W10_P6_Q15 --result wrong --part "Part 6" \
   --dang-cau "Lượng từ (each of vs every)" --chosen B --answer D --cause "bẫy ngữ pháp"
-
-# Ví dụ 3: Ghi câu sai Part 4 Hàm ý / Bảng biểu
-python3 ~/.gemini/config/skills/toeic-error-tracker/scripts/sr_engine.py log \
-  --log "/home/quang/toeic_study/toeic_plan/error_log.json" \
-  --id W10_P4_Q13 --result wrong --part "Part 4" \
-  --dang-cau "Kết hợp bảng biểu (Graphic)" --chosen B --answer A --cause "chưa kịp đối chiếu bảng"
 
 # Kiểm tra hàng đợi ôn tập & trọng số động 7 Part sau bài kiểm tra cuối Giai đoạn 2
 python3 ~/.gemini/config/skills/toeic-error-tracker/scripts/sr_engine.py due \

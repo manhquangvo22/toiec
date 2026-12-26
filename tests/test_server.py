@@ -333,7 +333,8 @@ class TestToeicServer(unittest.TestCase):
         status_w1, week1 = self._get_json("/api/packs/week1")
         self.assertEqual(status_w1, 200)
         questions = _extract_questions(week1)
-        self.assertEqual(len(questions), 108)
+        self.assertEqual(len(questions), 83)
+        self.assertTrue(all(q.get("part") == "Part 5" for q in questions))
 
         for q in questions:
             for leaked_key in _FORBIDDEN_QUESTION_KEYS:
@@ -380,21 +381,22 @@ class TestToeicServer(unittest.TestCase):
         self.assertIsInstance(doc.get("toc"), list)
         self.assertGreater(len(doc["toc"]), 0)
 
-    def test_audio_list_and_player_html(self) -> None:
-        status, data = self._get_json("/api/audio")
-        self.assertEqual(status, 200)
-        players = data.get("players")
-        self.assertIsInstance(players, list)
-        self.assertGreater(len(players), 0)
-
-        first_url = players[0].get("url", "")
-        self.assertTrue(first_url.startswith("/audio/"), f"Unexpected audio url: {first_url!r}")
-
-        status_html, headers_html, body_html = self._request(first_url)
-        self.assertEqual(status_html, 200)
-        self.assertIn("text/html", headers_html.get("Content-Type", "").lower())
-        text = body_html.decode("utf-8", errors="replace").lower()
-        self.assertIn("<html", text)
+    def test_removed_ai_audio_and_part1_routes_rejected(self) -> None:
+        for removed_path, expected_statuses in (
+            ("/api/audio", (404,)),
+            ("/audio/week1_part2_day5_player.html", (404,)),
+            ("/api/audio/clip/week1_part2_day5_player/W1_D5_Q01_prompt.mp3", (404,)),
+            ("/static/part1_images/P1_Q01.svg", (400, 404)),
+            ("/api/packs/part1_diagnostic", (404,)),
+            ("/api/packs/ets2020_t03_part2", (404,)),
+        ):
+            with self.subTest(path=removed_path):
+                status, _, _ = self._request(removed_path)
+                self.assertIn(
+                    status,
+                    expected_statuses,
+                    f"Unexpected HTTP {status} for removed AI-voice path {removed_path!r}",
+                )
 
     def test_security_path_traversal_and_not_found(self) -> None:
         rejected_paths = [
@@ -465,30 +467,35 @@ class TestToeicServer(unittest.TestCase):
         self.assertEqual(_REAL_ERROR_LOG.read_bytes(), real_bytes_pre)
 
     def test_pack_completion_auto_and_manual_toggle(self) -> None:
+        sample_pack = "part5_grammar_mastery"
+        st_load, loaded_pack = self._get_json(f"/api/packs/{sample_pack}")
+        self.assertEqual(st_load, 200)
+        first_qid = _extract_questions(loaded_pack)[0]["qid"]
+
         # 1. Manual mark completed -> persisted and exposed via /api/packs
         st_on, data_on = self._post_json(
-            "/api/packs/part1_diagnostic/status", {"completed": True}
+            f"/api/packs/{sample_pack}/status", {"completed": True}
         )
         self.assertEqual(st_on, 200, f"Unexpected {st_on}: {data_on}")
-        self.assertEqual(data_on["pack_id"], "part1_diagnostic")
+        self.assertEqual(data_on["pack_id"], sample_pack)
         self.assertTrue(data_on["completed"])
 
         st_list, packs_data = self._get_json("/api/packs")
         self.assertEqual(st_list, 200)
         by_id = {p["id"]: p for p in packs_data["packs"]}
-        self.assertTrue(by_id["part1_diagnostic"]["completed"])
+        self.assertTrue(by_id[sample_pack]["completed"])
 
         # 2. Manual unmark -> flips back to False
         st_off, data_off = self._post_json(
-            "/api/packs/part1_diagnostic/status", {"completed": False}
+            f"/api/packs/{sample_pack}/status", {"completed": False}
         )
         self.assertEqual(st_off, 200)
         self.assertFalse(data_off["completed"])
 
         # 3. Grading the pack automatically marks it completed=True again with score
         st_grade, graded = self._post_json(
-            "/api/packs/part1_diagnostic/grade",
-            {"answers": {"P1_Q01": "B"}},
+            f"/api/packs/{sample_pack}/grade",
+            {"answers": {first_qid: "B"}},
         )
         self.assertEqual(st_grade, 200, f"Unexpected {st_grade}: {graded}")
         self.assertIsInstance(graded.get("pack_completion"), dict)
@@ -498,13 +505,13 @@ class TestToeicServer(unittest.TestCase):
         st_list2, packs_data2 = self._get_json("/api/packs")
         self.assertEqual(st_list2, 200)
         by_id2 = {p["id"]: p for p in packs_data2["packs"]}
-        self.assertTrue(by_id2["part1_diagnostic"]["completed"])
-        self.assertGreaterEqual(by_id2["part1_diagnostic"]["attempts"], 1)
-        self.assertIsNotNone(by_id2["part1_diagnostic"]["last_accuracy_pct"])
+        self.assertTrue(by_id2[sample_pack]["completed"])
+        self.assertGreaterEqual(by_id2[sample_pack]["attempts"], 1)
+        self.assertIsNotNone(by_id2[sample_pack]["last_accuracy_pct"])
 
         # 4. Unmarking a graded pack clears completed while retaining historical attempts
         st_unmark, data_unmark = self._post_json(
-            "/api/packs/part1_diagnostic/status", {"completed": False}
+            f"/api/packs/{sample_pack}/status", {"completed": False}
         )
         self.assertEqual(st_unmark, 200)
         self.assertFalse(data_unmark["completed"])
@@ -512,13 +519,13 @@ class TestToeicServer(unittest.TestCase):
 
         # 5. Validation & error handling (400 / 404 / 405)
         for bad_body in ({"completed": "yes"}, {"completed": 1}, {}):
-            bad_st, _ = self._post_json("/api/packs/part1_diagnostic/status", bad_body)
+            bad_st, _ = self._post_json(f"/api/packs/{sample_pack}/status", bad_body)
             self.assertEqual(bad_st, 400)
 
         missing_st, _ = self._post_json("/api/packs/does_not_exist/status", {"completed": True})
         self.assertEqual(missing_st, 404)
 
-        get_st, _, _ = self._request("/api/packs/part1_diagnostic/status", method="GET")
+        get_st, _, _ = self._request(f"/api/packs/{sample_pack}/status", method="GET")
         self.assertEqual(get_st, 405)
 
     def test_analytics_endpoint(self) -> None:
@@ -606,7 +613,7 @@ class TestToeicServer(unittest.TestCase):
         self.assertIn("bank_stats", ana)
         self.assertEqual(len(ana["bank_stats"]), 7)
 
-    def test_quick_drill_catalog_and_all_seven_parts(self) -> None:
+    def test_quick_drill_catalog_and_ets_parts(self) -> None:
         status_packs, packs_resp = self._get_json("/api/packs")
         self.assertEqual(status_packs, 200)
         expected_total = sum(
@@ -614,19 +621,27 @@ class TestToeicServer(unittest.TestCase):
         )
         status_cat, cat = self._get_json("/api/quick-drill/catalog")
         self.assertEqual(status_cat, 200)
-        self.assertGreaterEqual(cat["total_questions"], 1254)
+        self.assertGreaterEqual(cat["total_questions"], 4000)
         self.assertEqual(cat["total_questions"], expected_total)
         self.assertEqual(len(cat["by_part"]), 7)
+        self.assertEqual(cat["by_part"]["Part 1"]["total_questions"], 0)
+        self.assertFalse(cat["by_part"]["Part 1"]["audio_supported"])
+        self.assertEqual(cat["by_part"]["Part 2"]["total_questions"], 375)
+        self.assertEqual(cat["by_part"]["Part 3"]["total_questions"], 555)
+        self.assertEqual(cat["by_part"]["Part 4"]["total_questions"], 381)
         self.assertGreaterEqual(cat["by_part"]["Part 7"]["single_groups"], 31)
         self.assertGreaterEqual(cat["by_part"]["Part 7"]["multi_groups"], 16)
-        self.assertEqual(cat["by_part"]["Part 2"]["studio_mp3_questions"], 25)
+        has_local_ets_mp3 = (PLAN_DIR / "ets_audio" / "ets2023_t01.mp3").is_file()
+        if has_local_ets_mp3:
+            self.assertEqual(cat["by_part"]["Part 2"]["ets_mp3_questions"], 375)
+            self.assertEqual(cat["by_part"]["Part 3"]["ets_mp3_questions"], 555)
+            self.assertEqual(cat["by_part"]["Part 4"]["ets_mp3_questions"], 381)
 
         head_status, _, head_body = self._request("/api/quick-drill/catalog", method="HEAD")
         self.assertEqual(head_status, 200)
         self.assertEqual(head_body, b"")
 
         cases = [
-            ("Part 1", 6, "questions", "all", 6, 6, True),
             ("Part 2", 10, "questions", "all", 10, 10, True),
             ("Part 3", 2, "groups", "all", 6, 2, True),
             ("Part 4", 2, "groups", "all", 6, 2, True),
@@ -674,6 +689,11 @@ class TestToeicServer(unittest.TestCase):
                 if expect_audio:
                     expected_audio_nodes = expected_g if part_name in {"Part 3", "Part 4"} else len(qs)
                     self.assertEqual(len(audio_items), expected_audio_nodes)
+                    for aq in audio_items:
+                        mode = str(aq["audio"].get("mode") or "")
+                        self.assertNotIn(mode, {"tts_segments", "mp3_sequence"})
+                        if has_local_ets_mp3:
+                            self.assertEqual(mode, "mp3_segment")
                 else:
                     self.assertEqual(len(audio_items), 0)
 
@@ -725,27 +745,27 @@ class TestToeicServer(unittest.TestCase):
             any(s.get("source_id") == "quick_part5_10q" for s in history_data.get("sessions", []))
         )
 
-        # Part 1 exhaustion triggers graceful pool_reset instead of error
-        st_p1_all, d_p1_all = self._post_json(
-            "/api/quick-drill",
-            {"mode": "part", "part": "Part 1", "count": 18, "unit": "questions", "seed": 2},
-        )
-        self.assertEqual(st_p1_all, 200)
-        all_p1_qids = [q["qid"] for q in d_p1_all["questions"]]
-        st_p1_reset, d_p1_reset = self._post_json(
+        # Part 2 pool exhaustion triggers graceful pool_reset instead of error
+        from toeic_web import analytics as _analytics
+
+        all_p2_qids = [
+            q["qid"] for grp in _analytics._collect_question_groups(PLAN_DIR)["Part 2"] for q in grp
+        ]
+        self.assertEqual(len(all_p2_qids), 375)
+        st_p2_reset, d_p2_reset = self._post_json(
             "/api/quick-drill",
             {
                 "mode": "part",
-                "part": "Part 1",
+                "part": "Part 2",
                 "count": 6,
                 "unit": "questions",
-                "exclude_qids": all_p1_qids,
+                "exclude_qids": all_p2_qids,
                 "seed": 3,
             },
         )
-        self.assertEqual(st_p1_reset, 200)
-        self.assertTrue(d_p1_reset["pool_reset"])
-        self.assertEqual(d_p1_reset["question_count"], 6)
+        self.assertEqual(st_p2_reset, 200)
+        self.assertTrue(d_p2_reset["pool_reset"])
+        self.assertEqual(d_p2_reset["question_count"], 6)
 
         # Strict 400 validation checks
         bad_payloads = [
@@ -786,44 +806,6 @@ class TestToeicServer(unittest.TestCase):
             with self.subTest(bad_grade_items=len(bad_gp["items"])):
                 bad_src_st, _ = self._post_json("/api/quick-drill/grade", bad_gp)
                 self.assertEqual(bad_src_st, 400)
-
-    def test_embedded_audio_clip_endpoint_range_etag_and_security(self) -> None:
-        clip_url = "/api/audio/clip/week1_part2_day5_player/W1_D5_Q01_prompt.mp3"
-        status, headers, body = self._request(clip_url)
-        self.assertEqual(status, 200)
-        self.assertEqual(_get_header(headers, "Content-Type"), "audio/mpeg")
-        self.assertEqual(_get_header(headers, "Accept-Ranges"), "bytes")
-        self.assertEqual(_get_header(headers, "X-Content-Type-Options"), "nosniff")
-        self.assertGreater(len(body), 1000)
-        self.assertEqual(body[:2], b"\xff\xf3")
-        etag = _get_header(headers, "ETag")
-        self.assertTrue(etag)
-
-        # Conditional 304 Not Modified
-        st_304, _, body_304 = self._request(clip_url, extra_headers={"If-None-Match": etag})
-        self.assertEqual(st_304, 304)
-        self.assertEqual(body_304, b"")
-
-        # Partial 206 Byte Range
-        st_206, hdr_206, body_206 = self._request(clip_url, extra_headers={"Range": "bytes=0-127"})
-        self.assertEqual(st_206, 206)
-        self.assertEqual(len(body_206), 128)
-        self.assertEqual(body_206, body[:128])
-        self.assertEqual(
-            _get_header(hdr_206, "Content-Range"), f"bytes 0-127/{len(body)}"
-        )
-
-        # HEAD returns headers with empty body
-        st_head, hdr_head, body_head = self._request(clip_url, method="HEAD")
-        self.assertEqual(st_head, 200)
-        self.assertEqual(_get_header(hdr_head, "Content-Length"), str(len(body)))
-        self.assertEqual(body_head, b"")
-
-        # Missing clip -> 404; traversal -> 400
-        st_404, _, _ = self._request("/api/audio/clip/week1_part2_day5_player/no_such_clip.mp3")
-        self.assertEqual(st_404, 404)
-        st_400, _, _ = self._request("/api/audio/clip/..%2fsecret/W1_D5_Q01_prompt.mp3")
-        self.assertEqual(st_400, 400)
 
     def test_ets_audio_endpoint_range_206_security_and_segment_attachment(self) -> None:
         from toeic_web import audio_bank
@@ -868,7 +850,7 @@ class TestToeicServer(unittest.TestCase):
             st_416, _, _ = self._request(ets_url, extra_headers={"Range": f"bytes={total_len + 10}-"})
             self.assertEqual(st_416, 416)
 
-            # Pack detail attaches mp3_segment on ETS 2023 Listening
+            # Pack detail attaches mp3_segment on ETS 2023 Listening (zero TTS segments)
             st_p, p_data = self._get_json("/api/packs/ets2023_t01_listening")
             self.assertEqual(st_p, 200)
             p2_q = p_data["sections"][0]["questions"][0]
@@ -876,27 +858,26 @@ class TestToeicServer(unittest.TestCase):
             self.assertEqual(p2_aud.get("mode"), "mp3_segment")
             self.assertEqual(p2_aud.get("mp3_url"), "/api/audio/ets/ets2023_t01.mp3")
             self.assertGreater(p2_aud["end_sec"], p2_aud["start_sec"])
-            self.assertGreater(len(p2_aud.get("segments") or []), 0)
+            self.assertNotIn("segments", p2_aud)
 
             p3_q = p_data["sections"][1]["questions"][0]
             p3_aud = p3_q.get("audio") or {}
             self.assertEqual(p3_aud.get("mode"), "mp3_segment")
             self.assertGreater(p3_aud["end_sec"], p3_aud["start_sec"])
             self.assertIn("dialogue_start_sec", p3_aud)
-            self.assertGreater(len(p3_aud.get("segments") or []), 0)
+            self.assertNotIn("segments", p3_aud)
+            self.assertGreater(len(p3_aud.get("script_lines") or []), 0)
 
-            # Low-confidence mismatched ETS21 T01 Q92-100 falls back cleanly to tts_segments with note
+            # ETS21 T01 Part 3-4 has mismatched Q92-100 removed and 100% real ETS mp3_segment audio
             st_21, p21_data = self._get_json("/api/packs/ets2021_t01_part34")
             self.assertEqual(st_21, 200)
-            q92 = next(
-                q
-                for sec in p21_data["sections"]
-                for q in sec["questions"]
-                if q["qid"] == "ETS21_T01_Q092"
-            )
-            q92_aud = q92.get("audio") or {}
-            self.assertEqual(q92_aud.get("mode"), "tts_segments")
-            self.assertTrue(q92_aud.get("audio_note"))
+            p21_qs = _extract_questions(p21_data)
+            self.assertEqual(len(p21_qs), 51)
+            self.assertFalse(any(q["qid"] == "ETS21_T01_Q092" for q in p21_qs))
+            p21_auds = [q["audio"] for q in p21_qs if q.get("audio")]
+            self.assertEqual(len(p21_auds), 17)
+            for aud in p21_auds:
+                self.assertEqual(aud.get("mode"), "mp3_segment")
         else:
             # CI / repo without large local MP3s: exercise identical HTTP Range 206/304/416 & mp3_segment on temp fixture
             with tempfile.TemporaryDirectory(prefix="toeic_ets_ci_") as ci_tmp:
@@ -1397,47 +1378,6 @@ class TestToeicServer(unittest.TestCase):
         # Invalid path segment / XSS-safe error
         st_bad, _, _ = self._request("/api/vocab/words/../etc", method="DELETE")
         self.assertEqual(st_bad, 400)
-
-    def test_part1_question_images_served_and_safe(self) -> None:
-        st_p1, p1 = self._get_json("/api/packs/part1_diagnostic")
-        self.assertEqual(st_p1, 200)
-        questions = _extract_questions(p1)
-        self.assertEqual(len(questions), 18)
-        for q in questions:
-            img_url = q.get("image_url")
-            self.assertIsInstance(img_url, str, f"Missing image_url for {q['qid']}")
-            assert isinstance(img_url, str)
-            self.assertTrue(
-                img_url.startswith("/static/part1_images/"),
-                f"Unexpected image_url: {img_url!r}",
-            )
-            st_img, hdr_img, body_img = self._request(img_url)
-            self.assertEqual(st_img, 200, f"Failed fetching {img_url}")
-            self.assertIn("image/", (_get_header(hdr_img, "Content-Type") or "").lower())
-            self.assertGreater(len(body_img), 1000)
-
-        # Quick Drill for Part 1 also carries image_url
-        st_qd, qd = self._post_json(
-            "/api/quick-drill",
-            {"mode": "part", "part": "Part 1", "count": 3},
-        )
-        self.assertEqual(st_qd, 200)
-        qd_qs = _extract_questions(qd)
-        self.assertEqual(len(qd_qs), 3)
-        for q in qd_qs:
-            self.assertTrue(
-                isinstance(q.get("image_url"), str)
-                and q["image_url"].startswith("/static/part1_images/"),
-                f"Quick drill Part 1 item missing image_url: {q.get('qid')}",
-            )
-
-        # Security checks on /static/part1_images/
-        st_trav, _, _ = self._request("/static/part1_images/../../server.py")
-        self.assertEqual(st_trav, 400)
-        st_ext, _, _ = self._request("/static/part1_images/evil.html")
-        self.assertEqual(st_ext, 400)
-        st_miss, _, _ = self._request("/static/part1_images/P1_Q99.svg")
-        self.assertEqual(st_miss, 404)
 
 
 if __name__ == "__main__":

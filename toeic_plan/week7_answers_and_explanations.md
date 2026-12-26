@@ -1,7 +1,7 @@
-# ĐÁP ÁN & GIẢI THÍCH CHI TIẾT TUẦN 7 (51 CÂU)
+# ĐÁP ÁN & GIẢI THÍCH CHI TIẾT TUẦN 7 (36 CÂU)
 
-> **Xác minh chất lượng:** Toàn bộ **51/51 câu** được biên soạn mới 100% bám sát lịch học **Tuần 7 (`08/02–14/02`)** trong `study_plan.md` (không sao chép đề bản quyền, không trùng lặp Tuần 1), đã rà soát độc lập để đảm bảo **duy nhất 1 đáp án đúng không gây tranh cãi**, phân bố đáp án cân bằng (`13 A · 13 B · 13 C · 12 D`), lịch ngày tháng chuẩn năm 2027 và khớp 100% trích dẫn nguyên văn ở Part 4.
-> - File đề bài riêng (không có đáp án hay transcript): **[week7_exercises.md](week7_exercises.md)**
+> **Xác minh chất lượng:** Toàn bộ **36/36 câu Reading (Part 5 & Part 6)** được biên soạn mới 100% bám sát lịch học **Tuần 7 (`08/02–14/02`)** trong `study_plan.md` (không sao chép đề bản quyền, không trùng lặp Tuần 1), đã rà soát độc lập để đảm bảo **duy nhất 1 đáp án đúng không gây tranh cãi**, phân bố đáp án cân bằng (`9 A · 9 B · 9 C · 9 D`) và lịch ngày tháng chuẩn năm 2027.
+> - File đề bài riêng (không có đáp án): **[week7_exercises.md](week7_exercises.md)**
 > - Sau khi chấm bài, ghi ngay các câu sai vào hệ thống lặp lại ngắt quãng `toeic-error-tracker` (xem hướng dẫn cuối file).
 
 ---
@@ -10,13 +10,7 @@
 
 - **PHẦN 1 — Part 5: Sản xuất, Bảo trì & Kỹ thuật + Bẫy Từ loại (20 câu · `W7_P5_Q01`–`W7_P5_Q20`):**  
   1. **A** · 2. **C** · 3. **B** · 4. **D** · 5. **C** · 6. **A** · 7. **B** · 8. **D** · 9. **A** · 10. **B** · 11. **D** · 12. **C** · 13. **C** · 14. **A** · 15. **B** · 16. **D** · 17. **A** · 18. **B** · 19. **C** · 20. **D**
-- **PHẦN 2 — Part 4: Hàm ý câu nói — Implied Meaning (15 câu · `W7_P4_Q01`–`W7_P4_Q15`):**  
-  - *Bài nói 1 (Telephone message):* 1. **C** · 2. **B** *(Hàm ý)* · 3. **A**  
-  - *Bài nói 2 (Meeting excerpt):* 4. **B** · 5. **A** · 6. **D** *(Hàm ý)*  
-  - *Bài nói 3 (Announcement):* 7. **B** · 8. **C** *(Hàm ý)* · 9. **D**  
-  - *Bài nói 4 (Tour information):* 10. **A** · 11. **B** *(Hàm ý)* · 12. **C**  
-  - *Bài nói 5 (News report):* 13. **A** · 14. **C** · 15. **D** *(Hàm ý)*
-- **PHẦN 3 — Part 6: Điền câu (3) — Email & Article tốc độ `≤ 40s/câu` (16 câu · `W7_P6_Q01`–`W7_P6_Q16`):**  
+- **PHẦN 2 — Part 6: Điền câu (3) — Email & Article tốc độ `≤ 40s/câu` (16 câu · `W7_P6_Q01`–`W7_P6_Q16`):**  
   - *Đoạn 1 (Email — Power-Grid Testing):* 1. **C** · 2. **A** *(Điền câu)* · 3. **D** · 4. **B**  
   - *Đoạn 2 (Article — Vanguard Packaging):* 5. **B** · 6. **D** *(Điền câu)* · 7. **A** · 8. **C**  
   - *Đoạn 3 (Email — Halcyon Hydraulics):* 9. **D** · 10. **B** *(Điền câu)* · 11. **C** · 12. **A**  
@@ -230,226 +224,7 @@
 
 ---
 
-### PHẦN 2 — Part 4: Hàm ý câu nói (Implied Meaning — giọng điệu & ngữ cảnh trước/sau) (`W7_P4_Q01`–`W7_P4_Q15`)
-
-> **Lưu ý ôn luyện:** Sau khi chấm bài bằng một lần nghe liên tục, hãy đọc kỹ **Audio Transcript** của từng bài nói bên dưới, gạch chân **câu đứng ngay trước + câu đứng ngay sau** câu trích dẫn hàm ý (`"..."`) và đọc to (shadowing) để tai quen ngữ điệu ẩn ý chuẩn ETS.
-
----
-
-### Bài nói 1 (`W7_P4_Q01`–`W7_P4_Q03`) — Telephone Message — Transcript
-
-> **Audio Transcript (English — 113 từ · giọng nam):**  
-> "Hello, Ms. Park. This is David Morales from Northstar Refrigeration calling with a status update on the main cold-storage cooler at your produce warehouse. We tracked down the replacement compressor motor through our regional distributor, and the part is scheduled to arrive early Thursday morning. That means I'll be able to come out Thursday afternoon to finish the repair. In the meantime, since your main unit is completely offline, **your backup cooling unit is doing all the heavy lifting**. To keep it from overheating before I get there, please ask your warehouse staff to open the cold-storage doors as little as possible over the next two days. Thanks, and I'll see you Thursday."
->
-> **Bản dịch tiếng Việt:**  
-> "Xin chào cô Park. Tôi là David Morales từ Northstar Refrigeration gọi để cập nhật tình trạng về tủ làm lạnh kho chính tại kho nông sản của cô. Chúng tôi đã tìm được mô-tơ máy nén thay thế thông qua nhà phân phối khu vực của mình, và linh kiện dự kiến sẽ về vào sáng sớm thứ Năm. Điều đó có nghĩa là tôi sẽ có thể đến vào chiều thứ Năm để hoàn tất việc sửa chữa. Trong thời gian chờ đợi, vì máy chính của cô đã ngừng chạy hoàn toàn, **bộ làm lạnh dự phòng của cô đang phải gánh toàn bộ phần việc nặng nhọc**. Để giữ nó không bị quá nhiệt trước khi tôi tới, cô vui lòng nhắc nhân viên kho hạn chế mở cửa kho lạnh càng ít càng tốt trong hai ngày tới. Cảm ơn cô, hẹn gặp lại vào thứ Năm."
->
-> **Ngữ cảnh trước/sau câu hàm ý:** Câu trước: *"since your main unit is completely offline"* (máy chính ngừng hoạt động hoàn toàn) → Câu trích dẫn: *"your backup cooling unit is doing all the heavy lifting"* → Câu sau: *"To keep it from overheating before I get there..."* (để tránh bị quá nhiệt vì phải chạy quá tải).
-
-#### 1. `W7_P4_Q01` — Đáp án đúng: **(C) To give an update on an equipment repair**
-- **Dạng câu:** Part 4 — Mục đích cuộc gọi (Telephone Message)
-- **Dịch câu hỏi & đáp án đúng:** Tại sao người nói lại gọi cho cô Park? → *(C) Để cập nhật tiến độ về một đợt sửa chữa thiết bị.*
-- **Giải thích đáp án đúng:** Ngay câu mở đầu và câu thứ ba, David Morales nêu trực tiếp mục đích cuộc gọi: *"calling with a **status update** on the main cold-storage cooler... I'll be able to come out Thursday afternoon to **finish the repair**."* Cụm `status update on the main cold-storage cooler ... finish the repair` được paraphrase gọn thành **(C) To give an update on an equipment repair**.
-- **Loại trừ phương án nhiễu:**
-  - **(A) `To confirm a delivery of refrigerated produce`:** Bẫy lặp từ khóa `produce` và `cold-storage` — nơi nhận hàng là kho nông sản (`produce warehouse`), còn món hàng sắp về sáng thứ Năm là linh kiện mô-tơ máy nén (`replacement compressor motor`), không phải đơn giao nông sản.
-  - **(B) `To provide a price quote for a new warehouse`:** Bẫy lặp từ `warehouse` — hoàn toàn không có báo giá hay kho mới nào được nhắc tới.
-  - **(D) `To complain about an overdue service invoice`:** Không hề đề cập hóa đơn hay sự phàn nàn; giọng điệu cuộc gọi hoàn toàn mang tính thông báo hỗ trợ kỹ thuật.
-- **Bẫy / Mẹo ghi nhớ:** Với câu hỏi `Why is the speaker calling?`, luôn bắt trọn cấu trúc 10 giây đầu: **`calling with a status update on [thiết bị] ... finish the repair`**.
-
-#### 2. `W7_P4_Q02` — Đáp án đúng: **(B) The backup system is currently handling the entire cooling load.**
-- **Dạng câu:** Part 4 — Hàm ý câu nói (Implied Meaning — Thành ngữ `do all the heavy lifting`)
-- **Dịch câu hỏi & đáp án đúng:** Người nói ngụ ý gì khi nói *"your backup cooling unit is doing all the heavy lifting"*? → *(B) Hệ thống dự phòng hiện đang phải gánh toàn bộ tải làm lạnh.*
-- **Giải thích đáp án đúng:** Thành ngữ **`do all the heavy lifting`** mang nghĩa bóng là "gánh vác toàn bộ công việc nặng nề/chính yếu nhất". Ghép với ngữ cảnh đứng ngay trước (*"since your main unit is completely offline"* — máy chính đã tắt hoàn toàn) và đứng ngay sau (*"To keep it from overheating"* — tránh bị quá tải nhiệt), người nói rõ ràng ngụ ý bộ làm lạnh dự phòng đang phải một mình gánh toàn bộ công suất làm lạnh của kho → **(B)**.
-- **Loại trừ phương án nhiễu:**
-  - **(A) `The backup unit needs to be relocated to a larger room.`:** Suy diễn vô căn cứ; không có yêu cầu di dời thiết bị sang phòng rộng hơn.
-  - **(C) `The warehouse staff installed a new compressor motor.`:** Bẫy từ khóa `compressor motor` — mô-tơ máy nén mới còn chưa về đến xưởng (sáng thứ Năm mới về) và do chính kỹ thuật viên David lắp đặt vào chiều thứ Năm, không phải nhân viên kho đã lắp.
-  - **(D) `The replacement part is too heavy for one technician to carry.`:** **Bẫy hiểu nghĩa đen kinh điển của ETS!** Thí sinh nghe thấy chữ `heavy lifting` rồi dịch đen thành "nâng vác vật nặng" nên sập bẫy chọn D.
-- **Bẫy / Mẹo ghi nhớ:** Khi gặp câu hỏi Implied Meaning chứa thành ngữ (`heavy lifting`, `make do`, `bursting at the seams`), hãy **loại ngay phương án dịch sát nghĩa đen** và dựa vào vế nguyên nhân/hệ quả ngay trước & sau câu trích dẫn!
-
-#### 3. `W7_P4_Q03` — Đáp án đúng: **(A) Minimize how often the storage doors are opened**
-- **Dạng câu:** Part 4 — Yêu cầu hành động (Request / Instruction)
-- **Dịch câu hỏi & đáp án đúng:** Người nói đề nghị nhân viên kho làm gì? → *(A) Giảm thiểu tần suất mở cửa kho lạnh.*
-- **Giải thích đáp án đúng:** Câu gần cuối nêu yêu cầu trực tiếp: *"please ask your warehouse staff to **open the cold-storage doors as little as possible** over the next two days."* Cụm `open ... as little as possible` (mở càng ít càng tốt) được paraphrase chuẩn xác thành **(A) Minimize how often the storage doors are opened**.
-- **Loại trừ phương án nhiễu:**
-  - **(B) `Turn off the main cooler until Thursday afternoon`:** Bẫy lặp từ `main` và `Thursday afternoon` — tủ lạnh chính vốn đã ngừng hoạt động hoàn toàn (`completely offline`), không cần nhân viên tắt đi nữa.
-  - **(C) `Contact the regional distributor directly`:** Bẫy lặp cụm `regional distributor` — bên công ty sửa chữa của David đã tự liên hệ nhà phân phối khu vực để đặt linh kiện xong rồi (`We tracked down...`), không nhờ nhân viên kho liên hệ.
-  - **(D) `Meet the technician at the loading dock tomorrow`:** Bẫy mốc thời gian — David hẹn đến vào **chiều thứ Năm** (sau 2 ngày nữa, tức không phải ngày mai), và hoàn toàn không nhắc tới việc đón ở bến bốc hàng (`loading dock`).
-- **Bẫy / Mẹo ghi nhớ:** Paraphrase tần suất siêu phổ biến trong Part 4: **`as little as possible`** = **`minimize how often...`** = **`limit the number of times...`**.
-
----
-
-### Bài nói 2 (`W7_P4_Q04`–`W7_P4_Q06`) — Excerpt from a Meeting — Transcript
-
-> **Audio Transcript (English — 111 từ · giọng nữ):**  
-> "Before the afternoon shift begins, let's quickly address the delays on Packaging Line 2. Since last Monday, our automated sealing machines have been jamming repeatedly, which has cut daily output by fifteen percent. Maintenance traced the issue to our latest batch of aluminum foil rolls—their backing adhesive melts slightly faster than usual. Our procurement manager has already arranged for the supplier to send a replacement shipment, though it won't reach our plant until Friday morning. So **until Friday, we're just going to have to make do**. To prevent further jams in the meantime, line operators should inspect the heat-seal rollers every thirty minutes and wipe off any sticky buildup right away."
->
-> **Bản dịch tiếng Việt:**  
-> "Trước khi ca chiều bắt đầu, hãy nhanh chóng xử lý tình trạng chậm trễ ở Dây chuyền Đóng gói số 2. Kể từ thứ Hai tuần trước, các máy hàn kín tự động của chúng ta liên tục bị kẹt, khiến sản lượng hằng ngày giảm 15 phần trăm. Bộ phận bảo trì đã truy ra nguyên nhân là do lô cuộn màng nhôm mới nhất của chúng ta — lớp keo lót phía sau của chúng tan chảy hơi nhanh hơn bình thường. Quản lý thu mua của chúng ta đã sắp xếp để nhà cung cấp gửi một lô hàng thay thế, nhưng hàng sẽ không về đến nhà máy cho đến sáng thứ Sáu. Vì vậy **cho đến thứ Sáu, chúng ta đành phải xoay xở dùng tạm vậy**. Để ngăn ngừa kẹt máy thêm trong thời gian chờ đợi, các công nhân vận hành dây chuyền nên kiểm tra trục lăn hàn nhiệt mỗi 30 phút và lau sạch ngay bất kỳ lớp cặn dính nào."
->
-> **Ngữ cảnh trước/sau câu hàm ý:** Câu trước: *"a replacement shipment, though it won't reach our plant until Friday morning"* (lô cuộn màng nhôm thay thế sáng thứ Sáu mới về) → Câu trích dẫn: *"So until Friday, we're just going to have to make do."* → Câu sau: *"To prevent further jams in the meantime, line operators should inspect the heat-seal rollers..."* (cách khắc phục tạm thời khi vẫn dùng cuộn màng hiện tại).
-
-#### 4. `W7_P4_Q04` — Đáp án đúng: **(B) The packaging machines have been jamming frequently.**
-- **Dạng câu:** Part 4 — Chi tiết sự cố (Detail — Problem + Paraphrase)
-- **Dịch câu hỏi & đáp án đúng:** Dây chuyền số 2 đã gặp phải vấn đề gì kể từ thứ Hai tuần trước? → *(B) Các máy đóng gói liên tục bị kẹt.*
-- **Giải thích đáp án đúng:** Ngay câu thứ hai sau phần mở đầu `Packaging Line 2`, người nói trình bày trực tiếp sự cố: *"Since last Monday, our automated sealing machines have been **jamming repeatedly**..."* Trạng từ **`repeatedly`** (lặp đi lặp lại nhiều lần) được paraphrase chuẩn ETS thành **`frequently`** → **(B)**.
-- **Loại trừ phương án nhiễu:**
-  - **(A) `Several employees have arrived late for the afternoon shift.`:** Bẫy lặp từ `afternoon shift` — đây chỉ là thời điểm diễn ra buổi họp giao ban (`Before the afternoon shift begins`), không có ai đi làm muộn.
-  - **(C) `The supplier failed to deliver aluminum foil on time.`:** Bẫy lặp từ `supplier` và `aluminum foil` — nhà cung cấp đã giao lô màng nhôm rồi, vấn đề nằm ở **chất lượng lớp keo** của lô mới nhất chứ không phải giao trễ hạn.
-  - **(D) `Production costs have increased by fifteen percent.`:** Bẫy số liệu `fifteen percent` — con số 15% là mức **sụt giảm sản lượng hằng ngày** (`cut daily output by fifteen percent`), không phải tăng chi phí sản xuất.
-- **Bẫy / Mẹo ghi nhớ:** Khi nghe thấy phần trăm (`fifteen percent`), phải ghi nhớ cả **danh từ đi kèm** (`daily output` ≠ `production costs`) và **chiều tăng/giảm** (`cut` ≠ `increased`) để tránh bẫy số liệu kinh điển của Part 4!
-
-#### 5. `W7_P4_Q05` — Đáp án đúng: **(A) Check the heat-seal rollers for residue**
-- **Dạng câu:** Part 4 — Chỉ thị quy trình theo chu kỳ thời gian (Instruction)
-- **Dịch câu hỏi & đáp án đúng:** Công nhân vận hành dây chuyền được hướng dẫn làm gì mỗi 30 phút? → *(A) Kiểm tra các trục lăn hàn nhiệt xem có cặn bám không.*
-- **Giải thích đáp án đúng:** Câu cuối transcript chỉ rõ hành động lặp lại mỗi 30 phút: *"line operators should **inspect the heat-seal rollers every thirty minutes** and wipe off any **sticky buildup** right away."* Trong đó `inspect` = **`check`**, còn `sticky buildup` (lớp cặn dính tích tụ) được paraphrase thành **`residue`** (cặn bã/chất bám dư) → **(A)**.
-- **Loại trừ phương án nhiễu:**
-  - **(B) `Submit an output report to the procurement manager`:** Bẫy ghép 2 từ khóa xuất hiện rải rác trong bài (`output` và `procurement manager`); quản lý thu mua là người đã đặt lô thay thế với nhà cung cấp, không yêu cầu nộp báo cáo sản lượng.
-  - **(C) `Replace the foil rolls on the conveyor belt`:** Bẫy lặp từ `foil rolls` — bài nói không yêu cầu thay cuộn màng nhôm mỗi 30 phút, mà chỉ kiểm tra và lau cặn dính trên trục lăn.
-  - **(D) `Lower the temperature on the sealing machines`:** Bẫy suy diễn hợp lý giả tạo từ `heat-seal` và `melts` — người nói không hề chỉ thị giảm nhiệt độ máy hàn.
-- **Bẫy / Mẹo ghi nhớ:** Nạp ngay cặp từ vựng sản xuất hay paraphrase qua lại trong Listening: **`sticky buildup / film / deposit`** ↔ **`residue`** (cặn bám), và **`inspect`** ↔ **`check`**.
-
-#### 6. `W7_P4_Q06` — Đáp án đúng: **(D) Staff must continue using the current foil for the rest of the week.**
-- **Dạng câu:** Part 4 — Hàm ý câu nói (Implied Meaning — Thành ngữ `make do`)
-- **Dịch câu hỏi & đáp án đúng:** Người nói có ý gì khi nói *"until Friday, we're just going to have to make do"*? → *(D) Nhân viên phải tiếp tục dùng tạm loại màng nhôm hiện tại trong phần còn lại của tuần.*
-- **Giải thích đáp án đúng:** Thành ngữ **`make do (with something)`** mang nghĩa "đành xoay xở/dùng tạm thứ đang có vì chưa có lựa chọn tốt hơn". Câu đứng ngay trước nói rõ lô màng nhôm thay thế sáng thứ Sáu mới tới (`won't reach our plant until Friday morning`), và câu đứng ngay sau đưa ra biện pháp lau trục lăn định kỳ để tránh kẹt máy trong thời gian chờ. Vậy người nói ngụ ý cả xưởng phải tiếp tục chạy bằng lô màng nhôm hiện tại cho tới hết tuần (đến thứ Sáu) → **(D)**.
-- **Loại trừ phương án nhiễu:**
-  - **(A) `The factory will close early on Friday for machine repairs.`:** Bẫy lặp từ `Friday` — không hề có kế hoạch đóng cửa nhà máy sớm.
-  - **(B) `Operators must work overtime to finish Friday's shipments.`:** Bẫy lặp từ `operators`, `Friday`, `shipment` — từ `shipment` trong bài là lô màng nhôm thay thế nhà cung cấp gửi đến nhà máy, không phải đơn hàng công nhân phải tăng ca để giao.
-  - **(C) `The team will have to assemble a new sealing machine themselves.`:** **Bẫy dịch nghĩa đen của thành ngữ!** Bắt chữ `make` trong `make do` rồi suy thành `assemble a new sealing machine` (tự lắp máy mới).
-- **Bẫy / Mẹo ghi nhớ:** Thành ngữ cực hay xuất hiện trong Implied Meaning Part 3 & 4: **`make do`** = dùng tạm/xoay xở với nguồn lực hiện có cho đến khi có đồ mới thay thế!
-
----
-
-### Bài nói 3 (`W7_P4_Q07`–`W7_P4_Q09`) — Announcement — Transcript
-
-> **Audio Transcript (English — 109 từ):**  
-> "Attention, warehouse personnel. During this morning's quarterly safety inspection, technicians found several frayed hoist cables on the east freight elevator. As a result, the east elevator will be shut down for cable replacement tomorrow, Wednesday, from seven A.M. until two P.M. **I know how busy the receiving dock gets on Wednesdays.** To avoid bottlenecks while the repair crew is working, all warehouse carts should be routed through the west service lift instead—no advance booking is needed. Please also call your scheduled delivery drivers before the end of the day today and direct them to unload at the west bay rather than the east entrance. Thank you for your cooperation."
->
-> **Bản dịch tiếng Việt:**  
-> "Xin nhân viên nhà kho lưu ý. Trong đợt kiểm tra an toàn hằng quý sáng nay, các kỹ thuật viên đã phát hiện một số dây cáp nâng bị sờn mòn trên thang máy chở hàng phía đông. Do đó, thang máy phía đông sẽ ngừng hoạt động để thay cáp vào ngày mai, thứ Tư, từ 7 giờ sáng đến 2 giờ chiều. **Tôi biết khu vực bến nhận hàng vào các ngày thứ Tư bận rộn thế nào.** Để tránh tình trạng ùn tắc trong khi đội sửa chữa làm việc, toàn bộ xe đẩy kho nên được điều hướng đi qua thang máy phục vụ phía tây thay thế — không cần đặt lịch trước. Cũng xin vui lòng gọi cho các tài xế giao hàng đã lên lịch trước khi kết thúc ngày làm việc hôm nay và hướng dẫn họ dỡ hàng ở khoang phía tây thay vì cổng phía đông. Cảm ơn sự hợp tác của mọi người."
->
-> **Ngữ cảnh trước/sau câu hàm ý:** Câu trước: *"the east elevator will be shut down for cable replacement tomorrow, Wednesday, from seven A.M. until two P.M."* (đóng thang hàng phía đông đúng sáng–đầu giờ chiều thứ Tư) → Câu trích dẫn: *"I know how busy the receiving dock gets on Wednesdays."* (giọng đồng cảm, thừa nhận sự bất tiện) → Câu sau: *"To avoid bottlenecks while the repair crew is working..."* (đưa phương án giảm ùn tắc).
-
-#### 7. `W7_P4_Q07` — Đáp án đúng: **(B) Some of its supporting cables are worn out.**
-- **Dạng câu:** Part 4 — Chi tiết nguyên nhân (Detail — Cause + Paraphrase kỹ thuật)
-- **Dịch câu hỏi & đáp án đúng:** Tại sao thang máy chở hàng phía đông sẽ ngừng hoạt động vào ngày mai? → *(B) Một số dây cáp chịu lực của nó đã bị mòn/sờn.*
-- **Giải thích đáp án đúng:** Ngay câu thứ hai của thông báo nêu rõ nguyên nhân: *"technicians found several **frayed hoist cables** on the east freight elevator. As a result, the east elevator will be shut down for cable replacement tomorrow..."* Trong đó tính từ **`frayed`** (sờn tưa, mòn đứt sợi) được paraphrase chuẩn xác thành **`worn out`**, còn `hoist cables` (cáp tời/nâng) tương đương **`supporting cables`** → **(B)**.
-- **Loại trừ phương án nhiễu:**
-  - **(A) `Its electrical control panel needs an upgrade.`:** Không hề đề cập bảng điều khiển điện hay nâng cấp.
-  - **(C) `A quarterly safety inspection is scheduled for tomorrow.`:** **Bẫy mốc thời gian rất tinh vi!** Đợt kiểm tra an toàn hằng quý (`quarterly safety inspection`) đã diễn ra vào **sáng nay** (*"During this morning's quarterly safety inspection"*), còn ngày mai là để **thay cáp** (`cable replacement`), không phải để kiểm tra an toàn.
-  - **(D) `A warehouse cart damaged the elevator doors.`:** Bẫy lặp từ `warehouse carts` — xe đẩy kho chỉ được nhắc ở phần điều hướng sang thang máy phía tây, không làm hỏng cửa thang máy.
-- **Bẫy / Mẹo ghi nhớ:** Chú ý cặp từ vựng bảo trì thiết bị cơ khí: **`frayed / corroded / worn out`** (bị sờn/ăn mòn/mòn hỏng) — đồng thời luôn đối chiếu **mốc thời gian** (`this morning` ≠ `tomorrow`) để tránh bẫy như phương án C!
-
-#### 8. `W7_P4_Q08` — Đáp án đúng: **(C) To acknowledge that the elevator outage could disrupt deliveries**
-- **Dạng câu:** Part 4 — Mục đích / Hàm ý câu nói (Implied Meaning — Giọng điệu đồng cảm)
-- **Dịch câu hỏi & đáp án đúng:** Tại sao người nói lại nói *"I know how busy the receiving dock gets on Wednesdays"*? → *(C) Để thừa nhận rằng việc ngừng thang máy có thể gây gián đoạn cho hoạt động giao nhận hàng.*
-- **Giải thích đáp án đúng:** Ngay sau khi thông báo đóng thang máy chở hàng vào đúng thứ Tư (7:00–14:00), người nói chèn câu *"I know how busy the receiving dock gets on Wednesdays"* rồi lập tức đưa phương án chuyển tuyến *"To avoid bottlenecks..."* (để tránh ùn tắc). Mục đích giao tiếp của cấu trúc **`I know how [bận/khó khăn]...`** trong thông báo nội bộ TOEIC là **thể hiện sự thấu hiểu/thừa nhận sự bất tiện** (`acknowledge`) trước khi đưa ra giải pháp khắc phục → **(C)**.
-- **Loại trừ phương án nhiễu:**
-  - **(A) `To request extra loading staff for Wednesday afternoon`:** Không hề yêu cầu tăng cường thêm nhân viên bốc dỡ.
-  - **(B) `To complain that delivery drivers rarely follow the schedule`:** Sai giọng điệu hoàn toàn — người nói không phàn nàn về tài xế giao hàng mà thể hiện sự cảm thông với khối lượng công việc ngày thứ Tư của nhân viên kho.
-  - **(D) `To explain why the safety inspection was moved to Tuesday`:** Bẫy suy diễn sai — bài nói không hề nói cuộc kiểm tra an toàn bị dời lịch vì thứ Tư bận.
-- **Bẫy / Mẹo ghi nhớ:** Công thức vàng cho dạng **`Why does the speaker say, "I know..." / "I realize..."?`**: đến 90% đáp án đúng bắt đầu bằng **`To acknowledge...`** (thừa nhận sự bất tiện/khó khăn) hoặc **`To show sympathy / understanding...`**!
-
-#### 9. `W7_P4_Q09` — Đáp án đúng: **(D) Inform delivery drivers to use a different unloading bay**
-- **Dạng câu:** Part 4 — Yêu cầu hành động cụ thể kèm mốc thời gian (`today`)
-- **Dịch câu hỏi & đáp án đúng:** Người nghe được yêu cầu làm gì vào hôm nay? → *(D) Báo cho các tài xế giao hàng sử dụng một khoang dỡ hàng khác.*
-- **Giải thích đáp án đúng:** Câu áp chót ghi rõ hành động phải làm ngay **hôm nay**: *"Please also **call your scheduled delivery drivers** before the end of the day **today** and **direct them to unload at the west bay** rather than the east entrance."* Trong đó `call ... and direct them to unload at the west bay` khớp 100% với **(D) Inform delivery drivers to use a different unloading bay**.
-- **Loại trừ phương án nhiễu:**
-  - **(A) `Move all warehouse carts to the east wing`:** Sai ngược hướng — thang máy phía đông đang đóng, xe đẩy phải chuyển sang thang máy phục vụ phía **tây** (`west service lift`), và việc đó áp dụng cho ngày mai khi đội sửa chữa làm việc.
-  - **(B) `Cancel shipments arriving before 2:00 P.M.`:** Bẫy mốc giờ `2:00 P.M.` — không có lô hàng nào bị hủy (`cancel`), chỉ đổi khoang dỡ hàng sang phía tây.
-  - **(C) `Reserve the west service lift in advance`:** **Bẫy phủ định cực gắt!** Transcript nói rõ *"no advance booking is needed"* (không cần đặt trước), ngược hoàn toàn với `Reserve ... in advance`.
-- **Bẫy / Mẹo ghi nhớ:** Luôn để tai nhạy với từ phủ định ngắn như **`no`** (`no advance booking is needed` → loại ngay phương án khẳng định `Reserve ... in advance`) và đối chiếu đúng hướng **east ↔ west**!
-
----
-
-### Bài nói 4 (`W7_P4_Q10`–`W7_P4_Q12`) — Tour Information — Transcript
-
-> **Audio Transcript (English — 112 từ · giọng nữ):**  
-> "Welcome to Helios Solar Manufacturing! Before we step onto the assembly floor, please put on a pair of safety glasses and a yellow vest from the rack beside me. Our first stop will be our automated glass-coating bay, where six robotic arms apply anti-reflective film to raw glass sheets. **Don't expect to walk right up to the robots, though.** Because even a tiny speck of dust can ruin the coating, that bay is a sealed clean room, so we'll watch the machinery operate from an overhead viewing corridor. Afterward, we'll head out to our outdoor testing yard, where completed solar panels undergo intense wind, hail, and heat simulations to verify their durability."
->
-> **Bản dịch tiếng Việt:**  
-> "Chào mừng quý vị đến với Helios Solar Manufacturing! Trước khi bước vào khu vực sàn lắp ráp, vui lòng đeo một cặp kính bảo hộ và mặc một chiếc áo phản quang màu vàng lấy từ giá bên cạnh tôi. Điểm dừng chân đầu tiên của chúng ta sẽ là khu phủ kính tự động, nơi sáu cánh tay robot phủ lớp màng chống phản xạ lên các tấm kính thô. **Tuy nhiên, đừng mong sẽ đi sát lại gần các robot nhé.** Vì ngay cả một hạt bụi nhỏ xíu cũng có thể làm hỏng lớp phủ, khu vực đó là một phòng sạch kín, nên chúng ta sẽ quan sát máy móc vận hành từ một hành lang ngắm nhìn trên cao. Sau đó, chúng ta sẽ ra khu bãi thử nghiệm ngoài trời, nơi các tấm pin mặt trời hoàn thiện trải qua các bài mô phỏng gió, mưa đá và nhiệt độ khắc nghiệt để kiểm chứng độ bền."
->
-> **Ngữ cảnh trước/sau câu hàm ý:** Câu trước: *"automated glass-coating bay, where six robotic arms..."* → Câu trích dẫn: *"Don't expect to walk right up to the robots, though."* → Câu sau: *"that bay is a sealed clean room, so we'll watch the machinery operate from an overhead viewing corridor."* (không được vào trong phòng mà chỉ nhìn qua hành lang kính phía trên).
-
-#### 10. `W7_P4_Q10` — Đáp án đúng: **(A) Put on protective equipment**
-- **Dạng câu:** Part 4 — Yêu cầu hành động mở đầu Tour (Paraphrase phân loại)
-- **Dịch câu hỏi & đáp án đúng:** Khách tham quan được yêu cầu làm gì trước khi bước vào sàn lắp ráp? → *(A) Mặc/đeo trang bị bảo hộ.*
-- **Giải thích đáp án đúng:** Ngay câu thứ hai của bài nói: *"Before we step onto the assembly floor, please **put on a pair of safety glasses and a yellow vest** from the rack beside me."* Hai vật dụng cụ thể `safety glasses` (kính bảo hộ) và `yellow vest` (áo bảo hộ/phản quang) được khái quát hóa theo đúng phong cách ETS thành **`protective equipment`** → **(A)**.
-- **Loại trừ phương án nhiễu:**
-  - **(B) `Store their bags in a hallway locker`:** Không nhắc đến túi xách hay tủ khóa hành lang.
-  - **(C) `Sign a visitor confidentiality form`:** Không đề cập mẫu cam kết bảo mật nào.
-  - **(D) `Meet the chief solar engineer`:** Bẫy liên tưởng từ tên công ty `Helios Solar Manufacturing`; không có lịch gặp kỹ sư trưởng.
-- **Bẫy / Mẹo ghi nhớ:** ETS rất hay gộp 2–3 món đồ cụ thể thành 1 danh từ khái quát: **`safety glasses + vest / hard hat / gloves`** → **`protective equipment / safety gear`**.
-
-#### 11. `W7_P4_Q11` — Đáp án đúng: **(B) Visitors cannot enter the glass-coating room directly.**
-- **Dạng câu:** Part 4 — Hàm ý câu nói (Implied Meaning — Câu cảnh báo `Don't expect to..., though`)
-- **Dịch câu hỏi & đáp án đúng:** Người nói ngụ ý gì khi nói *"Don't expect to walk right up to the robots, though"*? → *(B) Khách tham quan không thể bước trực tiếp vào phòng phủ kính.*
-- **Giải thích đáp án đúng:** Câu đứng ngay sau giải thích nguyên nhân và cách xem thực tế: *"Because even a tiny speck of dust can ruin the coating, **that bay is a sealed clean room**, so we'll watch the machinery operate **from an overhead viewing corridor**."* Vì khu phủ kính là phòng sạch đóng kín chống bụi và đoàn chỉ được ngắm từ hành lang phía trên, câu *"Don't expect to walk right up to the robots, though"* nhằm báo trước rằng khách **không thể vào trực tiếp trong phòng phủ kính** → **(B)**.
-- **Loại trừ phương án nhiễu:**
-  - **(A) `The robotic arms will be turned off during the tour.`:** Trái ngược hoàn toàn với bài nói (*"we'll watch the machinery **operate**"* — robot vẫn đang chạy bình thường).
-  - **(C) `The assembly floor is undergoing routine cleaning today.`:** **Bẫy đồng âm/gần từ siêu hiểm!** Người nói dùng thuật ngữ **`clean room`** (phòng sạch không bụi tiêu chuẩn sản xuất công nghệ cao), KHÔNG phải sàn lắp ráp đang được dọn dẹp vệ sinh định kỳ (`routine cleaning`).
-  - **(D) `Tour participants are not permitted to take photographs.`:** Suy diễn ngoài bài; hướng dẫn viên không hề nhắc đến quy định chụp ảnh.
-- **Bẫy / Mẹo ghi nhớ:** Khi nghe câu hàm ý kết thúc bằng **`..., though`**, câu **ngay phía sau** (`Because..., so...`) gần như lúc nào cũng chứa chìa khóa giải mã 100% ý định của người nói!
-
-#### 12. `W7_P4_Q12` — Đáp án đúng: **(C) Finished panels are checked for weather resistance.**
-- **Dạng câu:** Part 4 — Chi tiết điểm dừng cuối Tour (Paraphrase cụm kỹ thuật)
-- **Dịch câu hỏi & đáp án đúng:** Hoạt động nào diễn ra tại bãi thử nghiệm ngoài trời? → *(C) Các tấm pin hoàn thiện được kiểm tra khả năng chống chịu thời tiết.*
-- **Giải thích đáp án đúng:** Câu cuối transcript mô tả: *"our outdoor testing yard, where **completed solar panels** undergo intense **wind, hail, and heat simulations to verify their durability**."* Trong đó `completed solar panels` = **`finished panels`**, và `undergo intense wind, hail, and heat simulations to verify their durability` (thử nghiệm mô phỏng gió, mưa đá, nắng nóng để kiểm chứng độ bền) được paraphrase mượt mà thành **`checked for weather resistance`** → **(C)**.
-- **Loại trừ phương án nhiễu:**
-  - **(A) `Completed solar panels are packed for overseas shipping.`:** Bẫy lặp cụm `completed solar panels`; không hề nhắc đến đóng gói hay vận chuyển nước ngoài.
-  - **(B) `Robotic arms are calibrated by factory technicians.`:** Bẫy lặp từ `robotic arms` — các cánh tay robot ở trong phòng phủ kính (điểm dừng 1), không phải ở bãi thử nghiệm ngoài trời.
-  - **(D) `Raw glass sheets are washed before coating.`:** Bẫy lặp từ `raw glass sheets` và `coating` — công đoạn phủ tấm kính thô diễn ra ở khu phủ kính bên trong nhà máy, không phải rửa kính ở bãi thử ngoài trời.
-- **Bẫy / Mẹo ghi nhớ:** Chuỗi danh từ cụ thể liệt kê hiện tượng thời tiết (**`wind, hail, and heat`**) là dấu hiệu paraphrase kinh điển sang cụm tổng quát **`weather resistance / extreme weather conditions`**.
-
----
-
-### Bài nói 5 (`W7_P4_Q13`–`W7_P4_Q15`) — News Report — Transcript
-
-> **Audio Transcript (English — 104 từ · giọng nam):**  
-> "In local business news, Westbridge-based manufacturer Crestline Toolworks announced plans today to add a forty-thousand-square-foot production wing to its industrial-park plant. Speaking at a morning press conference, CEO Martin Reyes noted that surging orders from commercial aircraft makers have pushed production to record highs. Ever since winning two major aerospace contracts last autumn, **the existing facility has been bursting at the seams**. Construction on the new wing will begin next month to house sixteen high-precision machining centers. To staff the expanded operation, Crestline expects to hire seventy-five machinists and quality engineers, with full job postings going live on the company's Web site this Friday."
->
-> **Bản dịch tiếng Việt:**  
-> "Trong bản tin kinh doanh địa phương, nhà sản xuất có trụ sở tại Westbridge là Crestline Toolworks hôm nay đã công bố kế hoạch xây thêm một khu phân xưởng sản xuất rộng 40.000 foot vuông tại nhà máy khu công nghiệp của mình. Phát biểu tại cuộc họp báo sáng nay, Giám đốc điều hành Martin Reyes cho biết lượng đơn hàng tăng vọt từ các hãng sản xuất máy bay thương mại đã đẩy sản lượng lên mức cao kỷ lục. Kể từ khi thắng hai hợp đồng hàng không vũ trụ lớn vào mùa thu năm ngoái, **cơ sở hiện tại đã quá tải chật cứng không còn chỗ chứa**. Việc xây dựng khu phân xưởng mới sẽ khởi công vào tháng tới để lắp đặt mười sáu trung tâm gia công độ chính xác cao. Để bố trí nhân sự cho hoạt động mở rộng này, Crestline dự kiến tuyển dụng 75 thợ gia công cơ khí và kỹ sư chất lượng, với toàn bộ tin tuyển dụng sẽ được đăng tải trên trang web của công ty vào thứ Sáu tuần này."
->
-> **Ngữ cảnh trước/sau câu hàm ý:** Câu trước: *"surging orders ... have pushed production to record highs. Ever since winning two major aerospace contracts last autumn,"* (đơn hàng tăng vọt, thắng 2 hợp đồng lớn) → Câu trích dẫn: *"the existing facility has been bursting at the seams."* → Câu sau: *"Construction on the new wing will begin next month to house sixteen high-precision machining centers."* (phải xây thêm khu xưởng 40.000 ft² để có chỗ đặt máy mới).
-
-#### 13. `W7_P4_Q13` — Đáp án đúng: **(A) A factory expansion by a local manufacturing firm**
-- **Dạng câu:** Part 4 — Ý chính bản tin (News Report — Main Topic trong câu đầu tiên)
-- **Dịch câu hỏi & đáp án đúng:** Bản tin chủ yếu nói về điều gì? → *(A) Việc mở rộng nhà máy của một công ty sản xuất địa phương.*
-- **Giải thích đáp án đúng:** Câu đầu tiên của News Report luôn tóm gọn chủ đề chính: *"In **local** business news, Westbridge-based **manufacturer** Crestline Toolworks announced plans today to **add a forty-thousand-square-foot production wing to its industrial-park plant**."* Cụm `add a forty-thousand-square-foot production wing to its ... plant` được paraphrase chính xác thành **(A) A factory expansion by a local manufacturing firm**.
-- **Loại trừ phương án nhiễu:**
-  - **(B) `A merger between two commercial aircraft makers`:** Bẫy lặp từ `commercial aircraft makers` — các hãng máy bay thương mại chỉ là **khách hàng** đặt hàng cho Crestline, không có vụ sáp nhập nào.
-  - **(C) `A safety recall affecting aerospace components`:** Bẫy lặp từ `aerospace` — công ty vừa thắng 2 hợp đồng hàng không vũ trụ lớn (`winning two major aerospace contracts`), hoàn toàn không có lệnh thu hồi sản phẩm lỗi.
-  - **(D) `A training program hosted by a Westbridge college`:** Bẫy lặp địa danh `Westbridge` — không hề nhắc đến trường đại học hay chương trình đào tạo nào.
-- **Bẫy / Mẹo ghi nhớ:** Với News Report, **câu 1 (Lead sentence)** trả lời ngay 95% câu hỏi `What is the news report mainly about?` — tập trung nghe **Ai làm gì** (`local manufacturer ... add a production wing` = `factory expansion`)!
-
-#### 14. `W7_P4_Q14` — Đáp án đúng: **(C) Listings for upcoming technical job openings**
-- **Dạng câu:** Part 4 — Chi tiết sự kiện ở cuối bản tin (Detail — Web site + mốc `this Friday`)
-- **Dịch câu hỏi & đáp án đúng:** Thứ gì sẽ có mặt trên trang web của Crestline Toolworks vào thứ Sáu tuần này? → *(C) Danh sách các vị trí việc làm kỹ thuật sắp tuyển dụng.*
-- **Giải thích đáp án đúng:** Câu cuối bản tin nêu trực tiếp: *"Crestline expects to hire seventy-five **machinists and quality engineers**, with **full job postings going live on the company's Web site this Friday**."* Trong đó `job postings` = **`listings for ... job openings`**, còn `machinists and quality engineers` (thợ gia công cơ khí & kỹ sư chất lượng) được gom thành **`technical`** → **(C)**.
-- **Loại trừ phương án nhiễu:**
-  - **(A) `Architectural drawings of the new factory wing`:** Bẫy lặp cụm `new wing` — không nhắc đến bản vẽ kiến trúc đăng trên web.
-  - **(B) `A recording of the CEO's press conference`:** Bẫy lặp cụm `CEO` và `press conference` — CEO chỉ phát biểu tại cuộc họp báo sáng nay, không hề thông báo đăng bản ghi âm/ghi hình lên web.
-  - **(D) `A catalog of aerospace machining equipment`:** Bẫy lặp từ `aerospace` và `machining` — công ty lắp đặt 16 trung tâm gia công cho xưởng mới của mình chứ không đăng danh mục bán máy gia công lên web.
-- **Bẫy / Mẹo ghi nhớ:** Cụm tuyển dụng chuẩn trong Listening: **`job postings going live on the Web site`** = **`listings for job openings will be available online`**.
-
-#### 15. `W7_P4_Q15` — Đáp án đúng: **(D) The current plant does not have enough space for its growing orders.**
-- **Dạng câu:** Part 4 — Hàm ý câu nói (Implied Meaning — Thành ngữ `bursting at the seams`)
-- **Dịch câu hỏi & đáp án đúng:** Người nói có ý gì khi nói *"the existing facility has been bursting at the seams"*? → *(D) Nhà máy hiện tại không còn đủ không gian cho lượng đơn hàng đang tăng lên.*
-- **Giải thích đáp án đúng:** Thành ngữ **`be bursting at the seams`** (căng chật như sắp bung đường chỉ) mang nghĩa bóng là **quá tải, chật cứng không còn đủ diện tích/sức chứa**. Ngữ cảnh ngay trước nêu nguyên nhân (*"surging orders ... record highs ... winning two major aerospace contracts"*) và câu ngay sau nêu giải pháp (*"Construction on the new wing ... to house sixteen high-precision machining centers"*). Do đó câu nói khẳng định nhà máy hiện tại không đủ chỗ cho khối lượng đơn hàng tăng mạnh → **(D)**.
-- **Loại trừ phương án nhiễu:**
-  - **(A) `The building's exterior walls need urgent structural repairs.`:** **Bẫy nghĩa đen kinh điển!** Thí sinh nghe chữ `bursting` (nứt vỡ/bung ra) liền liên tưởng sai sang tường ngoài tòa nhà bị hỏng cần sửa kết cấu.
-  - **(B) `Several newly hired technicians have resigned since autumn.`:** Bẫy lặp từ `autumn` và nhân sự kỹ thuật — `last autumn` là lúc công ty thắng 2 hợp đồng lớn, còn công ty đang **tuyển thêm** 75 kỹ thuật viên chứ không hề có ai nghỉ việc.
-  - **(C) `The plant's shipping containers are arriving damaged.`:** Suy diễn ngoài bài; không đề cập thùng hàng hay hư hỏng khi vận chuyển.
-- **Bẫy / Mẹo ghi nhớ:** Bỏ túi ngay bộ 3 thành ngữ Part 4 Implied Meaning của Tuần 7:
-  1. **`do all the heavy lifting`** = gánh toàn bộ khối lượng việc chính.
-  2. **`make do`** = dùng tạm/xoay xở với thứ hiện có.
-  3. **`bursting at the seams`** = quá chật chội, vượt quá không gian/sức chứa hiện tại.
-
----
-
-### PHẦN 3 — Part 6: Điền câu (3) — Email & Article tốc độ `≤ 40s/câu` (`W7_P6_Q01`–`W7_P6_Q16`)
+### PHẦN 2 — Part 6: Điền câu (3) — Email & Article tốc độ `≤ 40s/câu` (`W7_P6_Q01`–`W7_P6_Q16`)
 
 ---
 
@@ -651,21 +426,18 @@
 - **Phần 1 — Part 5 Từ vựng Sản xuất, Bảo trì & Kỹ thuật + Bẫy Từ loại (20 câu / 8p):**
   - Mục tiêu GĐ 2 (**P2**): **`≥ 15/20 (75%)`** trong **`≤ 8 phút`** (`≤ 24s/câu`).
   - Các câu bẫy từ loại trọng điểm (`Q02, Q05, Q08, Q11, Q13, Q16, Q19`): phấn đấu **`≥ 6/7`**; đặc biệt ghi nhớ bẫy linking verb **`proved remarkably dependable`** (`Q08`) và danh từ người/vật **`inspector` vs `inspection`** (`Q19`).
-- **Phần 2 — Part 4 Hàm ý câu nói — Implied Meaning (15 câu / 8p nghe 1 lần):**
-  - Mục tiêu GĐ 2 (**P4**): **`≥ 11–12/15 (≥ 75%)`** ở điều kiện **nghe 1 lần không tua**.
-  - Kiểm tra riêng **5 câu Hàm ý** (`Q02, Q06, Q08, Q11, Q15`): phấn đấu **`≥ 4/5`**. Nếu sai từ 2 câu hàm ý trở lên → đọc lại cụm **câu trước + câu trích dẫn + câu sau** của 5 bài nói và luyện shadowing lại 1 lượt.
-- **Phần 3 — Part 6 Điền câu (3) — Email & Article (16 câu / 10p):**
+- **Phần 2 — Part 6 Điền câu (3) — Email & Article (16 câu / 10p):**
   - Mục tiêu GĐ 2 (**P6 Lần 2**): **`≥ 13/16 (≥ 80%)`** tổng Part 6, riêng **4 câu Điền câu** (`Q02, Q06, Q10, Q14`) đạt **`≥ 3/4 (75%)`** và hoàn thành trọn 16 câu trong **`≤ 10 phút` (`≤ 37,5s/câu`, đạt chuẩn `≤ 40s/câu` của Tuần 7)**.
 
 ### 2. Lệnh ghi lỗi sai vào hệ thống lặp lại ngắt quãng (`toeic-error-tracker`)
-Với mỗi câu làm sai trong Tuần 7 (ví dụ sai `W7_P5_Q08`, `W7_P4_Q06` hoặc `W7_P6_Q11`), ghi ngay vào kho lỗi bằng lệnh:
+Với mỗi câu làm sai trong Tuần 7 (ví dụ sai `W7_P5_Q08` hoặc `W7_P6_Q11`), ghi ngay vào kho lỗi bằng lệnh:
 
 ```bash
 # Ghi 1 câu sai mới vào error_log.json (tự động lên lịch ôn +1, +3, +7, +14 ngày)
 python3 ~/.gemini/config/skills/toeic-error-tracker/scripts/sr_engine.py log \
   --log "/home/quang/toeic_study/toeic_plan/error_log.json" \
-  --id W7_P4_Q06 --result wrong --part "Part 4" \
-  --dang-cau "Câu hỏi hàm ý câu nói" --chosen C --answer D --cause "hiểu nghĩa đen thành ngữ"
+  --id W7_P5_Q08 --result wrong --part "Part 5" \
+  --dang-cau "Bẫy từ loại (Linking verb + Adj)" --chosen B --answer D --cause "chọn trạng từ sau linking verb proved"
 
 # Kiểm tra danh sách câu đến hạn ôn Chặng 1 hôm nay
 python3 ~/.gemini/config/skills/toeic-error-tracker/scripts/sr_engine.py due \

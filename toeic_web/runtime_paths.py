@@ -38,6 +38,8 @@ class RuntimePaths:
     sync_config_path: Path
     override_static_dir: Path | None = None
     ota_state_path: Path | None = None
+    bundled_plan_dir: Path | None = None
+    override_runtime_dir: Path | None = None
 
 
 def is_frozen_bundle() -> bool:
@@ -200,14 +202,36 @@ def resolve_runtime_paths(
     """Resolve all read-only and writable paths cleanly across source & frozen runs."""
     bundle_root = get_bundle_root()
     static_dir = get_static_dir()
-    resolved_plan = (
+    resolved_bundled_plan = (
         Path(plan_dir).expanduser().resolve()
         if plan_dir is not None
         else get_default_plan_dir()
     )
     resolved_data_dir = resolve_data_dir(data_dir)
+    resolved_override_runtime = (
+        (resolved_data_dir / "overrides" / "runtime").resolve()
+        if resolved_data_dir is not None
+        else None
+    )
+    active_ota_root = (os.environ.get("TOEIC_OTA_RUNTIME_ROOT") or "").strip()
+    ota_plan_candidate = (
+        (resolved_override_runtime / "toeic_plan").resolve()
+        if resolved_override_runtime is not None
+        else None
+    )
+    if (
+        resolved_override_runtime is not None
+        and active_ota_root
+        and Path(active_ota_root).expanduser().resolve() == resolved_override_runtime
+        and ota_plan_candidate is not None
+        and ota_plan_candidate.is_dir()
+        and not ota_plan_candidate.is_symlink()
+    ):
+        resolved_plan = ota_plan_candidate
+    else:
+        resolved_plan = resolved_bundled_plan
 
-    seed_error_log = resolved_plan / "error_log.json"
+    seed_error_log = resolved_bundled_plan / "error_log.json"
     seed_history = bundle_root / "toeic_web" / "study_history.json"
     seed_vocab = bundle_root / "toeic_web" / "vocab_data.json"
 
@@ -280,6 +304,8 @@ def resolve_runtime_paths(
         sync_config_path=resolved_sync_config,
         override_static_dir=resolved_override_static,
         ota_state_path=resolved_ota_state,
+        bundled_plan_dir=resolved_bundled_plan,
+        override_runtime_dir=resolved_override_runtime,
     )
 
 

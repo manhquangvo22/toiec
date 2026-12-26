@@ -24,13 +24,19 @@ import urllib.request
 import webbrowser
 from contextlib import contextmanager
 from pathlib import Path
-from typing import Any, Iterator
+from typing import Any, Callable, Iterator
 
-from toeic_web.runtime_paths import atomic_write_json, ensure_safe_stdio, resolve_runtime_paths
-from toeic_web.server import create_server
+import toeic_ota_loader
 
 APP_TITLE = "TOEIC Study — Luyện đề & Ôn tập"
 _RUNNING_URL_FILE = ".running_url"
+
+
+def _ensure_safe_stdio() -> None:
+    if sys.stdout is None:
+        sys.stdout = open(os.devnull, "w", encoding="utf-8")  # noqa: SIM115
+    if sys.stderr is None:
+        sys.stderr = open(os.devnull, "w", encoding="utf-8")  # noqa: SIM115
 
 
 def build_arg_parser() -> argparse.ArgumentParser:
@@ -183,25 +189,43 @@ def start_background_server(
     error_log_path: Path | None = None,
     history_path: Path | None = None,
     vocab_path: Path | None = None,
+    on_restart_requested: Callable[[], None] | None = None,
 ) -> tuple[Any, threading.Thread, str, Path | None]:
     """Create, bind, and start the HTTP server in a daemon thread; return (server, thread, url, data_dir)."""
-    paths = resolve_runtime_paths(
-        plan_dir=plan_dir,
-        data_dir=data_dir,
-        error_log_path=error_log_path,
-        history_path=history_path,
-        vocab_path=vocab_path,
-    )
-    server = create_server(
-        host=host,
-        port=port,
-        plan_dir=paths.plan_dir,
-        error_log_path=paths.error_log_path,
-        history_path=paths.history_path,
-        vocab_path=paths.vocab_path,
-        sync_config_path=paths.sync_config_path,
-        override_static_dir=paths.override_static_dir,
-        ota_state_path=paths.ota_state_path,
+    resolved_data_hint = toeic_ota_loader.resolve_data_dir(data_dir)
+    bundle_root = toeic_ota_loader.get_bundle_root()
+
+    def _boot_once(_ota_info: dict[str, Any]) -> tuple[Any, Any]:
+        from toeic_web.runtime_paths import resolve_runtime_paths
+        from toeic_web.server import create_server
+
+        paths = resolve_runtime_paths(
+            plan_dir=plan_dir,
+            data_dir=data_dir,
+            error_log_path=error_log_path,
+            history_path=history_path,
+            vocab_path=vocab_path,
+        )
+        server = create_server(
+            host=host,
+            port=port,
+            plan_dir=paths.plan_dir,
+            bundled_plan_dir=paths.bundled_plan_dir,
+            error_log_path=paths.error_log_path,
+            history_path=paths.history_path,
+            vocab_path=paths.vocab_path,
+            sync_config_path=paths.sync_config_path,
+            override_static_dir=paths.override_static_dir,
+            override_runtime_dir=paths.override_runtime_dir,
+            ota_state_path=paths.ota_state_path,
+            on_restart_requested=on_restart_requested,
+        )
+        return server, paths
+
+    server, paths = toeic_ota_loader.boot_with_ota_fallback(
+        resolved_data_hint,
+        bundle_root,
+        _boot_once,
     )
     bound_host, bound_port = server.server_address[:2]
     display_host = "127.0.0.1" if bound_host in {"0.0.0.0", ""} else bound_host
@@ -299,56 +323,41 @@ def run_smoke_test(
             if not loaded_json.get("sections"):
                 raise RuntimeError(f"Loaded JSON pack '{sample_json_id}' has no sections")
 
-            # Verify Part 1 pack image URL resolution and static image serving
-            p1_image_url = ""
-            p1_candidates = [p for p in packs if "Part 1" in (p.get("parts") or [])]
-            if not p1_candidates:
-                raise RuntimeError("No Part 1 pack available in bundle")
-            for cand in p1_candidates:
-                loaded_p1 = _get_json(f"/api/packs/{cand['id']}")
-                for sec in loaded_p1.get("sections") or []:
-                    for q in sec.get("questions") or []:
-                        img_u = str(q.get("image_url") or "")
-                        if img_u.startswith("/static/part1_images/"):
-                            p1_image_url = img_u
-                            break
-                    if p1_image_url:
-                        break
-                if p1_image_url:
-                    break
-            if not p1_image_url:
-                raise RuntimeError("Failed to resolve any Part 1 image URL from bundled packs")
-            st_img, raw_img, _ = _fetch_local(opener, f"{url}{p1_image_url}")
-            if st_img != 200 or not raw_img:
-                raise RuntimeError(f"Failed to serve Part 1 image {p1_image_url} (status={st_img})")
+            # Verify ETS Listening JSON pack loads cleanly with zero AI TTS modes
+            p2_candidates = [
+                p
+                for p in json_packs
+                if any(pt in (p.get("parts") or []) for pt in ("Part 2", "Part 3", "Part 4"))
+            ]
+            if not p2_candidates:
+                raise RuntimeError("No ETS Listening JSON pack available in bundle")
+            sample_listening_id = str(p2_candidates[0]["id"])
+            loaded_listening = _get_json(f"/api/packs/{sample_listening_id}")
+            ets_mp3_url = ""
+            for sec in loaded_listening.get("sections") or []:
+                for q in sec.get("questions") or []:
+                    aud = q.get("audio") if isinstance(q.get("audio"), dict) else None
+                    if aud is None:
+                        continue
+                    mode = str(aud.get("mode") or "")
+                    if mode in {"tts_segments", "mp3_sequence"}:
+                        raise RuntimeError(
+                            f"Unexpected AI voice mode '{mode}' in {sample_listening_id}/{q.get('qid')}"
+                        )
+                    if mode == "mp3_segment" and not ets_mp3_url:
+                        ets_mp3_url = str(aud.get("mp3_url") or "")
 
-            # Verify embedded Studio MP3 clip streaming (Part 2 audio_players)
-            mp3_clip_url = ""
-            p2_candidates = [p for p in packs if "Part 2" in (p.get("parts") or [])]
-            for cand in p2_candidates:
-                loaded_p2 = _get_json(f"/api/packs/{cand['id']}")
-                for sec in loaded_p2.get("sections") or []:
-                    for q in sec.get("questions") or []:
-                        aud = q.get("audio") if isinstance(q.get("audio"), dict) else None
-                        seq = aud.get("mp3_sequence") if aud else None
-                        if isinstance(seq, list) and seq and seq[0].get("url"):
-                            mp3_clip_url = str(seq[0]["url"])
-                            break
-                    if mp3_clip_url:
-                        break
-                if mp3_clip_url:
-                    break
-            if not mp3_clip_url:
-                raise RuntimeError("No embedded Studio MP3 audio clip found in Part 2 packs")
-            st_mp3, raw_mp3, ct_mp3 = _fetch_local(opener, f"{url}{mp3_clip_url}")
-            if st_mp3 != 200 or not raw_mp3 or "audio/" not in ct_mp3:
-                raise RuntimeError(f"Failed to stream MP3 clip {mp3_clip_url} (status={st_mp3}, ct={ct_mp3})")
+            if ets_mp3_url:
+                st_mp3, raw_mp3, ct_mp3 = _fetch_local(opener, f"{url}{ets_mp3_url}")
+                if st_mp3 != 200 or not raw_mp3 or "audio/" not in ct_mp3:
+                    raise RuntimeError(
+                        f"Failed to stream ETS MP3 {ets_mp3_url} (status={st_mp3}, ct={ct_mp3})"
+                    )
 
             sr_status = _get_json("/api/sr/status")
             vocab_overview = _get_json("/api/vocab/overview")
             analytics_data = _get_json("/api/analytics")
             docs_data = _get_json("/api/docs")
-            audio_data = _get_json("/api/audio")
             sources_data = _get_json("/api/sources")
             backup_data = _get_json("/api/backup/export")
 
@@ -371,9 +380,8 @@ def run_smoke_test(
                     "json_packs": len(json_packs),
                     "markdown_packs": len(md_packs),
                     "sample_json_pack": sample_json_id,
-                    "part1_image_url": p1_image_url,
-                    "mp3_clip_url": mp3_clip_url,
-                    "audio_players": len(audio_data.get("players") or []),
+                    "sample_listening_pack": sample_listening_id,
+                    "ets_mp3_url": ets_mp3_url,
                     "docs": len(docs_data.get("docs") or []),
                     "source_md": md_source_count,
                     "source_pdf": pdf_count,
@@ -392,8 +400,36 @@ def run_smoke_test(
             tmp_ctx.cleanup()
 
     if report_path is not None:
+        from toeic_web.runtime_paths import atomic_write_json
+
         atomic_write_json(report_path, report)
     return report
+
+
+def _close_pywebview_windows() -> None:
+    try:
+        import webview  # type: ignore[import-not-found]
+    except ImportError:
+        return
+    for win in list(getattr(webview, "windows", []) or []):
+        try:
+            win.destroy()
+        except Exception:
+            pass
+
+
+def _spawn_restarted_process(raw_argv: list[str] | None) -> bool:
+    """Spawn a clean replacement process after the current instance releases locks."""
+    forwarded = list(raw_argv) if raw_argv is not None else list(sys.argv[1:])
+    if toeic_ota_loader.is_frozen_bundle():
+        cmd = [sys.executable, *forwarded]
+    else:
+        cmd = [sys.executable, str(Path(__file__).resolve()), *forwarded]
+    try:
+        subprocess.Popen(cmd, close_fds=(os.name != "nt"))
+        return True
+    except OSError:
+        return False
 
 
 def _launch_pywebview(url: str) -> bool:
@@ -431,7 +467,7 @@ def _launch_pywebview(url: str) -> bool:
 
 
 def main(argv: list[str] | None = None) -> int:
-    ensure_safe_stdio()
+    _ensure_safe_stdio()
     args = build_arg_parser().parse_args(argv)
 
     if args.smoke_test:
@@ -446,15 +482,23 @@ def main(argv: list[str] | None = None) -> int:
         print(json.dumps(report, ensure_ascii=False, indent=2), flush=True)
         return 0 if report.get("ok") else 1
 
-    paths = resolve_runtime_paths(
-        plan_dir=args.plan_dir,
-        data_dir=args.data_dir,
-        error_log_path=args.error_log,
-        history_path=args.history_path,
-        vocab_path=args.vocab_path,
+    resolved_data_hint = toeic_ota_loader.resolve_data_dir(args.data_dir)
+    bundle_root = toeic_ota_loader.get_bundle_root()
+    toeic_ota_loader.activate_runtime_override(resolved_data_hint, bundle_root)
+
+    identity = str(
+        resolved_data_hint
+        or (args.history_path.expanduser().resolve().parent if args.history_path else bundle_root)
     )
-    identity = str(paths.data_dir or paths.history_path.parent)
-    marker_path = (paths.data_dir / _RUNNING_URL_FILE) if paths.data_dir else None
+    marker_path = (resolved_data_hint / _RUNNING_URL_FILE) if resolved_data_hint else None
+
+    restart_evt = threading.Event()
+    stop_evt = threading.Event()
+
+    def _request_restart() -> None:
+        restart_evt.set()
+        stop_evt.set()
+        _close_pywebview_windows()
 
     with _windows_single_instance_mutex(identity) as is_primary:
         if not is_primary and marker_path and marker_path.is_file():
@@ -466,11 +510,12 @@ def main(argv: list[str] | None = None) -> int:
         server, thread, url, _ = start_background_server(
             host=args.host,
             port=args.port,
-            plan_dir=paths.plan_dir,
-            data_dir=paths.data_dir,
-            error_log_path=paths.error_log_path,
-            history_path=paths.history_path,
-            vocab_path=paths.vocab_path,
+            plan_dir=args.plan_dir,
+            data_dir=args.data_dir,
+            error_log_path=args.error_log,
+            history_path=args.history_path,
+            vocab_path=args.vocab_path,
+            on_restart_requested=_request_restart,
         )
 
         if marker_path is not None:
@@ -485,12 +530,10 @@ def main(argv: list[str] | None = None) -> int:
             if not args.browser_only:
                 launched_webview = _launch_pywebview(url)
 
-            if not launched_webview:
+            if not launched_webview and not stop_evt.is_set():
                 print(f"TOEIC Study running at {url}", flush=True)
                 print("Close this window or press Ctrl+C to stop.", flush=True)
                 _open_browser_app_or_tab(url)
-
-                stop_evt = threading.Event()
 
                 def _handle_sig(_signum: int, _frame: Any) -> None:
                     stop_evt.set()
@@ -511,6 +554,9 @@ def main(argv: list[str] | None = None) -> int:
                 except OSError:
                     pass
             stop_background_server(server, thread)
+
+    if restart_evt.is_set():
+        _spawn_restarted_process(argv)
 
     return 0
 
