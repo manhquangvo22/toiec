@@ -26,6 +26,7 @@ from pathlib import Path
 from typing import Any
 
 from . import parser as toeic_parser
+from . import runtime_paths
 
 DEFAULT_VOCAB_PATH: Path = Path(__file__).resolve().parent / "vocab_data.json"
 AUTO_PRACTICE_SET_ID: str = "auto_practice"
@@ -471,19 +472,7 @@ def _load_unlocked(vocab_path: Path, now: dt.datetime | None = None) -> tuple[di
 
 def _save_unlocked(vocab_path: Path, store: dict[str, Any], now: dt.datetime | None = None) -> None:
     store["updated_at"] = _iso_utc(now)
-    vocab_path.parent.mkdir(parents=True, exist_ok=True)
-    tmp_path = vocab_path.with_name(f".{vocab_path.name}.{uuid.uuid4().hex[:8]}.tmp")
-    payload = json.dumps(store, ensure_ascii=False, indent=2) + "\n"
-    try:
-        tmp_path.write_text(payload, encoding="utf-8")
-        os.replace(tmp_path, vocab_path)
-    except Exception:
-        try:
-            if tmp_path.exists():
-                tmp_path.unlink()
-        except OSError:
-            pass
-        raise
+    runtime_paths.atomic_write_json(vocab_path, store)
 
 
 def is_word_due(word: dict[str, Any], now: dt.datetime | None = None) -> bool:
