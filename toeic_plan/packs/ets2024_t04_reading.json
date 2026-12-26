@@ -1,0 +1,801 @@
+{
+  "schema_version": 1,
+  "id": "ets2024_t04_reading",
+  "title": "ETS 2024 — Test 04 (Reading Part 5–6)",
+  "category": "Kho đề ETS 2024",
+  "source": "READING/2024/PART5/T4/READING.docx, READING/2024/PART6/READING_PART6.7.docx",
+  "intro_md": "Bộ câu hỏi chuẩn ETS (41 câu · Part 5: 29 câu, Part 6: 12 câu). Đáp án đã được đối chiếu 100% với khóa gốc và kiểm định độc lập 2 tầng kèm giải thích chi tiết tiếng Việt.",
+  "sections": [
+    {
+      "title": "Part 5 — Incomplete Sentences (Hoàn thành câu) (Câu 101–130)",
+      "part_hint": "Part 5",
+      "questions": [
+        {
+          "local_num": 101,
+          "qid": "ETS24_T04_Q101",
+          "part": "Part 5",
+          "stem": "Mr. Barrientos has worked at the company _____ six years.",
+          "options": {
+            "A": "for",
+            "B": "since",
+            "C": "with",
+            "D": "lately"
+          },
+          "context_md": "",
+          "correct": "A",
+          "answer_text": "for",
+          "dang_cau": "Giới từ chỉ thời gian",
+          "explanation_md": "- **Dịch nghĩa:** Ông Barrientos đã làm việc tại công ty được sáu năm.\n- **Giải thích:** Động từ chia ở thì hiện tại hoàn thành (`has worked`) đi cùng khoảng thời gian (`six years`), do đó cần giới từ `for` mang nghĩa \"trong khoảng\".\n- **Loại trừ:** (B) `since` đi với mốc thời gian cụ thể (ví dụ `since 2018`), (C) `with` (với - không dùng chỉ khoảng thời gian), (D) `lately` là trạng từ (gần đây), không đứng trước cụm danh từ `six years`.\n- **Mẹo TOEIC:** Phân biệt nhanh: `for + khoảng thời gian` (six years, two months) còn `since + mốc thời gian` (2020, last Monday).",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 102,
+          "qid": "ETS24_T04_Q102",
+          "part": "Part 5",
+          "stem": "The staff cafeteria stops _____ lunch at 2:00 P.M.",
+          "options": {
+            "A": "taking",
+            "B": "buying",
+            "C": "serving",
+            "D": "working"
+          },
+          "context_md": "",
+          "correct": "C",
+          "answer_text": "serving",
+          "dang_cau": "Từ vựng (Động từ)",
+          "explanation_md": "- **Dịch nghĩa:** Căng tin nhân viên ngừng phục vụ bữa trưa lúc 2:00 chiều.\n- **Giải thích:** Chỗ trống đứng sau `stops` (dạng `stop + V-ing`: ngừng làm gì) và đi với tân ngữ `lunch` (bữa trưa). Động từ `serving` (phục vụ đồ ăn/uống) là lựa chọn chính xác nhất cho chủ ngữ `cafeteria`.\n- **Loại trừ:** (A) `taking` (lấy/nhận), (B) `buying` (mua), (D) `working` (làm việc) đều không kết hợp tự nhiên với `cafeteria ... lunch`.\n- **Mẹo TOEIC:** Ghi nhớ collocation quen thuộc: `serve breakfast / lunch / dinner / refreshments` (phục vụ bữa ăn/đồ giải khát) và `stop + V-ing` (ngừng hẳn việc đang làm).",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 103,
+          "qid": "ETS24_T04_Q103",
+          "part": "Part 5",
+          "stem": "The annual report will be ready after _____ make the necessary revisions.",
+          "options": {
+            "A": "I",
+            "B": "me",
+            "C": "myself",
+            "D": "my"
+          },
+          "context_md": "",
+          "correct": "A",
+          "answer_text": "I",
+          "dang_cau": "Đại từ",
+          "explanation_md": "- **Dịch nghĩa:** Báo cáo thường niên sẽ sẵn sàng sau khi tôi thực hiện các chỉnh sửa cần thiết.\n- **Giải thích:** Sau liên từ `after` là một mệnh đề hoàn chỉnh (`S + V`). Chỗ trống đứng ngay trước động từ chia thì `make`, nên cần đại từ nhân xưng làm chủ ngữ là `I`.\n- **Loại trừ:** (B) `me` (đại từ tân ngữ), (C) `myself` (đại từ phản thân - không đứng một mình làm chủ ngữ), (D) `my` (tính từ sở hữu - cần danh từ theo sau).\n- **Mẹo TOEIC:** Thấy liên từ (`after`, `before`, `when`, `because`) + `_____` + động từ chính → chọn ngay đại từ chủ ngữ (`I`, `we`, `he`, `she`, `they`).",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 104,
+          "qid": "ETS24_T04_Q104",
+          "part": "Part 5",
+          "stem": "Mr. Louden was offered a full-time position at Fortelio Corporation _____ a division manager.",
+          "options": {
+            "A": "about",
+            "B": "as",
+            "C": "after",
+            "D": "around"
+          },
+          "context_md": "",
+          "correct": "B",
+          "answer_text": "as",
+          "dang_cau": "Giới từ",
+          "explanation_md": "- **Dịch nghĩa:** Ông Louden đã được mời nhận vị trí toàn thời gian tại Tập đoàn Fortelio với vai trò quản lý bộ phận.\n- **Giải thích:** Cần một giới từ đứng trước chức danh `a division manager` để chỉ vai trò, cương vị công tác. Giới từ `as` mang nghĩa \"với tư cách là / với vai trò là\".\n- **Loại trừ:** (A) `about` (về), (C) `after` (sau khi), (D) `around` (xung quanh/khoảng) đều sai nghĩa khi đi với chức danh nghề nghiệp.\n- **Mẹo TOEIC:** Gặp `position / job / work / serve + _____ + chức danh`, đáp án kinh điển trong TOEIC là `as`.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 105,
+          "qid": "ETS24_T04_Q105",
+          "part": "Part 5",
+          "stem": "Kennedy Sports will _____ its end-of-season sale through the month of January.",
+          "options": {
+            "A": "continuing",
+            "B": "continued",
+            "C": "continues",
+            "D": "continue"
+          },
+          "context_md": "",
+          "correct": "D",
+          "answer_text": "continue",
+          "dang_cau": "Động từ khuyết thiếu (Dạng động từ)",
+          "explanation_md": "- **Dịch nghĩa:** Kennedy Sports sẽ tiếp tục đợt giảm giá cuối mùa trong suốt tháng Giêng.\n- **Giải thích:** Sau trợ động từ khuyết thiếu `will`, động từ chính luôn ở dạng nguyên mẫu không `to` (`V-bare`). Chọn (D) `continue`.\n- **Loại trừ:** (A) `continuing` (V-ing), (B) `continued` (V-ed), (C) `continues` (V-s) đều sai cấu trúc sau `will`.\n- **Mẹo TOEIC:** Sau các modal verbs (`will`, `would`, `can`, `could`, `may`, `might`, `should`, `must`) luôn là `V-bare` (trừ khi có `be` hoặc `have` chen giữa).",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 106,
+          "qid": "ETS24_T04_Q106",
+          "part": "Part 5",
+          "stem": "Ms. Najar is going to give a presentation _____ workplace regulations at noon.",
+          "options": {
+            "A": "near",
+            "B": "to",
+            "C": "past",
+            "D": "on"
+          },
+          "context_md": "",
+          "correct": "D",
+          "answer_text": "on",
+          "dang_cau": "Giới từ",
+          "explanation_md": "- **Dịch nghĩa:** Bà Najar sẽ có bài thuyết trình về các quy định tại nơi làm việc vào buổi trưa.\n- **Giải thích:** Danh từ `presentation` (bài thuyết trình) kết hợp với giới từ `on` (hoặc `about`) để giới thiệu chủ đề của bài nói: `a presentation on workplace regulations`.\n- **Loại trừ:** (A) `near` (gần), (B) `to` (tới - thường dùng `give a presentation to + người nghe`), (C) `past` (qua/quá) đều không chỉ chủ đề.\n- **Mẹo TOEIC:** Phân biệt nhanh: `presentation on + chủ đề` vs. `presentation to + đối tượng khán giả`.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 108,
+          "qid": "ETS24_T04_Q108",
+          "part": "Part 5",
+          "stem": "Travel funds are available to student presenters coming to the conference from a significant _____.",
+          "options": {
+            "A": "location",
+            "B": "amount",
+            "C": "reason",
+            "D": "distance"
+          },
+          "context_md": "",
+          "correct": "D",
+          "answer_text": "distance",
+          "dang_cau": "Từ vựng (Danh từ)",
+          "explanation_md": "- **Dịch nghĩa:** Quỹ hỗ trợ đi lại có sẵn cho các diễn giả là sinh viên đến dự hội nghị từ một khoảng cách xa.\n- **Giải thích:** Cụm `from a significant _____` đứng sau `coming to the conference` và liên quan đến `Travel funds` (kinh phí đi lại). Danh từ `distance` (khoảng cách) hợp nghĩa nhất (`from a significant distance`: từ một khoảng cách đáng kể/xa).\n- **Loại trừ:** (A) `location` (địa điểm - không đi với `significant` theo nghĩa khoảng cách xa), (B) `amount` (số lượng), (C) `reason` (lý do).\n- **Mẹo TOEIC:** Cụm `from a (considerable/significant/long) distance` là cách diễn đạt chuẩn trong TOEIC khi nói về hỗ trợ chi phí đi lại.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 109,
+          "qid": "ETS24_T04_Q109",
+          "part": "Part 5",
+          "stem": "Ms. Okada is _____ a new social media campaign at the request of our office manager.",
+          "options": {
+            "A": "organize",
+            "B": "organized",
+            "C": "organizing",
+            "D": "organization"
+          },
+          "context_md": "",
+          "correct": "C",
+          "answer_text": "organizing",
+          "dang_cau": "Thì & Dạng động từ",
+          "explanation_md": "- **Dịch nghĩa:** Bà Okada đang tổ chức một chiến dịch truyền thông xã hội mới theo yêu cầu của quản lý văn phòng chúng tôi.\n- **Giải thích:** Sau động từ `is` có cụm danh từ làm tân ngữ trực tiếp (`a new social media campaign`), nên động từ phải ở thể chủ động: thì hiện tại tiếp diễn `is + V-ing` (`organizing`).\n- **Loại trừ:** (A) `organize` (nguyên mẫu - không đi trực tiếp sau `is` ở câu trần thuật này), (B) `organized` (bị động - thừa/sai nghĩa vì có tân ngữ phía sau), (D) `organization` (danh từ - sai ngữ pháp).\n- **Mẹo TOEIC:** Với cấu trúc `be + _____ + tân ngữ (cụm danh từ)`, ưu tiên kiểm tra `V-ing` (thể chủ động tiếp diễn) trước `V-ed/P2` (bị động).",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 110,
+          "qid": "ETS24_T04_Q110",
+          "part": "Part 5",
+          "stem": "The speaker will offer five tips for making wise purchasing _____.",
+          "options": {
+            "A": "items",
+            "B": "decisions",
+            "C": "values",
+            "D": "remedies"
+          },
+          "context_md": "",
+          "correct": "B",
+          "answer_text": "decisions",
+          "dang_cau": "Từ vựng (Danh từ)",
+          "explanation_md": "- **Dịch nghĩa:** Diễn giả sẽ đưa ra năm lời khuyên để đưa ra những quyết định mua sắm sáng suốt.\n- **Giải thích:** Động từ `making` và tính từ `wise purchasing` kết hợp tạo thành collocation chuẩn: `make purchasing decisions` (đưa ra quyết định mua sắm).\n- **Loại trừ:** (A) `items` (mặt hàng), (C) `values` (giá trị), (D) `remedies` (biện pháp khắc phục) đều không kết hợp tự nhiên với `making wise purchasing ...`.\n- **Mẹo TOEIC:** Nhớ cặp cố định `make a decision / make purchasing decisions` (đưa ra quyết định) thường xuyên xuất hiện trong Part 5.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 111,
+          "qid": "ETS24_T04_Q111",
+          "part": "Part 5",
+          "stem": "Please log on to your online checking account _____ the next 30 days in order to keep it active.",
+          "options": {
+            "A": "within",
+            "B": "how",
+            "C": "whether",
+            "D": "and"
+          },
+          "context_md": "",
+          "correct": "A",
+          "answer_text": "within",
+          "dang_cau": "Giới từ chỉ thời gian",
+          "explanation_md": "- **Dịch nghĩa:** Vui lòng đăng nhập vào tài khoản séc trực tuyến của bạn trong vòng 30 ngày tới để duy trì hoạt động cho tài khoản.\n- **Giải thích:** Trước cụm danh từ chỉ khoảng thời gian `the next 30 days`, cần một giới từ mang nghĩa \"trong vòng (không quá khoảng thời gian đó)\" → `within`.\n- **Loại trừ:** (B) `how` (như thế nào), (C) `whether` (liệu rằng), (D) `and` (và) đều không phải giới từ chỉ thời hạn.\n- **Mẹo TOEIC:** Trong các thông báo ngân hàng/hệ thống, `within + khoảng thời gian` (ví dụ `within 30 days`, `within two weeks`) luôn là từ khóa chỉ thời hạn thao tác.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 112,
+          "qid": "ETS24_T04_Q112",
+          "part": "Part 5",
+          "stem": "The Bradyville Inn _____ live jazz music in the dining area on Friday evenings.",
+          "options": {
+            "A": "features",
+            "B": "marks",
+            "C": "sounds",
+            "D": "collects"
+          },
+          "context_md": "",
+          "correct": "A",
+          "answer_text": "features",
+          "dang_cau": "Từ vựng (Động từ)",
+          "explanation_md": "- **Dịch nghĩa:** Quán trọ Bradyville có biểu diễn nhạc jazz trực tiếp tại khu vực ăn uống vào các tối thứ Sáu.\n- **Giải thích:** Động từ `feature` trong ngữ cảnh nhà hàng, khách sạn, sự kiện mang nghĩa \"có điểm nhấn/điểm nổi bật là, trình diễn\" → `features live jazz music`.\n- **Loại trừ:** (B) `marks` (đánh dấu), (C) `sounds` (nghe có vẻ / phát ra âm thanh - không dùng với tân ngữ trực tiếp kiểu này), (D) `collects` (thu thập).\n- **Mẹo TOEIC:** Động từ `feature` (có/bao gồm điểm đặc sắc là) rất hay gặp trong bài quảng cáo nhà hàng, khách sạn, triển lãm ở cả Part 5 và Part 7.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 113,
+          "qid": "ETS24_T04_Q113",
+          "part": "Part 5",
+          "stem": "Leeann's Organic Fruit Spreads can be purchased _____ from the company's Web site.",
+          "options": {
+            "A": "direction",
+            "B": "directly",
+            "C": "directness",
+            "D": "directed"
+          },
+          "context_md": "",
+          "correct": "B",
+          "answer_text": "directly",
+          "dang_cau": "Từ loại (Trạng từ)",
+          "explanation_md": "- **Dịch nghĩa:** Các sản phẩm mứt trái cây hữu cơ của Leeann có thể được mua trực tiếp từ trang web của công ty.\n- **Giải thích:** Cụm động từ bị động `can be purchased` đã đủ thành phần chính; chỗ trống đứng sau nó để bổ nghĩa cho hành động mua (`purchased`) nên cần trạng từ `directly` (một cách trực tiếp).\n- **Loại trừ:** (A) `direction` (danh từ - phương hướng), (C) `directness` (danh từ - sự thẳng thắn), (D) `directed` (động từ/tính từ).\n- **Mẹo TOEIC:** Cấu trúc `be + V-ed/P2 + _____ + giới từ (from/by/at)` thường cần một trạng từ chen vào để bổ nghĩa cho động từ.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 114,
+          "qid": "ETS24_T04_Q114",
+          "part": "Part 5",
+          "stem": "_____ the event organizers' best efforts, they have been unable to attract enough volunteers this spring.",
+          "options": {
+            "A": "Behind",
+            "B": "Versus",
+            "C": "Among",
+            "D": "Despite"
+          },
+          "context_md": "",
+          "correct": "D",
+          "answer_text": "Despite",
+          "dang_cau": "Giới từ chỉ sự nhượng bộ",
+          "explanation_md": "- **Dịch nghĩa:** Bất chấp những nỗ lực hết mình của ban tổ chức sự kiện, họ vẫn không thể thu hút đủ tình nguyện viên vào mùa xuân này.\n- **Giải thích:** Sau chỗ trống là cụm danh từ `the event organizers' best efforts`, và hai vế mang nghĩa tương phản (nỗ lực hết mình ↔ không thể thu hút đủ người). Vì vậy chọn giới từ `Despite` (mặc dù/bất chấp).\n- **Loại trừ:** (A) `Behind` (đằng sau), (B) `Versus` (đối đầu với), (C) `Among` (trong số) đều sai nghĩa.\n- **Mẹo TOEIC:** Nhớ công thức nhượng bộ: `Despite / In spite of + Cụm danh từ / V-ing` (khác với `Although / Even though + Mệnh đề`). Cụm `Despite + sở hữu + best efforts` là bẫy kinh điển rất hay ra thi.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 115,
+          "qid": "ETS24_T04_Q115",
+          "part": "Part 5",
+          "stem": "Mr. Perez _____ as an industrial engineer at Gaberly Logistics for almost twenty years.",
+          "options": {
+            "A": "employs",
+            "B": "to be employed",
+            "C": "is employing",
+            "D": "has been employed"
+          },
+          "context_md": "",
+          "correct": "D",
+          "answer_text": "has been employed",
+          "dang_cau": "Thì & Bị động",
+          "explanation_md": "- **Dịch nghĩa:** Ông Perez đã làm việc (được tuyển dụng) với tư cách là kỹ sư công nghiệp tại Gaberly Logistics gần hai mươi năm.\n- **Giải thích:** Cụm `for almost twenty years` là dấu hiệu thì hiện tại hoàn thành. Động từ `employ` (tuyển dụng) khi nói về nhân viên làm việc tại công ty phải dùng dạng bị động `be employed (as + nghề nghiệp)` → `has been employed`.\n- **Loại trừ:** (A) `employs` (chủ động, sai thì và nghĩa vì ông Perez là kỹ sư chứ không đi tuyển công ty), (B) `to be employed` (động từ nguyên mẫu, thiếu động từ chia thì cho câu), (C) `is employing` (chủ động tiếp diễn, sai thì và nghĩa).\n- **Mẹo TOEIC:** Cụm `be employed as + chức danh` = làm việc với tư cách là; đừng nhầm `employ` (thuê ai đó) với `work` (làm việc) để rồi chọn nhầm thể chủ động!",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 116,
+          "qid": "ETS24_T04_Q116",
+          "part": "Part 5",
+          "stem": "Soon after Ms. Manilla was hired, the sales department's productivity began to increase _____.",
+          "options": {
+            "A": "mainly",
+            "B": "respectively",
+            "C": "noticeably",
+            "D": "closely"
+          },
+          "context_md": "",
+          "correct": "C",
+          "answer_text": "noticeably",
+          "dang_cau": "Từ vựng (Trạng từ)",
+          "explanation_md": "- **Dịch nghĩa:** Ngay sau khi bà Manilla được tuyển dụng, năng suất của bộ phận kinh doanh bắt đầu tăng lên rõ rệt.\n- **Giải thích:** Cần trạng từ bổ nghĩa cho động từ `increase` (tăng lên). `noticeably` (một cách đáng kể/rõ rệt) kết hợp tự nhiên nhất với các động từ chỉ sự thay đổi như `increase`, `improve`.\n- **Loại trừ:** (A) `mainly` (chủ yếu), (B) `respectively` (tương ứng theo thứ tự - cần có nhiều đối tượng liệt kê), (D) `closely` (chặt chẽ/gần gũi).\n- **Mẹo TOEIC:** Bộ trạng từ hay đi cùng `increase / decrease / improve` trong TOEIC: `significantly`, `noticeably`, `dramatically`, `steadily`.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 117,
+          "qid": "ETS24_T04_Q117",
+          "part": "Part 5",
+          "stem": "Small businesses _____ participate in the Get Ahead program will receive marketing tools to help them attract customers.",
+          "options": {
+            "A": "that",
+            "B": "they",
+            "C": "what",
+            "D": "whoever"
+          },
+          "context_md": "",
+          "correct": "A",
+          "answer_text": "that",
+          "dang_cau": "Đại từ quan hệ",
+          "explanation_md": "- **Dịch nghĩa:** Các doanh nghiệp nhỏ tham gia chương trình Get Ahead sẽ nhận được các công cụ tiếp thị giúp họ thu hút khách hàng.\n- **Giải thích:** Câu đã có động từ chính `will receive`, nên phần `_____ participate in the Get Ahead program` là mệnh đề quan hệ bổ nghĩa cho danh từ chỉ vật/tổ chức `Small businesses`. Cần đại từ quan hệ làm chủ ngữ → `that` (hoặc `which`).\n- **Loại trừ:** (B) `they` (đại từ nhân xưng - gây lỗi 2 mệnh đề không có liên từ/đại từ nối), (C) `what` (không đứng sau danh từ làm mệnh đề quan hệ), (D) `whoever` (chỉ người, không dùng bổ nghĩa cho `Small businesses`).\n- **Mẹo TOEIC:** Khi thấy câu có 2 động từ chia thì (`participate` và `will receive`) mà chưa có từ nối, hãy kiểm tra đại từ quan hệ (`who/which/that`) ngay sau danh từ đứng đầu.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 118,
+          "qid": "ETS24_T04_Q118",
+          "part": "Part 5",
+          "stem": "Our copy editors will review the manuscript _____ will not return it until the end of next week.",
+          "options": {
+            "A": "or",
+            "B": "once",
+            "C": "either",
+            "D": "but"
+          },
+          "context_md": "",
+          "correct": "D",
+          "answer_text": "but",
+          "dang_cau": "Liên từ kết hợp",
+          "explanation_md": "- **Dịch nghĩa:** Các biên tập viên của chúng tôi sẽ xem xét bản thảo nhưng sẽ không trả lại cho đến cuối tuần sau.\n- **Giải thích:** Nối hai cụm động từ cùng chủ ngữ `Our copy editors` (`will review...` và `will not return...`) có ý nghĩa đối lập/hạn chế nhau (sẽ xem xét *nhưng* chưa trả lại ngay). Chọn liên từ `but`.\n- **Loại trừ:** (A) `or` (hoặc - sai nghĩa), (B) `once` (một khi - là liên từ phụ thuộc cần một chủ ngữ theo sau hoặc cấu trúc khác, không nối hai cụm vị ngữ tương phản kiểu này), (C) `either` (thường đi cặp `either... or`).\n- **Mẹo TOEIC:** Để ý quan hệ khẳng định – phủ định (`will V ... but will not V ...`) để chốt nhanh liên từ tương phản `but`.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 119,
+          "qid": "ETS24_T04_Q119",
+          "part": "Part 5",
+          "stem": "Mira Kumar was probably the _____ of all the interns at Kolbry Media last summer.",
+          "options": {
+            "A": "ambitious",
+            "B": "most ambitious",
+            "C": "ambitiously",
+            "D": "more ambitiously"
+          },
+          "context_md": "",
+          "correct": "B",
+          "answer_text": "most ambitious",
+          "dang_cau": "So sánh nhất (Tính từ)",
+          "explanation_md": "- **Dịch nghĩa:** Mira Kumar có lẽ là người tham vọng nhất trong số tất cả các thực tập sinh tại Kolbry Media vào mùa hè năm ngoái.\n- **Giải thích:** Cụm `the _____ of all the interns` so sánh một người với toàn bộ nhóm (`of all...`) → dùng cấu trúc so sánh nhất. Sau `was` cần tính từ bổ ngữ cho chủ ngữ `Mira Kumar` (danh từ `intern` phía sau được hiểu ngầm/lược bỏ), nên chọn `most ambitious`.\n- **Loại trừ:** (A) `ambitious` (tính từ nguyên mẫu, không đứng sau `the` để so sánh `of all`), (C) `ambitiously` và (D) `more ambitiously` (trạng từ - không dùng làm bổ ngữ sau động từ liên kết `was`).\n- **Mẹo TOEIC:** Dấu hiệu `the + _____ + of all / in + tập hợp` gần như chắc chắn là so sánh nhất; nhớ kiểm tra động từ phía trước (`was` → chọn tính từ, động từ thường → chọn trạng từ).",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 120,
+          "qid": "ETS24_T04_Q120",
+          "part": "Part 5",
+          "stem": "Orbin's Fish Company expanded to a total of 26 stores _____ its takeover of a rival chain.",
+          "options": {
+            "A": "whenever",
+            "B": "toward",
+            "C": "following",
+            "D": "usually"
+          },
+          "context_md": "",
+          "correct": "C",
+          "answer_text": "following",
+          "dang_cau": "Giới từ",
+          "explanation_md": "- **Dịch nghĩa:** Công ty Cá Orbin đã mở rộng lên tổng cộng 26 cửa hàng sau khi tiếp quản một chuỗi cửa hàng đối thủ.\n- **Giải thích:** Phía sau chỗ trống là một cụm danh từ (`its takeover of a rival chain`), nên cần một giới từ phù hợp về nghĩa. `following` đóng vai trò giới từ mang nghĩa \"sau khi, tiếp theo sau\" rất tự nhiên trong ngữ cảnh mở rộng quy mô sau thương vụ thâu tóm.\n- **Loại trừ:** A (`whenever` - bất cứ khi nào) là liên từ, cần một mệnh đề (S + V) theo sau; B (`toward` - hướng về, đối với) sai nghĩa; D (`usually` - thường xuyên) là trạng từ, không thể nối cụm danh từ.\n- **Mẹo TOEIC:** Ghi nhớ `following + N/V-ing` là cấu trúc giới từ cực kỳ hay gặp trong TOEIC mang nghĩa tương đương `after`.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 121,
+          "qid": "ETS24_T04_Q121",
+          "part": "Part 5",
+          "stem": "Ms. Cartwright told her team members that she wanted _____ to streamline the company's assembly process.",
+          "options": {
+            "A": "theirs",
+            "B": "they",
+            "C": "them",
+            "D": "themselves"
+          },
+          "context_md": "",
+          "correct": "C",
+          "answer_text": "them",
+          "dang_cau": "Đại từ (Tân ngữ)",
+          "explanation_md": "- **Dịch nghĩa:** Bà Cartwright nói với các thành viên trong nhóm của mình rằng bà muốn họ hợp lý hóa quy trình lắp ráp của công ty.\n- **Giải thích:** Theo cấu trúc `want + O + to V` (muốn ai đó làm gì), chỗ trống đứng ngay sau động từ `wanted` và trước `to streamline`, nên cần một đại từ tân ngữ thay cho `her team members` (số nhiều). Do đó, `them` là đáp án chính xác.\n- **Loại trừ:** A (`theirs` - cái của họ) là đại từ sở hữu, sai chức năng; B (`they` - họ) là đại từ chủ ngữ; D (`themselves` - chính họ) là đại từ phản thân, chỉ dùng khi chủ ngữ của `wanted` (`she`) trùng với tân ngữ, còn ở đây chủ ngữ là `she` khác với `her team members`.\n- **Mẹo TOEIC:** Với cấu trúc `want/ask/tell/encourage + O + to V`, luôn kiểm tra xem tân ngữ có trùng với chủ ngữ của mệnh đề đó không trước khi chọn đại từ phản thân (`-self/-selves`).",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 122,
+          "qid": "ETS24_T04_Q122",
+          "part": "Part 5",
+          "stem": "Rupert's Food Service uses _____ technology to track all of its shipments.",
+          "options": {
+            "A": "strict",
+            "B": "numerous",
+            "C": "advanced",
+            "D": "crowded"
+          },
+          "context_md": "",
+          "correct": "C",
+          "answer_text": "advanced",
+          "dang_cau": "Từ vựng (Tính từ)",
+          "explanation_md": "- **Dịch nghĩa:** Rupert's Food Service sử dụng công nghệ tiên tiến để theo dõi tất cả các lô hàng của mình.\n- **Giải thích:** Chỗ trống đứng trước danh từ không đếm được `technology` để bổ nghĩa. Tính từ `advanced` (tiên tiến, hiện đại) tạo thành cụm tự nhiên `advanced technology` phù hợp với mục đích theo dõi lô hàng.\n- **Loại trừ:** A (`strict` - nghiêm ngặt) thường đi với quy định/kỷ luật (`strict rules`); B (`numerous` - nhiều) luôn đi với danh từ đếm được số nhiều; D (`crowded` - đông đúc) thường dùng cho địa điểm, không gian.\n- **Mẹo TOEIC:** Collocation quen thuộc: `advanced technology` / `cutting-edge technology` (công nghệ tiên tiến/tối tân).",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 123,
+          "qid": "ETS24_T04_Q123",
+          "part": "Part 5",
+          "stem": "Our app includes a _____ so that users can determine whether they are within their budget goals.",
+          "options": {
+            "A": "calculator",
+            "B": "calculated",
+            "C": "calculating",
+            "D": "calculations"
+          },
+          "context_md": "",
+          "correct": "A",
+          "answer_text": "calculator",
+          "dang_cau": "Từ loại (Danh từ)",
+          "explanation_md": "- **Dịch nghĩa:** Ứng dụng của chúng tôi bao gồm một công cụ tính toán để người dùng có thể xác định xem họ có đang nằm trong mục tiêu ngân sách của mình hay không.\n- **Giải thích:** Sau mạo từ `a` cần một danh từ đếm được số ít đóng vai trò tân ngữ cho động từ `includes`. `calculator` (máy tính / công cụ tính toán) là danh từ đếm được số ít phù hợp cả về ngữ pháp lẫn ngữ nghĩa.\n- **Loại trừ:** B (`calculated` - được tính toán/có tính toán) là V-ed/tính từ; C (`calculating` - đang tính toán/tính toán) là V-ing/tính từ; D (`calculations` - các phép tính) là danh từ số nhiều, không đi với mạo từ `a`.\n- **Mẹo TOEIC:** Khi thấy mạo từ `a/an` đứng ngay trước chỗ trống và không có danh từ nào ở phía sau, hãy chọn ngay danh từ đếm được số ít.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 124,
+          "qid": "ETS24_T04_Q124",
+          "part": "Part 5",
+          "stem": "To _____ that its facilities are cleaned every day, the Selboa Company has hired more janitors.",
+          "options": {
+            "A": "ensure",
+            "B": "affect",
+            "C": "provide",
+            "D": "secure"
+          },
+          "context_md": "",
+          "correct": "A",
+          "answer_text": "ensure",
+          "dang_cau": "Từ vựng (Động từ)",
+          "explanation_md": "- **Dịch nghĩa:** Để đảm bảo rằng các cơ sở của mình được dọn dẹp hằng ngày, Công ty Selboa đã thuê thêm nhân viên tạp vụ.\n- **Giải thích:** Sau `To` chỉ mục đích cần một động từ nguyên mẫu có thể đi với mệnh đề `that...`. Động từ `ensure` (`ensure that + S + V`: đảm bảo rằng) hợp nghĩa hoàn toàn với hành động thuê thêm nhân viên dọn dẹp.\n- **Loại trừ:** B (`affect` - ảnh hưởng) không đi với `that + mệnh đề`; C (`provide` - cung cấp) thường theo sau bởi danh từ (`provide sth`) hoặc `provide that` (quy định rằng - ngữ cảnh pháp lý); D (`secure` - bảo vệ, đạt được) không dùng cấu trúc `secure that` theo nghĩa đảm bảo trong ngữ cảnh này.\n- **Mẹo TOEIC:** Cụm `to ensure that + S + V` (để đảm bảo rằng) là mẫu câu chỉ mục đích rất phổ biến trong Part 5 và Part 6.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 125,
+          "qid": "ETS24_T04_Q125",
+          "part": "Part 5",
+          "stem": "During his term as a legislator, Jeremy Moran _____ promoted public awareness of the need for infrastructure improvements.",
+          "options": {
+            "A": "act",
+            "B": "action",
+            "C": "active",
+            "D": "actively"
+          },
+          "context_md": "",
+          "correct": "D",
+          "answer_text": "actively",
+          "dang_cau": "Từ loại (Trạng từ)",
+          "explanation_md": "- **Dịch nghĩa:** Trong nhiệm kỳ làm nhà lập pháp, ông Jeremy Moran đã tích cực nâng cao nhận thức của công chúng về nhu cầu cải thiện cơ sở hạ tầng.\n- **Giải thích:** Câu đã có chủ ngữ (`Jeremy Moran`) và động từ chính (`promoted`). Chỗ trống nằm giữa chủ ngữ và động từ chính để bổ nghĩa cho động từ `promoted`, nên cần một trạng từ (`actively` - một cách tích cực).\n- **Loại trừ:** A (`act` - hành động) là động từ/danh từ; B (`action` - hành động) là danh từ; C (`active` - tích cực, năng động) là tính từ, không bổ nghĩa cho động từ thường.\n- **Mẹo TOEIC:** Vị trí `S + _____ + V (thường)` hầu như luôn cần một trạng từ đuôi `-ly` để bổ nghĩa cho động từ đứng sau.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 126,
+          "qid": "ETS24_T04_Q126",
+          "part": "Part 5",
+          "stem": "Pyxie Print's business is so new that we need to explain the full range of our services to _____ clients.",
+          "options": {
+            "A": "trained",
+            "B": "potential",
+            "C": "elected",
+            "D": "paid"
+          },
+          "context_md": "",
+          "correct": "B",
+          "answer_text": "potential",
+          "dang_cau": "Từ vựng (Tính từ)",
+          "explanation_md": "- **Dịch nghĩa:** Hoạt động kinh doanh của Pyxie Print còn rất mới nên chúng tôi cần giải thích đầy đủ phạm vi dịch vụ của mình cho các khách hàng tiềm năng.\n- **Giải thích:** Chỗ trống cần một tính từ bổ nghĩa cho `clients` (khách hàng). Vì doanh nghiệp mới thành lập và cần giới thiệu dịch vụ để thu hút khách mới, `potential` (tiềm năng) là lựa chọn chính xác.\n- **Loại trừ:** A (`trained` - được đào tạo) không dùng để mô tả khách hàng; C (`elected` - được bầu chọn) dùng cho chức vụ/đại biểu; D (`paid` - được trả tiền/đã thanh toán) không phù hợp với ngữ cảnh giải thích dịch vụ cho khách mới.\n- **Mẹo TOEIC:** `potential clients/customers` (khách hàng tiềm năng) là cụm từ kinh doanh kinh điển trong đề thi TOEIC.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 127,
+          "qid": "ETS24_T04_Q127",
+          "part": "Part 5",
+          "stem": "Phone orders that are _____ to local stores by 11:00 A.M. are eligible for same-day pickup.",
+          "options": {
+            "A": "submitted",
+            "B": "submission",
+            "C": "submitting",
+            "D": "submits"
+          },
+          "context_md": "",
+          "correct": "A",
+          "answer_text": "submitted",
+          "dang_cau": "Thì & Bị động",
+          "explanation_md": "- **Dịch nghĩa:** Các đơn đặt hàng qua điện thoại được gửi đến các cửa hàng địa phương trước 11:00 sáng đủ điều kiện để nhận hàng trong ngày.\n- **Giải thích:** Trong mệnh đề quan hệ `that are _____ to local stores`, chủ ngữ là vật (`Phone orders` - các đơn đặt hàng) nên động từ phải chia ở thể bị động (`be + V3/ed`). Do đó `submitted` (được gửi/nộp) là đáp án đúng.\n- **Loại trừ:** B (`submission` - sự nộp/gửi) là danh từ, không hợp nghĩa \"đơn hàng là sự gửi\"; C (`submitting`) tạo thì hiện tại tiếp diễn chủ động, vô lý vì đơn hàng không tự gửi chính nó; D (`submits`) là động từ chia ngôi thứ ba số ít, không đứng sau `are`.\n- **Mẹo TOEIC:** Khi chủ ngữ là danh từ chỉ vật và đứng sau động từ `to be`, ưu tiên kiểm tra thể bị động (`be + V3/ed`) kết hợp với giới từ phía sau (`submitted to`).",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 128,
+          "qid": "ETS24_T04_Q128",
+          "part": "Part 5",
+          "stem": "An Oswald Hardware associate will _____ place an order for customers who need larger quantities than what is in stock.",
+          "options": {
+            "A": "slightly",
+            "B": "wholly",
+            "C": "busily",
+            "D": "gladly"
+          },
+          "context_md": "",
+          "correct": "D",
+          "answer_text": "gladly",
+          "dang_cau": "Từ vựng (Trạng từ)",
+          "explanation_md": "- **Dịch nghĩa:** Nhân viên của Oswald Hardware sẽ sẵn lòng đặt hàng cho những khách hàng cần số lượng lớn hơn số lượng hiện có trong kho.\n- **Giải thích:** Chỗ trống nằm giữa trợ động từ `will` và động từ nguyên mẫu `place`, cần một trạng từ phù hợp với thái độ phục vụ khách hàng. `gladly` (một cách vui lòng, sẵn lòng) thể hiện sự nhiệt tình hỗ trợ khách hàng.\n- **Loại trừ:** A (`slightly` - hơi, một chút) thường đi với mức độ/sự thay đổi; B (`wholly` - hoàn toàn) không hợp đi với `place an order`; C (`busily` - một cách bận rộn) sai sắc thái phục vụ khách hàng.\n- **Mẹo TOEIC:** Trong ngữ cảnh dịch vụ khách hàng (`associate`, `representative`, `staff`), `gladly` hoặc `happily` thường đi với các động từ như `assist`, `help`, `place an order`, `refund`.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 129,
+          "qid": "ETS24_T04_Q129",
+          "part": "Part 5",
+          "stem": "Mia Daushvili performed with the Bayhead Orchestra on Monday evening, _____ her virtuosic skills on the piccolo.",
+          "options": {
+            "A": "displays",
+            "B": "had displayed",
+            "C": "displaying",
+            "D": "was displayed"
+          },
+          "context_md": "",
+          "correct": "C",
+          "answer_text": "displaying",
+          "dang_cau": "Phân từ & Rút gọn mệnh đề",
+          "explanation_md": "- **Dịch nghĩa:** Mia Daushvili đã biểu diễn cùng Dàn nhạc Bayhead vào tối thứ Hai, thể hiện kỹ năng điêu luyện của mình trên cây sáo piccolo.\n- **Giải thích:** Mệnh đề chính `Mia Daushvili performed...` đã có đầy đủ chủ ngữ và động từ chia thì quá khứ đơn, theo sau là dấu phẩy. Để nối thêm hành động phụ xảy ra đồng thời của cùng chủ ngữ `Mia Daushvili` ở dạng chủ động (có tân ngữ `her virtuosic skills` phía sau), ta dùng hiện tại phân từ `displaying`.\n- **Loại trừ:** A (`displays`) và B (`had displayed`) đều là động từ chia thì, không thể đứng sau dấu phẩy để nối hai mệnh đề nếu thiếu liên từ; D (`was displayed`) vừa chia thì vừa ở thể bị động, không khớp với tân ngữ phía sau.\n- **Mẹo TOEIC:** Gặp cấu trúc `S + V..., _____ + O`, khi phía sau dấu phẩy không có liên từ và phía sau chỗ trống có tân ngữ, hãy chọn `V-ing` (rút gọn mệnh đề chủ động).",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 130,
+          "qid": "ETS24_T04_Q130",
+          "part": "Part 5",
+          "stem": "When reviewing applicants for the clerk position, Ms. Ng will consider both education and _____ experience.",
+          "options": {
+            "A": "prior",
+            "B": "quick",
+            "C": "lean",
+            "D": "calm"
+          },
+          "context_md": "",
+          "correct": "A",
+          "answer_text": "prior",
+          "dang_cau": "Từ vựng (Tính từ)",
+          "explanation_md": "- **Dịch nghĩa:** Khi xem xét các ứng viên cho vị trí nhân viên văn phòng, bà Ng sẽ cân nhắc cả trình độ học vấn và kinh nghiệm trước đây.\n- **Giải thích:** Chỗ trống đứng trước danh từ `experience` trong ngữ cảnh tuyển dụng (`reviewing applicants`). Tính từ `prior` (trước đây, trước đó) tạo thành cụm `prior experience` (kinh nghiệm làm việc trước đây) rất chuẩn xác.\n- **Loại trừ:** B (`quick` - nhanh chóng), C (`lean` - tinh gọn/gầy), D (`calm` - bình tĩnh) đều không kết hợp tự nhiên với `experience` trong hồ sơ tuyển dụng.\n- **Mẹo TOEIC:** Bộ từ vựng tuyển dụng cực hay gặp: `prior experience` / `previous experience` (kinh nghiệm trước đây), `relevant experience` (kinh nghiệm liên quan).",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        }
+      ]
+    },
+    {
+      "title": "Part 6 — Text Completion (Hoàn thành đoạn văn) (Câu 135–146)",
+      "part_hint": "Part 6",
+      "questions": [
+        {
+          "local_num": 135,
+          "qid": "ETS24_T04_Q135",
+          "part": "Part 6",
+          "stem": "Chọn đáp án thích hợp điền vào chỗ trống [135].",
+          "options": {
+            "A": "Does your printer need frequent ink refills?",
+            "B": "Does it take all day for your battery to recharge?",
+            "C": "Do you want to complete a short survey?",
+            "D": "Do you pay too much for your data plan?"
+          },
+          "context_md": "### Questions 135-138 refer to the following advertisement.\n\n> Rescue your device with Phone Tune-Up\n>\n> Is your smartphone screen scratched or cracked? — [135] — Do your apps freeze or crash? The experts at Phone Tune-Up can help! We use nothing but the best quality parts to — [136] — your mobile phone. Let our certified technicians save you the time and expense involved in replacing your phone with a new one. When we are — [137] —, you will think your old phone is brand new. To make an appointment, call 604-555-0198 or visit www.phonetuneup.com. Same-day service is often available — [138] — needed parts are in stock.",
+          "correct": "B",
+          "answer_text": "Does it take all day for your battery to recharge?",
+          "dang_cau": "Điền câu (Part 6)",
+          "explanation_md": "- **Dịch nghĩa:** Màn hình điện thoại thông minh của bạn có bị trầy xước hay nứt vỡ không? Pin của bạn có mất cả ngày mới sạc đầy lại được không? Các ứng dụng của bạn có bị đơ hay sập không?\n- **Giải thích:** Câu trước và câu sau chỗ trống đều là các câu hỏi Yes/No liệt kê những lỗi thường gặp của điện thoại thông minh (`smartphone screen`, `apps freeze or crash`). Phương án B nêu đúng vấn đề về pin điện thoại (`battery to recharge`) và giữ song song cấu trúc câu hỏi `Do/Does...`.\n- **Loại trừ:** A nhắc đến máy in (`printer`, `ink refills`), lạc đề; C hỏi khảo sát (`complete a short survey`), không ăn nhập với phần giới thiệu lỗi thiết bị; D nói về giá gói cước dữ liệu (`data plan`), không thuộc dịch vụ sửa phần cứng/linh kiện của cửa hàng.\n- **Mẹo TOEIC:** Với câu điền cả câu trong Part 6, luôn kiểm tra tính liên kết chủ đề và cấu trúc song song với cả câu đứng ngay trước lẫn câu đứng ngay sau chỗ trống.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 136,
+          "qid": "ETS24_T04_Q136",
+          "part": "Part 6",
+          "stem": "Chọn đáp án thích hợp điền vào chỗ trống [136].",
+          "options": {
+            "A": "remove",
+            "B": "borrow",
+            "C": "examine",
+            "D": "repair"
+          },
+          "context_md": "### Questions 135-138 refer to the following advertisement.\n\n> Rescue your device with Phone Tune-Up\n>\n> Is your smartphone screen scratched or cracked? — [135] — Do your apps freeze or crash? The experts at Phone Tune-Up can help! We use nothing but the best quality parts to — [136] — your mobile phone. Let our certified technicians save you the time and expense involved in replacing your phone with a new one. When we are — [137] —, you will think your old phone is brand new. To make an appointment, call 604-555-0198 or visit www.phonetuneup.com. Same-day service is often available — [138] — needed parts are in stock.",
+          "correct": "D",
+          "answer_text": "repair",
+          "dang_cau": "Từ vựng (Động từ - Part 6)",
+          "explanation_md": "- **Dịch nghĩa:** Chúng tôi chỉ sử dụng những linh kiện có chất lượng tốt nhất để sửa chữa điện thoại di động của bạn.\n- **Giải thích:** Chỗ trống đứng sau `to` chỉ mục đích và đi với tân ngữ `your mobile phone`. Dựa vào ngữ cảnh quảng cáo dịch vụ sửa chữa thay thế linh kiện (`best quality parts`, `replacing your phone`), động từ `repair` (sửa chữa) là chính xác nhất.\n- **Loại trừ:** A (`remove` - tháo bỏ, loại bỏ) không hợp với việc làm mới điện thoại bằng linh kiện tốt; B (`borrow` - mượn) sai nghĩa hoàn toàn; C (`examine` - kiểm tra) không cần dùng đến \"linh kiện chất lượng tốt nhất\".\n- **Mẹo TOEIC:** Trong bài đọc Part 6, động từ cần điền thường gắn chặt với danh từ phương tiện ở trước (`best quality parts to repair...`).",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 137,
+          "qid": "ETS24_T04_Q137",
+          "part": "Part 6",
+          "stem": "Chọn đáp án thích hợp điền vào chỗ trống [137].",
+          "options": {
+            "A": "trained",
+            "B": "available",
+            "C": "done",
+            "D": "dismissed"
+          },
+          "context_md": "### Questions 135-138 refer to the following advertisement.\n\n> Rescue your device with Phone Tune-Up\n>\n> Is your smartphone screen scratched or cracked? — [135] — Do your apps freeze or crash? The experts at Phone Tune-Up can help! We use nothing but the best quality parts to — [136] — your mobile phone. Let our certified technicians save you the time and expense involved in replacing your phone with a new one. When we are — [137] —, you will think your old phone is brand new. To make an appointment, call 604-555-0198 or visit www.phonetuneup.com. Same-day service is often available — [138] — needed parts are in stock.",
+          "correct": "C",
+          "answer_text": "done",
+          "dang_cau": "Từ vựng (Tính từ - Part 6)",
+          "explanation_md": "- **Dịch nghĩa:** Khi chúng tôi hoàn tất công việc, bạn sẽ nghĩ chiếc điện thoại cũ của mình như mới tinh.\n- **Giải thích:** Cụm `be done` mang nghĩa \"hoàn thành, làm xong (việc sửa chữa)\". Câu này nói về kết quả sau khi kỹ thuật viên sửa xong chiếc điện thoại của khách hàng.\n- **Loại trừ:** A (`trained` - được đào tạo), B (`available` - có sẵn/rảnh rỗi), và D (`dismissed` - bị sa thải/giải tán) đều không diễn tả được mốc thời điểm hoàn tất việc sửa máy.\n- **Mẹo TOEIC:** Nhớ cấu trúc giao tiếp/thông báo tự nhiên `When we are done` (= when we finish), rất hay xuất hiện trong quảng cáo dịch vụ.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 138,
+          "qid": "ETS24_T04_Q138",
+          "part": "Part 6",
+          "stem": "Chọn đáp án thích hợp điền vào chỗ trống [138].",
+          "options": {
+            "A": "whose",
+            "B": "must",
+            "C": "if",
+            "D": "of"
+          },
+          "context_md": "### Questions 135-138 refer to the following advertisement.\n\n> Rescue your device with Phone Tune-Up\n>\n> Is your smartphone screen scratched or cracked? — [135] — Do your apps freeze or crash? The experts at Phone Tune-Up can help! We use nothing but the best quality parts to — [136] — your mobile phone. Let our certified technicians save you the time and expense involved in replacing your phone with a new one. When we are — [137] —, you will think your old phone is brand new. To make an appointment, call 604-555-0198 or visit www.phonetuneup.com. Same-day service is often available — [138] — needed parts are in stock.",
+          "correct": "C",
+          "answer_text": "if",
+          "dang_cau": "Liên từ (Part 6)",
+          "explanation_md": "- **Dịch nghĩa:** Dịch vụ trong ngày thường sẵn có nếu các linh kiện cần thiết đang còn hàng trong kho.\n- **Giải thích:** Phía sau chỗ trống là một mệnh đề hoàn chỉnh (`needed parts are in stock`), nêu điều kiện để có dịch vụ trong ngày (`Same-day service is often available`). Vì vậy cần liên từ điều kiện `if` (nếu).\n- **Loại trừ:** A (`whose` - của ai/cái gì) là đại từ quan hệ, không nối hai mệnh đề độc lập theo nghĩa điều kiện; B (`must` - phải) là động từ khuyết thiếu; D (`of` - của) là giới từ, không đi trước một mệnh đề `S + V`.\n- **Mẹo TOEIC:** Xác định nhanh cấu trúc sau chỗ trống: nếu là một mệnh đề đầy đủ `S + V` (ở đây `needed parts` là cụm danh từ chủ ngữ, `are` là động từ chính), loại ngay giới từ và trợ động từ.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 139,
+          "qid": "ETS24_T04_Q139",
+          "part": "Part 6",
+          "stem": "Chọn đáp án thích hợp điền vào chỗ trống [139].",
+          "options": {
+            "A": "location",
+            "B": "locate",
+            "C": "to locate",
+            "D": "locating"
+          },
+          "context_md": "### Questions 139-142 refer to the following press release.\n\n> FOR IMMEDIATE RELEASE\n>\n> SACRAMENTO (July 28)—The Sacramento-based supermarket chain Hsing Market announced today that it is opening a branch — [139] — in San Jose. It will occupy the building that once housed the Watson Office Superstore located at 1539 West Oak Street, which closed last year.\n>\n> Hsing Market CEO Alice Tran said, \"We are very excited to — [140] — open a store in San Jose. — [141] —. When the Watson building became available, we jumped on the opportunity to move in.\"\n>\n> As a neighborhood grocery store, Hsing Market prides itself on hiring applicants from the local community. Approximately 75 percent of all employees live within two miles of the store where they — [142] —.",
+          "correct": "A",
+          "answer_text": "location",
+          "dang_cau": "Từ loại (Danh từ - Part 6)",
+          "explanation_md": "- **Dịch nghĩa:** Chuỗi siêu thị có trụ sở tại Sacramento là Hsing Market hôm nay thông báo rằng họ đang mở một địa điểm chi nhánh tại San Jose.\n- **Giải thích:** Trước chỗ trống có mạo từ `a` và danh từ `branch` đóng vai trò bổ nghĩa (tạo danh từ ghép), phía sau là cụm giới từ `in San Jose`. Do đó cần một danh từ đếm được số ít là `location` để tạo cụm `a branch location` (một địa điểm chi nhánh).\n- **Loại trừ:** B (`locate` - xác định vị trí/đặt tại) là động từ nguyên mẫu; C (`to locate`) là động từ nguyên mẫu có `to`; D (`locating`) là phân từ/danh động từ, không tạo danh từ ghép chỉ địa điểm kinh doanh với `branch`.\n- **Mẹo TOEIC:** `branch location` hoặc `store location` là cụm danh từ ghép quen thuộc dùng để chỉ địa điểm mở cửa hàng/chi nhánh mới.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 140,
+          "qid": "ETS24_T04_Q140",
+          "part": "Part 6",
+          "stem": "Chọn đáp án thích hợp điền vào chỗ trống [140].",
+          "options": {
+            "A": "finally",
+            "B": "instead",
+            "C": "likewise",
+            "D": "suddenly"
+          },
+          "context_md": "### Questions 139-142 refer to the following press release.\n\n> FOR IMMEDIATE RELEASE\n>\n> SACRAMENTO (July 28)—The Sacramento-based supermarket chain Hsing Market announced today that it is opening a branch — [139] — in San Jose. It will occupy the building that once housed the Watson Office Superstore located at 1539 West Oak Street, which closed last year.\n>\n> Hsing Market CEO Alice Tran said, \"We are very excited to — [140] — open a store in San Jose. — [141] —. When the Watson building became available, we jumped on the opportunity to move in.\"\n>\n> As a neighborhood grocery store, Hsing Market prides itself on hiring applicants from the local community. Approximately 75 percent of all employees live within two miles of the store where they — [142] —.",
+          "correct": "A",
+          "answer_text": "finally",
+          "dang_cau": "Từ vựng (Trạng từ - Part 6)",
+          "explanation_md": "- **Dịch nghĩa:** Giám đốc điều hành Alice Tran của Hsing Market cho biết: \"Chúng tôi rất vui mừng khi cuối cùng cũng mở được một cửa hàng tại San Jose.\"\n- **Giải thích:** Chỗ trống đứng giữa `to` và động từ nguyên mẫu `open` (split infinitive) để bổ nghĩa cho việc mở cửa hàng. Dựa vào câu liền sau nói rằng công ty đã nhắm đến thành phố này từ khá lâu rồi (`for quite some time`), trạng từ `finally` (cuối cùng cũng) diễn tả đúng cảm xúc mong đợi bấy lâu nay.\n- **Loại trừ:** B (`instead` - thay vào đó) và C (`likewise` - tương tự như vậy) là trạng từ liên kết chỉ sự đối lập/tương đồng không hợp mạch văn; D (`suddenly` - đột ngột) mâu thuẫn với việc họ đã để mắt đến thành phố từ lâu.\n- **Mẹo TOEIC:** Đọc tiếp câu ngay sau chỗ trống trong Part 6 thường là chìa khóa giải mã trạng từ chỉ thời gian hoặc thái độ (`finally` ↔ `for quite some time`).",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 141,
+          "qid": "ETS24_T04_Q141",
+          "part": "Part 6",
+          "stem": "Chọn đáp án thích hợp điền vào chỗ trống [141].",
+          "options": {
+            "A": "The store features a variety of fresh and prepared foods.",
+            "B": "We hope that you will be able to join us at our grand-opening celebration.",
+            "C": "We have had our eyes on the city for quite some time.",
+            "D": "Our corporate headquarters will be renovated soon."
+          },
+          "context_md": "### Questions 139-142 refer to the following press release.\n\n> FOR IMMEDIATE RELEASE\n>\n> SACRAMENTO (July 28)—The Sacramento-based supermarket chain Hsing Market announced today that it is opening a branch — [139] — in San Jose. It will occupy the building that once housed the Watson Office Superstore located at 1539 West Oak Street, which closed last year.\n>\n> Hsing Market CEO Alice Tran said, \"We are very excited to — [140] — open a store in San Jose. — [141] —. When the Watson building became available, we jumped on the opportunity to move in.\"\n>\n> As a neighborhood grocery store, Hsing Market prides itself on hiring applicants from the local community. Approximately 75 percent of all employees live within two miles of the store where they — [142] —.",
+          "correct": "C",
+          "answer_text": "We have had our eyes on the city for quite some time.",
+          "dang_cau": "Điền câu (Part 6)",
+          "explanation_md": "- **Dịch nghĩa:** \"Chúng tôi rất vui mừng khi cuối cùng cũng mở được một cửa hàng tại San Jose. Chúng tôi đã để mắt đến thành phố này từ khá lâu rồi. Khi tòa nhà Watson trở nên trống, chúng tôi đã chớp ngay lấy cơ hội dọn vào.\"\n- **Giải thích:** Phương án C (\"We have had our eyes on the city for quite some time.\") nối mạch cực kỳ trơn tru giữa lý do \"cuối cùng cũng mở được cửa hàng tại San Jose\" ở câu trước và hành động \"chớp lấy cơ hội ngay khi có tòa nhà trống\" ở câu sau.\n- **Loại trừ:** A (nói về các món ăn tươi và chế biến sẵn) chuyển chủ đề quá đột ngột sang hàng hóa bên trong cửa hàng; B (lời mời dự lễ khai trương) chưa hợp vị trí giữa lời kể quá trình tìm mặt bằng; D (trụ sở công ty sắp được cải tạo) lạc hoàn toàn khỏi mạch nói về chi nhánh San Jose.\n- **Mẹo TOEIC:** Thành ngữ `have one's eyes on sth` (để mắt, nhắm đến cái gì) hay xuất hiện trong các bài thông cáo báo chí về mở rộng kinh doanh.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 142,
+          "qid": "ETS24_T04_Q142",
+          "part": "Part 6",
+          "stem": "Chọn đáp án thích hợp điền vào chỗ trống [142].",
+          "options": {
+            "A": "save",
+            "B": "work",
+            "C": "shop",
+            "D": "register"
+          },
+          "context_md": "### Questions 139-142 refer to the following press release.\n\n> FOR IMMEDIATE RELEASE\n>\n> SACRAMENTO (July 28)—The Sacramento-based supermarket chain Hsing Market announced today that it is opening a branch — [139] — in San Jose. It will occupy the building that once housed the Watson Office Superstore located at 1539 West Oak Street, which closed last year.\n>\n> Hsing Market CEO Alice Tran said, \"We are very excited to — [140] — open a store in San Jose. — [141] —. When the Watson building became available, we jumped on the opportunity to move in.\"\n>\n> As a neighborhood grocery store, Hsing Market prides itself on hiring applicants from the local community. Approximately 75 percent of all employees live within two miles of the store where they — [142] —.",
+          "correct": "B",
+          "answer_text": "work",
+          "dang_cau": "Từ vựng (Động từ - Part 6)",
+          "explanation_md": "- **Dịch nghĩa:** Khoảng 75 phần trăm tổng số nhân viên sống trong phạm vi hai dặm quanh cửa hàng nơi họ làm việc.\n- **Giải thích:** Câu trước nói về việc Hsing Market tự hào tuyển dụng ứng viên từ cộng đồng địa phương (`hiring applicants from the local community`), và chủ ngữ của mệnh đề là `employees` (nhân viên) thay bằng `they`. Vì vậy động từ hợp logic nhất là `work` (làm việc).\n- **Loại trừ:** A (`save` - tiết kiệm/lưu), C (`shop` - mua sắm), và D (`register` - đăng ký) đều không gắn với vai trò của `employees` đang được nhắc đến trong đoạn tuyển dụng nhân sự địa phương.\n- **Mẹo TOEIC:** Luôn đối chiếu đại từ (`they`) ngược về chủ ngữ (`employees`) và ý chính của đoạn để chọn đúng động từ ngữ cảnh trong Part 6.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 143,
+          "qid": "ETS24_T04_Q143",
+          "part": "Part 6",
+          "stem": "Chọn đáp án thích hợp điền vào chỗ trống [143].",
+          "options": {
+            "A": "range",
+            "B": "expense",
+            "C": "strength",
+            "D": "appearance"
+          },
+          "context_md": "### Questions 143-146 refer to the following Web page information.\n\n> About Leafi Cloth\n>\n> Tropick Textiles recently expanded the — [143] — of fabrics available on the market. In its quest to introduce environmentally friendly alternatives to cotton and other traditional fibers, the company — [144] — a new fiber made from materials that are typically discarded. Tropick Textiles takes banana and pineapple leaves and combines them with bamboo fibers to create Leafi Cloth. The plants' leaves are ordinarily disposed of — [145] — the fruit is harvested. Tropick Textiles' process prevents many leaves from entering a landfill, converting them instead into usable material. — [146] —.",
+          "correct": "A",
+          "answer_text": "range",
+          "dang_cau": "Từ vựng (Danh từ - Part 6)",
+          "explanation_md": "- **Dịch nghĩa:** Gần đây, Tropick Textiles đã mở rộng danh mục các loại vải có sẵn trên thị trường.\n- **Giải thích:** Cần một danh từ đi với cụm `expanded the ___ of fabrics` mang nghĩa đa dạng, chủng loại sản phẩm. **range** (dải, danh mục, sự đa dạng) phù hợp nhất về ngữ nghĩa và ngữ cảnh giới thiệu chất liệu mới.\n- **Loại trừ:** **B. expense** (chi phí), **C. strength** (độ bền/sức mạnh), **D. appearance** (vẻ bề ngoài) đều không hợp nghĩa với động từ `expanded` trong cụm `the ___ of fabrics`.\n- **Mẹo TOEIC:** Ghi nhớ cụm cố định **expand the range of + N** (mở rộng danh mục/chủng loại sản phẩm).",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 144,
+          "qid": "ETS24_T04_Q144",
+          "part": "Part 6",
+          "stem": "Chọn đáp án thích hợp điền vào chỗ trống [144].",
+          "options": {
+            "A": "are developed",
+            "B": "has developed",
+            "C": "will develop",
+            "D": "to develop"
+          },
+          "context_md": "### Questions 143-146 refer to the following Web page information.\n\n> About Leafi Cloth\n>\n> Tropick Textiles recently expanded the — [143] — of fabrics available on the market. In its quest to introduce environmentally friendly alternatives to cotton and other traditional fibers, the company — [144] — a new fiber made from materials that are typically discarded. Tropick Textiles takes banana and pineapple leaves and combines them with bamboo fibers to create Leafi Cloth. The plants' leaves are ordinarily disposed of — [145] — the fruit is harvested. Tropick Textiles' process prevents many leaves from entering a landfill, converting them instead into usable material. — [146] —.",
+          "correct": "B",
+          "answer_text": "has developed",
+          "dang_cau": "Thì & Bị động (Part 6)",
+          "explanation_md": "- **Dịch nghĩa:** Trong nỗ lực giới thiệu các giải pháp thay thế thân thiện với môi trường cho cotton và các loại sợi truyền thống khác, công ty đã phát triển một loại sợi mới làm từ những nguyên liệu thường bị bỏ đi.\n- **Giải thích:** Chủ ngữ **the company** ở ngôi thứ 3 số ít và thực hiện hành động chủ động lên tân ngữ `a new fiber`, nên dùng thì hiện tại hoàn thành dạng chủ động **has developed** (tương thích với ngữ cảnh câu trước dùng `recently expanded`).\n- **Loại trừ:** **A. are developed** sai vì chia số nhiều và ở dạng bị động; **C. will develop** (tương lai đơn) không khớp mạch văn mô tả sản phẩm đã được tạo ra ở các câu sau; **D. to develop** thiếu động từ chính chia thì cho mệnh đề.\n- **Mẹo TOEIC:** Thấy phía sau chỗ trống có tân ngữ (`a new fiber`) thì loại ngay dạng bị động (**are developed**), đồng thời kiểm tra sự hòa hợp chủ ngữ số ít/số nhiều.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 145,
+          "qid": "ETS24_T04_Q145",
+          "part": "Part 6",
+          "stem": "Chọn đáp án thích hợp điền vào chỗ trống [145].",
+          "options": {
+            "A": "now",
+            "B": "thus",
+            "C": "even",
+            "D": "once"
+          },
+          "context_md": "### Questions 143-146 refer to the following Web page information.\n\n> About Leafi Cloth\n>\n> Tropick Textiles recently expanded the — [143] — of fabrics available on the market. In its quest to introduce environmentally friendly alternatives to cotton and other traditional fibers, the company — [144] — a new fiber made from materials that are typically discarded. Tropick Textiles takes banana and pineapple leaves and combines them with bamboo fibers to create Leafi Cloth. The plants' leaves are ordinarily disposed of — [145] — the fruit is harvested. Tropick Textiles' process prevents many leaves from entering a landfill, converting them instead into usable material. — [146] —.",
+          "correct": "D",
+          "answer_text": "once",
+          "dang_cau": "Liên từ (Part 6)",
+          "explanation_md": "- **Dịch nghĩa:** Lá của cây thường bị vứt bỏ ngay sau khi quả được thu hoạch.\n- **Giải thích:** Chỗ trống nối hai mệnh đề hoàn chỉnh (`The plants' leaves are ordinarily disposed of` và `the fruit is harvested`), nên cần một liên từ. **once** (một khi, ngay khi) đóng vai trò liên từ chỉ thời gian hợp lý nhất.\n- **Loại trừ:** **A. now** (bây giờ - trạng từ, thiếu `that` nếu nối mệnh đề), **B. thus** (do đó - trạng từ liên kết, không nối trực tiếp hai mệnh đề không có dấu chấm phẩy), **C. even** (thậm chí - phó từ, thiếu `though/if`).\n- **Mẹo TOEIC:** Khi **once** đứng giữa câu và theo sau là mệnh đề `S + V`, nó là liên từ mang nghĩa \"ngay khi / một khi\" (tương đương `as soon as`).",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 146,
+          "qid": "ETS24_T04_Q146",
+          "part": "Part 6",
+          "stem": "Chọn đáp án thích hợp điền vào chỗ trống [146].",
+          "options": {
+            "A": "The resulting durable fabric is a suitable substitute for cotton cloth.",
+            "B": "Inquiries regarding Leafi Cloth were directed to the sales department.",
+            "C": "Tropick Textiles will celebrate its one-hundredth anniversary this year.",
+            "D": "Manufacturing costs have been increasing for Tropick Textiles lately."
+          },
+          "context_md": "### Questions 143-146 refer to the following Web page information.\n\n> About Leafi Cloth\n>\n> Tropick Textiles recently expanded the — [143] — of fabrics available on the market. In its quest to introduce environmentally friendly alternatives to cotton and other traditional fibers, the company — [144] — a new fiber made from materials that are typically discarded. Tropick Textiles takes banana and pineapple leaves and combines them with bamboo fibers to create Leafi Cloth. The plants' leaves are ordinarily disposed of — [145] — the fruit is harvested. Tropick Textiles' process prevents many leaves from entering a landfill, converting them instead into usable material. — [146] —.",
+          "correct": "A",
+          "answer_text": "The resulting durable fabric is a suitable substitute for cotton cloth.",
+          "dang_cau": "Điền câu (Part 6)",
+          "explanation_md": "- **Dịch nghĩa:** Loại vải bền tạo thành là một sự thay thế phù hợp cho vải cotton.\n- **Giải thích:** Câu trước nói quy trình của công ty biến lá cây bỏ đi thành vật liệu có ích (`converting them instead into usable material`), còn đoạn văn mở đầu bằng mục tiêu tìm giải pháp thay thế cotton (`alternatives to cotton`). Do đó, câu A nối tiếp tự nhiên nhất về thành phẩm vải bền dùng thay thế cotton.\n- **Loại trừ:** **B** (liên hệ bộ phận bán hàng) lạc mạch đột ngột; **C** (kỷ niệm 100 năm) và **D** (chi phí sản xuất tăng) không liên quan đến chủ đề giới thiệu chất liệu Leafi Cloth.\n- **Mẹo TOEIC:** Với câu hỏi điền câu cuối đoạn Part 6, hãy đối chiếu từ khóa kết nối trực tiếp ở câu liền trước (`usable material` -> `resulting durable fabric`) và ý chủ đạo đầu đoạn (`alternatives to cotton`).",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        }
+      ]
+    }
+  ]
+}

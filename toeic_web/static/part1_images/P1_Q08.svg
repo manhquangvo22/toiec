@@ -1,0 +1,573 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 768 512" width="768" height="512">
+  <defs>
+    <!-- Sky & Exterior Atmosphere -->
+    <linearGradient id="skyGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#cfe4f7"/>
+      <stop offset="55%" stop-color="#f3ead8"/>
+      <stop offset="100%" stop-color="#fde4b8"/>
+    </linearGradient>
+
+    <!-- Bakery Facade & Brick -->
+    <linearGradient id="stuccoGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f6efe2"/>
+      <stop offset="100%" stop-color="#e5d7c1"/>
+    </linearGradient>
+    <linearGradient id="brickWallGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#b85d43"/>
+      <stop offset="100%" stop-color="#8c3f2b"/>
+    </linearGradient>
+    <linearGradient id="roofTrimGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#4a372d"/>
+      <stop offset="100%" stop-color="#2f221b"/>
+    </linearGradient>
+    <linearGradient id="woodFrameGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#6b442a"/>
+      <stop offset="50%" stop-color="#7f5233"/>
+      <stop offset="100%" stop-color="#573620"/>
+    </linearGradient>
+    <linearGradient id="pillarGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#f3eadb"/>
+      <stop offset="65%" stop-color="#e4d6c0"/>
+      <stop offset="100%" stop-color="#cbb89c"/>
+    </linearGradient>
+
+    <!-- Bakery Interior & Glass -->
+    <radialGradient id="bakeryGlow" cx="0.5" cy="0.35" r="0.65">
+      <stop offset="0%" stop-color="#fff4c4"/>
+      <stop offset="55%" stop-color="#f5c66e"/>
+      <stop offset="100%" stop-color="#9c6228"/>
+    </radialGradient>
+    <linearGradient id="glassTint" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.22"/>
+      <stop offset="45%" stop-color="#dbeafe" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.16"/>
+    </linearGradient>
+    <linearGradient id="breadCrust" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#eab354"/>
+      <stop offset="55%" stop-color="#c97a2b"/>
+      <stop offset="100%" stop-color="#8b4714"/>
+    </linearGradient>
+    <linearGradient id="trayMetal" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#64748b"/>
+      <stop offset="100%" stop-color="#334155"/>
+    </linearGradient>
+
+    <!-- Awning -->
+    <linearGradient id="awningRed" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#a63429"/>
+      <stop offset="100%" stop-color="#7c231b"/>
+    </linearGradient>
+    <linearGradient id="awningCream" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fbf6ec"/>
+      <stop offset="100%" stop-color="#dfd3be"/>
+    </linearGradient>
+
+    <!-- Stone Walkway -->
+    <linearGradient id="walkwayBase" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#b7b1a6"/>
+      <stop offset="45%" stop-color="#a39d92"/>
+      <stop offset="100%" stop-color="#888278"/>
+    </linearGradient>
+    <linearGradient id="curbGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#9ca3af"/>
+      <stop offset="100%" stop-color="#6b7280"/>
+    </linearGradient>
+
+    <!-- Trash Bin (Closed Blue Plastic) -->
+    <linearGradient id="binBodyGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#3b82f6"/>
+      <stop offset="30%" stop-color="#2563eb"/>
+      <stop offset="78%" stop-color="#1d4ed8"/>
+      <stop offset="100%" stop-color="#1e3a8a"/>
+    </linearGradient>
+    <linearGradient id="binLidGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#60a5fa"/>
+      <stop offset="40%" stop-color="#2563eb"/>
+      <stop offset="100%" stop-color="#1e40af"/>
+    </linearGradient>
+
+    <!-- Worker & Apron & Broom -->
+    <linearGradient id="shirtGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f1f5f9"/>
+      <stop offset="65%" stop-color="#d8e1eb"/>
+      <stop offset="100%" stop-color="#b8c4d0"/>
+    </linearGradient>
+    <linearGradient id="apronGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#9c6638"/>
+      <stop offset="55%" stop-color="#7c4d25"/>
+      <stop offset="100%" stop-color="#5c3617"/>
+    </linearGradient>
+    <linearGradient id="pantsGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#3b4859"/>
+      <stop offset="55%" stop-color="#2b3644"/>
+      <stop offset="100%" stop-color="#1c242e"/>
+    </linearGradient>
+    <linearGradient id="skinGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f0c3a0"/>
+      <stop offset="100%" stop-color="#d19872"/>
+    </linearGradient>
+    <linearGradient id="broomStickGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#d6a56d"/>
+      <stop offset="50%" stop-color="#b57d45"/>
+      <stop offset="100%" stop-color="#87582c"/>
+    </linearGradient>
+    <linearGradient id="bristleGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#d9a54c"/>
+      <stop offset="60%" stop-color="#b87e28"/>
+      <stop offset="100%" stop-color="#8a5916"/>
+    </linearGradient>
+
+    <!-- Autumn Tree Foliage -->
+    <radialGradient id="foliageAmber" cx="0.35" cy="0.35" r="0.7">
+      <stop offset="0%" stop-color="#f59e0b"/>
+      <stop offset="60%" stop-color="#d97706"/>
+      <stop offset="100%" stop-color="#9a3412"/>
+    </radialGradient>
+    <radialGradient id="foliageRust" cx="0.4" cy="0.3" r="0.7">
+      <stop offset="0%" stop-color="#ea580c"/>
+      <stop offset="70%" stop-color="#b45309"/>
+      <stop offset="100%" stop-color="#7c2d12"/>
+    </radialGradient>
+
+    <!-- Shadows -->
+    <radialGradient id="softShadow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#1e1b18" stop-opacity="0.38"/>
+      <stop offset="100%" stop-color="#1e1b18" stop-opacity="0"/>
+    </radialGradient>
+
+    <clipPath id="windowClip">
+      <rect x="206" y="156" width="246" height="162" rx="2"/>
+    </clipPath>
+    <clipPath id="doorGlassClip">
+      <rect x="74" y="166" width="84" height="106" rx="2"/>
+    </clipPath>
+  </defs>
+
+  <!-- ==================== 1. BACKGROUND SKY & DISTANT STREET ==================== -->
+  <rect x="0" y="0" width="768" height="390" fill="url(#skyGrad)"/>
+
+  <!-- Soft distant neighborhood roofs & garden wall on right -->
+  <polygon points="520,255 625,215 768,235 768,365 520,365" fill="#d9cbb7"/>
+  <polygon points="620,215 768,235 768,255 620,235" fill="#a88b73"/>
+  <rect x="520" y="290" width="248" height="75" fill="#cbb79f"/>
+  <rect x="520" y="286" width="248" height="8" fill="#b09c84"/>
+
+  <!-- Autumn Tree on far right -->
+  <path d="M685,360 C683,310 688,260 698,210 C705,175 720,145 732,120 L748,124 C735,158 723,190 718,228 C714,270 715,318 718,360 Z" fill="#5c3d2e"/>
+  <path d="M706,205 C678,185 655,165 638,142 L646,136 C666,158 688,176 710,192 Z" fill="#5c3d2e"/>
+  <path d="M718,180 C738,158 754,142 768,132 L768,142 C752,155 736,172 720,192 Z" fill="#5c3d2e"/>
+
+  <g opacity="0.95">
+    <circle cx="660" cy="112" r="56" fill="url(#foliageRust)"/>
+    <circle cx="725" cy="95" r="64" fill="url(#foliageAmber)"/>
+    <circle cx="625" cy="145" r="42" fill="url(#foliageAmber)"/>
+    <circle cx="755" cy="155" r="48" fill="url(#foliageRust)"/>
+    <circle cx="688" cy="148" r="46" fill="#eab308" opacity="0.72"/>
+    <circle cx="705" cy="60" r="42" fill="#f59e0b" opacity="0.8"/>
+  </g>
+
+  <!-- ==================== 2. STONE-PAVED WALKWAY & CURB ==================== -->
+  <!-- Curb & road strip on right-bottom -->
+  <polygon points="565,365 768,365 768,512 695,512" fill="#70757d"/>
+  <polygon points="545,365 572,365 712,512 678,512" fill="url(#curbGrad)"/>
+  <line x1="572" y1="365" x2="712" y2="512" stroke="#4b5563" stroke-width="2"/>
+
+  <!-- Main stone-paved walkway -->
+  <polygon points="0,355 548,355 680,512 0,512" fill="url(#walkwayBase)"/>
+
+  <!-- Perspective stone paving joints & tonal flagstone variation -->
+  <g opacity="0.55">
+    <polygon points="0,378 130,378 110,404 0,404" fill="#c2bcb0"/>
+    <polygon points="135,378 275,378 265,404 115,404" fill="#9a9387"/>
+    <polygon points="280,378 425,378 430,404 270,404" fill="#b9b2a5"/>
+    <polygon points="430,378 560,378 580,404 435,404" fill="#9d968b"/>
+
+    <polygon points="0,408 85,408 55,445 0,445" fill="#9e978c"/>
+    <polygon points="90,408 245,408 232,445 60,445" fill="#c4bdb1"/>
+    <polygon points="250,408 410,408 418,445 237,445" fill="#aba497"/>
+    <polygon points="415,408 584,408 614,445 423,445" fill="#beb7aa"/>
+
+    <polygon points="0,450 185,450 165,500 0,500" fill="#b8b1a4"/>
+    <polygon points="190,450 375,450 385,500 170,500" fill="#968f84"/>
+    <polygon points="380,450 618,450 658,500 390,500" fill="#aba498"/>
+  </g>
+
+  <!-- Crisp mortar lines -->
+  <g stroke="#6e685f" stroke-width="1.5" opacity="0.65">
+    <line x1="0" y1="376" x2="562" y2="376"/>
+    <line x1="0" y1="406" x2="588" y2="406"/>
+    <line x1="0" y1="447" x2="622" y2="447"/>
+    <line x1="0" y1="498" x2="665" y2="498"/>
+
+    <line x1="140" y1="355" x2="60" y2="512"/>
+    <line x1="275" y1="355" x2="245" y2="512"/>
+    <line x1="410" y1="355" x2="445" y2="512"/>
+    <line x1="510" y1="355" x2="610" y2="512"/>
+  </g>
+
+  <!-- ==================== 3. BAKERY BUILDING EXTERIOR & INTERIOR ==================== -->
+  <!-- Building main wall -->
+  <rect x="0" y="0" width="525" height="360" fill="url(#stuccoGrad)"/>
+  <!-- Upper decorative timber/brick cornice -->
+  <rect x="0" y="0" width="535" height="34" fill="url(#roofTrimGrad)"/>
+  <rect x="0" y="34" width="535" height="8" fill="#8b5a3c"/>
+  <!-- Upper brick frieze -->
+  <rect x="0" y="42" width="525" height="44" fill="url(#brickWallGrad)"/>
+  <g stroke="#6e2e1e" stroke-width="1" opacity="0.45">
+    <line x1="0" y1="56" x2="525" y2="56"/>
+    <line x1="0" y1="71" x2="525" y2="71"/>
+    <line x1="45" y1="42" x2="45" y2="56"/>
+    <line x1="115" y1="42" x2="115" y2="56"/>
+    <line x1="185" y1="42" x2="185" y2="56"/>
+    <line x1="255" y1="42" x2="255" y2="56"/>
+    <line x1="325" y1="42" x2="325" y2="56"/>
+    <line x1="395" y1="42" x2="395" y2="56"/>
+    <line x1="465" y1="42" x2="465" y2="56"/>
+    <line x1="80" y1="56" x2="80" y2="71"/>
+    <line x1="150" y1="56" x2="150" y2="71"/>
+    <line x1="220" y1="56" x2="220" y2="71"/>
+    <line x1="290" y1="56" x2="290" y2="71"/>
+    <line x1="360" y1="56" x2="360" y2="71"/>
+    <line x1="430" y1="56" x2="430" y2="71"/>
+    <line x1="495" y1="56" x2="495" y2="71"/>
+  </g>
+
+  <!-- Right building corner brick quoin -->
+  <rect x="498" y="86" width="27" height="272" fill="#b86b4b" opacity="0.25"/>
+
+  <!-- Storefront wood framing -->
+  <rect x="38" y="136" width="445" height="224" fill="url(#woodFrameGrad)" rx="2"/>
+  <!-- Wainscoting beneath main display window -->
+  <rect x="195" y="324" width="268" height="36" fill="#4f301b"/>
+  <rect x="206" y="330" width="118" height="22" fill="#633d23" stroke="#3d2312" stroke-width="1.5"/>
+  <rect x="334" y="330" width="118" height="22" fill="#633d23" stroke="#3d2312" stroke-width="1.5"/>
+
+  <!-- GLASS FRONT ENTRANCE DOOR (Left) -->
+  <rect x="62" y="154" width="108" height="206" fill="#4f301b" stroke="#382010" stroke-width="2"/>
+  <!-- Door glass pane -->
+  <rect x="74" y="166" width="84" height="106" fill="url(#bakeryGlow)"/>
+  <g clip-path="url(#doorGlassClip)">
+    <!-- Warm interior depth seen through door -->
+    <rect x="74" y="166" width="84" height="106" fill="#d97706" opacity="0.18"/>
+    <line x1="88" y1="166" x2="88" y2="210" stroke="#451a03" stroke-width="2"/>
+    <path d="M78,210 Q88,198 98,210 Z" fill="#b45309"/>
+    <ellipse cx="88" cy="212" rx="6" ry="3" fill="#fef08a"/>
+    <!-- Subtle shelf in back -->
+    <rect x="74" y="242" width="84" height="6" fill="#6b3e1b"/>
+    <ellipse cx="98" cy="238" rx="12" ry="6" fill="url(#breadCrust)"/>
+    <ellipse cx="132" cy="238" rx="14" ry="6" fill="url(#breadCrust)"/>
+    <!-- Glass reflections -->
+    <polygon points="74,166 105,166 74,225" fill="#ffffff" opacity="0.22"/>
+    <polygon points="118,166 132,166 86,272 74,272" fill="#ffffff" opacity="0.12"/>
+  </g>
+  <rect x="74" y="166" width="84" height="106" fill="none" stroke="#382010" stroke-width="2"/>
+  <!-- Door lower wooden panel & brass kickplate -->
+  <rect x="74" y="282" width="84" height="62" fill="#633d23" stroke="#382010" stroke-width="1.5"/>
+  <rect x="64" y="348" width="104" height="10" fill="#b78b45"/>
+  <!-- Brass door handle -->
+  <rect x="148" y="248" width="5" height="32" rx="2.5" fill="#e2b45a" stroke="#785118" stroke-width="1"/>
+  <circle cx="150.5" cy="244" r="3.5" fill="#d4a043"/>
+
+  <!-- MAIN BAKERY DISPLAY WINDOW WITH WARM TRAYS OF BREAD LOAVES -->
+  <rect x="206" y="156" width="246" height="162" fill="url(#bakeryGlow)"/>
+  <g clip-path="url(#windowClip)">
+    <!-- Cozy warm back wall inside bakery -->
+    <rect x="206" y="156" width="246" height="162" fill="#7c471e" opacity="0.32"/>
+    <rect x="206" y="156" width="246" height="90" fill="#fde68a" opacity="0.22"/>
+
+    <!-- Hanging warm pendant lamps inside -->
+    <g>
+      <line x1="275" y1="156" x2="275" y2="184" stroke="#3b2314" stroke-width="2"/>
+      <path d="M259,184 Q275,168 291,184 Z" fill="#b45309" stroke="#78350f" stroke-width="1.2"/>
+      <ellipse cx="275" cy="185" rx="10" ry="4" fill="#fef9c3"/>
+      <circle cx="275" cy="192" r="28" fill="#fef08a" opacity="0.28"/>
+
+      <line x1="388" y1="156" x2="388" y2="184" stroke="#3b2314" stroke-width="2"/>
+      <path d="M372,184 Q388,168 404,184 Z" fill="#b45309" stroke="#78350f" stroke-width="1.2"/>
+      <ellipse cx="388" cy="185" rx="10" ry="4" fill="#fef9c3"/>
+      <circle cx="388" cy="192" r="28" fill="#fef08a" opacity="0.28"/>
+    </g>
+
+    <!-- Upper Bread Display Rack & Trays -->
+    <rect x="218" y="232" width="222" height="7" rx="2" fill="#4b2c15"/>
+    <!-- Left upper metal tray -->
+    <polygon points="224,232 322,232 326,227 220,227" fill="url(#trayMetal)"/>
+    <!-- Golden scored boules & loaves on upper left tray -->
+    <g>
+      <path d="M226,228 C226,214 252,213 254,228 Z" fill="url(#breadCrust)"/>
+      <path d="M235,217 Q240,221 243,224" stroke="#fef3c7" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+      <path d="M258,228 C258,212 288,212 290,228 Z" fill="url(#breadCrust)"/>
+      <path d="M267,216 Q273,220 278,223" stroke="#fef3c7" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+      <path d="M293,228 C293,215 318,215 320,228 Z" fill="url(#breadCrust)"/>
+      <path d="M302,218 Q307,221 310,224" stroke="#fef3c7" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+    </g>
+
+    <!-- Right upper metal tray with baguettes/oval loaves -->
+    <polygon points="338,232 436,232 440,227 334,227" fill="url(#trayMetal)"/>
+    <g>
+      <ellipse cx="356" cy="222" rx="17" ry="7.5" fill="url(#breadCrust)"/>
+      <line x1="348" y1="217" x2="352" y2="223" stroke="#fde68a" stroke-width="1.4" stroke-linecap="round"/>
+      <line x1="358" y1="217" x2="362" y2="223" stroke="#fde68a" stroke-width="1.4" stroke-linecap="round"/>
+      <ellipse cx="390" cy="221" rx="17" ry="8" fill="url(#breadCrust)"/>
+      <line x1="382" y1="216" x2="386" y2="222" stroke="#fde68a" stroke-width="1.4" stroke-linecap="round"/>
+      <line x1="392" y1="216" x2="396" y2="222" stroke="#fde68a" stroke-width="1.4" stroke-linecap="round"/>
+      <ellipse cx="420" cy="222" rx="15" ry="7" fill="url(#breadCrust)"/>
+      <line x1="414" y1="217" x2="418" y2="223" stroke="#fde68a" stroke-width="1.4" stroke-linecap="round"/>
+    </g>
+
+    <!-- Lower Bread Display Counter & Warm Trays -->
+    <rect x="212" y="286" width="234" height="34" fill="#5c361a"/>
+    <polygon points="218,286 324,286 328,280 214,280" fill="url(#trayMetal)"/>
+    <polygon points="336,286 442,286 446,280 332,280" fill="url(#trayMetal)"/>
+    <!-- Loaves on lower trays -->
+    <g>
+      <path d="M220,281 C220,264 252,263 254,281 Z" fill="url(#breadCrust)"/>
+      <path d="M230,267 L238,275 M238,267 L245,275" stroke="#fef3c7" stroke-width="1.5" stroke-linecap="round"/>
+      <path d="M258,281 C258,265 290,264 292,281 Z" fill="url(#breadCrust)"/>
+      <path d="M268,268 L276,276 M276,268 L283,276" stroke="#fef3c7" stroke-width="1.5" stroke-linecap="round"/>
+      <path d="M296,281 C296,266 321,266 323,281 Z" fill="url(#breadCrust)"/>
+
+      <path d="M338,281 C338,264 370,264 372,281 Z" fill="url(#breadCrust)"/>
+      <path d="M348,268 L356,276 M357,268 L364,276" stroke="#fef3c7" stroke-width="1.5" stroke-linecap="round"/>
+      <path d="M376,281 C376,264 408,264 410,281 Z" fill="url(#breadCrust)"/>
+      <path d="M386,268 L394,276 M395,268 L402,276" stroke="#fef3c7" stroke-width="1.5" stroke-linecap="round"/>
+      <path d="M412,281 C412,267 440,267 441,281 Z" fill="url(#breadCrust)"/>
+    </g>
+
+    <!-- Window glass reflection -->
+    <rect x="206" y="156" width="246" height="162" fill="url(#glassTint)"/>
+    <polygon points="216,156 262,156 206,255 206,195" fill="#ffffff" opacity="0.18"/>
+    <polygon points="348,156 370,156 290,318 272,318" fill="#ffffff" opacity="0.12"/>
+  </g>
+  <!-- Window mullions & outer frame -->
+  <rect x="206" y="156" width="246" height="162" fill="none" stroke="#382010" stroke-width="3"/>
+  <line x1="329" y1="156" x2="329" y2="318" stroke="#4f301b" stroke-width="5"/>
+  <line x1="206" y1="202" x2="452" y2="202" stroke="#4f301b" stroke-width="4"/>
+
+  <!-- Symbolic Bread Emblem Sign (ZERO text/letters) -->
+  <g transform="translate(26, 200)">
+    <rect x="-26" y="-2" width="26" height="3" fill="#2c2520"/>
+    <rect x="0" y="0" width="28" height="28" rx="4" fill="#4a2c16" stroke="#d4a043" stroke-width="2"/>
+    <ellipse cx="14" cy="15" rx="9" ry="5.5" fill="#eab354"/>
+    <line x1="10" y1="12" x2="12" y2="17" stroke="#7c2d12" stroke-width="1.3" stroke-linecap="round"/>
+    <line x1="14" y1="11.5" x2="16" y2="17" stroke="#7c2d12" stroke-width="1.3" stroke-linecap="round"/>
+    <line x1="18" y1="12" x2="20" y2="17" stroke="#7c2d12" stroke-width="1.3" stroke-linecap="round"/>
+  </g>
+
+  <!-- Potted Autumn Mums near left edge of entrance -->
+  <g transform="translate(10, 305)">
+    <polygon points="8,24 38,24 34,54 12,54" fill="#9a4b2e" stroke="#6c301a" stroke-width="1.2"/>
+    <rect x="6" y="20" width="34" height="6" rx="2" fill="#b45a38"/>
+    <circle cx="15" cy="15" r="9" fill="#d97706"/>
+    <circle cx="28" cy="14" r="10" fill="#ea580c"/>
+    <circle cx="22" cy="8" r="8" fill="#f59e0b"/>
+    <circle cx="16" cy="12" r="3" fill="#fde047"/>
+    <circle cx="28" cy="12" r="3" fill="#fde047"/>
+  </g>
+
+  <!-- Striped Bakery Awning & Cast Shadow -->
+  <polygon points="36,138 492,138 492,162 36,162" fill="#1e1510" opacity="0.22"/>
+  <g>
+    <!-- Awning slope -->
+    <polygon points="32,82 496,82 518,136 14,136" fill="url(#awningCream)" stroke="#5c241c" stroke-width="1.5"/>
+    <!-- Alternating burgundy stripes -->
+    <polygon points="32,82 70,82 58,136 14,136" fill="url(#awningRed)"/>
+    <polygon points="108,82 146,82 142,136 100,136" fill="url(#awningRed)"/>
+    <polygon points="184,82 222,82 224,136 184,136" fill="url(#awningRed)"/>
+    <polygon points="260,82 298,82 304,136 264,136" fill="url(#awningRed)"/>
+    <polygon points="336,82 374,82 384,136 344,136" fill="url(#awningRed)"/>
+    <polygon points="412,82 450,82 464,136 424,136" fill="url(#awningRed)"/>
+    <!-- Scalloped valance -->
+    <path d="M14,136 Q36,150 58,136 Q79,150 100,136 Q121,150 142,136 Q163,150 184,136 Q204,150 224,136 Q244,150 264,136 Q284,150 304,136 Q324,150 344,136 Q364,150 384,136 Q404,150 424,136 Q444,150 464,136 Q491,150 518,136 L518,140 L14,140 Z" fill="#6b1f18"/>
+  </g>
+
+  <!-- PORCH PILLAR (Right edge of bakery entrance) -->
+  <g>
+    <!-- Pillar shadow on wall behind -->
+    <rect x="492" y="136" width="12" height="224" fill="#2c221a" opacity="0.22"/>
+    <!-- Pillar shaft -->
+    <rect x="466" y="136" width="30" height="214" fill="url(#pillarGrad)" stroke="#9e8c72" stroke-width="1.5"/>
+    <!-- Pillar capital & base plinth -->
+    <rect x="460" y="136" width="42" height="12" rx="1" fill="#efe6d6" stroke="#9e8c72" stroke-width="1.5"/>
+    <rect x="459" y="344" width="44" height="16" rx="1" fill="#cbb99e" stroke="#85745d" stroke-width="1.5"/>
+    <!-- Vertical fluted detail -->
+    <line x1="476" y1="152" x2="476" y2="340" stroke="#c5b399" stroke-width="1.5"/>
+    <line x1="486" y1="152" x2="486" y2="340" stroke="#c5b399" stroke-width="1.5"/>
+  </g>
+
+  <!-- ==================== 4. CLOSED BLUE PLASTIC TRASH BIN (UNTOUCHED NEXT TO PILLAR) ==================== -->
+  <g id="closed-trash-bin">
+    <!-- Ground cast shadow -->
+    <ellipse cx="556" cy="370" rx="44" ry="11" fill="url(#softShadow)"/>
+
+    <!-- Main blue plastic body -->
+    <polygon points="516,272 574,272 568,366 522,366" fill="url(#binBodyGrad)" stroke="#1e3a8a" stroke-width="1.8"/>
+    <!-- Subtle vertical molded ribs -->
+    <line x1="530" y1="280" x2="532" y2="358" stroke="#60a5fa" stroke-width="2" opacity="0.45"/>
+    <line x1="545" y1="280" x2="545" y2="358" stroke="#1e3a8a" stroke-width="2" opacity="0.4"/>
+    <line x1="560" y1="280" x2="558" y2="358" stroke="#1e3a8a" stroke-width="2" opacity="0.5"/>
+    <!-- Side molded grip handle -->
+    <rect x="512" y="286" width="6" height="18" rx="2" fill="#1d4ed8" stroke="#1e3a8a" stroke-width="1.2"/>
+    <rect x="572" y="286" width="6" height="18" rx="2" fill="#1e40af" stroke="#1e3a8a" stroke-width="1.2"/>
+
+    <!-- Tightly CLOSED lid seated flush on top -->
+    <rect x="511" y="264" width="68" height="11" rx="3" fill="url(#binLidGrad)" stroke="#1e3a8a" stroke-width="1.8"/>
+    <!-- Lid shadow line showing it is closed -->
+    <line x1="514" y1="275" x2="576" y2="275" stroke="#0f172a" stroke-width="2" opacity="0.45"/>
+    <!-- Domed lid top & center handle -->
+    <path d="M515,264 C520,253 570,253 575,264 Z" fill="url(#binLidGrad)" stroke="#1e3a8a" stroke-width="1.6"/>
+    <rect x="537" y="250" width="16" height="5" rx="2" fill="#1d4ed8" stroke="#1e3a8a" stroke-width="1.4"/>
+  </g>
+
+  <!-- ==================== 5. SCATTERED & SWEPT AUTUMN LEAVES ==================== -->
+  <!-- Helper leaf shapes placed across walkway & in front of broom -->
+  <!-- Far scattered leaves -->
+  <g id="scattered-leaves">
+    <path d="M72,394 Q80,384 92,390 Q85,400 72,394 Z" fill="#d97706" stroke="#92400e" stroke-width="0.9"/>
+    <path d="M98,425 Q110,418 118,428 Q106,434 98,425 Z" fill="#b45309" stroke="#78350f" stroke-width="0.9"/>
+    <path d="M44,458 Q56,449 66,460 Q54,468 44,458 Z" fill="#ea580c" stroke="#9a3412" stroke-width="0.9"/>
+    <path d="M435,386 Q447,378 456,388 Q444,394 435,386 Z" fill="#d97706" stroke="#78350f" stroke-width="0.9"/>
+    <path d="M472,418 Q486,410 496,422 Q482,429 472,418 Z" fill="#c2410c" stroke="#7c2d12" stroke-width="0.9"/>
+    <path d="M518,452 Q532,442 544,454 Q529,464 518,452 Z" fill="#eab308" stroke="#a16207" stroke-width="0.9"/>
+    <path d="M578,430 Q590,420 600,432 Q586,440 578,430 Z" fill="#b45309" stroke="#78350f" stroke-width="0.9"/>
+    <path d="M615,472 Q629,463 638,476 Q624,484 615,472 Z" fill="#d97706" stroke="#78350f" stroke-width="0.9"/>
+    <path d="M420,480 Q435,472 444,484 Q430,491 420,480 Z" fill="#ea580c" stroke="#9a3412" stroke-width="0.9"/>
+    <path d="M350,488 Q364,479 374,490 Q360,497 350,488 Z" fill="#ca8a04" stroke="#854d0e" stroke-width="0.9"/>
+    <!-- One leaf gently falling in air on right -->
+    <path d="M634,268 Q643,260 651,269 Q641,276 634,268 Z" fill="#f59e0b" stroke="#92400e" stroke-width="0.8"/>
+    <path d="M598,315 Q607,308 614,316 Q604,322 598,315 Z" fill="#ea580c" stroke="#7c2d12" stroke-width="0.8"/>
+  </g>
+
+  <!-- Swept Pile / Arc of Golden-Brown Leaves right in front of broom -->
+  <g id="swept-leaf-cluster">
+    <!-- Subtle shadow under leaf pile -->
+    <ellipse cx="182" cy="456" rx="58" ry="12" fill="#1e1b18" opacity="0.22"/>
+    <!-- Curled maple/oak leaves -->
+    <path d="M134,452 Q146,440 158,450 Q147,462 134,452 Z" fill="#d97706" stroke="#78350f" stroke-width="1"/>
+    <path d="M148,443 Q162,432 174,444 Q160,454 148,443 Z" fill="#ea580c" stroke="#7c2d12" stroke-width="1"/>
+    <path d="M164,455 Q178,442 192,455 Q176,466 164,455 Z" fill="#ca8a04" stroke="#713f12" stroke-width="1"/>
+    <path d="M150,462 Q164,452 176,463 Q162,471 150,462 Z" fill="#b45309" stroke="#78350f" stroke-width="1"/>
+    <path d="M180,446 Q194,435 207,448 Q192,458 180,446 Z" fill="#f59e0b" stroke="#92400e" stroke-width="1"/>
+    <path d="M188,460 Q204,448 218,461 Q202,470 188,460 Z" fill="#c2410c" stroke="#7c2d12" stroke-width="1"/>
+    <path d="M206,450 Q220,439 232,451 Q218,461 206,450 Z" fill="#d97706" stroke="#78350f" stroke-width="1"/>
+    <path d="M120,462 Q132,453 142,464 Q130,472 120,462 Z" fill="#b45309" stroke="#78350f" stroke-width="1"/>
+    <path d="M218,466 Q230,456 240,466 Q228,475 218,466 Z" fill="#eab308" stroke="#854d0e" stroke-width="1"/>
+    <path d="M168,437 Q180,427 190,438 Q178,445 168,437 Z" fill="#d97706" stroke="#78350f" stroke-width="0.9"/>
+    <!-- Leaf midrib lines -->
+    <g stroke="#78350f" stroke-width="0.8" opacity="0.7">
+      <line x1="138" y1="452" x2="154" y2="450"/>
+      <line x1="168" y1="455" x2="188" y2="455"/>
+      <line x1="184" y1="446" x2="203" y2="448"/>
+      <line x1="192" y1="460" x2="213" y2="461"/>
+    </g>
+    <!-- Subtle sweeping motion wisps (NOT arrows) -->
+    <path d="M242,442 Q262,448 278,444" stroke="#f5f5f4" stroke-width="1.6" fill="none" opacity="0.45" stroke-linecap="round"/>
+    <path d="M236,456 Q256,462 270,459" stroke="#f5f5f4" stroke-width="1.4" fill="none" opacity="0.35" stroke-linecap="round"/>
+  </g>
+
+  <!-- ==================== 6. WORKER SWEEPING WITH BROOM (HERO SUBJECT) ==================== -->
+  <g id="bakery-worker">
+    <!-- Realistic cast shadow of worker & broom on stone walkway -->
+    <ellipse cx="348" cy="466" rx="76" ry="16" fill="url(#softShadow)"/>
+    <ellipse cx="238" cy="452" rx="34" ry="8" fill="url(#softShadow)"/>
+
+    <!-- LEGS & WORK SHOES (Natural stride, slightly bent forward posture) -->
+    <!-- Back/Right Leg -->
+    <path d="M336,332 L366,442 L344,446 L316,336 Z" fill="url(#pantsGrad)" stroke="#18202b" stroke-width="1.4"/>
+    <!-- Back/Right Shoe -->
+    <path d="M342,442 L372,440 C376,445 376,454 366,456 L332,456 C328,452 332,444 342,442 Z" fill="#2c221e" stroke="#181210" stroke-width="1.4"/>
+    <path d="M331,454 L373,454" stroke="#524640" stroke-width="2"/>
+
+    <!-- Front/Left Leg -->
+    <path d="M300,334 L290,446 L314,448 L328,336 Z" fill="#334155" stroke="#18202b" stroke-width="1.4"/>
+    <!-- Front/Left Shoe -->
+    <path d="M286,444 L316,446 C318,452 314,460 302,461 L268,460 C263,456 270,446 286,444 Z" fill="#2c221e" stroke="#181210" stroke-width="1.4"/>
+    <path d="M267,458 L314,459" stroke="#524640" stroke-width="2"/>
+
+    <!-- TORSO: Casual light shirt + BROWN CANVAS APRON (slightly bent forward) -->
+    <!-- Back Arm (Left arm reaching across upper broom shaft) -->
+    <path d="M316,232 C304,248 294,262 290,276 L306,282 C312,268 322,256 332,242 Z" fill="url(#shirtGrad)" stroke="#94a3b8" stroke-width="1.3"/>
+    <!-- Back Forearm -->
+    <path d="M291,275 C286,282 281,285 276,286 L275,297 C286,298 298,292 305,281 Z" fill="url(#skinGrad)" stroke="#b37b56" stroke-width="1.1"/>
+
+    <!-- Main Shirt Torso -->
+    <path d="M312,216 C332,212 356,220 364,238 L352,324 L292,322 C292,282 298,240 312,216 Z" fill="url(#shirtGrad)" stroke="#94a3b8" stroke-width="1.4"/>
+    <!-- Shirt Collar -->
+    <path d="M308,216 Q320,225 334,218 L328,208 L312,210 Z" fill="#e2e8f0" stroke="#94a3b8" stroke-width="1.2"/>
+
+    <!-- BROWN CANVAS APRON (bib, neck strap, waist tie, front pocket) -->
+    <!-- Apron neck straps -->
+    <path d="M315,213 C312,222 309,231 307,240" fill="none" stroke="#6b3e1b" stroke-width="4.5" stroke-linecap="round"/>
+    <path d="M333,215 C336,224 338,232 339,241" fill="none" stroke="#6b3e1b" stroke-width="4" stroke-linecap="round"/>
+    <!-- Apron body -->
+    <path d="M304,238 L342,240 L345,282 L354,366 C330,372 302,370 286,364 L293,284 Z" fill="url(#apronGrad)" stroke="#4a2810" stroke-width="1.5"/>
+    <!-- Apron waist tie wrapping around -->
+    <path d="M292,284 Q324,291 354,286" fill="none" stroke="#5c3314" stroke-width="4.5" stroke-linecap="round"/>
+    <path d="M352,287 Q365,302 362,320" fill="none" stroke="#5c3314" stroke-width="3.5" stroke-linecap="round"/>
+    <!-- Apron chest/front pocket & stitching -->
+    <polygon points="300,298 326,300 325,325 299,323" fill="#6b3f1b" stroke="#4a2810" stroke-width="1.2"/>
+    <line x1="302" y1="303" x2="324" y2="305" stroke="#c28e5c" stroke-width="1" stroke-dasharray="2,2"/>
+    <!-- Apron fabric folds -->
+    <path d="M312,332 Q314,350 310,365" stroke="#4a2810" stroke-width="1.2" fill="none" opacity="0.6"/>
+    <path d="M332,326 Q336,348 338,365" stroke="#4a2810" stroke-width="1.2" fill="none" opacity="0.6"/>
+
+    <!-- LONG-HANDLED WOODEN BROOM (held with BOTH hands) -->
+    <g id="wooden-broom">
+      <!-- Wooden broom handle passing between hands -->
+      <line x1="316" y1="216" x2="214" y2="414" stroke="#573517" stroke-width="8.5" stroke-linecap="round"/>
+      <line x1="316" y1="216" x2="214" y2="414" stroke="url(#broomStickGrad)" stroke-width="6.5" stroke-linecap="round"/>
+      <!-- Subtle highlight along handle -->
+      <line x1="315" y1="217" x2="216" y2="411" stroke="#f3d5a5" stroke-width="1.4" opacity="0.65" stroke-linecap="round"/>
+
+      <!-- Broom head collar / wooden cap & wire wrap -->
+      <polygon points="203,404 226,416 218,425 196,413" fill="#6b3e1b" stroke="#3f230e" stroke-width="1.3"/>
+      <line x1="199" y1="414" x2="218" y2="424" stroke="#cbd5e1" stroke-width="2"/>
+
+      <!-- Splayed golden-straw broom bristles sweeping leaves -->
+      <path d="M196,414 L182,442 C194,450 220,451 232,446 L221,422 Z" fill="url(#bristleGrad)" stroke="#6e440e" stroke-width="1.4"/>
+      <!-- Bristle fiber lines -->
+      <g stroke="#784b10" stroke-width="1.1" opacity="0.75">
+        <line x1="198" y1="418" x2="188" y2="444"/>
+        <line x1="203" y1="420" x2="196" y2="446"/>
+        <line x1="208" y1="422" x2="205" y2="447"/>
+        <line x1="213" y1="424" x2="214" y2="447"/>
+        <line x1="218" y1="425" x2="224" y2="446"/>
+      </g>
+    </g>
+
+    <!-- LEFT HAND (Upper grip on broom handle) -->
+    <g>
+      <ellipse cx="277" cy="292" rx="8.5" ry="7.5" fill="url(#skinGrad)" stroke="#9f6844" stroke-width="1.2"/>
+      <path d="M271,289 Q278,286 283,291" stroke="#9f6844" stroke-width="1.1" fill="none"/>
+    </g>
+
+    <!-- FRONT ARM & RIGHT HAND (Lower grip on broom handle) -->
+    <g>
+      <!-- Rolled sleeve on upper arm -->
+      <path d="M342,232 C356,246 360,268 352,288 L334,284 C340,268 338,254 328,242 Z" fill="url(#shirtGrad)" stroke="#94a3b8" stroke-width="1.3"/>
+      <path d="M333,281 L354,285 L352,292 L331,288 Z" fill="#cbd5e1" stroke="#94a3b8" stroke-width="1"/>
+      <!-- Forearm reaching forward-down to grip lower broom handle -->
+      <path d="M335,289 C322,308 296,328 260,334 L258,322 C288,315 310,298 324,285 Z" fill="url(#skinGrad)" stroke="#b37b56" stroke-width="1.2"/>
+      <!-- Right hand gripping lower broom handle -->
+      <ellipse cx="258" cy="328" rx="9" ry="7.5" fill="url(#skinGrad)" stroke="#9f6844" stroke-width="1.2"/>
+      <path d="M252,325 Q259,322 264,327" stroke="#9f6844" stroke-width="1.1" fill="none"/>
+    </g>
+
+    <!-- HEAD & FACE (Looking down at leaves being swept) -->
+    <g transform="translate(292, 166)">
+      <!-- Neck -->
+      <path d="M20,38 L34,42 L30,52 L16,46 Z" fill="url(#skinGrad)"/>
+      <!-- Head (3/4 profile angled down-left) -->
+      <path d="M10,16 C8,4 22,-2 33,4 C42,9 43,25 36,34 C29,42 15,41 9,33 C7,30 6,24 6,22 L4,20 L9,17 Z" fill="url(#skinGrad)" stroke="#b37b56" stroke-width="1.2"/>
+      <!-- Neat dark brown hair -->
+      <path d="M8,16 C6,4 18,-3 32,2 C42,6 44,18 39,27 C36,21 32,16 25,15 C19,14 14,15 8,16 Z" fill="#3e2723" stroke="#261714" stroke-width="1.2"/>
+      <!-- Ear -->
+      <ellipse cx="29" cy="24" rx="3" ry="4.5" fill="#e2ae88" stroke="#b37b56" stroke-width="1"/>
+      <!-- Eye looking down toward broom/leaves -->
+      <ellipse cx="14" cy="21" rx="2.2" ry="1.3" fill="#2c1d18"/>
+      <path d="M11,18 Q14,16.5 18,18" stroke="#3e2723" stroke-width="1.3" fill="none" stroke-linecap="round"/>
+      <!-- Focused gentle expression -->
+      <path d="M10,30 Q13,31.5 16,30" stroke="#9f6844" stroke-width="1.2" fill="none" stroke-linecap="round"/>
+    </g>
+  </g>
+</svg>

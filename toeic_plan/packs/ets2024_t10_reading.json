@@ -1,0 +1,839 @@
+{
+  "schema_version": 1,
+  "id": "ets2024_t10_reading",
+  "title": "ETS 2024 — Test 10 (Reading Part 5–6)",
+  "category": "Kho đề ETS 2024",
+  "source": "READING/2024/PART5/T10/READING.docx, READING/2024/PART5/T10/P5.docx",
+  "intro_md": "Bộ câu hỏi chuẩn ETS (43 câu · Part 5: 27 câu, Part 6: 16 câu). Đáp án đã được đối chiếu 100% với khóa gốc và kiểm định độc lập 2 tầng kèm giải thích chi tiết tiếng Việt.",
+  "sections": [
+    {
+      "title": "Part 5 — Incomplete Sentences (Hoàn thành câu) (Câu 101–130)",
+      "part_hint": "Part 5",
+      "questions": [
+        {
+          "local_num": 101,
+          "qid": "ETS24_T10_Q101",
+          "part": "Part 5",
+          "stem": "According to the department head, _____ are ready to begin work on the Arbomey Bridge project.",
+          "options": {
+            "A": "us",
+            "B": "we",
+            "C": "our",
+            "D": "ours"
+          },
+          "context_md": "",
+          "correct": "B",
+          "answer_text": "we",
+          "dang_cau": "Đại từ nhân xưng (Chủ ngữ)",
+          "explanation_md": "- **Dịch nghĩa:** Theo trưởng bộ phận, chúng tôi đã sẵn sàng bắt đầu công việc cho dự án Cầu Arbomey.\n- **Giải thích:** Sau cụm giới từ mở đầu `According to the department head,` là mệnh đề chính; vị trí đứng ngay trước động từ `are ready` cần một đại từ làm chủ ngữ, nên chọn `we` (chúng tôi).\n- **Loại trừ:** `us` (đại từ tân ngữ), `our` (tính từ sở hữu, phải có danh từ theo sau), `ours` (đại từ sở hữu, nghĩa là \"của chúng tôi\", không hợp nghĩa với `are ready to begin work`).\n- **Mẹo TOEIC:** Tách bỏ cụm trạng ngữ đầu câu (`According to...,`) để nhìn rõ khung `Chủ ngữ + Động từ` (`___ + are`).",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 102,
+          "qid": "ETS24_T10_Q102",
+          "part": "Part 5",
+          "stem": "The policy prohibiting visitor access to the laboratory must be _____ followed.",
+          "options": {
+            "A": "strictly",
+            "B": "bitterly",
+            "C": "sizably",
+            "D": "colorfully"
+          },
+          "context_md": "",
+          "correct": "A",
+          "answer_text": "strictly",
+          "dang_cau": "Từ vựng (Trạng từ)",
+          "explanation_md": "- **Dịch nghĩa:** Chính sách cấm khách ra vào phòng thí nghiệm phải được tuân thủ nghiêm ngặt.\n- **Giải thích:** Cần trạng từ bổ nghĩa cho động từ `followed` (được tuân theo) trong ngữ cảnh quy định an toàn. `strictly` (một cách nghiêm ngặt) là từ ghép chuẩn xác nhất.\n- **Loại trừ:** `bitterly` (cay đắng/dữ dội, thường đi với *disappointed*, *cold*), `sizably` (đáng kể về kích thước/số lượng), `colorfully` (đầy màu sắc/sinh động).\n- **Mẹo TOEIC:** Collocation kinh điển trong TOEIC: `strictly follow / enforce / prohibit` (tuân thủ / thực thi / cấm một cách nghiêm ngặt).",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 103,
+          "qid": "ETS24_T10_Q103",
+          "part": "Part 5",
+          "stem": "Yoon-Hee Kim is the _____ graduate of Serrica University to lead a Fortune 500 company.",
+          "options": {
+            "A": "most",
+            "B": "for",
+            "C": "first",
+            "D": "nearly"
+          },
+          "context_md": "",
+          "correct": "C",
+          "answer_text": "first",
+          "dang_cau": "Từ vựng / Cấu trúc (the first N to V)",
+          "explanation_md": "- **Dịch nghĩa:** Yoon-Hee Kim là cựu sinh viên đầu tiên của Đại học Serrica lãnh đạo một công ty thuộc danh sách Fortune 500.\n- **Giải thích:** Cần từ đứng giữa mạo từ `the` và danh từ `graduate`, kết hợp với cụm động từ nguyên mẫu `to lead...`. Cấu trúc chuẩn là `the first + N + to V` (người đầu tiên làm gì).\n- **Loại trừ:** `most` (nhất - `the most graduate` sai ngữ pháp vì `graduate` là danh từ), `for` (giới từ), `nearly` (trạng từ: gần như - không đứng giữa `the` và danh từ đơn).\n- **Mẹo TOEIC:** Gặp mẫu `the ___ + N + to V` (như `the first / only / last person to V`), kiểm tra ngay các số thứ tự như `first`, `second`.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 104,
+          "qid": "ETS24_T10_Q104",
+          "part": "Part 5",
+          "stem": "Contact Frank Marilli in the IT department _____ you have any problems with the new database software.",
+          "options": {
+            "A": "and",
+            "B": "then",
+            "C": "but",
+            "D": "if"
+          },
+          "context_md": "",
+          "correct": "D",
+          "answer_text": "if",
+          "dang_cau": "Liên từ (Câu điều kiện)",
+          "explanation_md": "- **Dịch nghĩa:** Hãy liên hệ với Frank Marilli ở bộ phận CNTT nếu bạn gặp bất kỳ sự cố nào với phần mềm cơ sở dữ liệu mới.\n- **Giải thích:** Vế đầu là câu mệnh lệnh hướng dẫn (`Contact Frank Marilli...`), vế sau nêu tình huống giả định có thể xảy ra (`you have any problems...`). Cần liên từ điều kiện `if` (nếu) để nối hai mệnh đề.\n- **Loại trừ:** `and` (và - chỉ liệt kê/nối tiếp), `then` (sau đó - là trạng từ liên kết, không nối hai mệnh đề hoàn chỉnh như liên từ phụ thuộc), `but` (nhưng - chỉ sự tương phản).\n- **Mẹo TOEIC:** Mẫu câu hướng dẫn hỗ trợ khách hàng/nhân viên: `Contact / Call / E-mail [người phụ trách] + if + you have any questions/problems`.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 105,
+          "qid": "ETS24_T10_Q105",
+          "part": "Part 5",
+          "stem": "A _____ efficiency expert will be visiting our work site in early November.",
+          "options": {
+            "A": "led",
+            "B": "leader",
+            "C": "leading",
+            "D": "leads"
+          },
+          "context_md": "",
+          "correct": "C",
+          "answer_text": "leading",
+          "dang_cau": "Từ loại (Tính từ - Phân từ)",
+          "explanation_md": "- **Dịch nghĩa:** Một chuyên gia hàng đầu về hiệu suất công việc sẽ đến thăm công trường của chúng tôi vào đầu tháng Mười Một.\n- **Giải thích:** Trong cụm danh từ `A ___ efficiency expert`, cần một tính từ bổ nghĩa cho `efficiency expert` (chuyên gia hiệu suất). `leading` là tính từ mang nghĩa \"hàng đầu, dẫn đầu\".\n- **Loại trừ:** `led` (động từ quá khứ/phân từ mang nghĩa bị động: được dẫn dắt), `leader` (danh từ: người lãnh đạo - không hợp ghép thành `a leader efficiency expert`), `leads` (động từ chia ngôi số 3 số ít/danh từ số nhiều).\n- **Mẹo TOEIC:** `leading` thường xuyên đóng vai trò tính từ trước các danh từ chỉ công ty, chuyên gia, sản phẩm (`a leading expert / company / provider`).",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 106,
+          "qid": "ETS24_T10_Q106",
+          "part": "Part 5",
+          "stem": "At Gallant's Pet Store, customer _____ are accepted between 9:00 A.M. and 6:00 P.M.",
+          "options": {
+            "A": "behaviors",
+            "B": "relations",
+            "C": "orders",
+            "D": "types"
+          },
+          "context_md": "",
+          "correct": "C",
+          "answer_text": "orders",
+          "dang_cau": "Từ vựng (Danh từ)",
+          "explanation_md": "- **Dịch nghĩa:** Tại Cửa hàng Thú cưng Gallant's, đơn đặt hàng của khách được tiếp nhận từ 9 giờ sáng đến 6 giờ chiều.\n- **Giải thích:** Cần danh từ số nhiều làm danh từ chính sau `customer`, hợp với động từ `are accepted` (được chấp nhận/tiếp nhận) và khung giờ làm việc. `orders` (đơn đặt hàng) tạo cụm `customer orders` (đơn hàng của khách) rất tự nhiên.\n- **Loại trừ:** `behaviors` (hành vi), `relations` (mối quan hệ - thường dùng trong `customer relations` nhưng không đi với động từ `are accepted between 9:00 A.M. and 6:00 P.M.`), `types` (các loại).\n- **Mẹo TOEIC:** Chú ý cụm từ đi với động từ `accept`: `accept orders / applications / payments / reservations`.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 107,
+          "qid": "ETS24_T10_Q107",
+          "part": "Part 5",
+          "stem": "The management at Carette Industries _____ values the work of the research team.",
+          "options": {
+            "A": "high",
+            "B": "highly",
+            "C": "highest",
+            "D": "higher"
+          },
+          "context_md": "",
+          "correct": "B",
+          "answer_text": "highly",
+          "dang_cau": "Từ loại (Trạng từ)",
+          "explanation_md": "- **Dịch nghĩa:** Ban quản lý tại Carette Industries đánh giá rất cao công việc của nhóm nghiên cứu.\n- **Giải thích:** Chỗ trống đứng giữa chủ ngữ `The management...` và ngoại động từ `values` (đánh giá cao/coi trọng), cần trạng từ để bổ nghĩa cho động từ. `highly` (rất cao/hết mực) đi với `value` tạo thành collocation chuẩn.\n- **Loại trừ:** `high` (tính từ/trạng từ chỉ độ cao vật lý, không dùng trong cụm `value`), `highest` (so sánh nhất của tính từ/trạng từ), `higher` (so sánh hơn).\n- **Mẹo TOEIC:** Phân biệt `high` (cao về vị trí/mức độ số liệu) và `highly` (rất, hết sức - mức độ trừu tượng); nhớ cặp `highly value / recommend / likely`.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 108,
+          "qid": "ETS24_T10_Q108",
+          "part": "Part 5",
+          "stem": "Pentrexa Pharmacy is able to _____ most prescriptions within one business day.",
+          "options": {
+            "A": "care",
+            "B": "earn",
+            "C": "fill",
+            "D": "lift"
+          },
+          "context_md": "",
+          "correct": "C",
+          "answer_text": "fill",
+          "dang_cau": "Từ vựng (Động từ)",
+          "explanation_md": "- **Dịch nghĩa:** Nhà thuốc Pentrexa có thể cấp hầu hết các đơn thuốc trong vòng một ngày làm việc.\n- **Giải thích:** Cụm động từ cố định **fill a prescription** mang nghĩa bốc thuốc / cấp thuốc theo đơn. Sau `is able to` cần một động từ nguyên mẫu, nên **fill** phù hợp nhất cả về ngữ pháp và ngữ cảnh nhà thuốc.\n- **Loại trừ:** A. *care* (quan tâm, chăm sóc — thường đi với *for/about*); B. *earn* (kiếm được); D. *lift* (nhấc lên, dỡ bỏ) đều không kết hợp với *prescriptions*.\n- **Mẹo TOEIC:** Ghi nhớ collocation kinh điển **fill a prescription** (cấp thuốc theo đơn) rất hay gặp trong ngữ cảnh y tế/nhà thuốc.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 109,
+          "qid": "ETS24_T10_Q109",
+          "part": "Part 5",
+          "stem": "The _____ of a parking structure for Huron General Hospital will begin on June 1.",
+          "options": {
+            "A": "construct",
+            "B": "constructed",
+            "C": "construction",
+            "D": "constructs"
+          },
+          "context_md": "",
+          "correct": "C",
+          "answer_text": "construction",
+          "dang_cau": "Từ loại (Danh từ)",
+          "explanation_md": "- **Dịch nghĩa:** Việc xây dựng một bãi đỗ xe cho Bệnh viện Đa khoa Huron sẽ bắt đầu vào ngày 1 tháng 6.\n- **Giải thích:** Giữa mạo từ **The** và giới từ **of** cần một danh từ làm chủ ngữ chính cho động từ *will begin*. **Construction** (sự xây dựng) là danh từ phù hợp.\n- **Loại trừ:** A. *construct* (động từ nguyên mẫu); B. *constructed* (động từ quá khứ / phân từ); D. *constructs* (động từ chia ngôi số ít hoặc danh từ số nhiều nghĩa \"cấu trúc/khái niệm\" không hợp nghĩa chỉ quá trình khởi công).\n- **Mẹo TOEIC:** Gặp cấu trúc `The _____ of + N`, 99% chỗ trống cần một danh từ chỉ hành động/sự việc (đuôi *-tion, -ment, -ance*).",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 110,
+          "qid": "ETS24_T10_Q110",
+          "part": "Part 5",
+          "stem": "Some of the flower beds surrounding Dale Valley Lodge had to be replanted _____ the recent rainstorm.",
+          "options": {
+            "A": "after",
+            "B": "among",
+            "C": "opposite",
+            "D": "beside"
+          },
+          "context_md": "",
+          "correct": "A",
+          "answer_text": "after",
+          "dang_cau": "Giới từ",
+          "explanation_md": "- **Dịch nghĩa:** Một số luống hoa xung quanh Dale Valley Lodge đã phải được trồng lại sau trận mưa bão gần đây.\n- **Giải thích:** Về mặt logic thời gian, việc trồng lại luống hoa (*replanted*) diễn ra **sau** khi trận mưa bão (*the recent rainstorm*) quét qua, nên giới từ **after** (sau khi) là chính xác nhất.\n- **Loại trừ:** B. *among* (ở giữa từ 3 đối tượng trở lên); C. *opposite* (đối diện); D. *beside* (bên cạnh) đều là giới từ chỉ vị trí, không hợp nghĩa với sự kiện *rainstorm*.\n- **Mẹo TOEIC:** Khi phía sau chỗ trống là một danh từ chỉ sự kiện/biến cố (*rainstorm, meeting, merger*), ưu tiên xét các giới từ chỉ thời gian (*before, after, during*).",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 111,
+          "qid": "ETS24_T10_Q111",
+          "part": "Part 5",
+          "stem": "Several water stations _____ along the route of next week's marathon.",
+          "options": {
+            "A": "being installed",
+            "B": "will be installed",
+            "C": "to install",
+            "D": "installed"
+          },
+          "context_md": "",
+          "correct": "B",
+          "answer_text": "will be installed",
+          "dang_cau": "Thì & Bị động",
+          "explanation_md": "- **Dịch nghĩa:** Một số trạm tiếp nước sẽ được lắp đặt dọc theo tuyến đường của cuộc thi chạy marathon tuần tới.\n- **Giải thích:** Câu chưa có động từ chính cho chủ ngữ *Several water stations*. Dấu hiệu thời gian *next week's* chỉ tương lai và chủ ngữ là vật (không tự lắp đặt được) nên cần động từ chia ở thì tương lai đơn thể bị động: **will be installed**.\n- **Loại trừ:** A. *being installed* (V-ing/rút gọn, thiếu động từ chính); C. *to install* (động từ nguyên mẫu có *to*, không làm động từ chính); D. *installed* (quá khứ chủ động, sai nghĩa vì trạm nước không tự lắp đặt).\n- **Mẹo TOEIC:** Kiểm tra nhanh cấu trúc câu: thấy thiếu động từ chia thì chính (main verb), loại ngay các dạng *V-ing* và *to V*.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 112,
+          "qid": "ETS24_T10_Q112",
+          "part": "Part 5",
+          "stem": "The Crown Lagoon Hotel has 150 rooms, each with a _____ view of the city.",
+          "options": {
+            "A": "valid",
+            "B": "recent",
+            "C": "modern",
+            "D": "scenic"
+          },
+          "context_md": "",
+          "correct": "D",
+          "answer_text": "scenic",
+          "dang_cau": "Từ vựng (Tính từ)",
+          "explanation_md": "- **Dịch nghĩa:** Khách sạn Crown Lagoon có 150 phòng, mỗi phòng đều có tầm nhìn tuyệt đẹp ra thành phố.\n- **Giải thích:** Trước danh từ *view* (tầm nhìn/khung cảnh), tính từ **scenic** (có cảnh đẹp, đẹp như tranh) tạo thành cụm tự nhiên mô tả phòng khách sạn.\n- **Loại trừ:** A. *valid* (hợp lệ, có hiệu lực); B. *recent* (gần đây); C. *modern* (hiện đại — không dùng để miêu tả *view*).\n- **Mẹo TOEIC:** Ghi nhớ cụm hay gặp trong chủ đề du lịch/khách sạn: **a scenic view / scenic route** (tầm nhìn đẹp / tuyến đường ngắm cảnh đẹp).",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 113,
+          "qid": "ETS24_T10_Q113",
+          "part": "Part 5",
+          "stem": "Overall, charitable donations rose last year, _____ specific dollar amounts are not yet available.",
+          "options": {
+            "A": "although",
+            "B": "neither",
+            "C": "whenever",
+            "D": "so"
+          },
+          "context_md": "",
+          "correct": "A",
+          "answer_text": "although",
+          "dang_cau": "Liên từ",
+          "explanation_md": "- **Dịch nghĩa:** Nhìn chung, các khoản quyên góp từ thiện đã tăng vào năm ngoái, mặc dù số tiền cụ thể vẫn chưa có sẵn.\n- **Giải thích:** Hai mệnh đề mang nghĩa tương phản nhau (tổng quyên góp đã tăng >< số liệu cụ thể vẫn chưa có), nên cần liên từ chỉ sự nhượng bộ **although** (mặc dù) để nối.\n- **Loại trừ:** B. *neither* (không cái nào — không phải liên từ nối hai mệnh đề hoàn chỉnh đứng một mình ở đây); C. *whenever* (bất cứ khi nào); D. *so* (vì vậy — chỉ kết quả, sai logic).\n- **Mẹo TOEIC:** Đọc nhanh hai vế: một vế tích cực/đã có kết quả, vế còn lại phủ định/chưa có (*not yet available*) → chọn ngay liên từ tương phản (*although, even though, though*).",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 114,
+          "qid": "ETS24_T10_Q114",
+          "part": "Part 5",
+          "stem": "We strongly advise you to back up the data stored on your electronic device _____ turning it in for repairs.",
+          "options": {
+            "A": "once",
+            "B": "both",
+            "C": "then",
+            "D": "before"
+          },
+          "context_md": "",
+          "correct": "D",
+          "answer_text": "before",
+          "dang_cau": "Giới từ / Liên từ",
+          "explanation_md": "- **Dịch nghĩa:** Chúng tôi đặc biệt khuyên bạn nên sao lưu dữ liệu lưu trên thiết bị điện tử trước khi mang đi sửa chữa.\n- **Giải thích:** Trước cụm danh động từ *turning it in for repairs* và xét về trình tự hợp lý (sao lưu dữ liệu trước, nộp sửa chữa sau), **before** (trước khi) đúng cả ngữ pháp (`before + V-ing`) lẫn ngữ nghĩa.\n- **Loại trừ:** A. *once* (một khi — thường đi với mệnh đề S + V hoặc phân từ bị động *once turned in*, không dùng tự nhiên với *V-ing* chủ động ở đây); B. *both* (cả hai — thường đi với *and*); C. *then* (sau đó — là trạng từ, không dùng để nối trực tiếp cụm *V-ing*).\n- **Mẹo TOEIC:** Các giới từ/liên từ thời gian hay đi trực tiếp với `V-ing` nhất trong Part 5 là **before + V-ing** và **after + V-ing**.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 115,
+          "qid": "ETS24_T10_Q115",
+          "part": "Part 5",
+          "stem": "Because Ms. Garcia enjoys creating charts and graphs, her supervisor _____ asks her to make materials for presentations.",
+          "options": {
+            "A": "frequent",
+            "B": "frequents",
+            "C": "frequenting",
+            "D": "frequently"
+          },
+          "context_md": "",
+          "correct": "D",
+          "answer_text": "frequently",
+          "dang_cau": "Từ loại (Trạng từ)",
+          "explanation_md": "- **Dịch nghĩa:** Vì cô Garcia thích tạo biểu đồ và đồ thị nên người giám sát thường xuyên nhờ cô chuẩn bị tài liệu cho các bài thuyết trình.\n- **Giải thích:** Giữa chủ ngữ *her supervisor* và động từ thường *asks* cần một trạng từ chỉ tần suất bổ nghĩa cho động từ *asks*. **Frequently** (thường xuyên) đáp ứng đúng vị trí và chức năng.\n- **Loại trừ:** A. *frequent* (tính từ); B. *frequents* (động từ ngôi số ít: thường lui tới); C. *frequenting* (V-ing).\n- **Mẹo TOEIC:** Gặp cấu trúc `S + _____ + V (chủ động)` với câu đã đủ thành phần chính, chỗ trống gần như luôn là trạng từ (đuôi *-ly*).",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 116,
+          "qid": "ETS24_T10_Q116",
+          "part": "Part 5",
+          "stem": "Manufacturers of high-end products are dealing with excess _____ because consumers are buying fewer luxury items.",
+          "options": {
+            "A": "confidence",
+            "B": "inventory",
+            "C": "capacity",
+            "D": "energy"
+          },
+          "context_md": "",
+          "correct": "B",
+          "answer_text": "inventory",
+          "dang_cau": "Từ vựng (Danh từ)",
+          "explanation_md": "- **Dịch nghĩa:** Các nhà sản xuất sản phẩm cao cấp đang phải đối mặt với tình trạng dư thừa hàng tồn kho vì người tiêu dùng mua ít mặt hàng xa xỉ hơn.\n- **Giải thích:** Khi khách hàng mua ít đi (*buying fewer luxury items*), sản phẩm sản xuất ra không bán hết sẽ dẫn đến dư thừa hàng tồn kho (**excess inventory**).\n- **Loại trừ:** A. *confidence* (sự tự tin, lòng tin); C. *capacity* (sức chứa, năng lực); D. *energy* (năng lượng) không phù hợp với nguyên nhân người tiêu dùng mua ít hàng hóa hơn.\n- **Mẹo TOEIC:** Ghi nhớ cụm thuật ngữ kinh doanh quen thuộc: **excess inventory** (hàng tồn kho dư thừa).",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 117,
+          "qid": "ETS24_T10_Q117",
+          "part": "Part 5",
+          "stem": "The Hayle Group, _____ consists of business consultants and lawyers, advocates for tax policy reforms.",
+          "options": {
+            "A": "themselves",
+            "B": "someone",
+            "C": "whoever",
+            "D": "which"
+          },
+          "context_md": "",
+          "correct": "D",
+          "answer_text": "which",
+          "dang_cau": "Đại từ quan hệ",
+          "explanation_md": "- **Dịch nghĩa:** Tập đoàn Hayle, bao gồm các chuyên gia tư vấn kinh doanh và luật sư, ủng hộ việc cải cách chính sách thuế.\n- **Giải thích:** Cần một đại từ quan hệ đứng sau dấu phẩy để bổ sung thông tin cho danh từ chỉ tổ chức *The Hayle Group* và làm chủ ngữ cho động từ *consists*. **Which** dùng cho vật/tổ chức trong mệnh đề quan hệ không xác định.\n- **Loại trừ:** A. *themselves* (đại từ phản thân/nhấn mạnh, không dùng để nối mệnh đề); B. *someone* (ai đó — sai nghĩa và không nối mệnh đề); C. *whoever* (bất cứ ai — dùng cho người, không dùng sau dấu phẩy làm mệnh đề quan hệ không xác định cho tổ chức).\n- **Mẹo TOEIC:** Sau dấu phẩy + chỗ trống + động từ chia số ít/nhiều chỉ tổ chức hoặc sự vật → chọn ngay **which** (không dùng *that* sau dấu phẩy).",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 118,
+          "qid": "ETS24_T10_Q118",
+          "part": "Part 5",
+          "stem": "Daiichi Asayama is one of three applicants being _____ to oversee the Kingston franchises.",
+          "options": {
+            "A": "decided",
+            "B": "corrected",
+            "C": "considered",
+            "D": "practiced"
+          },
+          "context_md": "",
+          "correct": "C",
+          "answer_text": "considered",
+          "dang_cau": "Từ vựng (Động từ)",
+          "explanation_md": "- **Dịch nghĩa:** Daiichi Asayama là một trong ba ứng viên đang được cân nhắc để giám sát các cửa hàng nhượng quyền ở Kingston.\n- **Giải thích:** Trong ngữ cảnh tuyển chọn từ 3 ứng viên (*three applicants*), cấu trúc bị động **being considered** (đang được xem xét/cân nhắc) phù hợp nhất về nghĩa.\n- **Loại trừ:** A. *decided* (được quyết định — không dùng bị động *a person is decided to do something*); B. *corrected* (được sửa chữa); D. *practiced* (được thực hành).\n- **Mẹo TOEIC:** Với chủ ngữ là *applicant / candidate* (ứng viên), động từ hay đi cùng nhất ở dạng bị động là **be considered for / to V** (được xem xét).",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 120,
+          "qid": "ETS24_T10_Q120",
+          "part": "Part 5",
+          "stem": "Mr. Pereira has worked in our legal department _____ his transfer to the Atlanta office ten years ago.",
+          "options": {
+            "A": "since",
+            "B": "between",
+            "C": "without",
+            "D": "like"
+          },
+          "context_md": "",
+          "correct": "A",
+          "answer_text": "since",
+          "dang_cau": "Giới từ",
+          "explanation_md": "- **Dịch nghĩa:** Ông Pereira đã làm việc trong bộ phận pháp lý của chúng tôi kể từ khi chuyển đến văn phòng Atlanta mười năm trước.\n- **Giải thích:** Mệnh đề chính dùng thì hiện tại hoàn thành (*has worked*) và phía sau chỗ trống là một mốc thời gian trong quá khứ (*his transfer ... ten years ago*), nên **since** (kể từ khi) là giới từ chuẩn xác.\n- **Loại trừ:** B. *between* (giữa hai đối tượng/mốc, cần *and*); C. *without* (không có); D. *like* (giống như) đều không phù hợp với thì hiện tại hoàn thành và mốc thời gian.\n- **Mẹo TOEIC:** Thấy thì hiện tại hoàn thành (`have/has + V3/ed`) + cụm danh từ chỉ mốc quá khứ (`... ago`, năm/tháng cụ thể) → chọn **since**.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 121,
+          "qid": "ETS24_T10_Q121",
+          "part": "Part 5",
+          "stem": "Pennypack Markets soon plans to break ground on its largest _____ center in the area.",
+          "options": {
+            "A": "distributive",
+            "B": "distribute",
+            "C": "distributable",
+            "D": "distribution"
+          },
+          "context_md": "",
+          "correct": "D",
+          "answer_text": "distribution",
+          "dang_cau": "Từ loại (Danh từ ghép)",
+          "explanation_md": "- **Dịch nghĩa:** Pennypack Markets dự kiến sẽ sớm khởi công xây dựng trung tâm phân phối lớn nhất của mình trong khu vực.\n- **Giải thích:** Chỗ trống đứng trước danh từ *center* để tạo thành danh từ ghép chỉ loại hình cơ sở vật chất. **Distribution** (sự phân phối) kết hợp thành cụm danh từ chuẩn **distribution center** (trung tâm phân phối).\n- **Loại trừ:** A. *distributive* (tính từ: có tính phân phối, phân chia — không dùng để gọi tên trung tâm kho vận); B. *distribute* (động từ); C. *distributable* (tính từ: có thể phân phối).\n- **Mẹo TOEIC:** Ghi nhớ danh từ ghép kinh điển trong logistics/bán lẻ: **distribution center** (trung tâm phân phối), tương tự *research center, fitness center*.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 122,
+          "qid": "ETS24_T10_Q122",
+          "part": "Part 5",
+          "stem": "Ms. Miller _____ welcomed the speakers who will be leading the workshops.",
+          "options": {
+            "A": "accessibly",
+            "B": "abundantly",
+            "C": "briefly",
+            "D": "momentarily"
+          },
+          "context_md": "",
+          "correct": "C",
+          "answer_text": "briefly",
+          "dang_cau": "Từ vựng (Trạng từ)",
+          "explanation_md": "- **Dịch nghĩa:** Bà Miller đã có lời chào mừng ngắn gọn tới các diễn giả sẽ điều hành các buổi hội thảo.\n- **Giải thích:** Trạng từ **briefly** (một cách ngắn gọn, vắn tắt) mô tả hợp lý cách mở đầu sự kiện của người dẫn chương trình trước khi chuyển sang phần chính của các diễn giả.\n- **Loại trừ:** A. *accessibly* (dễ tiếp cận); B. *abundantly* (dồi dào, phong phú); D. *momentarily* (trong chốc lát / ngay lập tức — không hợp ngữ cảnh chào mừng).\n- **Mẹo TOEIC:** Các trạng từ hay đi với động từ giao tiếp (*welcome, speak, discuss, explain*) là **briefly** (ngắn gọn).",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 123,
+          "qid": "ETS24_T10_Q123",
+          "part": "Part 5",
+          "stem": "Mr. Nayar _____ the need for enhanced safety protocols long before the government issued a report on the topic.",
+          "options": {
+            "A": "stresses",
+            "B": "stressing",
+            "C": "will stress",
+            "D": "had stressed"
+          },
+          "context_md": "",
+          "correct": "D",
+          "answer_text": "had stressed",
+          "dang_cau": "Thì động từ",
+          "explanation_md": "- **Dịch nghĩa:** Ông Nayar đã nhấn mạnh sự cần thiết của các quy trình an toàn nâng cao từ rất lâu trước khi chính phủ công bố báo cáo về chủ đề này.\n- **Giải thích:** Hành động nhấn mạnh xảy ra trước (*long before*) một hành động khác đã hoàn tất trong quá khứ (*issued* - quá khứ đơn), nên động từ chính phải chia ở thì quá khứ hoàn thành: **had stressed**.\n- **Loại trừ:** A. *stresses* (hiện tại đơn); B. *stressing* (V-ing, thiếu trợ động từ); C. *will stress* (tương lai đơn — sai mốc thời gian so với *before + V2/ed*).\n- **Mẹo TOEIC:** Công thức quen thuộc với *before*: `S + had V3/ed + (long) before + S + V2/ed`.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 124,
+          "qid": "ETS24_T10_Q124",
+          "part": "Part 5",
+          "stem": "Angelina Financial recently announced _____ changes to its benefits package that were greeted enthusiastically by its staff.",
+          "options": {
+            "A": "judgmental",
+            "B": "substantial",
+            "C": "magnetic",
+            "D": "chaotic"
+          },
+          "context_md": "",
+          "correct": "B",
+          "answer_text": "substantial",
+          "dang_cau": "Từ vựng (Tính từ)",
+          "explanation_md": "- **Dịch nghĩa:** Angelina Financial gần đây đã công bố những thay đổi đáng kể đối với gói phúc lợi của mình, điều này được nhân viên đón nhận nồng nhiệt.\n- **Giải thích:** Trước danh từ *changes* (những thay đổi) và xét ngữ cảnh nhân viên hưởng ứng tích cực (*greeted enthusiastically*), tính từ **substantial** (đáng kể, lớn) hợp nghĩa nhất.\n- **Loại trừ:** A. *judgmental* (hay phán xét); C. *magnetic* (có từ tính, thu hút); D. *chaotic* (hỗn loạn — mang nghĩa tiêu cực).\n- **Mẹo TOEIC:** Học ngay cặp collocation rất phổ biến trong TOEIC: **substantial changes / improvements / savings** (những thay đổi / cải thiện / khoản tiết kiệm đáng kể).",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 125,
+          "qid": "ETS24_T10_Q125",
+          "part": "Part 5",
+          "stem": "_____ poems written by Mike Hanover are included in the new edition of Merwyn's Anthology.",
+          "options": {
+            "A": "Whichever",
+            "B": "Several",
+            "C": "Something",
+            "D": "None"
+          },
+          "context_md": "",
+          "correct": "B",
+          "answer_text": "Several",
+          "dang_cau": "Lượng từ / Từ hạn định",
+          "explanation_md": "- **Dịch nghĩa:** Một vài bài thơ do Mike Hanover sáng tác được đưa vào ấn bản mới của Tuyển tập Merwyn.\n- **Giải thích:** Chỗ trống đứng trước danh từ đếm được số nhiều *poems* và đi với động từ số nhiều *are*. Lượng từ **Several** (một vài) phù hợp cả về ngữ pháp và ngữ nghĩa.\n- **Loại trừ:** A. *Whichever* (bất cứ cái nào — dùng để chọn từ một tập xác định và thường kèm mệnh đề phụ thuộc); C. *Something* (điều gì đó — là đại từ, không đứng trực tiếp trước danh từ *poems*); D. *None* (không cái nào — không đứng trực tiếp trước danh từ mà cần *None of*).\n- **Mẹo TOEIC:** Lưu ý **several + N (số nhiều) + V (số nhiều)**, còn *none* muốn đi với danh từ phải có *of* (`none of the + N`).",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 126,
+          "qid": "ETS24_T10_Q126",
+          "part": "Part 5",
+          "stem": "For a list of local farms that supply food to restaurants, please _____ to the Hueland Farm Association Web site.",
+          "options": {
+            "A": "elect",
+            "B": "adapt",
+            "C": "present",
+            "D": "refer"
+          },
+          "context_md": "",
+          "correct": "D",
+          "answer_text": "refer",
+          "dang_cau": "Từ vựng (Động từ)",
+          "explanation_md": "- **Dịch nghĩa:** Để xem danh sách các trang trại địa phương cung cấp thực phẩm cho nhà hàng, vui lòng tham khảo trang web của Hiệp hội Trang trại Hueland.\n- **Giải thích:** Động từ **refer** đi với giới từ *to* tạo thành cụm **refer to** mang nghĩa \"tham khảo, tra cứu\", rất phù hợp khi hướng dẫn người đọc xem thông tin trên trang web.\n- **Loại trừ:** A. *elect* (bầu chọn, chọn); B. *adapt* (thích nghi — *adapt to* không hợp nghĩa với việc xem danh sách); C. *present* (trình bày, tặng — không đi theo cấu trúc *present to + website*).\n- **Mẹo TOEIC:** Thấy câu mệnh lệnh `please _____ to [website / manual / attached file]` → chọn ngay **refer**.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 127,
+          "qid": "ETS24_T10_Q127",
+          "part": "Part 5",
+          "stem": "Samidu Communications is soliciting suggestions from its staff about ways of improving employee _____.",
+          "options": {
+            "A": "produced",
+            "B": "productive",
+            "C": "productivity",
+            "D": "productively"
+          },
+          "context_md": "",
+          "correct": "C",
+          "answer_text": "productivity",
+          "dang_cau": "Từ loại (Danh từ)",
+          "explanation_md": "- **Dịch nghĩa:** Samidu Communications đang thu thập đề xuất từ nhân viên về các cách cải thiện năng suất làm việc của nhân viên.\n- **Giải thích:** Sau động từ *improving* cần một cụm danh từ làm tân ngữ. *Employee* đóng vai trò danh từ bổ nghĩa đứng trước, nên chỗ trống cần một danh từ phù hợp về nghĩa là **productivity** (năng suất).\n- **Loại trừ:** A. *produced* (động từ quá khứ / phân từ); B. *productive* (tính từ); D. *productively* (trạng từ).\n- **Mẹo TOEIC:** Cụm danh từ ghép quen thuộc trong doanh nghiệp: **employee productivity** (năng suất của nhân viên), **improve productivity** (cải thiện năng suất).",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 130,
+          "qid": "ETS24_T10_Q130",
+          "part": "Part 5",
+          "stem": "Do not post any statements about the company on social media without prior _____.",
+          "options": {
+            "A": "authorization",
+            "B": "supplement",
+            "C": "consequence",
+            "D": "responsibility"
+          },
+          "context_md": "",
+          "correct": "A",
+          "answer_text": "authorization",
+          "dang_cau": "Từ vựng (Danh từ)",
+          "explanation_md": "- **Dịch nghĩa:** Không đăng bất kỳ tuyên bố nào về công ty lên mạng xã hội nếu chưa có sự cho phép trước.\n- **Giải thích:** Sau tính từ *prior* (trước) và xét quy định bảo mật truyền thông của công ty, danh từ **authorization** (sự cấp phép, sự ủy quyền) tạo thành cụm chuẩn **prior authorization**.\n- **Loại trừ:** B. *supplement* (phần bổ sung); C. *consequence* (hậu quả); D. *responsibility* (trách nhiệm — không hợp với *without prior...* trong ngữ cảnh xin phép đăng bài).\n- **Mẹo TOEIC:** Ghi nhớ cụm cố định hay xuất hiện trong nội quy công ty: **without prior authorization / approval / notice** (khi chưa có sự cho phép / phê duyệt / thông báo trước).",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        }
+      ]
+    },
+    {
+      "title": "Part 6 — Text Completion (Hoàn thành đoạn văn) (Câu 131–146)",
+      "part_hint": "Part 6",
+      "questions": [
+        {
+          "local_num": 131,
+          "qid": "ETS24_T10_Q131",
+          "part": "Part 6",
+          "stem": "Chọn đáp án thích hợp điền vào chỗ trống [131].",
+          "options": {
+            "A": "This year’s celebrations are part of a weeklong national campaign.",
+            "B": "Results of the survey will be presented at 6:00 P.M.",
+            "C": "Programs will be distributed at the next meeting.",
+            "D": "Admission is free, but a donation is suggested."
+          },
+          "context_md": "### Questions 131-134 refer to the following article.\n\n> Kray Villa Museum To Celebrate Grand Opening\n>\n> DEERFIELD (May 2)—The official opening of the Kray Villa Museum will take place on May 29 at 10 A.M. To mark the occasion, various festivities will be held throughout the day. — [131] — Visit www.krayvillamuseum.org for details.\n>\n> The museum is housed in the imposing structure — [132] — was home to the once-influential Kray family beginning in the late 1800s. Having laid abandoned for the last 30 years, the property was purchased 2 years ago by the Deerfield Historical Society. Subsequently, the gardens were restored to appear as they did when the first generation of Krays moved into the villa. — [133] —, furnishings of the kind most likely used by the family are on display.\n>\n> During the museum’s opening festivities, a live band — [134] — music that was popular in the late nineteenth century.",
+          "correct": "D",
+          "answer_text": "Admission is free, but a donation is suggested.",
+          "dang_cau": "Điền câu (Part 6)",
+          "explanation_md": "- **Dịch nghĩa:** Để đánh dấu dịp này, nhiều hoạt động lễ hội sẽ được tổ chức suốt cả ngày. Vé vào cửa miễn phí, nhưng khuyến khích khách tham quan đóng góp tùy tâm. Hãy truy cập www.krayvillamuseum.org để biết thêm chi tiết.\n- **Giải thích:** Đoạn văn đang giới thiệu sự kiện khai trương bảo tàng vào ngày 29/5 và các hoạt động lễ hội trong ngày; câu **D** bổ sung thông tin thiết thực về giá vé vào cửa ngay trước lời kêu gọi xem chi tiết trên website.\n- **Loại trừ:** **A** sai vì không có thông tin nào về chiến dịch toàn quốc kéo dài một tuần; **B** sai vì bài không nhắc đến khảo sát nào; **C** sai vì đây là lễ khai trương bảo tàng, không phải cuộc họp.\n- **Mẹo TOEIC:** Với câu điền cả câu trong Part 6, luôn đọc câu liền trước và liền sau để kiểm tra mạch thông tin (lễ khai trương → thông tin vé/lịch trình → website chi tiết).",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 132,
+          "qid": "ETS24_T10_Q132",
+          "part": "Part 6",
+          "stem": "Chọn đáp án thích hợp điền vào chỗ trống [132].",
+          "options": {
+            "A": "such",
+            "B": "that",
+            "C": "what",
+            "D": "all"
+          },
+          "context_md": "### Questions 131-134 refer to the following article.\n\n> Kray Villa Museum To Celebrate Grand Opening\n>\n> DEERFIELD (May 2)—The official opening of the Kray Villa Museum will take place on May 29 at 10 A.M. To mark the occasion, various festivities will be held throughout the day. — [131] — Visit www.krayvillamuseum.org for details.\n>\n> The museum is housed in the imposing structure — [132] — was home to the once-influential Kray family beginning in the late 1800s. Having laid abandoned for the last 30 years, the property was purchased 2 years ago by the Deerfield Historical Society. Subsequently, the gardens were restored to appear as they did when the first generation of Krays moved into the villa. — [133] —, furnishings of the kind most likely used by the family are on display.\n>\n> During the museum’s opening festivities, a live band — [134] — music that was popular in the late nineteenth century.",
+          "correct": "B",
+          "answer_text": "that",
+          "dang_cau": "Đại từ quan hệ (Part 6)",
+          "explanation_md": "- **Dịch nghĩa:** Bảo tàng được đặt trong công trình bề thế từng là nơi ở của gia tộc Kray có tầm ảnh hưởng một thời, bắt đầu từ cuối những năm 1800.\n- **Giải thích:** Chỗ trống đứng sau danh từ chỉ vật *the imposing structure* và trước động từ *was*, cần một đại từ quan hệ làm chủ ngữ cho mệnh đề quan hệ; **that** phù hợp để thay thế cho danh từ chỉ vật.\n- **Loại trừ:** **A** (*such*) không phải đại từ quan hệ; **C** (*what*) không đứng sau danh từ tiền ngữ (*the imposing structure*); **D** (*all*) không làm đại từ quan hệ nối trực tiếp với động từ *was* ở đây.\n- **Mẹo TOEIC:** Cấu trúc `Danh từ chỉ vật + that/which + V` luôn cần đại từ quan hệ làm chủ ngữ; tránh nhầm *what* (chỉ dùng khi không có danh từ đứng trước).",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 133,
+          "qid": "ETS24_T10_Q133",
+          "part": "Part 6",
+          "stem": "Chọn đáp án thích hợp điền vào chỗ trống [133].",
+          "options": {
+            "A": "Conversely",
+            "B": "Additionally",
+            "C": "In the meantime",
+            "D": "To this end"
+          },
+          "context_md": "### Questions 131-134 refer to the following article.\n\n> Kray Villa Museum To Celebrate Grand Opening\n>\n> DEERFIELD (May 2)—The official opening of the Kray Villa Museum will take place on May 29 at 10 A.M. To mark the occasion, various festivities will be held throughout the day. — [131] — Visit www.krayvillamuseum.org for details.\n>\n> The museum is housed in the imposing structure — [132] — was home to the once-influential Kray family beginning in the late 1800s. Having laid abandoned for the last 30 years, the property was purchased 2 years ago by the Deerfield Historical Society. Subsequently, the gardens were restored to appear as they did when the first generation of Krays moved into the villa. — [133] —, furnishings of the kind most likely used by the family are on display.\n>\n> During the museum’s opening festivities, a live band — [134] — music that was popular in the late nineteenth century.",
+          "correct": "B",
+          "answer_text": "Additionally",
+          "dang_cau": "Trạng từ liên kết (Part 6)",
+          "explanation_md": "- **Dịch nghĩa:** Sau đó, các khu vườn đã được phục hồi để trông giống như thời điểm thế hệ đầu tiên của gia đình Kray chuyển vào biệt thự. Ngoài ra, đồ nội thất thuộc loại nhiều khả năng được gia đình sử dụng cũng đang được trưng bày.\n- **Giải thích:** Câu trước nói về việc phục hồi khu vườn, câu sau bổ sung thêm một điểm trưng bày khác của bảo tàng (đồ nội thất), nên trạng từ mang nghĩa bổ sung **Additionally** (*Ngoài ra / Thêm vào đó*) là hợp lý nhất.\n- **Loại trừ:** **A** (*Conversely* - Ngược lại) chỉ sự đối lập; **C** (*In the meantime* - Trong lúc đó) chỉ thời gian đồng thời; **D** (*To this end* - Để đạt mục đích này) chỉ mục đích, đều không khớp mạch bổ sung ý.\n- **Mẹo TOEIC:** Khi hai câu liên tiếp liệt kê các hạng mục hoặc điểm nổi bật song song (khu vườn + đồ nội thất), ưu tiên các từ nối bổ sung như *Additionally*, *Furthermore*, *Moreover*.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 134,
+          "qid": "ETS24_T10_Q134",
+          "part": "Part 6",
+          "stem": "Chọn đáp án thích hợp điền vào chỗ trống [134].",
+          "options": {
+            "A": "will perform",
+            "B": "had to perform",
+            "C": "was performing",
+            "D": "could have performed"
+          },
+          "context_md": "### Questions 131-134 refer to the following article.\n\n> Kray Villa Museum To Celebrate Grand Opening\n>\n> DEERFIELD (May 2)—The official opening of the Kray Villa Museum will take place on May 29 at 10 A.M. To mark the occasion, various festivities will be held throughout the day. — [131] — Visit www.krayvillamuseum.org for details.\n>\n> The museum is housed in the imposing structure — [132] — was home to the once-influential Kray family beginning in the late 1800s. Having laid abandoned for the last 30 years, the property was purchased 2 years ago by the Deerfield Historical Society. Subsequently, the gardens were restored to appear as they did when the first generation of Krays moved into the villa. — [133] —, furnishings of the kind most likely used by the family are on display.\n>\n> During the museum’s opening festivities, a live band — [134] — music that was popular in the late nineteenth century.",
+          "correct": "A",
+          "answer_text": "will perform",
+          "dang_cau": "Thì của động từ (Part 6)",
+          "explanation_md": "- **Dịch nghĩa:** Trong suốt các hoạt động lễ khai trương của bảo tàng, một ban nhạc sống sẽ biểu diễn những bản nhạc từng phổ biến vào cuối thế kỷ XIX.\n- **Giải thích:** Dựa vào mốc thời gian ở đầu bài viết (tin đề ngày 2/5, lễ khai trương diễn ra vào ngày 29/5 - *will take place*), sự kiện biểu diễn của ban nhạc diễn ra trong tương lai nên dùng thì tương lai đơn **will perform**.\n- **Loại trừ:** **B** (*had to perform* - đã phải biểu diễn), **C** (*was performing* - đang biểu diễn ở quá khứ) và **D** (*could have performed* - lẽ ra đã có thể biểu diễn) đều chỉ quá khứ, mâu thuẫn với mốc thời gian tương lai của lễ khai trương.\n- **Mẹo TOEIC:** Với câu chia thì trong Part 6, luôn kiểm tra ngày phát hành bài báo/email và thì của động từ chính ở đoạn mở đầu để xác định khung thời gian.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 135,
+          "qid": "ETS24_T10_Q135",
+          "part": "Part 6",
+          "stem": "Chọn đáp án thích hợp điền vào chỗ trống [135].",
+          "options": {
+            "A": "internalizing",
+            "B": "internalize",
+            "C": "internally",
+            "D": "internal"
+          },
+          "context_md": "### Questions 135-138 refer to the following e-mail.\n\n> To: All employees\n> From: Cecil Radu, Information Technology Manager\n> Date: April 8\n> Re: Network alert\n>\n> We are experiencing some problems with our local network. Some of the affected services include the — [135] — company Web site and the payroll database. We have also received information — [136] — network data becoming corrupted and files not saving properly. Therefore, to ensure that you do not lose any work, please avoid using the network this morning while my team addresses these — [137] —. We anticipate that the systems will be fully functional by this afternoon. — [138] —.",
+          "correct": "D",
+          "answer_text": "internal",
+          "dang_cau": "Từ loại (Tính từ)",
+          "explanation_md": "- **Dịch nghĩa:** Một số dịch vụ bị ảnh hưởng bao gồm trang web nội bộ của công ty và cơ sở dữ liệu bảng lương.\n- **Giải thích:** Chỗ trống đứng sau mạo từ *the* và trước cụm danh từ *company Web site*, cần một tính từ bổ nghĩa cho danh từ để tạo thành nghĩa \"trang web nội bộ công ty\"; **internal** (tính từ: *nội bộ*) là đáp án đúng.\n- **Loại trừ:** **A** (*internalizing* - V-ing/danh động từ) và **B** (*internalize* - động từ nguyên mẫu) không đúng từ loại; **C** (*internally* - trạng từ) không đứng trực tiếp bổ nghĩa cho danh từ *company Web site*.\n- **Mẹo TOEIC:** Cụm `the + Adj + N` là mẫu quen thuộc trong TOEIC; cần phân biệt tính từ đuôi *-al* (*internal*) với trạng từ đuôi *-ally* (*internally*).",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 136,
+          "qid": "ETS24_T10_Q136",
+          "part": "Part 6",
+          "stem": "Chọn đáp án thích hợp điền vào chỗ trống [136].",
+          "options": {
+            "A": "as",
+            "B": "in",
+            "C": "about",
+            "D": "with"
+          },
+          "context_md": "### Questions 135-138 refer to the following e-mail.\n\n> To: All employees\n> From: Cecil Radu, Information Technology Manager\n> Date: April 8\n> Re: Network alert\n>\n> We are experiencing some problems with our local network. Some of the affected services include the — [135] — company Web site and the payroll database. We have also received information — [136] — network data becoming corrupted and files not saving properly. Therefore, to ensure that you do not lose any work, please avoid using the network this morning while my team addresses these — [137] —. We anticipate that the systems will be fully functional by this afternoon. — [138] —.",
+          "correct": "C",
+          "answer_text": "about",
+          "dang_cau": "Giới từ (Part 6)",
+          "explanation_md": "- **Dịch nghĩa:** Chúng tôi cũng đã nhận được thông tin về việc dữ liệu mạng bị hỏng và các tệp không thể lưu đúng cách.\n- **Giải thích:** Danh từ *information* đi với giới từ **about** để chỉ nội dung, chủ đề của thông tin (*information about sth/doing sth* - thông tin về việc gì).\n- **Loại trừ:** **A** (*as* - như là), **B** (*in* - trong) và **D** (*with* - với) không kết hợp tự nhiên sau *information* để diễn đạt nội dung thông tin nhận được.\n- **Mẹo TOEIC:** Ghi nhớ cụm giới từ cố định `information about/on + N/V-ing` (thông tin về vấn đề gì).",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 137,
+          "qid": "ETS24_T10_Q137",
+          "part": "Part 6",
+          "stem": "Chọn đáp án thích hợp điền vào chỗ trống [137].",
+          "options": {
+            "A": "issues",
+            "B": "clients",
+            "C": "articles",
+            "D": "proposals"
+          },
+          "context_md": "### Questions 135-138 refer to the following e-mail.\n\n> To: All employees\n> From: Cecil Radu, Information Technology Manager\n> Date: April 8\n> Re: Network alert\n>\n> We are experiencing some problems with our local network. Some of the affected services include the — [135] — company Web site and the payroll database. We have also received information — [136] — network data becoming corrupted and files not saving properly. Therefore, to ensure that you do not lose any work, please avoid using the network this morning while my team addresses these — [137] —. We anticipate that the systems will be fully functional by this afternoon. — [138] —.",
+          "correct": "A",
+          "answer_text": "issues",
+          "dang_cau": "Từ vựng (Danh từ)",
+          "explanation_md": "- **Dịch nghĩa:** Do đó, để đảm bảo bạn không bị mất bất kỳ dữ liệu công việc nào, vui lòng tránh sử dụng mạng vào sáng nay trong khi đội ngũ của tôi xử lý các sự cố này.\n- **Giải thích:** Từ chỉ định *these* cần một danh từ số nhiều thay thế cho các trục trặc đã nêu ở câu trước (sự cố mạng, dữ liệu bị hỏng, tệp không lưu được), nên **issues** (*các vấn đề/sự cố*) là chính xác nhất.\n- **Loại trừ:** **B** (*clients* - khách hàng), **C** (*articles* - bài viết) và **D** (*proposals* - đề xuất) đều không phù hợp với ngữ cảnh xử lý lỗi hệ thống mạng nội bộ.\n- **Mẹo TOEIC:** Gặp cụm `address these + N` trong bối cảnh IT/kỹ thuật, hãy liên kết với các danh từ chỉ trục trặc như *issues*, *problems*, *errors*.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 138,
+          "qid": "ETS24_T10_Q138",
+          "part": "Part 6",
+          "stem": "Chọn đáp án thích hợp điền vào chỗ trống [138].",
+          "options": {
+            "A": "The network server will be expensive.",
+            "B": "Your computer may be corrupted.",
+            "C": "Thank you for your patience.",
+            "D": "Contact the IT help desk."
+          },
+          "context_md": "### Questions 135-138 refer to the following e-mail.\n\n> To: All employees\n> From: Cecil Radu, Information Technology Manager\n> Date: April 8\n> Re: Network alert\n>\n> We are experiencing some problems with our local network. Some of the affected services include the — [135] — company Web site and the payroll database. We have also received information — [136] — network data becoming corrupted and files not saving properly. Therefore, to ensure that you do not lose any work, please avoid using the network this morning while my team addresses these — [137] —. We anticipate that the systems will be fully functional by this afternoon. — [138] —.",
+          "correct": "C",
+          "answer_text": "Thank you for your patience.",
+          "dang_cau": "Điền câu (Part 6)",
+          "explanation_md": "- **Dịch nghĩa:** Chúng tôi dự kiến các hệ thống sẽ hoạt động bình thường trở lại vào chiều nay. Cảm ơn sự kiên nhẫn của bạn.\n- **Giải thích:** Câu cuối của một email thông báo sự cố và thời gian khắc phục dự kiến thường kết thúc bằng lời cảm ơn lịch sự dành cho người nhận vì đã thông cảm chờ đợi, nên **C** phù hợp nhất.\n- **Loại trừ:** **A** sai vì chi phí máy chủ không liên quan đến thông báo tạm ngừng dùng mạng; **B** mâu thuẫn vì sự cố nằm ở dữ liệu mạng chứ không khẳng định máy tính nhân viên bị hỏng; **D** thiếu tự nhiên vì chính trưởng phòng IT đang gửi thông báo xử lý rồi.\n- **Mẹo TOEIC:** Cuối email thông báo bảo trì/gián đoạn dịch vụ thường kết thúc bằng mẫu câu cảm ơn hoặc xin lỗi như *Thank you for your patience/cooperation*.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 139,
+          "qid": "ETS24_T10_Q139",
+          "part": "Part 6",
+          "stem": "Chọn đáp án thích hợp điền vào chỗ trống [139].",
+          "options": {
+            "A": "office",
+            "B": "system",
+            "C": "vehicles",
+            "D": "records"
+          },
+          "context_md": "### Questions 139-142 refer to the following notice.\n\n> April 2\n>\n> Dear TP&G Customer,\n>\n> Takoradi Power & Gas (TP&G) is committed to providing every customer with dependable electricity service. To this end, we need to make some improvements to our — [139] —. A maintenance crew will be upgrading transformers in your neighbourhood on or about 22 April, beginning at 10 A.M. — [140] —, we will need to shut off the electricity to residences in your area from approximately 10 A.M. to 1 P.M. on that day. — [141] —. We hope that by — [142] — this notice, any disruptions caused by the planned outage will be minimized.",
+          "correct": "B",
+          "answer_text": "system",
+          "dang_cau": "Từ vựng (Danh từ)",
+          "explanation_md": "- **Dịch nghĩa:** Để đạt được mục tiêu này, chúng tôi cần thực hiện một số cải tiến đối với hệ thống của mình.\n- **Giải thích:** Dựa vào ngữ cảnh công ty điện lực cung cấp dịch vụ điện ổn định và câu sau nhắc đến việc nâng cấp máy biến áp (*upgrading transformers*), danh từ **system** (*hệ thống* điện) phù hợp nhất sau *improvements to our*.\n- **Loại trừ:** **A** (*office* - văn phòng), **C** (*vehicles* - xe cộ) và **D** (*records* - hồ sơ) đều không liên quan đến việc nâng cấp máy biến áp ngoài khu dân cư.\n- **Mẹo TOEIC:** Đọc câu liền sau chỗ trống để tìm từ khóa ngữ cảnh (*upgrading transformers* → hạ tầng/hệ thống *system*).",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 140,
+          "qid": "ETS24_T10_Q140",
+          "part": "Part 6",
+          "stem": "Chọn đáp án thích hợp điền vào chỗ trống [140].",
+          "options": {
+            "A": "If not",
+            "B": "Nonetheless",
+            "C": "Unfortunately",
+            "D": "On the other hand"
+          },
+          "context_md": "### Questions 139-142 refer to the following notice.\n\n> April 2\n>\n> Dear TP&G Customer,\n>\n> Takoradi Power & Gas (TP&G) is committed to providing every customer with dependable electricity service. To this end, we need to make some improvements to our — [139] —. A maintenance crew will be upgrading transformers in your neighbourhood on or about 22 April, beginning at 10 A.M. — [140] —, we will need to shut off the electricity to residences in your area from approximately 10 A.M. to 1 P.M. on that day. — [141] —. We hope that by — [142] — this notice, any disruptions caused by the planned outage will be minimized.",
+          "correct": "C",
+          "answer_text": "Unfortunately",
+          "dang_cau": "Trạng từ liên kết (Part 6)",
+          "explanation_md": "- **Dịch nghĩa:** Một đội bảo trì sẽ nâng cấp các máy biến áp trong khu vực của bạn vào khoảng ngày 22 tháng 4, bắt đầu từ 10 giờ sáng. Rất tiếc, chúng tôi sẽ cần cắt điện tại các hộ gia đình trong khu vực của bạn từ khoảng 10 giờ sáng đến 1 giờ chiều ngày hôm đó.\n- **Giải thích:** Việc phải cắt điện trong 3 tiếng gây bất tiện cho khách hàng, nên trạng từ **Unfortunately** (*Thật không may / Rất tiếc*) được dùng để mở đầu thông báo tin bất lợi một cách lịch sự.\n- **Loại trừ:** **A** (*If not* - Nếu không thì) diễn tả điều kiện giả định; **B** (*Nonetheless* - Tuy nhiên/Dù vậy) và **D** (*On the other hand* - Mặt khác) chỉ sự tương phản, không phù hợp với quan hệ hệ quả (nâng cấp thiết bị nên phải cắt điện).\n- **Mẹo TOEIC:** Trong thư thông báo tới khách hàng, *Unfortunately* thường đứng đầu câu để thông báo việc cắt dịch vụ, chậm trễ hoặc từ chối.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 141,
+          "qid": "ETS24_T10_Q141",
+          "part": "Part 6",
+          "stem": "Chọn đáp án thích hợp điền vào chỗ trống [141].",
+          "options": {
+            "A": "We apologize for the temporary inconvenience.",
+            "B": "We respond to most service requests within 24 hours.",
+            "C": "Other companies specialize in lighting installations.",
+            "D": "Here are some tips for reducing your energy bill."
+          },
+          "context_md": "### Questions 139-142 refer to the following notice.\n\n> April 2\n>\n> Dear TP&G Customer,\n>\n> Takoradi Power & Gas (TP&G) is committed to providing every customer with dependable electricity service. To this end, we need to make some improvements to our — [139] —. A maintenance crew will be upgrading transformers in your neighbourhood on or about 22 April, beginning at 10 A.M. — [140] —, we will need to shut off the electricity to residences in your area from approximately 10 A.M. to 1 P.M. on that day. — [141] —. We hope that by — [142] — this notice, any disruptions caused by the planned outage will be minimized.",
+          "correct": "A",
+          "answer_text": "We apologize for the temporary inconvenience.",
+          "dang_cau": "Điền câu (Part 6)",
+          "explanation_md": "- **Dịch nghĩa:** Chúng tôi xin lỗi vì sự bất tiện tạm thời này. Chúng tôi hy vọng rằng bằng việc gửi thông báo này, mọi gián đoạn do việc cắt điện theo kế hoạch gây ra sẽ được giảm thiểu.\n- **Giải thích:** Ngay sau câu thông báo thời gian cắt điện từ 10 giờ sáng đến 1 giờ chiều, câu **A** (*Chúng tôi xin lỗi vì sự bất tiện tạm thời này*) nối tiếp tự nhiên với mạch xin lỗi và giảm thiểu gián đoạn ở câu cuối.\n- **Loại trừ:** **B** (thời gian phản hồi yêu cầu dịch vụ trong 24 giờ), **C** (các công ty khác chuyên lắp đặt chiếu sáng) và **D** (mẹo giảm hóa đơn tiền điện) đều lạc đề so với thông báo cắt điện bảo trì.\n- **Mẹo TOEIC:** Sau thông báo gây bất tiện cho khách hàng (cắt điện, bảo trì), câu tiếp theo thường là lời xin lỗi (*apologize for the inconvenience*).",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 142,
+          "qid": "ETS24_T10_Q142",
+          "part": "Part 6",
+          "stem": "Chọn đáp án thích hợp điền vào chỗ trống [142].",
+          "options": {
+            "A": "sent",
+            "B": "to send",
+            "C": "will send",
+            "D": "sending"
+          },
+          "context_md": "### Questions 139-142 refer to the following notice.\n\n> April 2\n>\n> Dear TP&G Customer,\n>\n> Takoradi Power & Gas (TP&G) is committed to providing every customer with dependable electricity service. To this end, we need to make some improvements to our — [139] —. A maintenance crew will be upgrading transformers in your neighbourhood on or about 22 April, beginning at 10 A.M. — [140] —, we will need to shut off the electricity to residences in your area from approximately 10 A.M. to 1 P.M. on that day. — [141] —. We hope that by — [142] — this notice, any disruptions caused by the planned outage will be minimized.",
+          "correct": "D",
+          "answer_text": "sending",
+          "dang_cau": "Dạng động từ sau giới từ (Part 6)",
+          "explanation_md": "- **Dịch nghĩa:** Chúng tôi hy vọng rằng bằng việc gửi thông báo này, mọi gián đoạn do việc cắt điện theo kế hoạch gây ra sẽ được giảm thiểu.\n- **Giải thích:** Chỗ trống đứng ngay sau giới từ *by* (*bằng cách*) và có tân ngữ *this notice* theo sau, nên cần dùng danh động từ (V-ing) **sending**.\n- **Loại trừ:** **A** (*sent* - quá khứ/phân từ), **B** (*to send* - động từ nguyên mẫu có *to*) và **C** (*will send* - thì tương lai) không đứng sau giới từ *by*.\n- **Mẹo TOEIC:** Gặp cấu trúc `by + _____ + O`, chọn ngay **V-ing** để diễn tả phương thức, cách thức thực hiện hành động.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 143,
+          "qid": "ETS24_T10_Q143",
+          "part": "Part 6",
+          "stem": "Chọn đáp án thích hợp điền vào chỗ trống [143].",
+          "options": {
+            "A": "has been intended",
+            "B": "will be intended",
+            "C": "was intended",
+            "D": "is intended"
+          },
+          "context_md": "### Questions 143-146 refer to the following e-mail.\n\n> To: hanna.karlas@netmail.co.uk\n> From: patientoutreach@ehnp.co.uk\n> Date: 12 June\n> Subject: Invitation to patient portal\n>\n> Dear Ms. Kalfa,\n>\n> East Burberry Medical Practice has recently rolled out its patient portal, Burned Connect. This service — [143] — to help you manage your healthcare at your convenience. You are invited to create an account to access the portal. Once enrolled, you will be able to book appointments with our doctors as well as view your medical records and request prescriptions. — [144] —, you can use Burned Connect to send messages to your doctor. Only you and your doctor will be able to see any messages exchanged between the two of you. — [145] —.\n>\n> To create an account, start by going to www.eastburberrymedicalpractice/patient-portal.co.uk. If you experience any difficulties with the — [146] — process, please call 20 5550 0168.\n>\n> Sincerely,\n> Emma Richardson, Patient Outreach Coordinator",
+          "correct": "D",
+          "answer_text": "is intended",
+          "dang_cau": "Thì & Bị động (Part 6)",
+          "explanation_md": "- **Dịch nghĩa:** Phòng khám Y khoa East Burberry gần đây đã ra mắt cổng thông tin bệnh nhân Burned Connect. Dịch vụ này được thiết kế nhằm giúp bạn quản lý việc chăm sóc sức khỏe một cách thuận tiện.\n- **Giải thích:** Chủ ngữ *This service* ở hiện tại đang giới thiệu chức năng/mục đích của cổng thông tin vừa triển khai (*has recently rolled out*), nên dùng cấu trúc bị động thì hiện tại đơn **is intended** (*be intended to V*: nhằm mục đích làm gì).\n- **Loại trừ:** **A** (*has been intended*) không tự nhiên khi mô tả mục đích cố hữu của sản phẩm hiện hành; **B** (*will be intended*) sai vì dịch vụ đã ra mắt rồi; **C** (*was intended*) mang nghĩa quá khứ, không phù hợp khi dịch vụ đang hoạt động.\n- **Mẹo TOEIC:** Cấu trúc `be intended to V` (nhằm mục đích để làm gì) khi giới thiệu tính năng sản phẩm/dịch vụ thường chia ở hiện tại đơn (*is/are intended to*).",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 144,
+          "qid": "ETS24_T10_Q144",
+          "part": "Part 6",
+          "stem": "Chọn đáp án thích hợp điền vào chỗ trống [144].",
+          "options": {
+            "A": "Furthermore",
+            "B": "Instead",
+            "C": "However",
+            "D": "Otherwise"
+          },
+          "context_md": "### Questions 143-146 refer to the following e-mail.\n\n> To: hanna.karlas@netmail.co.uk\n> From: patientoutreach@ehnp.co.uk\n> Date: 12 June\n> Subject: Invitation to patient portal\n>\n> Dear Ms. Kalfa,\n>\n> East Burberry Medical Practice has recently rolled out its patient portal, Burned Connect. This service — [143] — to help you manage your healthcare at your convenience. You are invited to create an account to access the portal. Once enrolled, you will be able to book appointments with our doctors as well as view your medical records and request prescriptions. — [144] —, you can use Burned Connect to send messages to your doctor. Only you and your doctor will be able to see any messages exchanged between the two of you. — [145] —.\n>\n> To create an account, start by going to www.eastburberrymedicalpractice/patient-portal.co.uk. If you experience any difficulties with the — [146] — process, please call 20 5550 0168.\n>\n> Sincerely,\n> Emma Richardson, Patient Outreach Coordinator",
+          "correct": "A",
+          "answer_text": "Furthermore",
+          "dang_cau": "Trạng từ liên kết (Part 6)",
+          "explanation_md": "- **Dịch nghĩa:** Sau khi đăng ký, bạn sẽ có thể đặt lịch hẹn với các bác sĩ của chúng tôi cũng như xem hồ sơ y tế và yêu cầu đơn thuốc. Hơn nữa, bạn có thể sử dụng Burned Connect để nhắn tin cho bác sĩ của mình.\n- **Giải thích:** Câu trước liệt kê các tính năng của cổng thông tin (đặt lịch, xem hồ sơ, yêu cầu đơn thuốc) và câu sau bổ sung thêm một tính năng nữa (nhắn tin cho bác sĩ), nên **Furthermore** (*Hơn nữa*) là chính xác.\n- **Loại trừ:** **B** (*Instead* - Thay vào đó) và **C** (*However* - Tuy nhiên) mang nghĩa tương phản/thay thế; **D** (*Otherwise* - Nếu không thì) chỉ điều kiện trái ngược, không hợp ngữ cảnh liệt kê thêm tính năng.\n- **Mẹo TOEIC:** Khi hai câu liên tiếp đều nêu lợi ích hoặc chức năng cùng chiều, chọn từ nối bổ sung (*Furthermore*, *In addition*, *Additionally*).",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 145,
+          "qid": "ETS24_T10_Q145",
+          "part": "Part 6",
+          "stem": "Chọn đáp án thích hợp điền vào chỗ trống [145].",
+          "options": {
+            "A": "Our previous portal will no longer be updated.",
+            "B": "The health app can be downloaded from our Web site.",
+            "C": "Protecting your privacy is a responsibility we take seriously.",
+            "D": "You will be locked out of your account after a third failed attempt."
+          },
+          "context_md": "### Questions 143-146 refer to the following e-mail.\n\n> To: hanna.karlas@netmail.co.uk\n> From: patientoutreach@ehnp.co.uk\n> Date: 12 June\n> Subject: Invitation to patient portal\n>\n> Dear Ms. Kalfa,\n>\n> East Burberry Medical Practice has recently rolled out its patient portal, Burned Connect. This service — [143] — to help you manage your healthcare at your convenience. You are invited to create an account to access the portal. Once enrolled, you will be able to book appointments with our doctors as well as view your medical records and request prescriptions. — [144] —, you can use Burned Connect to send messages to your doctor. Only you and your doctor will be able to see any messages exchanged between the two of you. — [145] —.\n>\n> To create an account, start by going to www.eastburberrymedicalpractice/patient-portal.co.uk. If you experience any difficulties with the — [146] — process, please call 20 5550 0168.\n>\n> Sincerely,\n> Emma Richardson, Patient Outreach Coordinator",
+          "correct": "C",
+          "answer_text": "Protecting your privacy is a responsibility we take seriously.",
+          "dang_cau": "Điền câu (Part 6)",
+          "explanation_md": "- **Dịch nghĩa:** Chỉ bạn và bác sĩ của bạn mới có thể xem bất kỳ tin nhắn nào được trao đổi giữa hai người. Bảo vệ quyền riêng tư của bạn là trách nhiệm mà chúng tôi rất coi trọng.\n- **Giải thích:** Câu liền trước nhấn mạnh tính bảo mật của tin nhắn (chỉ bệnh nhân và bác sĩ xem được), nên câu **C** khẳng định cam kết bảo vệ quyền riêng tư (*protecting your privacy*) liên kết chặt chẽ nhất về mặt ý nghĩa.\n- **Loại trừ:** **A** (cổng thông tin cũ ngừng cập nhật), **B** (tải ứng dụng sức khỏe trên web) và **D** (bị khóa tài khoản sau 3 lần nhập sai) không nối tiếp ý về bảo mật tin nhắn ở câu trước.\n- **Mẹo TOEIC:** Với câu điền cuối đoạn trong Part 6, câu đúng thường khái quát hoặc củng cố thông điệp của câu ngay trước nó (*Only you and your doctor...* → *privacy*).",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 146,
+          "qid": "ETS24_T10_Q146",
+          "part": "Part 6",
+          "stem": "Chọn đáp án thích hợp điền vào chỗ trống [146].",
+          "options": {
+            "A": "selection",
+            "B": "registration",
+            "C": "invention",
+            "D": "deletion"
+          },
+          "context_md": "### Questions 143-146 refer to the following e-mail.\n\n> To: hanna.karlas@netmail.co.uk\n> From: patientoutreach@ehnp.co.uk\n> Date: 12 June\n> Subject: Invitation to patient portal\n>\n> Dear Ms. Kalfa,\n>\n> East Burberry Medical Practice has recently rolled out its patient portal, Burned Connect. This service — [143] — to help you manage your healthcare at your convenience. You are invited to create an account to access the portal. Once enrolled, you will be able to book appointments with our doctors as well as view your medical records and request prescriptions. — [144] —, you can use Burned Connect to send messages to your doctor. Only you and your doctor will be able to see any messages exchanged between the two of you. — [145] —.\n>\n> To create an account, start by going to www.eastburberrymedicalpractice/patient-portal.co.uk. If you experience any difficulties with the — [146] — process, please call 20 5550 0168.\n>\n> Sincerely,\n> Emma Richardson, Patient Outreach Coordinator",
+          "correct": "B",
+          "answer_text": "registration",
+          "dang_cau": "Từ vựng (Danh từ)",
+          "explanation_md": "- **Dịch nghĩa:** Để tạo tài khoản, hãy bắt đầu bằng cách truy cập www.eastburberrymedicalpractice/patient-portal.co.uk. Nếu bạn gặp bất kỳ khó khăn nào trong quá trình đăng ký, vui lòng gọi số 20 5550 0168.\n- **Giải thích:** Câu trước hướng dẫn cách tạo tài khoản (*To create an account*), nên danh từ ghép với *process* ở câu sau phải là **registration** (*quá trình đăng ký*).\n- **Loại trừ:** **A** (*selection* - sự lựa chọn), **C** (*invention* - phát minh) và **D** (*deletion* - sự xóa bỏ) đều không khớp với hành động tạo tài khoản.\n- **Mẹo TOEIC:** Chú ý các cặp từ đồng nghĩa theo ngữ cảnh trong đoạn văn: *create an account* / *enroll* tương ứng trực tiếp với *registration*.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        }
+      ]
+    }
+  ]
+}

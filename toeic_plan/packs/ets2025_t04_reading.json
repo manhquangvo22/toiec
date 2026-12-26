@@ -1,0 +1,244 @@
+{
+  "schema_version": 1,
+  "id": "ets2025_t04_reading",
+  "title": "ETS 2025 — Test 04 (Reading Part 6)",
+  "category": "Kho đề ETS 2025",
+  "source": "READING/2025/t4/READING-P67.docx",
+  "intro_md": "Bộ câu hỏi chuẩn ETS (12 câu · Part 6: 12 câu). Đáp án đã được đối chiếu 100% với khóa gốc và kiểm định độc lập 2 tầng kèm giải thích chi tiết tiếng Việt.",
+  "sections": [
+    {
+      "title": "Part 6 — Text Completion (Hoàn thành đoạn văn) (Câu 131–146)",
+      "part_hint": "Part 6",
+      "questions": [
+        {
+          "local_num": 131,
+          "qid": "ETS25_T04_Q131",
+          "part": "Part 6",
+          "stem": "Chọn đáp án thích hợp điền vào chỗ trống [131].",
+          "options": {
+            "A": "each other",
+            "B": "somebody",
+            "C": "everybody",
+            "D": "they"
+          },
+          "context_md": "### Questions 131-134 refer to the following notice.\n\n> Let's Use our Fitness Center Properly!\n>\n> In order to keep enjoying the perk of having an onsite company fitness center, — [131] — must agree to use it neatly and respectfully — [132] —. While exercising, kindly — [133] — your gym bag in the locker room. Do not bring in any food or drinks other than bottled water, and wear headphones to listen to audio content. Use the provided paper towels and cleaning spray to wipe down — [134] — immediately after use. Finally, if you are the last one to use the fitness room in the evening, please turn off the lights afterward. Thank you.",
+          "correct": "C",
+          "answer_text": "everybody",
+          "dang_cau": "Đại từ bất định (Part 6)",
+          "explanation_md": "- **Dịch nghĩa:** Để tiếp tục tận hưởng đặc quyền có một trung tâm thể dục ngay tại công ty, mọi người phải đồng ý sử dụng nơi này một cách gọn gàng và tôn trọng.\n- **Giải thích:** Chỗ trống đứng trước động từ `must agree` nên cần một đại từ làm chủ ngữ chỉ toàn thể nhân viên/người dùng phòng tập tại công ty. `everybody` (mọi người) phù hợp nhất cho thông báo quy định chung.\n- **Loại trừ:** A (`each other`: lẫn nhau, đại từ tương hỗ không làm chủ ngữ); B (`somebody`: ai đó, không phù hợp với nội quy áp dụng cho tất cả mọi người); D (`they`: thiếu danh từ số nhiều đứng trước để quy chiếu).\n- **Mẹo TOEIC:** Trong thông báo nội quy (notice/memo), khi nói đến quy định bắt buộc chung mà không có danh từ số nhiều làm tiền ngữ trước đó, ưu tiên `everybody` / `everyone`.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 132,
+          "qid": "ETS25_T04_Q132",
+          "part": "Part 6",
+          "stem": "Chọn đáp án thích hợp điền vào chỗ trống [132].",
+          "options": {
+            "A": "Please make an effort to do all of the following.",
+            "B": "Choose healthy meal options in the cafeteria.",
+            "C": "You may take an aerobics or weightlifting class.",
+            "D": "Tidy your desk at the end of each workday."
+          },
+          "context_md": "### Questions 131-134 refer to the following notice.\n\n> Let's Use our Fitness Center Properly!\n>\n> In order to keep enjoying the perk of having an onsite company fitness center, — [131] — must agree to use it neatly and respectfully — [132] —. While exercising, kindly — [133] — your gym bag in the locker room. Do not bring in any food or drinks other than bottled water, and wear headphones to listen to audio content. Use the provided paper towels and cleaning spray to wipe down — [134] — immediately after use. Finally, if you are the last one to use the fitness room in the evening, please turn off the lights afterward. Thank you.",
+          "correct": "A",
+          "answer_text": "Please make an effort to do all of the following.",
+          "dang_cau": "Điền câu (Part 6)",
+          "explanation_md": "- **Dịch nghĩa:** Xin hãy cố gắng thực hiện tất cả những điều sau đây.\n- **Giải thích:** Ngay sau chỗ trống [132] là một loạt các quy định cụ thể khi dùng phòng tập (để túi ở phòng thay đồ, không mang đồ ăn trừ nước đóng chai, đeo tai nghe, lau thiết bị, tắt đèn). Câu A đóng vai trò câu dẫn mở đầu cho danh sách hướng dẫn bên dưới.\n- **Loại trừ:** B (`Chọn các món ăn lành mạnh ở căng tin`), C (`Bạn có thể tham gia lớp thể dục nhịp điệu hoặc cử tạ`), và D (`Dọn bàn làm việc vào cuối mỗi ngày`) đều sai chủ đề so với danh sách nội quy giữ vệ sinh và trật tự phòng tập phía sau.\n- **Mẹo TOEIC:** Khi câu sau chỗ trống liệt kê hàng loạt mệnh lệnh/quy tắc (`kindly...`, `Do not...`, `Use...`, `Finally...`), hãy tìm câu dẫn có cụm như `do all of the following` hoặc `follow these guidelines`.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 133,
+          "qid": "ETS25_T04_Q133",
+          "part": "Part 6",
+          "stem": "Chọn đáp án thích hợp điền vào chỗ trống [133].",
+          "options": {
+            "A": "left",
+            "B": "leave",
+            "C": "leaves",
+            "D": "leaving"
+          },
+          "context_md": "### Questions 131-134 refer to the following notice.\n\n> Let's Use our Fitness Center Properly!\n>\n> In order to keep enjoying the perk of having an onsite company fitness center, — [131] — must agree to use it neatly and respectfully — [132] —. While exercising, kindly — [133] — your gym bag in the locker room. Do not bring in any food or drinks other than bottled water, and wear headphones to listen to audio content. Use the provided paper towels and cleaning spray to wipe down — [134] — immediately after use. Finally, if you are the last one to use the fitness room in the evening, please turn off the lights afterward. Thank you.",
+          "correct": "B",
+          "answer_text": "leave",
+          "dang_cau": "Câu mệnh lệnh (Part 6)",
+          "explanation_md": "- **Dịch nghĩa:** Trong lúc tập luyện, vui lòng để túi tập của bạn trong phòng thay đồ.\n- **Giải thích:** Câu sử dụng cấu trúc câu mệnh lệnh lịch sự với trạng từ `kindly` (vui lòng), do đó động từ chính phải ở dạng nguyên mẫu không `to` (`leave`).\n- **Loại trừ:** A (`left`: quá khứ/phân từ 2); C (`leaves`: chia ngôi thứ ba số ít); D (`leaving`: dạng V-ing, thiếu động từ chính cho câu mệnh lệnh).\n- **Mẹo TOEIC:** Sau `please` hoặc `kindly` ở đầu mệnh đề yêu cầu/hướng dẫn trong thông báo luôn là động từ nguyên mẫu (V-bare).",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 134,
+          "qid": "ETS25_T04_Q134",
+          "part": "Part 6",
+          "stem": "Chọn đáp án thích hợp điền vào chỗ trống [134].",
+          "options": {
+            "A": "tools",
+            "B": "counters",
+            "C": "equipment",
+            "D": "vehicles"
+          },
+          "context_md": "### Questions 131-134 refer to the following notice.\n\n> Let's Use our Fitness Center Properly!\n>\n> In order to keep enjoying the perk of having an onsite company fitness center, — [131] — must agree to use it neatly and respectfully — [132] —. While exercising, kindly — [133] — your gym bag in the locker room. Do not bring in any food or drinks other than bottled water, and wear headphones to listen to audio content. Use the provided paper towels and cleaning spray to wipe down — [134] — immediately after use. Finally, if you are the last one to use the fitness room in the evening, please turn off the lights afterward. Thank you.",
+          "correct": "C",
+          "answer_text": "equipment",
+          "dang_cau": "Từ vựng (Danh từ) (Part 6)",
+          "explanation_md": "- **Dịch nghĩa:** Hãy sử dụng khăn giấy và bình xịt vệ sinh được cung cấp để lau sạch thiết bị ngay sau khi sử dụng.\n- **Giải thích:** Trong ngữ cảnh phòng tập thể dục (`fitness center`), vật dụng cần lau chùi bằng khăn giấy và dung dịch vệ sinh sau khi tập là `equipment` (máy móc, thiết bị tập luyện).\n- **Loại trừ:** A (`tools`: dụng cụ sửa chữa); B (`counters`: quầy bàn); D (`vehicles`: xe cộ) — đều không phù hợp với bối cảnh phòng gym.\n- **Mẹo TOEIC:** Danh từ `equipment` là danh từ không đếm được, không bao giờ thêm `-s`, thường xuất hiện cùng `wipe down` hoặc `fitness/office/safety`.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 135,
+          "qid": "ETS25_T04_Q135",
+          "part": "Part 6",
+          "stem": "Chọn đáp án thích hợp điền vào chỗ trống [135].",
+          "options": {
+            "A": "Then",
+            "B": "At last",
+            "C": "Instead",
+            "D": "In that case"
+          },
+          "context_md": "### Questions 135-138 refer to the following advertisement.\n\n> Do You Want to Perfect Your Garden?\n>\n> This spring, let Rutherford Garden Center help you create the garden of your dreams! Choose from among our ample collection of flowers, vegetables, herbs, shrubs, and more. — [135] —, pick up the appropriate supplies, from rich fertilizer to gardening implements. We even have unique decorative items! — [136] —. Our friendly, knowledgeable employees are happy to advise you — [137] — what to buy and how to tend your new plants.\n>\n> All seedlings and starter plants at Rutherford Garden Center have received all — [138] — care and nourishment. We will not sell you a plant that is less than 100% healthy. Visit us today to see for yourself!",
+          "correct": "A",
+          "answer_text": "Then",
+          "dang_cau": "Trạng từ liên kết (Part 6)",
+          "explanation_md": "- **Dịch nghĩa:** Hãy chọn từ bộ sưu tập phong phú gồm hoa, rau, thảo mộc, cây bụi và nhiều loại khác của chúng tôi. Sau đó, hãy chọn mua các vật tư phù hợp, từ phân bón giàu dinh dưỡng đến dụng cụ làm vườn.\n- **Giải thích:** Hai câu mô tả trình tự các bước mua sắm tại trung tâm cây cảnh: trước tiên chọn cây, `Then` (sau đó) chọn vật tư đi kèm.\n- **Loại trừ:** B (`At last`: cuối cùng cũng — mang sắc thái sau thời gian dài chờ đợi); C (`Instead`: thay vào đó, chỉ sự đối lập); D (`In that case`: trong trường hợp đó, dùng cho tình huống giả định).\n- **Mẹo TOEIC:** Khi bài quảng cáo hoặc hướng dẫn liệt kê chuỗi hành động theo thứ tự (`Choose...`, `pick up...`), `Then` là từ nối phổ biến nhất để chuyển bước.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 136,
+          "qid": "ETS25_T04_Q136",
+          "part": "Part 6",
+          "stem": "Chọn đáp án thích hợp điền vào chỗ trống [136].",
+          "options": {
+            "A": "Are you concerned about transporting your purchases?",
+            "B": "What other local nursery offers such great deals?",
+            "C": "Are you searching for a particular exotic plant?",
+            "D": "Will this be your first time planting a garden?"
+          },
+          "context_md": "### Questions 135-138 refer to the following advertisement.\n\n> Do You Want to Perfect Your Garden?\n>\n> This spring, let Rutherford Garden Center help you create the garden of your dreams! Choose from among our ample collection of flowers, vegetables, herbs, shrubs, and more. — [135] —, pick up the appropriate supplies, from rich fertilizer to gardening implements. We even have unique decorative items! — [136] —. Our friendly, knowledgeable employees are happy to advise you — [137] — what to buy and how to tend your new plants.\n>\n> All seedlings and starter plants at Rutherford Garden Center have received all — [138] — care and nourishment. We will not sell you a plant that is less than 100% healthy. Visit us today to see for yourself!",
+          "correct": "C",
+          "answer_text": "Are you searching for a particular exotic plant?",
+          "dang_cau": "Điền câu (Part 6)",
+          "explanation_md": "- **Dịch nghĩa:** Bạn đang tìm kiếm một loài cây ngoại lai đặc biệt nào đó phải không?\n- **Giải thích:** Đoạn trước quảng cáo sự đa dạng của các loại cây và đồ trang trí độc đáo; câu ngay sau nhấn mạnh đội ngũ nhân viên thân thiện, am hiểu sẵn sàng tư vấn bạn nên mua gì và chăm sóc cây mới ra sao. Câu hỏi tu từ ở C kết nối ý đồ trang trí độc đáo/cây hiếm với sự tư vấn chuyên sâu của nhân viên.\n- **Loại trừ:** A (`Bạn lo lắng về việc vận chuyển đồ đã mua?`) không liên quan đến câu sau nói về cách mua và chăm sóc cây; B (`Có vườn ươm địa phương nào khác có ưu đãi tuyệt vời như vậy không?`) không nhắc tới giá cả; D (`Đây có phải lần đầu bạn trồng vườn không?`) kém liên kết trực tiếp với mạch ý về sản phẩm độc đáo ở câu trước hơn C.\n- **Mẹo TOEIC:** Câu hỏi mở đầu/chuyển ý trong bài quảng cáo thường gắn chặt với lợi thế sản phẩm vừa nêu (unique items → exotic plant) và dẫn thẳng sang giải pháp ở câu kế tiếp (nhân viên am hiểu tư vấn).",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 137,
+          "qid": "ETS25_T04_Q137",
+          "part": "Part 6",
+          "stem": "Chọn đáp án thích hợp điền vào chỗ trống [137].",
+          "options": {
+            "A": "from",
+            "B": "in",
+            "C": "on",
+            "D": "to"
+          },
+          "context_md": "### Questions 135-138 refer to the following advertisement.\n\n> Do You Want to Perfect Your Garden?\n>\n> This spring, let Rutherford Garden Center help you create the garden of your dreams! Choose from among our ample collection of flowers, vegetables, herbs, shrubs, and more. — [135] —, pick up the appropriate supplies, from rich fertilizer to gardening implements. We even have unique decorative items! — [136] —. Our friendly, knowledgeable employees are happy to advise you — [137] — what to buy and how to tend your new plants.\n>\n> All seedlings and starter plants at Rutherford Garden Center have received all — [138] — care and nourishment. We will not sell you a plant that is less than 100% healthy. Visit us today to see for yourself!",
+          "correct": "C",
+          "answer_text": "on",
+          "dang_cau": "Giới từ (Part 6)",
+          "explanation_md": "- **Dịch nghĩa:** Đội ngũ nhân viên thân thiện, am hiểu của chúng tôi luôn sẵn lòng tư vấn cho bạn về việc nên mua gì và cách chăm sóc cây mới của bạn.\n- **Giải thích:** Cấu trúc cố định `advise someone on something` (tư vấn/khuyên ai về vấn đề gì), theo sau bởi cụm danh từ/mệnh đề danh ngữ `what to buy and how to tend...`.\n- **Loại trừ:** A (`from`), B (`in`), D (`to`) đều không đi sau `advise somebody` để chỉ chủ đề tư vấn.\n- **Mẹo TOEIC:** Nhớ cặp giới từ: `advise + sb + on/about + sth` (tư vấn cho ai về điều gì).",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 138,
+          "qid": "ETS25_T04_Q138",
+          "part": "Part 6",
+          "stem": "Chọn đáp án thích hợp điền vào chỗ trống [138].",
+          "options": {
+            "A": "recommending",
+            "B": "recommends",
+            "C": "recommended",
+            "D": "recommendation"
+          },
+          "context_md": "### Questions 135-138 refer to the following advertisement.\n\n> Do You Want to Perfect Your Garden?\n>\n> This spring, let Rutherford Garden Center help you create the garden of your dreams! Choose from among our ample collection of flowers, vegetables, herbs, shrubs, and more. — [135] —, pick up the appropriate supplies, from rich fertilizer to gardening implements. We even have unique decorative items! — [136] —. Our friendly, knowledgeable employees are happy to advise you — [137] — what to buy and how to tend your new plants.\n>\n> All seedlings and starter plants at Rutherford Garden Center have received all — [138] — care and nourishment. We will not sell you a plant that is less than 100% healthy. Visit us today to see for yourself!",
+          "correct": "C",
+          "answer_text": "recommended",
+          "dang_cau": "Từ loại (Tính từ / Phân từ) (Part 6)",
+          "explanation_md": "- **Dịch nghĩa:** Tất cả cây giống và cây con tại Trung tâm Làm vườn Rutherford đều đã nhận được mọi sự chăm sóc và dinh dưỡng được khuyến nghị.\n- **Giải thích:** Chỗ trống đứng giữa từ hạn định `all` và danh từ `care and nourishment`, cần một tính từ bổ nghĩa. Quá khứ phân từ `recommended` đóng vai trò tính từ mang nghĩa bị động (\"được khuyến nghị/tiêu chuẩn\").\n- **Loại trừ:** A (`recommending`: phân từ hiện tại mang nghĩa chủ động \"đang đề xuất\", sai nghĩa với \"sự chăm sóc\"); B (`recommends`: động từ chia thì); D (`recommendation`: danh từ, không dùng bổ nghĩa kiểu này trước `care and nourishment`).\n- **Mẹo TOEIC:** Phân biệt V-ing và V-ed làm tính từ trước danh từ chỉ vật/khái niệm: vật nhận tác động (\"được khuyến nghị\") luôn dùng V-ed (`recommended care/methods/steps`).",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 143,
+          "qid": "ETS25_T04_Q143",
+          "part": "Part 6",
+          "stem": "Chọn đáp án thích hợp điền vào chỗ trống [143].",
+          "options": {
+            "A": "supports",
+            "B": "supported",
+            "C": "would support",
+            "D": "was supporting"
+          },
+          "context_md": "### Questions 143-146 refer to the following article.\n\n> SANDLIN (January 25)—The Sandlin Main Street Association (SMSA) has been accepted into the Downtown Oregon Program. A statewide initiative, the program — [143] — efforts to revitalize the traditional centers of small- and mid-sized towns. Participating groups represent downtown areas — [144] — there is a cluster of historic commercial and public buildings. Through the program, they are given access to — [145] — grants, as well as training on subjects like development and advertising. — [146] —. With assistance from the program, the association will continue working to attract businesses and visitors to downtown Sandlin through projects including building renovations and community events.",
+          "correct": "A",
+          "answer_text": "supports",
+          "dang_cau": "Thì động từ (Part 6)",
+          "explanation_md": "- **Dịch nghĩa:** Là một sáng kiến cấp tiểu bang, chương trình này hỗ trợ các nỗ lực nhằm hồi sinh khu trung tâm truyền thống của các thị trấn quy mô nhỏ và vừa.\n- **Giải thích:** Câu mô tả chức năng, bản chất hiện hành của Chương trình Downtown Oregon (tương ứng với các động từ hiện tại đơn ở các câu kế tiếp như `represent`, `are given`), nên cần chia thì hiện tại đơn số ít `supports` theo chủ ngữ `the program`.\n- **Loại trừ:** B (`supported`: quá khứ đơn); C (`would support`: giả định); D (`was supporting`: quá khứ tiếp diễn) — đều sai thì so với ngữ cảnh mô tả chương trình đang hoạt động.\n- **Mẹo TOEIC:** Khi bài báo giới thiệu một chương trình, tổ chức hoặc sáng kiến đang vận hành, động từ mô tả mục tiêu/hoạt động cốt lõi luôn chia ở thì hiện tại đơn.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 144,
+          "qid": "ETS25_T04_Q144",
+          "part": "Part 6",
+          "stem": "Chọn đáp án thích hợp điền vào chỗ trống [144].",
+          "options": {
+            "A": "near",
+            "B": "so",
+            "C": "that",
+            "D": "where"
+          },
+          "context_md": "### Questions 143-146 refer to the following article.\n\n> SANDLIN (January 25)—The Sandlin Main Street Association (SMSA) has been accepted into the Downtown Oregon Program. A statewide initiative, the program — [143] — efforts to revitalize the traditional centers of small- and mid-sized towns. Participating groups represent downtown areas — [144] — there is a cluster of historic commercial and public buildings. Through the program, they are given access to — [145] — grants, as well as training on subjects like development and advertising. — [146] —. With assistance from the program, the association will continue working to attract businesses and visitors to downtown Sandlin through projects including building renovations and community events.",
+          "correct": "D",
+          "answer_text": "where",
+          "dang_cau": "Trạng từ quan hệ (Part 6)",
+          "explanation_md": "- **Dịch nghĩa:** Các nhóm tham gia đại diện cho những khu vực trung tâm nơi có một cụm các tòa nhà thương mại và công cộng mang tính lịch sử.\n- **Giải thích:** Phía trước là danh từ chỉ địa điểm `downtown areas`, phía sau là một mệnh đề hoàn chỉnh (`there is a cluster...` — đã đủ thành phần ngữ pháp), nên cần trạng từ quan hệ chỉ nơi chốn `where` (= in which).\n- **Loại trừ:** A (`near`: giới từ, không thể nối hai mệnh đề có `there is`); B (`so`: liên từ chỉ kết quả, sai nghĩa); C (`that`: đại từ quan hệ phải đóng vai trò chủ ngữ hoặc tân ngữ bị thiếu trong mệnh đề quan hệ, nhưng mệnh đề sau đã đầy đủ).\n- **Mẹo TOEIC:** Thấy danh từ chỉ địa điểm (`area`, `city`, `building`, `site`) + chỗ trống + mệnh đề đầy đủ (nhất là `there is/are`), chọn ngay `where`.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 145,
+          "qid": "ETS25_T04_Q145",
+          "part": "Part 6",
+          "stem": "Chọn đáp án thích hợp điền vào chỗ trống [145].",
+          "options": {
+            "A": "noticeable",
+            "B": "exclusive",
+            "C": "vacant",
+            "D": "fortunate"
+          },
+          "context_md": "### Questions 143-146 refer to the following article.\n\n> SANDLIN (January 25)—The Sandlin Main Street Association (SMSA) has been accepted into the Downtown Oregon Program. A statewide initiative, the program — [143] — efforts to revitalize the traditional centers of small- and mid-sized towns. Participating groups represent downtown areas — [144] — there is a cluster of historic commercial and public buildings. Through the program, they are given access to — [145] — grants, as well as training on subjects like development and advertising. — [146] —. With assistance from the program, the association will continue working to attract businesses and visitors to downtown Sandlin through projects including building renovations and community events.",
+          "correct": "B",
+          "answer_text": "exclusive",
+          "dang_cau": "Từ vựng (Tính từ) (Part 6)",
+          "explanation_md": "- **Dịch nghĩa:** Thông qua chương trình, họ được cấp quyền tiếp cận các khoản tài trợ dành riêng, cũng như các khóa đào tạo về những chủ đề như phát triển và quảng cáo.\n- **Giải thích:** Tính từ `exclusive` (độc quyền, dành riêng cho thành viên) kết hợp tự nhiên với `grants` để chỉ các khoản tài trợ chỉ dành cho những đơn vị được chấp nhận vào chương trình.\n- **Loại trừ:** A (`noticeable`: đáng chú ý); C (`vacant`: bỏ trống); D (`fortunate`: may mắn) — đều không hợp nghĩa khi đi với `grants`.\n- **Mẹo TOEIC:** Trong bối cảnh chương trình hội viên hoặc tài trợ, `exclusive` thường đi với `access`, `benefits`, `grants`, `discounts` với nghĩa \"dành riêng cho thành viên\".",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 146,
+          "qid": "ETS25_T04_Q146",
+          "part": "Part 6",
+          "stem": "Chọn đáp án thích hợp điền vào chỗ trống [146].",
+          "options": {
+            "A": "The SMSA does not yet have the capacity to employ full-time staff.",
+            "B": "The SMSA has already brought new life to Main Street in recent years.",
+            "C": "Sandlin's Main Street is more walkable than those in neighboring towns.",
+            "D": "The Downtown Oregon Program has a rigorous application process."
+          },
+          "context_md": "### Questions 143-146 refer to the following article.\n\n> SANDLIN (January 25)—The Sandlin Main Street Association (SMSA) has been accepted into the Downtown Oregon Program. A statewide initiative, the program — [143] — efforts to revitalize the traditional centers of small- and mid-sized towns. Participating groups represent downtown areas — [144] — there is a cluster of historic commercial and public buildings. Through the program, they are given access to — [145] — grants, as well as training on subjects like development and advertising. — [146] —. With assistance from the program, the association will continue working to attract businesses and visitors to downtown Sandlin through projects including building renovations and community events.",
+          "correct": "B",
+          "answer_text": "The SMSA has already brought new life to Main Street in recent years.",
+          "dang_cau": "Điền câu (Part 6)",
+          "explanation_md": "- **Dịch nghĩa:** Hiệp hội SMSA đã mang lại sức sống mới cho phố Main trong những năm gần đây.\n- **Giải thích:** Câu ngay sau dùng cụm `will continue working to attract businesses and visitors...` (sẽ *tiếp tục* nỗ lực thu hút doanh nghiệp và du khách). Động từ `continue` đòi hỏi câu trước đó phải đề cập đến thành quả hoặc nỗ lực mà SMSA đã thực hiện từ trước đó — khớp hoàn toàn với phương án B.\n- **Loại trừ:** A (`SMSA chưa đủ năng lực thuê nhân viên toàn thời gian`) và C (`Phố Main của Sandlin dễ đi bộ hơn các thị trấn lân cận`) không tạo tiền đề cho ý \"tiếp tục làm việc\"; D (`Chương trình Downtown Oregon có quy trình nộp đơn nghiêm ngặt`) quay ngược lại nói về khâu xét duyệt đã xong ở đầu bài.\n- **Mẹo TOEIC:** Chú ý các từ chỉ sự tiếp nối ở câu sau như `continue`, `also`, `furthermore`, `still` — chúng là dấu hiệu trực tiếp giúp chọn câu nối ở chỗ trống ngay trước đó.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        }
+      ]
+    }
+  ]
+}

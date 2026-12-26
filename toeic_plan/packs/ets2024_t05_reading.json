@@ -1,0 +1,744 @@
+{
+  "schema_version": 1,
+  "id": "ets2024_t05_reading",
+  "title": "ETS 2024 — Test 05 (Reading Part 5–6)",
+  "category": "Kho đề ETS 2024",
+  "source": "READING/2024/PART6/T5/PART 5.docx, READING/2024/PART6/T5/PART 6.docx",
+  "intro_md": "Bộ câu hỏi chuẩn ETS (38 câu · Part 5: 30 câu, Part 6: 8 câu). Đáp án đã được đối chiếu 100% với khóa gốc và kiểm định độc lập 2 tầng kèm giải thích chi tiết tiếng Việt.",
+  "sections": [
+    {
+      "title": "Part 5 — Incomplete Sentences (Hoàn thành câu) (Câu 101–130)",
+      "part_hint": "Part 5",
+      "questions": [
+        {
+          "local_num": 101,
+          "qid": "ETS24_T05_Q101",
+          "part": "Part 5",
+          "stem": "After upgrading to Pro Data Whiz, our clients began _____ problems with spreadsheets.",
+          "options": {
+            "A": "has",
+            "B": "had",
+            "C": "have",
+            "D": "having"
+          },
+          "context_md": "",
+          "correct": "D",
+          "answer_text": "having",
+          "dang_cau": "Dạng động từ (Gerund / V-ing)",
+          "explanation_md": "- **Dịch nghĩa:** Sau khi nâng cấp lên Pro Data Whiz, khách hàng của chúng tôi bắt đầu gặp vấn đề với bảng tính.\n- **Giải thích:** Động từ **began** (quá khứ của `begin`) có thể theo sau bởi danh động từ (**V-ing**) hoặc động từ nguyên mẫu có `to` (`to V`). Trong 4 lựa chọn chỉ có **having** đúng cấu trúc `begin + V-ing`.\n- **Loại trừ:** **A. has**, **B. had**, **C. have** đều là động từ chia thì hoặc nguyên mẫu không `to`, không đứng trực tiếp sau `began`.\n- **Mẹo TOEIC:** Nhớ nhanh bộ động từ theo sau bởi `V-ing` hoặc `to V` không đổi nghĩa: `begin`, `start`, `continue`.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 102,
+          "qid": "ETS24_T05_Q102",
+          "part": "Part 5",
+          "stem": "Requests for additional days off are _____ by Ms. Chung in Human Resources.",
+          "options": {
+            "A": "approved",
+            "B": "dropped",
+            "C": "reached",
+            "D": "reminded"
+          },
+          "context_md": "",
+          "correct": "A",
+          "answer_text": "approved",
+          "dang_cau": "Từ vựng (Động từ) & Bị động",
+          "explanation_md": "- **Dịch nghĩa:** Các yêu cầu nghỉ thêm ngày được phê duyệt bởi bà Chung ở bộ phận Nhân sự.\n- **Giải thích:** Cấu trúc câu bị động `are + V3/ed + by Ms. Chung`. Xét nghĩa với chủ ngữ `Requests for additional days off` (đơn xin nghỉ phép), động từ **approved** (được phê duyệt/chấp thuận) là chính xác nhất.\n- **Loại trừ:** **B. dropped** (bị rơi/bỏ), **C. reached** (đạt tới/liên lạc), **D. reminded** (được nhắc nhở) không phù hợp ngữ cảnh nhân sự xử lý đơn nghỉ phép.\n- **Mẹo TOEIC:** Cụm quen thuộc trong đề thi: **approve a request / application / budget** (phê duyệt yêu cầu/đơn/ngân sách).",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 103,
+          "qid": "ETS24_T05_Q103",
+          "part": "Part 5",
+          "stem": "The programmers have a list of changes _____ the next software update.",
+          "options": {
+            "A": "between",
+            "B": "of",
+            "C": "for",
+            "D": "above"
+          },
+          "context_md": "",
+          "correct": "C",
+          "answer_text": "for",
+          "dang_cau": "Giới từ",
+          "explanation_md": "- **Dịch nghĩa:** Các lập trình viên có một danh sách các thay đổi cho bản cập nhật phần mềm tiếp theo.\n- **Giải thích:** Giới từ **for** dùng để chỉ mục đích hoặc đối tượng áp dụng (`changes for the next software update` = các thay đổi dành cho bản cập nhật phần mềm tiếp theo).\n- **Loại trừ:** **A. between** (giữa hai đối tượng), **B. of** (của - không diễn đạt mục đích dành cho bản cập nhật sắp tới), **D. above** (bên trên) đều sai nghĩa.\n- **Mẹo TOEIC:** Phân biệt `a list of changes` (danh sách cái gì dùng `of`) và `changes for [dự án/bản cập nhật]` (thay đổi dành cho sự kiện/sản phẩm gì dùng `for`).",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 104,
+          "qid": "ETS24_T05_Q104",
+          "part": "Part 5",
+          "stem": "Let Farida Banquet Service _____ professional catering for your important corporate events.",
+          "options": {
+            "A": "providing",
+            "B": "provide",
+            "C": "provides",
+            "D": "to provide"
+          },
+          "context_md": "",
+          "correct": "B",
+          "answer_text": "provide",
+          "dang_cau": "Cấu trúc cầu khiến (Bare Infinitive)",
+          "explanation_md": "- **Dịch nghĩa:** Hãy để Dịch vụ Tiệc Farida cung cấp dịch vụ ăn uống chuyên nghiệp cho các sự kiện công ty quan trọng của bạn.\n- **Giải thích:** Cấu trúc câu mệnh lệnh với động từ cầu khiến **let**: `Let + tân ngữ (Farida Banquet Service) + V(nguyên mẫu không to)`. Vì vậy chọn **provide**.\n- **Loại trừ:** **A. providing** (V-ing), **C. provides** (chia ngôi thứ 3 số ít), **D. to provide** (to-V) đều sai cấu trúc sau `let`.\n- **Mẹo TOEIC:** Ghi nhớ bộ 3 động từ đi với tân ngữ + nguyên mẫu không `to`: **let / make / have + O + V(bare)**.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 105,
+          "qid": "ETS24_T05_Q105",
+          "part": "Part 5",
+          "stem": "Using various innovative techniques, Boyd Industries has improved the _____ of its tiles.",
+          "options": {
+            "A": "closure",
+            "B": "product",
+            "C": "quality",
+            "D": "method"
+          },
+          "context_md": "",
+          "correct": "C",
+          "answer_text": "quality",
+          "dang_cau": "Từ vựng (Danh từ)",
+          "explanation_md": "- **Dịch nghĩa:** Sử dụng nhiều kỹ thuật cải tiến khác nhau, Boyd Industries đã cải thiện chất lượng gạch lát của mình.\n- **Giải thích:** Cụm `improved the ___ of its tiles` cần danh từ chỉ thuộc tính có thể nâng cao nhờ kỹ thuật mới. **quality** (chất lượng) hợp nghĩa hoàn toàn.\n- **Loại trừ:** **A. closure** (sự đóng cửa), **B. product** (sản phẩm - không nói \"product of its tiles\"), **D. method** (phương pháp) không phù hợp về nghĩa.\n- **Mẹo TOEIC:** Collocation kinh điển trong TOEIC: **improve the quality of + N** (cải thiện chất lượng của...).",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 106,
+          "qid": "ETS24_T05_Q106",
+          "part": "Part 5",
+          "stem": "_____ of all cosmetics are final, and refunds will not be given under any circumstances.",
+          "options": {
+            "A": "Sale",
+            "B": "Sales",
+            "C": "Sells",
+            "D": "Selling"
+          },
+          "context_md": "",
+          "correct": "B",
+          "answer_text": "Sales",
+          "dang_cau": "Từ loại & Hòa hợp chủ vị (Danh từ số nhiều)",
+          "explanation_md": "- **Dịch nghĩa:** Việc bán tất cả các sản phẩm mỹ phẩm là giao dịch cuối cùng và sẽ không hoàn tiền trong bất kỳ trường hợp nào.\n- **Giải thích:** Động từ chính của mệnh đề là **are** (số nhiều), nên danh từ làm chủ ngữ đứng trước `of all cosmetics` phải ở dạng số nhiều là **Sales**.\n- **Loại trừ:** **A. Sale** (danh từ số ít - không hợp động từ `are`), **C. Sells** (động từ chia số ít), **D. Selling** (danh động từ nếu làm chủ ngữ sẽ đi với động từ số ít `is`).\n- **Mẹo TOEIC:** Gặp cụm `___ of + N + are`, phải kiểm tra ngay dạng số nhiều của danh từ đầu câu; ngoài ra cụm thông dụng trong chính sách bán hàng là **All sales are final** (hàng mua rồi miễn đổi trả).",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 107,
+          "qid": "ETS24_T05_Q107",
+          "part": "Part 5",
+          "stem": "If you have already submitted your response, no _____ action is required.",
+          "options": {
+            "A": "bright",
+            "B": "further",
+            "C": "previous",
+            "D": "average"
+          },
+          "context_md": "",
+          "correct": "B",
+          "answer_text": "further",
+          "dang_cau": "Từ vựng (Tính từ)",
+          "explanation_md": "- **Dịch nghĩa:** Nếu bạn đã gửi phản hồi của mình, không cần hành động nào thêm nữa.\n- **Giải thích:** Tính từ **further** (thêm, bổ sung) kết hợp với `no` và `action` tạo thành cụm thông dụng `no further action is required` (không cần làm thêm bước nào nữa).\n- **Loại trừ:** **A. bright** (tươi sáng), **C. previous** (trước đây - nghịch nghĩa với việc đã nộp xong), **D. average** (trung bình) không phù hợp.\n- **Mẹo TOEIC:** Thuộc lòng mẫu câu thông báo kinh điển: **No further action is required / needed**.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 108,
+          "qid": "ETS24_T05_Q108",
+          "part": "Part 5",
+          "stem": "Ms. Sieglak stated that the app design was based on _____ own research.",
+          "options": {
+            "A": "she",
+            "B": "hers",
+            "C": "her",
+            "D": "herself"
+          },
+          "context_md": "",
+          "correct": "C",
+          "answer_text": "her",
+          "dang_cau": "Đại từ & Tính từ sở hữu",
+          "explanation_md": "- **Dịch nghĩa:** Bà Sieglak tuyên bố rằng thiết kế ứng dụng dựa trên nghiên cứu của chính bà ấy.\n- **Giải thích:** Trước cụm danh từ `own research`, cần một tính từ sở hữu để bổ nghĩa. **her** (của bà ấy) là đáp án đúng trong cấu trúc `her own + N`.\n- **Loại trừ:** **A. she** (đại từ chủ ngữ), **B. hers** (đại từ sở hữu, không đứng trước danh từ), **D. herself** (đại từ phản thân, không đứng trực tiếp trong cụm `___ own research`).\n- **Mẹo TOEIC:** Cấu trúc nhấn mạnh sở hữu luôn là **tính từ sở hữu + own + danh từ** (ví dụ: `my own work`, `her own research`).",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 109,
+          "qid": "ETS24_T05_Q109",
+          "part": "Part 5",
+          "stem": "_____ the organization has doubled its outreach efforts, it has yet to see an increase in new clients.",
+          "options": {
+            "A": "Until",
+            "B": "Because",
+            "C": "Although",
+            "D": "Therefore"
+          },
+          "context_md": "",
+          "correct": "C",
+          "answer_text": "Although",
+          "dang_cau": "Liên từ",
+          "explanation_md": "- **Dịch nghĩa:** Mặc dù tổ chức đã tăng gấp đôi nỗ lực tiếp cận, tổ chức vẫn chưa thấy sự gia tăng về khách hàng mới.\n- **Giải thích:** Hai mệnh đề mang nghĩa tương phản (nỗ lực tăng gấp đôi nhưng kết quả khách hàng mới vẫn chưa tăng), nên cần liên từ nhượng bộ **Although** (mặc dù).\n- **Loại trừ:** **A. Until** (cho đến khi - chỉ thời gian), **B. Because** (bởi vì - chỉ nguyên nhân, sai logic), **D. Therefore** (do đó - trạng từ liên kết, không nối hai mệnh đề trong cùng một câu phẩy).\n- **Mẹo TOEIC:** Khi thấy cấu trúc **has yet to + V** (vẫn chưa làm gì) ở vế sau sau một nỗ lực tích cực ở vế trước, gần như chắc chắn là quan hệ tương phản (**Although / Even though**).",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 110,
+          "qid": "ETS24_T05_Q110",
+          "part": "Part 5",
+          "stem": "Starting on October 8, _____ board of education meetings will be streamed live on the school district's Web site.",
+          "options": {
+            "A": "all",
+            "B": "so",
+            "C": "that",
+            "D": "to"
+          },
+          "context_md": "",
+          "correct": "A",
+          "answer_text": "all",
+          "dang_cau": "Lượng từ / Từ hạn định",
+          "explanation_md": "- **Dịch nghĩa:** Bắt đầu từ ngày 8 tháng 10, tất cả các cuộc họp của hội đồng giáo dục sẽ được phát trực tiếp trên trang web của học khu.\n- **Giải thích:** Cụm danh từ chủ ngữ `board of education meetings` có danh từ chính ở dạng số nhiều (`meetings`), nên dùng từ hạn định **all** (tất cả).\n- **Loại trừ:** **B. so** (trạng từ/liên từ, không bổ nghĩa trực tiếp cho danh từ), **C. that** (chỉ dùng với danh từ số ít hoặc không đếm được), **D. to** (giới từ, không làm từ hạn định cho chủ ngữ).\n- **Mẹo TOEIC:** Kiểm tra danh từ chính ở cuối cụm danh từ (`meetings` số nhiều) để loại ngay từ hạn định số ít như `that` hoặc `this`.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 111,
+          "qid": "ETS24_T05_Q111",
+          "part": "Part 5",
+          "stem": "The hairstylists at Urbanite Salon have _____ experience working with a variety of hair products.",
+          "options": {
+            "A": "considers",
+            "B": "considerable",
+            "C": "considerate",
+            "D": "considering"
+          },
+          "context_md": "",
+          "correct": "B",
+          "answer_text": "considerable",
+          "dang_cau": "Từ loại & Từ dễ nhầm lẫn (Tính từ)",
+          "explanation_md": "- **Dịch nghĩa:** Các nhà tạo mẫu tóc tại Tiệm Urbanite có kinh nghiệm đáng kể khi làm việc với nhiều loại sản phẩm tóc khác nhau.\n- **Giải thích:** Sau động từ `have` và trước danh từ không đếm được `experience`, cần tính từ bổ nghĩa. **considerable** (đáng kể, nhiều) phù hợp cả ngữ pháp lẫn ngữ nghĩa.\n- **Loại trừ:** **A. considers** (động từ chia ngôi 3 số ít), **C. considerate** (chu đáo, ân cần - chỉ tính cách người, bẫy từ dễ nhầm với `considerable`), **D. considering** (V-ing/giới từ).\n- **Mẹo TOEIC:** Phân biệt cặp tính từ hay bẫy: **considerable** (đáng kể, dùng cho số lượng/kinh nghiệm/chi phí) khác **considerate** (chu đáo, ân cần với người khác).",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 112,
+          "qid": "ETS24_T05_Q112",
+          "part": "Part 5",
+          "stem": "Both candidates are _____ suitable for the assistant manager position.",
+          "options": {
+            "A": "permanently",
+            "B": "promptly",
+            "C": "equally",
+            "D": "gradually"
+          },
+          "context_md": "",
+          "correct": "C",
+          "answer_text": "equally",
+          "dang_cau": "Từ vựng (Trạng từ)",
+          "explanation_md": "- **Dịch nghĩa:** Cả hai ứng viên đều phù hợp như nhau cho vị trí trợ lý giám đốc.\n- **Giải thích:** Chủ ngữ `Both candidates` (cả hai ứng viên) kết hợp với tính từ `suitable` (phù hợp) đòi hỏi trạng từ mang nghĩa ngang bằng là **equally** (như nhau, ngang nhau).\n- **Loại trừ:** **A. permanently** (vĩnh viễn), **B. promptly** (nhanh chóng/đúng giờ), **D. gradually** (dần dần) đều không hợp nghĩa với `Both candidates` và `suitable`.\n- **Mẹo TOEIC:** Gặp chủ ngữ chỉ hai đối tượng song song (`Both A and B`, `Both candidates`) kèm tính từ đánh giá, hãy ưu tiên kiểm tra **equally**.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 113,
+          "qid": "ETS24_T05_Q113",
+          "part": "Part 5",
+          "stem": "With the acquisition of Bloom Circuit, Wellstrom Hardware has _____ expanded its offerings and services.",
+          "options": {
+            "A": "greater",
+            "B": "greatness",
+            "C": "great",
+            "D": "greatly"
+          },
+          "context_md": "",
+          "correct": "D",
+          "answer_text": "greatly",
+          "dang_cau": "Từ loại (Trạng từ)",
+          "explanation_md": "- **Dịch nghĩa:** Với việc mua lại Bloom Circuit, Wellstrom Hardware đã mở rộng đáng kể các sản phẩm và dịch vụ của mình.\n- **Giải thích:** Chỗ trống nằm giữa trợ động từ `has` và phân từ hai `expanded`, nên cần một trạng từ để bổ nghĩa cho động từ `expanded`. Đáp án là **greatly** (rất nhiều, đáng kể).\n- **Loại trừ:** **A. greater** (tính từ so sánh hơn), **B. greatness** (danh từ), **C. great** (tính từ) không dùng để bổ nghĩa trực tiếp cho động từ thường.\n- **Mẹo TOEIC:** Vị trí **trợ động từ (has/have/will/be) + [___] + V** gần như luôn điền trạng từ (**Adv**).",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 114,
+          "qid": "ETS24_T05_Q114",
+          "part": "Part 5",
+          "stem": "Please note that file names should not _____ capital letters or spaces.",
+          "options": {
+            "A": "differ",
+            "B": "contain",
+            "C": "match",
+            "D": "pick"
+          },
+          "context_md": "",
+          "correct": "B",
+          "answer_text": "contain",
+          "dang_cau": "Từ vựng (Động từ)",
+          "explanation_md": "- **Dịch nghĩa:** Xin lưu ý rằng tên tệp không được chứa chữ hoa hoặc khoảng trắng.\n- **Giải thích:** Sau `should not` cần động từ nguyên mẫu mang nghĩa \"bao gồm, chứa đựng\" đi với tân ngữ `capital letters or spaces`. **contain** (chứa) là đáp án chính xác.\n- **Loại trừ:** **A. differ** (khác nhau - nội động từ, thường đi với `from`), **C. match** (khớp với), **D. pick** (chọn/nhặt) không hợp ngữ cảnh quy định đặt tên tệp.\n- **Mẹo TOEIC:** Ghi nhớ nghĩa **contain** = chứa bên trong (thành phần, ký tự, chất liệu) — rất hay xuất hiện trong hướng dẫn kỹ thuật và nhãn sản phẩm.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 115,
+          "qid": "ETS24_T05_Q115",
+          "part": "Part 5",
+          "stem": "The Sun-Tech ceiling fan has received more than 15,000 five-star reviews from _____ customers.",
+          "options": {
+            "A": "satisfied",
+            "B": "checked",
+            "C": "adjusted",
+            "D": "allowed"
+          },
+          "context_md": "",
+          "correct": "A",
+          "answer_text": "satisfied",
+          "dang_cau": "Từ vựng (Tính từ / Phân từ)",
+          "explanation_md": "- **Dịch nghĩa:** Quạt trần Sun-Tech đã nhận được hơn 15.000 đánh giá năm sao từ các khách hàng hài lòng.\n- **Giải thích:** Cần tính từ đứng trước danh từ `customers` phù hợp với ngữ cảnh nhận được hơn 15.000 đánh giá 5 sao. **satisfied** (hài lòng) diễn đạt đúng nghĩa.\n- **Loại trừ:** **B. checked** (đã kiểm tra), **C. adjusted** (được điều chỉnh), **D. allowed** (được cho phép) không ghép nghĩa tự nhiên với `customers`.\n- **Mẹo TOEIC:** Collocation tần suất cao: **satisfied customers** (khách hàng hài lòng) và **customer satisfaction** (sự hài lòng của khách hàng).",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 116,
+          "qid": "ETS24_T05_Q116",
+          "part": "Part 5",
+          "stem": "Please _____ the Returns section of our Web site if you are unhappy with any part of your order.",
+          "options": {
+            "A": "visit",
+            "B": "visits",
+            "C": "visited",
+            "D": "visiting"
+          },
+          "context_md": "",
+          "correct": "A",
+          "answer_text": "visit",
+          "dang_cau": "Câu mệnh lệnh (Động từ nguyên mẫu)",
+          "explanation_md": "- **Dịch nghĩa:** Vui lòng truy cập mục Trả hàng trên trang web của chúng tôi nếu bạn không hài lòng với bất kỳ phần nào trong đơn hàng của mình.\n- **Giải thích:** Đây là câu mệnh lệnh lịch sự bắt đầu bằng **Please**, do đó theo sau bắt buộc là động từ nguyên mẫu không `to` -> **visit**.\n- **Loại trừ:** **B. visits** (chia ngôi 3 số ít), **C. visited** (quá khứ), **D. visiting** (V-ing) đều sai cấu trúc câu mệnh lệnh.\n- **Mẹo TOEIC:** Khi đầu câu là **Please + [___] + O**, chọn ngay động từ nguyên mẫu (**V-bare**).",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 117,
+          "qid": "ETS24_T05_Q117",
+          "part": "Part 5",
+          "stem": "Ito Auto Group is offering excellent _____ on pre-owned vehicles this month.",
+          "options": {
+            "A": "trips",
+            "B": "reasons",
+            "C": "customs",
+            "D": "deals"
+          },
+          "context_md": "",
+          "correct": "D",
+          "answer_text": "deals",
+          "dang_cau": "Từ vựng (Danh từ)",
+          "explanation_md": "- **Dịch nghĩa:** Ito Auto Group đang cung cấp các ưu đãi tuyệt vời cho xe đã qua sử dụng trong tháng này.\n- **Giải thích:** Cụm `offering excellent ___ on pre-owned vehicles` cần danh từ mang nghĩa khuyến mãi, mức giá hời hoặc ưu đãi. **deals** (các ưu đãi/giao dịch giá tốt) là chính xác.\n- **Loại trừ:** **A. trips** (chuyến đi), **B. reasons** (lý do), **C. customs** (phong tục/hải quan) không phù hợp với động từ `offering` và ngữ cảnh bán ô tô.\n- **Mẹo TOEIC:** Nhớ cụm **offer (great/excellent) deals on + sản phẩm** = đưa ra ưu đãi lớn cho mặt hàng nào đó.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 118,
+          "qid": "ETS24_T05_Q118",
+          "part": "Part 5",
+          "stem": "Product prices are influenced _____ such factors as consumer demand and retail competition.",
+          "options": {
+            "A": "by",
+            "B": "under",
+            "C": "those",
+            "D": "nearly"
+          },
+          "context_md": "",
+          "correct": "A",
+          "answer_text": "by",
+          "dang_cau": "Giới từ (Câu bị động)",
+          "explanation_md": "- **Dịch nghĩa:** Giá sản phẩm bị ảnh hưởng bởi các yếu tố như nhu cầu của người tiêu dùng và cạnh tranh bán lẻ.\n- **Giải thích:** Động từ ở dạng bị động `are influenced` (bị ảnh hưởng) cần giới từ **by** để chỉ tác nhân gây ra ảnh hưởng (`such factors as...`).\n- **Loại trừ:** **B. under** (dưới), **C. those** (đại từ/từ hạn định - không nối cụm danh từ sau động từ bị động), **D. nearly** (gần như - trạng từ) đều sai ngữ pháp.\n- **Mẹo TOEIC:** Thấy động từ chia bị động `be + V3/ed` ngay trước chỗ trống và phía sau là cụm danh từ chỉ tác nhân -> ưu tiên kiểm tra **by** trước tiên.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 119,
+          "qid": "ETS24_T05_Q119",
+          "part": "Part 5",
+          "stem": "Monmouth Enterprises will be _____ prefabricated houses online starting on April 1.",
+          "options": {
+            "A": "predicting",
+            "B": "passing",
+            "C": "retaining",
+            "D": "marketing"
+          },
+          "context_md": "",
+          "correct": "D",
+          "answer_text": "marketing",
+          "dang_cau": "Từ vựng (Động từ)",
+          "explanation_md": "- **Dịch nghĩa:** Monmouth Enterprises sẽ tiếp thị nhà tiền chế trực tuyến bắt đầu từ ngày 1 tháng 4.\n- **Giải thích:** Cần động từ dạng V-ing phù hợp với cấu trúc tương lai tiếp diễn `will be + V-ing` và tân ngữ `prefabricated houses online` (nhà tiền chế trực tuyến). `marketing` (tiếp thị, quảng bá để bán) hợp nghĩa nhất.\n- **Loại trừ:** (A) `predicting` (dự đoán), (B) `passing` (vượt qua/chuyển qua), (C) `retaining` (giữ lại) đều không hợp ngữ cảnh bán nhà trực tuyến.\n- **Mẹo TOEIC:** Khi 4 đáp án cùng dạng V-ing, hãy đọc nhanh tân ngữ phía sau (`prefabricated houses online`) để chọn động từ kết hợp nghĩa tự nhiên nhất.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 120,
+          "qid": "ETS24_T05_Q120",
+          "part": "Part 5",
+          "stem": "All employees should familiarize _____ with the company's policies and procedures.",
+          "options": {
+            "A": "their",
+            "B": "them",
+            "C": "theirs",
+            "D": "themselves"
+          },
+          "context_md": "",
+          "correct": "D",
+          "answer_text": "themselves",
+          "dang_cau": "Đại từ phản thân",
+          "explanation_md": "- **Dịch nghĩa:** Tất cả nhân viên nên tự làm quen với các chính sách và thủ tục của công ty.\n- **Giải thích:** Cấu trúc `familiarize oneself with sth` (làm quen với điều gì). Chủ ngữ là `All employees` (ngôi thứ ba số nhiều), nên đại từ phản thân tương ứng là `themselves`.\n- **Loại trừ:** (A) `their` (tính từ sở hữu, cần danh từ theo sau), (B) `them` (đại từ tân ngữ chỉ đối tượng khác), (C) `theirs` (đại từ sở hữu).\n- **Mẹo TOEIC:** Ghi nhớ cụm cố định hay gặp trong Part 5: `familiarize oneself with ...` (tự làm quen với...).",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 121,
+          "qid": "ETS24_T05_Q121",
+          "part": "Part 5",
+          "stem": "Custom furniture orders require a 50 percent deposit _____ the time of the order.",
+          "options": {
+            "A": "as",
+            "B": "off",
+            "C": "into",
+            "D": "at"
+          },
+          "context_md": "",
+          "correct": "D",
+          "answer_text": "at",
+          "dang_cau": "Giới từ",
+          "explanation_md": "- **Dịch nghĩa:** Các đơn đặt hàng đồ nội thất thiết kế riêng yêu cầu đặt cọc 50% tại thời điểm đặt hàng.\n- **Giải thích:** Cụm giới từ cố định chỉ thời điểm là `at the time of + N` (tại thời điểm của...).\n- **Loại trừ:** (A) `as` (như là), (B) `off` (rời khỏi/giảm), (C) `into` (vào trong) không kết hợp với `the time of...`.\n- **Mẹo TOEIC:** Học thuộc cụm `at the time of` (tại thời điểm) và phân biệt với `on time` (đúng giờ), `in time` (kịp lúc).",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 122,
+          "qid": "ETS24_T05_Q122",
+          "part": "Part 5",
+          "stem": "We are planning a _____ for the Klemner Corporation's twentieth anniversary.",
+          "options": {
+            "A": "celebration",
+            "B": "celebrated",
+            "C": "celebrity",
+            "D": "celebrate"
+          },
+          "context_md": "",
+          "correct": "A",
+          "answer_text": "celebration",
+          "dang_cau": "Từ loại (Danh từ)",
+          "explanation_md": "- **Dịch nghĩa:** Chúng tôi đang lên kế hoạch tổ chức lễ kỷ niệm hai mươi năm thành lập Tập đoàn Klemner.\n- **Giải thích:** Sau mạo từ `a` và trước cụm giới từ `for ... anniversary` cần một danh từ số ít chỉ sự kiện. `celebration` (lễ kỷ niệm) phù hợp cả ngữ pháp lẫn ngữ nghĩa.\n- **Loại trừ:** (B) `celebrated` (tính từ/V-ed: nổi tiếng/được kỷ niệm), (C) `celebrity` (danh từ: người nổi tiếng — sai nghĩa), (D) `celebrate` (động từ nguyên mẫu).\n- **Mẹo TOEIC:** Cẩn thận bẫy hai danh từ cùng gốc như `celebration` (sự kiện/lễ kỷ niệm) và `celebrity` (người nổi tiếng); luôn dịch nghĩa trước khi chọn.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 123,
+          "qid": "ETS24_T05_Q123",
+          "part": "Part 5",
+          "stem": "Though she lacks political experience, Ms. Diaz has been _____ impressive in her first term as mayor.",
+          "options": {
+            "A": "quite",
+            "B": "soon",
+            "C": "ever",
+            "D": "next"
+          },
+          "context_md": "",
+          "correct": "A",
+          "answer_text": "quite",
+          "dang_cau": "Từ vựng (Trạng từ)",
+          "explanation_md": "- **Dịch nghĩa:** Mặc dù thiếu kinh nghiệm chính trị, bà Diaz đã khá ấn tượng trong nhiệm kỳ thị trưởng đầu tiên của mình.\n- **Giải thích:** Trước tính từ `impressive` cần một trạng từ chỉ mức độ để bổ nghĩa. `quite` (khá, tương đối) phù hợp hoàn toàn.\n- **Loại trừ:** (B) `soon` (sớm), (C) `ever` (từng — thường dùng trong câu hỏi/phủ định/so sánh nhất), (D) `next` (tiếp theo) không bổ nghĩa mức độ cho tính từ `impressive`.\n- **Mẹo TOEIC:** Các trạng từ chỉ mức độ như `quite`, `very`, `extremely`, `fairly` thường đứng ngay trước tính từ để bổ nghĩa.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 124,
+          "qid": "ETS24_T05_Q124",
+          "part": "Part 5",
+          "stem": "The university library usually acquires _____ copies of best-selling books to meet students' demand.",
+          "options": {
+            "A": "multiply",
+            "B": "multiple",
+            "C": "multiples",
+            "D": "multiplicity"
+          },
+          "context_md": "",
+          "correct": "B",
+          "answer_text": "multiple",
+          "dang_cau": "Từ loại (Tính từ)",
+          "explanation_md": "- **Dịch nghĩa:** Thư viện trường đại học thường mua nhiều bản sao của các cuốn sách bán chạy nhất để đáp ứng nhu cầu của sinh viên.\n- **Giải thích:** Trước danh từ số nhiều `copies` cần một tính từ bổ nghĩa. `multiple` (nhiều, đa dạng) là tính từ đi được với danh từ số nhiều.\n- **Loại trừ:** (A) `multiply` (động từ: nhân lên), (C) `multiples` (danh từ số nhiều: bội số), (D) `multiplicity` (danh từ: tính đa dạng).\n- **Mẹo TOEIC:** Đuôi `-ple` ở `multiple` dễ bị nhầm với danh từ/động từ; nhớ cụm quen thuộc `multiple copies` (nhiều bản sao).",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 125,
+          "qid": "ETS24_T05_Q125",
+          "part": "Part 5",
+          "stem": "This year's conference tote bags were _____ donated by Etani Designs.",
+          "options": {
+            "A": "generous",
+            "B": "generosity",
+            "C": "generously",
+            "D": "generosities"
+          },
+          "context_md": "",
+          "correct": "C",
+          "answer_text": "generously",
+          "dang_cau": "Từ loại (Trạng từ)",
+          "explanation_md": "- **Dịch nghĩa:** Các túi tote của hội nghị năm nay đã được Etani Designs tài trợ một cách hào phóng.\n- **Giải thích:** Trong cấu trúc bị động `were _____ donated`, cần một trạng từ chen giữa trợ động từ `were` và phân từ hai `donated` để bổ nghĩa cho hành động quyên góp/tài trợ.\n- **Loại trừ:** (A) `generous` (tính từ), (B) `generosity` (danh từ số ít), (D) `generosities` (danh từ số nhiều).\n- **Mẹo TOEIC:** Công thức kinh điển trong Part 5: `be + adv + V3/ed` hoặc `be + adv + V-ing`.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 126,
+          "qid": "ETS24_T05_Q126",
+          "part": "Part 5",
+          "stem": "We will be holding a _____ on Friday to honor the 30-year engineering career of Mr. Kuan.",
+          "options": {
+            "A": "record",
+            "B": "share",
+            "C": "reception",
+            "D": "place"
+          },
+          "context_md": "",
+          "correct": "C",
+          "answer_text": "reception",
+          "dang_cau": "Từ vựng (Danh từ)",
+          "explanation_md": "- **Dịch nghĩa:** Chúng tôi sẽ tổ chức một buổi tiệc chiêu đãi vào thứ Sáu để vinh danh sự nghiệp kỹ sư kéo dài 30 năm của ông Kuan.\n- **Giải thích:** Sau `holding a` cần danh từ chỉ một sự kiện/buổi lễ phù hợp với mục đích vinh danh (`to honor ...`). `reception` (buổi tiệc chiêu đãi, buổi tiếp đón) đúng nghĩa và đi với động từ `hold`.\n- **Loại trừ:** (A) `record` (hồ sơ/kỷ lục), (B) `share` (phần chia/cổ phần), (D) `place` (nơi chốn).\n- **Mẹo TOEIC:** Collocation hay gặp: `hold a reception` (tổ chức buổi tiệc chiêu đãi), tương tự `hold a ceremony / meeting / conference`.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 127,
+          "qid": "ETS24_T05_Q127",
+          "part": "Part 5",
+          "stem": "Groove Background creates soothing playlists of instrumental music, _____ classical and jazz.",
+          "options": {
+            "A": "instead",
+            "B": "including",
+            "C": "in addition",
+            "D": "indeed"
+          },
+          "context_md": "",
+          "correct": "B",
+          "answer_text": "including",
+          "dang_cau": "Giới từ / Liên từ",
+          "explanation_md": "- **Dịch nghĩa:** Groove Background tạo ra các danh sách phát nhạc cụ êm dịu, bao gồm cả nhạc cổ điển và jazz.\n- **Giải thích:** Sau dấu phẩy là cụm danh từ `classical and jazz` dùng để liệt kê ví dụ thuộc `instrumental music`, nên cần giới từ `including` (bao gồm).\n- **Loại trừ:** (A) `instead` (trạng từ: thay vào đó; muốn nối danh từ phải có `of`), (C) `in addition` (trạng từ liên kết: thêm vào đó; muốn nối danh từ phải có `to`), (D) `indeed` (trạng từ: quả thực).\n- **Mẹo TOEIC:** `including + N/cụm N` đứng sau dấu phẩy để nêu ví dụ minh họa; đừng nhầm với `in addition` (không có `to` thì không đứng trước danh từ).",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 128,
+          "qid": "ETS24_T05_Q128",
+          "part": "Part 5",
+          "stem": "Members of the finance department _____ to Mr. Chua's lecture on risk avoidance.",
+          "options": {
+            "A": "to be invited",
+            "B": "inviting",
+            "C": "invite",
+            "D": "are invited"
+          },
+          "context_md": "",
+          "correct": "D",
+          "answer_text": "are invited",
+          "dang_cau": "Thì & Bị động",
+          "explanation_md": "- **Dịch nghĩa:** Các thành viên của bộ phận tài chính được mời tham dự bài giảng của ông Chua về phòng tránh rủi ro.\n- **Giải thích:** Câu chưa có động từ chính chia thì. Chủ ngữ `Members of the finance department` (số nhiều) là đối tượng nhận lời mời (theo sau là `to Mr. Chua's lecture`, không có tân ngữ trực tiếp cho `invite`), nên phải chia bị động ở hiện tại đơn: `are invited`.\n- **Loại trừ:** (A) `to be invited` (động từ nguyên mẫu, thiếu động từ chính), (B) `inviting` (V-ing, thiếu trợ động từ), (C) `invite` (chủ động, thiếu tân ngữ chỉ người được mời).\n- **Mẹo TOEIC:** Khi `invite` không có tân ngữ chỉ người ngay sau nó mà đi thẳng tới `to + sự kiện`, câu gần như chắc chắn ở dạng bị động (`be invited to`).",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 129,
+          "qid": "ETS24_T05_Q129",
+          "part": "Part 5",
+          "stem": "The board of trustees debated for hours _____ the revised hiring policies.",
+          "options": {
+            "A": "during",
+            "B": "above",
+            "C": "over",
+            "D": "across"
+          },
+          "context_md": "",
+          "correct": "C",
+          "answer_text": "over",
+          "dang_cau": "Giới từ",
+          "explanation_md": "- **Dịch nghĩa:** Hội đồng quản trị đã tranh luận trong nhiều giờ về các chính sách tuyển dụng đã được sửa đổi.\n- **Giải thích:** Động từ `debate` kết hợp với giới từ `over` (hoặc `about`) để chỉ chủ đề được tranh luận: `debate over sth` (tranh luận về vấn đề gì).\n- **Loại trừ:** (A) `during` (trong suốt khoảng thời gian), (B) `above` (ở phía trên), (D) `across` (băng qua/khắp) đều không đi với chủ đề tranh luận.\n- **Mẹo TOEIC:** Ghi nhớ cặp giới từ đi với động từ thảo luận/tranh luận: `debate over/about sth`, `argue over/about sth`.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 130,
+          "qid": "ETS24_T05_Q130",
+          "part": "Part 5",
+          "stem": "The participants closely _____ the fitness instructor's movements tend to learn the proper technique more quickly.",
+          "options": {
+            "A": "imitate",
+            "B": "imitations",
+            "C": "imitative",
+            "D": "imitating"
+          },
+          "context_md": "",
+          "correct": "D",
+          "answer_text": "imitating",
+          "dang_cau": "Rút gọn mệnh đề quan hệ (V-ing)",
+          "explanation_md": "- **Dịch nghĩa:** Những người tham gia bắt chước sát sao các động tác của huấn luyện viên thể dục có xu hướng học đúng kỹ thuật nhanh hơn.\n- **Giải thích:** Động từ chính của câu là `tend`. Cụm `closely _____ the fitness instructor's movements` bổ nghĩa cho chủ ngữ `The participants` và có tân ngữ phía sau (`movements`), nên dùng rút gọn mệnh đề quan hệ dạng chủ động V-ing: `imitating` (= `who closely imitate`).\n- **Loại trừ:** (A) `imitate` (động từ nguyên mẫu chia thì, gây lỗi hai động từ chính trong một mệnh đề), (B) `imitations` (danh từ), (C) `imitative` (tính từ, không nhận tân ngữ trực tiếp phía sau).\n- **Mẹo TOEIC:** Khi đã thấy động từ chính chia thì ở phía sau (`tend`), chỗ trống sau chủ ngữ thường là cụm phân từ rút gọn (`V-ing` nếu có tân ngữ phía sau, `V3/ed` nếu bị động).",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        }
+      ]
+    },
+    {
+      "title": "Part 6 — Text Completion (Hoàn thành đoạn văn) (Câu 139–146)",
+      "part_hint": "Part 6",
+      "questions": [
+        {
+          "local_num": 139,
+          "qid": "ETS24_T05_Q139",
+          "part": "Part 6",
+          "stem": "Chọn đáp án thích hợp điền vào chỗ trống [139].",
+          "options": {
+            "A": "condition",
+            "B": "object",
+            "C": "explanation",
+            "D": "preview"
+          },
+          "context_md": "### Questions 139-142 refer to the following policy.\n\n> Returning merchandise\n>\n> Abney Home Products is committed to providing outstanding service, and we guarantee the — [139] — of all the products in our catalog. If you are not satisfied with a purchase, call our customer service line at 339-555-0177 to request a return authorization code. The service agent — [140] — you for the invoice number from the package insert. — [141] —. Please be aware that Abney Home Products is not — [142] — for postage on merchandise returns.",
+          "correct": "A",
+          "answer_text": "condition",
+          "dang_cau": "Từ vựng (Part 6)",
+          "explanation_md": "- **Dịch nghĩa:** Abney Home Products cam kết cung cấp dịch vụ xuất sắc và chúng tôi đảm bảo tình trạng của tất cả các sản phẩm trong danh mục của mình.\n- **Giải thích:** Trong chính sách đổi trả hàng, `guarantee the condition of all the products` (đảm bảo tình trạng/chất lượng nguyên vẹn của mọi sản phẩm) là kết hợp tự nhiên và phù hợp ngữ cảnh.\n- **Loại trừ:** (B) `object` (đồ vật/mục tiêu), (C) `explanation` (lời giải thích), (D) `preview` (xem trước) không hợp nghĩa với `guarantee the ... of products`.\n- **Mẹo TOEIC:** Trong chủ đề bảo hành/đổi trả, chú ý các danh từ đi với `guarantee`: `quality`, `condition`, `satisfaction`.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 140,
+          "qid": "ETS24_T05_Q140",
+          "part": "Part 6",
+          "stem": "Chọn đáp án thích hợp điền vào chỗ trống [140].",
+          "options": {
+            "A": "asked",
+            "B": "is asking",
+            "C": "has asked",
+            "D": "will ask"
+          },
+          "context_md": "### Questions 139-142 refer to the following policy.\n\n> Returning merchandise\n>\n> Abney Home Products is committed to providing outstanding service, and we guarantee the — [139] — of all the products in our catalog. If you are not satisfied with a purchase, call our customer service line at 339-555-0177 to request a return authorization code. The service agent — [140] — you for the invoice number from the package insert. — [141] —. Please be aware that Abney Home Products is not — [142] — for postage on merchandise returns.",
+          "correct": "D",
+          "answer_text": "will ask",
+          "dang_cau": "Thì động từ (Part 6)",
+          "explanation_md": "- **Dịch nghĩa:** Nhân viên chăm sóc khách hàng sẽ hỏi bạn số hóa đơn trên tờ giấy kèm theo trong kiện hàng.\n- **Giải thích:** Câu trước hướng dẫn khách hàng gọi điện nếu không hài lòng (`call our customer service line...`). Do đó, hành động tiếp theo của nhân viên khi khách gọi tới là sự việc sẽ xảy ra trong quy trình, nên dùng thì tương lai đơn `will ask`.\n- **Loại trừ:** (A) `asked` (quá khứ đơn), (B) `is asking` (hiện tại tiếp diễn), (C) `has asked` (hiện tại hoàn thành) không phù hợp với văn bản hướng dẫn quy trình.\n- **Mẹo TOEIC:** Văn bản hướng dẫn hoặc chính sách thường dùng câu mệnh lệnh (`call...`) đi kèm `will + V` để mô tả bước phản hồi kế tiếp.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 141,
+          "qid": "ETS24_T05_Q141",
+          "part": "Part 6",
+          "stem": "Chọn đáp án thích hợp điền vào chỗ trống [141].",
+          "options": {
+            "A": "Our employees have software training and are skilled at resolving problems.",
+            "B": "To cancel a furniture delivery, please call within 24 hours of ordering.",
+            "C": "When you send back the product, be sure to include the authorization code.",
+            "D": "The catalog has sections for kitchen goods, lighting, appliances, and more."
+          },
+          "context_md": "### Questions 139-142 refer to the following policy.\n\n> Returning merchandise\n>\n> Abney Home Products is committed to providing outstanding service, and we guarantee the — [139] — of all the products in our catalog. If you are not satisfied with a purchase, call our customer service line at 339-555-0177 to request a return authorization code. The service agent — [140] — you for the invoice number from the package insert. — [141] —. Please be aware that Abney Home Products is not — [142] — for postage on merchandise returns.",
+          "correct": "C",
+          "answer_text": "When you send back the product, be sure to include the authorization code.",
+          "dang_cau": "Điền câu (Part 6)",
+          "explanation_md": "- **Dịch nghĩa:** Khi bạn gửi trả lại sản phẩm, hãy nhớ gửi kèm mã ủy quyền.\n- **Giải thích:** Câu trước hướng dẫn gọi điện để xin `return authorization code` (mã ủy quyền trả hàng) và cung cấp số hóa đơn; câu [141] nối tiếp bước tiếp theo của quy trình trả hàng bằng việc nhắc lại `the authorization code` và việc gửi trả sản phẩm (`send back the product`), liên kết trực tiếp với câu cuối về bưu phí trả hàng (`merchandise returns`).\n- **Loại trừ:** (A) nói về đào tạo phần mềm của nhân viên, (B) nói về hủy giao đồ nội thất trong 24 giờ, (D) giới thiệu các mục trong catalog — đều không khớp mạch quy trình hoàn trả hàng.\n- **Mẹo TOEIC:** Chú ý phép lặp từ xác định (`a return authorization code` ở câu trước -> `the authorization code` ở câu cần điền).",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 142,
+          "qid": "ETS24_T05_Q142",
+          "part": "Part 6",
+          "stem": "Chọn đáp án thích hợp điền vào chỗ trống [142].",
+          "options": {
+            "A": "responsibly",
+            "B": "responsible",
+            "C": "responsibility",
+            "D": "responsibleness"
+          },
+          "context_md": "### Questions 139-142 refer to the following policy.\n\n> Returning merchandise\n>\n> Abney Home Products is committed to providing outstanding service, and we guarantee the — [139] — of all the products in our catalog. If you are not satisfied with a purchase, call our customer service line at 339-555-0177 to request a return authorization code. The service agent — [140] — you for the invoice number from the package insert. — [141] —. Please be aware that Abney Home Products is not — [142] — for postage on merchandise returns.",
+          "correct": "B",
+          "answer_text": "responsible",
+          "dang_cau": "Từ loại (Tính từ)",
+          "explanation_md": "- **Dịch nghĩa:** Xin lưu ý rằng Abney Home Products không chịu trách nhiệm về bưu phí đối với hàng hóa trả lại.\n- **Giải thích:** Cấu trúc `be responsible for sth` (chịu trách nhiệm về việc gì). Sau `is not` và trước giới từ `for` cần một tính từ là `responsible`.\n- **Loại trừ:** (A) `responsibly` (trạng từ), (C) `responsibility` (danh từ), (D) `responsibleness` (danh từ ít dùng).\n- **Mẹo TOEIC:** Thuộc lòng cụm cố định rất hay thi trong Part 5 & Part 6: `be responsible for + N/V-ing`.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 143,
+          "qid": "ETS24_T05_Q143",
+          "part": "Part 6",
+          "stem": "Chọn đáp án thích hợp điền vào chỗ trống [143].",
+          "options": {
+            "A": "If so",
+            "B": "However",
+            "C": "Otherwise",
+            "D": "In that case"
+          },
+          "context_md": "### Questions 143-146 refer to the following memo.\n\n> To: All Employees\n> From: Marina Papantonio, Safety Liaison\n> Date: November 12\n> Subject: Safety Training\n>\n> It is time once again for our annual safety training workshop. This year, training will focus on digital safety measures, like avoiding scams and protecting against cyberattacks. Our technology experts already have installed new programs throughout our company's information system to reduce risk. — [143] —, we all need to understand how the programs work and what to do when a problem arises.\n>\n> To accommodate — [144] —, several workshops will be conducted throughout the upcoming week. You can register for any one of these — [145] —. Just click on the link for \"Safety Training.\"\n>\n> — [146] —. If you are unable to take part in any of the scheduled workshops for any reason, you must inform your supervisor.",
+          "correct": "B",
+          "answer_text": "However",
+          "dang_cau": "Từ nối (Part 6)",
+          "explanation_md": "- **Dịch nghĩa:** Các chuyên gia công nghệ của chúng ta đã cài đặt các chương trình mới trên toàn hệ thống thông tin của công ty để giảm thiểu rủi ro. Tuy nhiên, tất cả chúng ta đều cần hiểu cách các chương trình này hoạt động và phải làm gì khi phát sinh sự cố.\n- **Giải thích:** Câu trước nêu việc chuyên gia đã cài phần mềm giảm rủi ro; câu sau nhấn mạnh nhân viên vẫn cần hiểu cách vận hành và xử lý sự cố -> hai ý mang sắc thái đối lập nhẹ/bổ sung điều kiện cần, dùng **However** (tuy nhiên).\n- **Loại trừ:** *If so* (nếu vậy), *Otherwise* (nếu không thì), *In that case* (trong trường hợp đó) đều mang nghĩa điều kiện, không phù hợp logic tương phản với câu trước.\n- **Mẹo TOEIC:** Trong Part 6, khi thấy câu trước nói \"đã chuẩn bị/đã lắp đặt X\" và câu sau nói \"chúng ta vẫn cần làm Y\", ưu tiên chọn liên từ chỉ sự tương phản như *However* hoặc *Nevertheless*.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 144,
+          "qid": "ETS24_T05_Q144",
+          "part": "Part 6",
+          "stem": "Chọn đáp án thích hợp điền vào chỗ trống [144].",
+          "options": {
+            "A": "itself",
+            "B": "his",
+            "C": "whose",
+            "D": "everyone"
+          },
+          "context_md": "### Questions 143-146 refer to the following memo.\n\n> To: All Employees\n> From: Marina Papantonio, Safety Liaison\n> Date: November 12\n> Subject: Safety Training\n>\n> It is time once again for our annual safety training workshop. This year, training will focus on digital safety measures, like avoiding scams and protecting against cyberattacks. Our technology experts already have installed new programs throughout our company's information system to reduce risk. — [143] —, we all need to understand how the programs work and what to do when a problem arises.\n>\n> To accommodate — [144] —, several workshops will be conducted throughout the upcoming week. You can register for any one of these — [145] —. Just click on the link for \"Safety Training.\"\n>\n> — [146] —. If you are unable to take part in any of the scheduled workshops for any reason, you must inform your supervisor.",
+          "correct": "D",
+          "answer_text": "everyone",
+          "dang_cau": "Đại từ bất định (Part 6)",
+          "explanation_md": "- **Dịch nghĩa:** Để tạo điều kiện thuận lợi cho mọi người, một số buổi tập huấn sẽ được tổ chức trong suốt tuần tới.\n- **Giải thích:** Động từ *accommodate* (đáp ứng, tạo điều kiện cho) cần một tân ngữ chỉ tập thể nhân viên nhận thông báo (*To: All Employees*), nên đại từ bất định **everyone** (mọi người) là chính xác.\n- **Loại trừ:** *itself* (chính nó - đại từ phản thân không có danh từ số ít tương ứng), *his* (tính từ/đại từ sở hữu của anh ấy - không có tiền ngữ), *whose* (đại từ quan hệ sở hữu - sai ngữ pháp).\n- **Mẹo TOEIC:** Cụm *to accommodate everyone* (để phù hợp với tất cả mọi người) xuất hiện rất thường xuyên trong email/memo thông báo lịch trình hoặc tập huấn nội bộ.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 145,
+          "qid": "ETS24_T05_Q145",
+          "part": "Part 6",
+          "stem": "Chọn đáp án thích hợp điền vào chỗ trống [145].",
+          "options": {
+            "A": "sessions",
+            "B": "positions",
+            "C": "conferences",
+            "D": "competitions"
+          },
+          "context_md": "### Questions 143-146 refer to the following memo.\n\n> To: All Employees\n> From: Marina Papantonio, Safety Liaison\n> Date: November 12\n> Subject: Safety Training\n>\n> It is time once again for our annual safety training workshop. This year, training will focus on digital safety measures, like avoiding scams and protecting against cyberattacks. Our technology experts already have installed new programs throughout our company's information system to reduce risk. — [143] —, we all need to understand how the programs work and what to do when a problem arises.\n>\n> To accommodate — [144] —, several workshops will be conducted throughout the upcoming week. You can register for any one of these — [145] —. Just click on the link for \"Safety Training.\"\n>\n> — [146] —. If you are unable to take part in any of the scheduled workshops for any reason, you must inform your supervisor.",
+          "correct": "A",
+          "answer_text": "sessions",
+          "dang_cau": "Từ vựng - Danh từ (Part 6)",
+          "explanation_md": "- **Dịch nghĩa:** Bạn có thể đăng ký tham gia bất kỳ buổi nào trong số các buổi tập huấn này.\n- **Giải thích:** Câu trước nhắc tới *several workshops* (nhiều buổi tập huấn), nên *these sessions* dùng danh từ **sessions** (các buổi/phiên) để thay thế và liên kết mạch lạc với *workshops*.\n- **Loại trừ:** *positions* (vị trí công việc), *conferences* (hội nghị lớn - không khớp với workshop nội bộ), *competitions* (cuộc thi) đều sai ngữ cảnh.\n- **Mẹo TOEIC:** Part 6 rất hay dùng từ đồng nghĩa/bao hàm ở câu kế tiếp để thay thế danh từ ở câu trước (ví dụ: *workshops* -> *these sessions*).",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 146,
+          "qid": "ETS24_T05_Q146",
+          "part": "Part 6",
+          "stem": "Chọn đáp án thích hợp điền vào chỗ trống [146].",
+          "options": {
+            "A": "Cyberattacks are on the rise.",
+            "B": "The training is held each summer.",
+            "C": "Please make every effort to sign up.",
+            "D": "Last year's program was canceled."
+          },
+          "context_md": "### Questions 143-146 refer to the following memo.\n\n> To: All Employees\n> From: Marina Papantonio, Safety Liaison\n> Date: November 12\n> Subject: Safety Training\n>\n> It is time once again for our annual safety training workshop. This year, training will focus on digital safety measures, like avoiding scams and protecting against cyberattacks. Our technology experts already have installed new programs throughout our company's information system to reduce risk. — [143] —, we all need to understand how the programs work and what to do when a problem arises.\n>\n> To accommodate — [144] —, several workshops will be conducted throughout the upcoming week. You can register for any one of these — [145] —. Just click on the link for \"Safety Training.\"\n>\n> — [146] —. If you are unable to take part in any of the scheduled workshops for any reason, you must inform your supervisor.",
+          "correct": "C",
+          "answer_text": "Please make every effort to sign up.",
+          "dang_cau": "Điền câu (Part 6)",
+          "explanation_md": "- **Dịch nghĩa:** Xin hãy cố gắng hết sức để đăng ký. Nếu vì bất kỳ lý do nào bạn không thể tham gia các buổi tập huấn đã lên lịch, bạn phải thông báo cho người giám sát của mình.\n- **Giải thích:** Đoạn trước hướng dẫn cách nhấp vào liên kết để đăng ký, câu sau nói về trường hợp không thể tham gia thì phải báo cáo -> câu **Please make every effort to sign up.** nối mạch kêu gọi hành động trước khi nêu ngoại lệ.\n- **Loại trừ:** A (*Các cuộc tấn công mạng đang gia tăng*) lệch chủ đề đoạn cuối; B (*Khóa tập huấn tổ chức mỗi mùa hè*) mâu thuẫn với ngày gửi memo là *November 12*; D (*Chương trình năm ngoái bị hủy*) không liên quan.\n- **Mẹo TOEIC:** Với câu điền cả câu đứng đầu đoạn kết của memo, hãy kiểm tra cả câu cuối đoạn trước (lời kêu gọi đăng ký) lẫn câu ngay sau chỗ trống (điều kiện ngoại lệ).",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        }
+      ]
+    }
+  ]
+}

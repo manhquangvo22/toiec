@@ -1,0 +1,498 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 768 512" width="768" height="512">
+  <defs>
+    <!-- Sky & Exterior Cityscape Gradients -->
+    <linearGradient id="skyGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#8ec5eb"/>
+      <stop offset="52%" stop-color="#cde6f7"/>
+      <stop offset="100%" stop-color="#eef6fc"/>
+    </linearGradient>
+    <linearGradient id="bldgFar" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#b4c8d8"/>
+      <stop offset="100%" stop-color="#d5e2ec"/>
+    </linearGradient>
+    <linearGradient id="bldgMid" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8ca4ba"/>
+      <stop offset="100%" stop-color="#a8bdd0"/>
+    </linearGradient>
+    <linearGradient id="bldgNear" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#6a839b"/>
+      <stop offset="100%" stop-color="#839bb2"/>
+    </linearGradient>
+    <linearGradient id="glassTint" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.22"/>
+      <stop offset="45%" stop-color="#d9eefc" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#9ec6e0" stop-opacity="0.16"/>
+    </linearGradient>
+
+    <!-- Room Architecture Gradients -->
+    <linearGradient id="ceilingGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f2f0ea"/>
+      <stop offset="100%" stop-color="#dad6cc"/>
+    </linearGradient>
+    <linearGradient id="backWallGrad" x1="0%" y1="0%" x2="100%" y2="15%">
+      <stop offset="0%" stop-color="#f7f5ef"/>
+      <stop offset="48%" stop-color="#eeebe3"/>
+      <stop offset="100%" stop-color="#e0dcd2"/>
+    </linearGradient>
+    <linearGradient id="floorGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#dcd9d1"/>
+      <stop offset="55%" stop-color="#c9c5bc"/>
+      <stop offset="100%" stop-color="#b4afa5"/>
+    </linearGradient>
+    <linearGradient id="sunPatchGrad" x1="0%" y1="0%" x2="100%" y2="30%">
+      <stop offset="0%" stop-color="#fffdf6" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#fffdf6" stop-opacity="0.0"/>
+    </linearGradient>
+
+    <!-- Wall Screen Gradients -->
+    <linearGradient id="screenFrame" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2c313a"/>
+      <stop offset="100%" stop-color="#171a20"/>
+    </linearGradient>
+    <linearGradient id="screenGlass" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#181f2a"/>
+      <stop offset="50%" stop-color="#11161f"/>
+      <stop offset="100%" stop-color="#0b0e14"/>
+    </linearGradient>
+    <linearGradient id="screenGlare" x1="0%" y1="0%" x2="100%" y2="60%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.11"/>
+      <stop offset="55%" stop-color="#dbe9f6" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Wood Credenza & Table Gradients -->
+    <linearGradient id="credenzaTop" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#a8764c"/>
+      <stop offset="50%" stop-color="#94643c"/>
+      <stop offset="100%" stop-color="#7c512f"/>
+    </linearGradient>
+    <linearGradient id="credenzaFront" x1="0%" y1="0%" x2="100%" y2="10%">
+      <stop offset="0%" stop-color="#8b5c37"/>
+      <stop offset="50%" stop-color="#784d2c"/>
+      <stop offset="100%" stop-color="#613c20"/>
+    </linearGradient>
+    <linearGradient id="tableTopGrad" x1="0%" y1="0%" x2="100%" y2="40%">
+      <stop offset="0%" stop-color="#e3c59e"/>
+      <stop offset="40%" stop-color="#cfa87c"/>
+      <stop offset="100%" stop-color="#b88d5e"/>
+    </linearGradient>
+    <linearGradient id="tableEdgeGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#9a7047"/>
+      <stop offset="50%" stop-color="#7e5833"/>
+      <stop offset="100%" stop-color="#684626"/>
+    </linearGradient>
+    <linearGradient id="steelLegGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#484e58"/>
+      <stop offset="50%" stop-color="#2c3138"/>
+      <stop offset="100%" stop-color="#1e2228"/>
+    </linearGradient>
+
+    <!-- Chair & Vase Gradients -->
+    <linearGradient id="chairBackGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3e4652"/>
+      <stop offset="60%" stop-color="#2b313b"/>
+      <stop offset="100%" stop-color="#1c2028"/>
+    </linearGradient>
+    <linearGradient id="chairMeshGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4d5663"/>
+      <stop offset="100%" stop-color="#2e353f"/>
+    </linearGradient>
+    <linearGradient id="chairSeatGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#454d59"/>
+      <stop offset="100%" stop-color="#262b33"/>
+    </linearGradient>
+    <linearGradient id="chromeGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#cfd5dd"/>
+      <stop offset="40%" stop-color="#f2f5f8"/>
+      <stop offset="70%" stop-color="#9aa2ad"/>
+      <stop offset="100%" stop-color="#68707a"/>
+    </linearGradient>
+    <linearGradient id="vaseGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="55%" stop-color="#ece8e0"/>
+      <stop offset="100%" stop-color="#cdc7bc"/>
+    </linearGradient>
+
+    <!-- Soft Shadow Filters -->
+    <radialGradient id="floorShadow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#2d2b28" stop-opacity="0.34"/>
+      <stop offset="70%" stop-color="#2d2b28" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#2d2b28" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Clip for Left Window Glass Wall -->
+    <clipPath id="windowWallClip">
+      <polygon points="0,0 235,105 235,325 0,430"/>
+    </clipPath>
+    <!-- Clip for Display Screen Glass -->
+    <clipPath id="screenClip">
+      <rect x="398" y="124" width="280" height="118" rx="1"/>
+    </clipPath>
+  </defs>
+
+  <!-- 1. BACKGROUND: EXTERIOR CITYSCAPE THROUGH LEFT WINDOWS -->
+  <g clip-path="url(#windowWallClip)">
+    <rect x="0" y="0" width="240" height="435" fill="url(#skyGrad)"/>
+    <!-- Soft distant clouds -->
+    <ellipse cx="75" cy="95" rx="70" ry="14" fill="#ffffff" opacity="0.45"/>
+    <ellipse cx="165" cy="135" rx="55" ry="10" fill="#ffffff" opacity="0.35"/>
+
+    <!-- Distant Skyscrapers -->
+    <polygon points="10,165 48,155 48,370 10,380" fill="url(#bldgFar)"/>
+    <polygon points="118,148 158,156 158,345 118,355" fill="url(#bldgFar)"/>
+    <polygon points="196,172 232,178 232,330 196,338" fill="url(#bldgFar)"/>
+
+    <!-- Midground Skyscrapers -->
+    <polygon points="36,132 82,124 82,385 36,398" fill="url(#bldgMid)"/>
+    <polygon points="82,124 96,130 96,382 82,385" fill="#7189a0"/>
+    <!-- Midground Tower 2 -->
+    <polygon points="145,120 186,132 186,342 145,352" fill="url(#bldgMid)"/>
+    <polygon points="186,132 200,136 200,338 186,342" fill="#70889f"/>
+    <!-- Midground Spire Tower -->
+    <polygon points="158,104 174,108 174,128 158,124" fill="#90a8be"/>
+    <line x1="166" y1="86" x2="166" y2="106" stroke="#859eb4" stroke-width="2"/>
+
+    <!-- Foreground Left Skyscraper -->
+    <polygon points="-6,90 42,78 42,415 -6,428" fill="url(#bldgNear)"/>
+    <polygon points="42,78 56,86 56,410 42,415" fill="#526a82"/>
+    <!-- Foreground Right-of-Center Tower -->
+    <polygon points="94,162 136,154 136,368 94,378" fill="url(#bldgNear)"/>
+    <polygon points="136,154 148,160 148,364 136,368" fill="#556d85"/>
+
+    <!-- Subtle skyscraper window bands -->
+    <g stroke="#dce9f4" stroke-width="1" opacity="0.38">
+      <line x1="4" y1="115" x2="38" y2="107"/><line x1="4" y1="135" x2="38" y2="127"/>
+      <line x1="4" y1="155" x2="38" y2="147"/><line x1="4" y1="175" x2="38" y2="167"/>
+      <line x1="4" y1="195" x2="38" y2="187"/><line x1="4" y1="215" x2="38" y2="207"/>
+      <line x1="4" y1="235" x2="38" y2="227"/><line x1="4" y1="255" x2="38" y2="247"/>
+      <line x1="4" y1="275" x2="38" y2="267"/><line x1="4" y1="295" x2="38" y2="287"/>
+
+      <line x1="42" y1="150" x2="78" y2="144"/><line x1="42" y1="168" x2="78" y2="162"/>
+      <line x1="42" y1="186" x2="78" y2="180"/><line x1="42" y1="204" x2="78" y2="198"/>
+      <line x1="42" y1="222" x2="78" y2="216"/><line x1="42" y1="240" x2="78" y2="234"/>
+      <line x1="42" y1="258" x2="78" y2="252"/><line x1="42" y1="276" x2="78" y2="270"/>
+
+      <line x1="100" y1="182" x2="132" y2="176"/><line x1="100" y1="198" x2="132" y2="192"/>
+      <line x1="100" y1="214" x2="132" y2="208"/><line x1="100" y1="230" x2="132" y2="224"/>
+      <line x1="100" y1="246" x2="132" y2="240"/><line x1="100" y1="262" x2="132" y2="256"/>
+
+      <line x1="150" y1="145" x2="182" y2="152"/><line x1="150" y1="162" x2="182" y2="169"/>
+      <line x1="150" y1="179" x2="182" y2="186"/><line x1="150" y1="196" x2="182" y2="203"/>
+      <line x1="150" y1="213" x2="182" y2="220"/><line x1="150" y1="230" x2="182" y2="237"/>
+    </g>
+
+    <!-- Glass Curtain Wall Reflection & Tint -->
+    <rect x="0" y="0" width="240" height="435" fill="url(#glassTint)"/>
+    <polygon points="15,0 60,0 18,430 0,430" fill="#ffffff" opacity="0.10"/>
+    <polygon points="110,45 140,58 95,385 72,395" fill="#ffffff" opacity="0.08"/>
+  </g>
+
+  <!-- 2. ROOM ARCHITECTURE: CEILING, BACK WALL, FLOOR -->
+  <!-- Ceiling -->
+  <polygon points="0,0 768,0 768,105 235,105" fill="url(#ceilingGrad)"/>
+  <!-- Recessed linear ceiling lights in perspective -->
+  <polygon points="310,16 335,16 382,66 365,66" fill="#fffef9" stroke="#d5d1c7" stroke-width="1"/>
+  <polygon points="565,16 592,16 565,66 547,66" fill="#fffef9" stroke="#d5d1c7" stroke-width="1"/>
+
+  <!-- Clean Light Back Wall -->
+  <polygon points="235,105 768,105 768,325 235,325" fill="url(#backWallGrad)"/>
+  <!-- Subtle corner ambient occlusion line -->
+  <line x1="235" y1="105" x2="235" y2="325" stroke="#c8c3b8" stroke-width="1.5"/>
+
+  <!-- Floor -->
+  <polygon points="0,430 235,325 768,325 768,512 0,512" fill="url(#floorGrad)"/>
+
+  <!-- Subtle perspective carpet tile lines -->
+  <g stroke="#b7b2a7" stroke-width="0.9" opacity="0.55">
+    <line x1="235" y1="325" x2="768" y2="325"/>
+    <line x1="175" y1="352" x2="768" y2="352"/>
+    <line x1="105" y1="383" x2="768" y2="383"/>
+    <line x1="18" y1="422" x2="768" y2="422"/>
+    <line x1="0" y1="472" x2="768" y2="472"/>
+
+    <line x1="295" y1="325" x2="105" y2="512"/>
+    <line x1="385" y1="325" x2="290" y2="512"/>
+    <line x1="475" y1="325" x2="478" y2="512"/>
+    <line x1="565" y1="325" x2="665" y2="512"/>
+    <line x1="655" y1="325" x2="768" y2="452"/>
+  </g>
+
+  <!-- Soft Sunlight Beams on Floor from Left Windows -->
+  <polygon points="8,430 92,392 315,432 195,505" fill="url(#sunPatchGrad)"/>
+  <polygon points="104,386 176,354 360,382 280,420" fill="url(#sunPatchGrad)"/>
+  <polygon points="184,350 235,327 385,348 335,374" fill="url(#sunPatchGrad)"/>
+
+  <!-- Baseboard along back wall -->
+  <rect x="235" y="319" width="533" height="7" fill="#464a50"/>
+
+  <!-- Left Window Wall Architectural Mullions & Frame -->
+  <g>
+    <!-- Top & bottom sill frames -->
+    <polygon points="0,0 235,105 235,112 0,14" fill="#323842"/>
+    <polygon points="0,424 235,320 235,327 0,434" fill="#3a404a"/>
+    <polygon points="0,434 235,327 235,332 0,441" fill="#272c34"/>
+
+    <!-- Vertical mullions (3 glass bays) -->
+    <polygon points="74,33 83,37 83,393 74,397" fill="#323842"/>
+    <polygon points="83,37 88,39 88,391 83,393" fill="#4e5663"/>
+
+    <polygon points="158,70 165,73 165,356 158,359" fill="#323842"/>
+    <polygon points="165,73 169,75 169,354 165,356" fill="#4e5663"/>
+
+    <!-- Corner vertical post -->
+    <polygon points="229,102 236,105 236,327 229,329" fill="#323842"/>
+
+    <!-- Subtle horizontal transom bar -->
+    <polygon points="0,122 235,172 235,176 0,128" fill="#3b424d"/>
+  </g>
+
+  <!-- 3. MIDGROUND BACK WALL: LARGE WALL-MOUNTED DISPLAY SCREEN & LOW WOODEN CREDENZA -->
+  <!-- Low Wooden Credenza directly beneath the screen -->
+  <g id="credenza">
+    <!-- Floor shadow under credenza -->
+    <polygon points="366,328 712,328 720,336 374,336" fill="#262420" opacity="0.28"/>
+
+    <!-- Sleek dark metal legs -->
+    <rect x="382" y="319" width="7" height="14" fill="#2c3036"/>
+    <rect x="462" y="319" width="6" height="12" fill="#2c3036"/>
+    <rect x="612" y="319" width="6" height="12" fill="#2c3036"/>
+    <rect x="688" y="319" width="7" height="14" fill="#2c3036"/>
+
+    <!-- Credenza Top Surface (subtle perspective depth) -->
+    <polygon points="372,268 706,268 710,274 368,274" fill="url(#credenzaTop)"/>
+    <!-- Credenza Body -->
+    <rect x="368" y="274" width="342" height="47" rx="1" fill="url(#credenzaFront)"/>
+    <!-- Top & bottom trim lines -->
+    <line x1="368" y1="274" x2="710" y2="274" stroke="#b9875c" stroke-width="1"/>
+    <line x1="368" y1="321" x2="710" y2="321" stroke="#472b16" stroke-width="1.5"/>
+
+    <!-- 4 Minimalist Cabinet Doors -->
+    <g stroke="#4f3018" stroke-width="1.2">
+      <line x1="454" y1="275" x2="454" y2="320"/>
+      <line x1="539" y1="275" x2="539" y2="320"/>
+      <line x1="624" y1="275" x2="624" y2="320"/>
+    </g>
+    <!-- Subtle wood sheen highlights on doors -->
+    <rect x="372" y="277" width="78" height="40" fill="#a97449" opacity="0.14"/>
+    <rect x="458" y="277" width="77" height="40" fill="#a97449" opacity="0.10"/>
+    <rect x="543" y="277" width="77" height="40" fill="#a97449" opacity="0.08"/>
+    <rect x="628" y="277" width="78" height="40" fill="#a97449" opacity="0.05"/>
+
+    <!-- Brushed Metal Minimalist Pulls -->
+    <rect x="438" y="281" width="10" height="2.2" rx="1" fill="#c7cbd1"/>
+    <rect x="460" y="281" width="10" height="2.2" rx="1" fill="#c7cbd1"/>
+    <rect x="608" y="281" width="10" height="2.2" rx="1" fill="#c7cbd1"/>
+    <rect x="630" y="281" width="10" height="2.2" rx="1" fill="#c7cbd1"/>
+  </g>
+
+  <!-- Large Wall-Mounted Flat Display Screen (Firmly mounted above credenza, ZERO stand) -->
+  <g id="wall-display-screen">
+    <!-- Wall cast shadow from screen (window light from left -> shadow slightly right & down) -->
+    <rect x="398" y="124" width="290" height="130" rx="4" fill="#2b2824" opacity="0.18"/>
+    <rect x="395" y="121" width="290" height="130" rx="3" fill="#2b2824" opacity="0.14"/>
+    <!-- Subtle wall-mount bracket recess visible just underneath center -->
+    <rect x="488" y="246" width="100" height="4" rx="1" fill="#323740"/>
+
+    <!-- Display Outer Chassis / Ultra-thin Bezel -->
+    <rect x="393" y="119" width="290" height="128" rx="3" fill="url(#screenFrame)" stroke="#0f1217" stroke-width="1"/>
+    <!-- Slight left-edge bevel depth showing wall-mount thickness -->
+    <polygon points="391,121 393,119 393,247 391,245" fill="#48505e"/>
+
+    <!-- Flat Dark Display Panel -->
+    <rect x="398" y="124" width="280" height="118" rx="1" fill="url(#screenGlass)"/>
+
+    <!-- Subtle realistic ambient window reflection on dark glass (no text/graphics) -->
+    <g clip-path="url(#screenClip)">
+      <polygon points="398,124 545,124 468,242 398,242" fill="url(#screenGlare)"/>
+      <polygon points="565,124 612,124 542,242 505,242" fill="#ffffff" opacity="0.035"/>
+    </g>
+
+    <!-- Tiny subtle standby LED dot at bottom center bezel -->
+    <circle cx="538" cy="244.5" r="1.1" fill="#637080"/>
+  </g>
+
+  <!-- 4. LEFT SIDE OF ROOM: THREE EMPTY ROLLING SWIVEL CHAIRS FACING OUTWARD TOWARD WINDOWS -->
+  <!-- Chair 3 (Back-left, nearest window corner; faces LEFT-BACK toward window) -->
+  <g id="chair-3">
+    <!-- Floor shadow -->
+    <ellipse cx="256" cy="364" rx="28" ry="8" fill="url(#floorShadow)"/>
+    <!-- 5-star caster base & wheels -->
+    <g fill="#262b33">
+      <circle cx="232" cy="363" r="3.2"/>
+      <circle cx="246" cy="367" r="3.2"/>
+      <circle cx="268" cy="367" r="3.2"/>
+      <circle cx="279" cy="362" r="3.2"/>
+      <circle cx="256" cy="358" r="2.8"/>
+    </g>
+    <g stroke="#2d333d" stroke-width="3.2" stroke-linecap="round">
+      <line x1="256" y1="358" x2="233" y2="362"/>
+      <line x1="256" y1="358" x2="247" y2="366"/>
+      <line x1="256" y1="358" x2="267" y2="366"/>
+      <line x1="256" y1="358" x2="278" y2="361"/>
+    </g>
+    <!-- Hydraulic cylinder -->
+    <rect x="253" y="334" width="6" height="24" fill="url(#chromeGrad)"/>
+    <rect x="249" y="330" width="14" height="5" rx="1" fill="#1e2228"/>
+
+    <!-- Far-side Armrest (pointing LEFT toward window) -->
+    <path d="M 250,326 L 250,312 L 234,311" fill="none" stroke="#252930" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="228" y="309" width="17" height="4" rx="2" fill="#1c2026"/>
+
+    <!-- Seat Cushion (front waterfall edge pointing LEFT toward window) -->
+    <path d="M 227,325 Q 225,321 232,320 L 266,321 Q 272,322 271,329 L 265,332 L 230,331 Q 226,330 227,325 Z" fill="url(#chairSeatGrad)"/>
+
+    <!-- Curved Backrest on RIGHT side (facing away from screen, seat faces LEFT window) -->
+    <path d="M 264,274 Q 276,274 277,286 L 274,320 Q 273,326 266,326 L 260,324 Q 264,300 260,278 Z" fill="url(#chairMeshGrad)" stroke="#1b1f26" stroke-width="1.5"/>
+    <!-- External backrest spine support on right/outer back -->
+    <path d="M 271,284 Q 276,304 268,328" fill="none" stroke="#1e232b" stroke-width="4" stroke-linecap="round"/>
+
+    <!-- Near-side Armrest (pointing LEFT toward window) -->
+    <path d="M 256,329 L 256,314 L 239,313" fill="none" stroke="#2b313a" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="233" y="311" width="19" height="4.5" rx="2" fill="#20252c"/>
+  </g>
+
+  <!-- Chair 2 (Middle-left; faces LEFT toward window) -->
+  <g id="chair-2">
+    <!-- Floor shadow -->
+    <ellipse cx="195" cy="414" rx="34" ry="10" fill="url(#floorShadow)"/>
+    <!-- 5-star caster base & wheels -->
+    <g fill="#232830">
+      <circle cx="166" cy="413" r="3.8"/>
+      <circle cx="183" cy="418" r="3.8"/>
+      <circle cx="210" cy="418" r="3.8"/>
+      <circle cx="223" cy="412" r="3.8"/>
+      <circle cx="195" cy="407" r="3.2"/>
+    </g>
+    <g stroke="#2d333d" stroke-width="3.8" stroke-linecap="round">
+      <line x1="195" y1="406" x2="167" y2="412"/>
+      <line x1="195" y1="406" x2="184" y2="417"/>
+      <line x1="195" y1="406" x2="209" y2="417"/>
+      <line x1="195" y1="406" x2="222" y2="411"/>
+    </g>
+    <!-- Hydraulic cylinder -->
+    <rect x="191.5" y="376" width="7" height="30" fill="url(#chromeGrad)"/>
+    <rect x="186" y="371" width="18" height="6" rx="1.5" fill="#1b1f25"/>
+
+    <!-- Far-side Armrest (pointing LEFT toward window) -->
+    <path d="M 188,366 L 188,348 L 168,347" fill="none" stroke="#23272e" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="160" y="344" width="21" height="4.8" rx="2" fill="#191d23"/>
+
+    <!-- Seat Cushion (front edge pointing LEFT toward window) -->
+    <path d="M 159,365 Q 157,360 166,359 L 208,360 Q 215,361 213,370 L 206,374 L 163,373 Q 158,371 159,365 Z" fill="url(#chairSeatGrad)"/>
+
+    <!-- Curved Backrest on RIGHT side (facing away from screen/table) -->
+    <path d="M 204,302 Q 219,302 221,316 L 217,358 Q 216,366 207,366 L 200,363 Q 206,333 200,307 Z" fill="url(#chairMeshGrad)" stroke="#191d24" stroke-width="1.8"/>
+    <!-- External backrest spine -->
+    <path d="M 214,313 Q 220,338 209,369" fill="none" stroke="#1b2027" stroke-width="4.8" stroke-linecap="round"/>
+
+    <!-- Near-side Armrest (pointing LEFT toward window) -->
+    <path d="M 196,370 L 196,351 L 175,350" fill="none" stroke="#2d333d" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="167" y="347" width="23" height="5.2" rx="2.5" fill="#1d2229"/>
+  </g>
+
+  <!-- Chair 1 (Foreground-left; faces LEFT toward window) -->
+  <g id="chair-1">
+    <!-- Floor shadow -->
+    <ellipse cx="122" cy="472" rx="42" ry="12" fill="url(#floorShadow)"/>
+    <!-- 5-star caster base & wheels -->
+    <g fill="#20242c">
+      <circle cx="86" cy="471" r="4.5"/>
+      <circle cx="107" cy="478" r="4.5"/>
+      <circle cx="141" cy="478" r="4.5"/>
+      <circle cx="157" cy="470" r="4.5"/>
+      <circle cx="122" cy="464" r="3.8"/>
+    </g>
+    <g stroke="#2c323c" stroke-width="4.5" stroke-linecap="round">
+      <line x1="122" y1="462" x2="88" y2="470"/>
+      <line x1="122" y1="462" x2="108" y2="477"/>
+      <line x1="122" y1="462" x2="140" y2="477"/>
+      <line x1="122" y1="462" x2="155" y2="469"/>
+    </g>
+    <!-- Hydraulic cylinder -->
+    <rect x="118" y="425" width="8.5" height="37" fill="url(#chromeGrad)"/>
+    <rect x="111" y="419" width="22" height="7" rx="2" fill="#191d23"/>
+
+    <!-- Far-side Armrest (pointing LEFT toward window) -->
+    <path d="M 114,413 L 114,391 L 88,390" fill="none" stroke="#22272e" stroke-width="4.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="79" y="387" width="26" height="5.5" rx="2.5" fill="#171b21"/>
+
+    <!-- Seat Cushion (front waterfall edge pointing LEFT toward window) -->
+    <path d="M 78,412 Q 76,406 87,404 L 138,406 Q 147,407 144,418 L 135,423 L 84,421 Q 77,419 78,412 Z" fill="url(#chairSeatGrad)"/>
+    <path d="M 85,407 L 132,409" stroke="#5c6573" stroke-width="1.2" opacity="0.5"/>
+
+    <!-- Curved Backrest on RIGHT side (clearly facing AWAY from screen and table) -->
+    <path d="M 134,335 Q 152,335 154,352 L 150,404 Q 149,414 137,414 L 128,410 Q 136,372 128,341 Z" fill="url(#chairMeshGrad)" stroke="#181c22" stroke-width="2"/>
+    <!-- Top headrest/crest highlight -->
+    <path d="M 134,337 Q 148,337 151,346" fill="none" stroke="#6d7787" stroke-width="1.6" stroke-linecap="round" opacity="0.6"/>
+    <!-- External backrest spine support -->
+    <path d="M 146,348 Q 153,380 140,418" fill="none" stroke="#181c22" stroke-width="6" stroke-linecap="round"/>
+
+    <!-- Near-side Armrest (pointing LEFT toward window) -->
+    <path d="M 123,418 L 123,395 L 97,394" fill="none" stroke="#2f3640" stroke-width="5.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="87" y="390" width="28" height="6" rx="3" fill="#1d2229"/>
+  </g>
+
+  <!-- 5. FOREGROUND / MIDGROUND-RIGHT: LONG CLEAN CONFERENCE TABLE & SINGLE FLOWER VASE -->
+  <g id="conference-table">
+    <!-- Soft floor shadow underneath table -->
+    <polygon points="365,455 715,455 758,512 342,512" fill="#23211d" opacity="0.22"/>
+
+    <!-- Two architectural steel trestle pedestals -->
+    <!-- Left pedestal -->
+    <polygon points="398,448 418,448 432,504 388,504" fill="url(#steelLegGrad)"/>
+    <rect x="378" y="502" width="64" height="6" rx="2" fill="#1f2329"/>
+    <!-- Right pedestal -->
+    <polygon points="642,448 662,448 682,504 636,504" fill="url(#steelLegGrad)"/>
+    <rect x="626" y="502" width="66" height="6" rx="2" fill="#1f2329"/>
+    <!-- Under-table structural beam -->
+    <polygon points="355,442 715,442 708,452 362,452" fill="#252a32"/>
+
+    <!-- Long Clean Table Top (receding cleanly toward VP, completely free of papers/laptops) -->
+    <!-- Thick front beveled edge -->
+    <polygon points="322,440 752,440 750,450 324,450" fill="url(#tableEdgeGrad)"/>
+    <!-- Left side edge -->
+    <polygon points="376,356 322,440 324,450 377,365" fill="#734f2d"/>
+    <!-- Right side edge -->
+    <polygon points="644,356 752,440 750,450 643,365" fill="#5e3f22"/>
+    <!-- Main smooth wood table top -->
+    <polygon points="376,356 644,356 752,440 322,440" fill="url(#tableTopGrad)"/>
+
+    <!-- Subtle sunlit specular highlight from left windows across table -->
+    <polygon points="378,358 510,358 465,438 326,438" fill="#ffffff" opacity="0.16"/>
+    <!-- Crisp top edge highlight -->
+    <line x1="376" y1="356" x2="644" y2="356" stroke="#f0d7b5" stroke-width="1" opacity="0.7"/>
+    <line x1="322" y1="440" x2="752" y2="440" stroke="#f0d7b5" stroke-width="1.2" opacity="0.65"/>
+  </g>
+
+  <!-- Single Small Flower Vase on the Long Clean Conference Table (ONLY object on table) -->
+  <g id="flower-vase">
+    <!-- Soft diagonal shadow cast to the right from window light -->
+    <ellipse cx="552" cy="399" rx="16" ry="4.5" fill="#5c4228" opacity="0.32"/>
+
+    <!-- Delicate foliage stems & leaves -->
+    <g stroke="#4f7754" stroke-width="1.6" stroke-linecap="round" fill="none">
+      <path d="M 538,370 Q 533,356 527,348"/>
+      <path d="M 539,370 Q 540,352 541,341"/>
+      <path d="M 541,370 Q 547,357 553,351"/>
+    </g>
+    <g fill="#618d67">
+      <ellipse cx="527" cy="356" rx="4.5" ry="2.2" transform="rotate(-35 527 356)"/>
+      <ellipse cx="549" cy="358" rx="4.5" ry="2.2" transform="rotate(30 549 358)"/>
+      <ellipse cx="536" cy="349" rx="4" ry="2" transform="rotate(-15 536 349)"/>
+    </g>
+
+    <!-- Two small soft blossoms -->
+    <g>
+      <circle cx="541" cy="341" r="4.2" fill="#f7dfd8"/>
+      <circle cx="541" cy="341" r="1.6" fill="#e5b35c"/>
+      <circle cx="527" cy="347" r="3.6" fill="#fffaf3"/>
+      <circle cx="527" cy="347" r="1.4" fill="#e5b35c"/>
+    </g>
+
+    <!-- Minimalist Ceramic Vase Body -->
+    <path d="M 533,369 L 545,369 L 548,389 Q 549,399 539,399 Q 529,399 530,389 Z" fill="url(#vaseGrad)" stroke="#c7c0b3" stroke-width="0.8"/>
+    <!-- Vase Rim -->
+    <ellipse cx="539" cy="369" rx="6" ry="2" fill="#e5e0d5" stroke="#c7c0b3" stroke-width="0.7"/>
+    <ellipse cx="539" cy="369" rx="4.5" ry="1.3" fill="#8f897e"/>
+  </g>
+</svg>

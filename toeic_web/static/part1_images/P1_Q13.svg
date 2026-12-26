@@ -1,0 +1,571 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 768 512" width="768" height="512">
+  <defs>
+    <!-- Wall, Ceiling & Floor Gradients -->
+    <linearGradient id="ceilingGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#E9EFF5"/>
+      <stop offset="100%" stop-color="#F7F9FC"/>
+    </linearGradient>
+    <linearGradient id="backWallGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F5F7FA"/>
+      <stop offset="65%" stop-color="#E7ECF2"/>
+      <stop offset="100%" stop-color="#D6DEE8"/>
+    </linearGradient>
+    <linearGradient id="floorGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#E3E0D8"/>
+      <stop offset="45%" stop-color="#EFECE4"/>
+      <stop offset="100%" stop-color="#DDD8CE"/>
+    </linearGradient>
+    <radialGradient id="ambientGlow" cx="48%" cy="32%" r="58%">
+      <stop offset="0%" stop-color="#FFFDF4" stop-opacity="0.75"/>
+      <stop offset="60%" stop-color="#FFFDF4" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#FFFDF4" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="lightPanelGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#FFF9E6"/>
+    </linearGradient>
+
+    <!-- Wood & Counter Gradients -->
+    <linearGradient id="woodTopGrad" x1="0" y1="0" x2="1" y2="0.4">
+      <stop offset="0%" stop-color="#D6A46E"/>
+      <stop offset="55%" stop-color="#C48E57"/>
+      <stop offset="100%" stop-color="#A87442"/>
+    </linearGradient>
+    <linearGradient id="woodFrontGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#9A683A"/>
+      <stop offset="50%" stop-color="#87582E"/>
+      <stop offset="100%" stop-color="#6B4321"/>
+    </linearGradient>
+    <linearGradient id="woodSideGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#764C28"/>
+      <stop offset="100%" stop-color="#5B381B"/>
+    </linearGradient>
+    <linearGradient id="crateWoodGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#D5A66F"/>
+      <stop offset="100%" stop-color="#AD7D48"/>
+    </linearGradient>
+    <linearGradient id="crateDarkGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#724D2B"/>
+      <stop offset="100%" stop-color="#4A3018"/>
+    </linearGradient>
+
+    <!-- Metal Scale Gradients -->
+    <linearGradient id="steelRodGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#8B96A3"/>
+      <stop offset="35%" stop-color="#E6ECF2"/>
+      <stop offset="65%" stop-color="#AEB8C4"/>
+      <stop offset="100%" stop-color="#6E7885"/>
+    </linearGradient>
+    <linearGradient id="scaleBodyGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F1F5F9"/>
+      <stop offset="55%" stop-color="#D8E0E8"/>
+      <stop offset="100%" stop-color="#B0BBC7"/>
+    </linearGradient>
+    <linearGradient id="scaleBezelGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#35404D"/>
+      <stop offset="100%" stop-color="#1E2630"/>
+    </linearGradient>
+    <linearGradient id="lcdGlowGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#C8F0EC"/>
+      <stop offset="100%" stop-color="#8CD7D0"/>
+    </linearGradient>
+    <linearGradient id="panGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#9EA9B5"/>
+      <stop offset="28%" stop-color="#EFF4F8"/>
+      <stop offset="55%" stop-color="#C3CDD7"/>
+      <stop offset="82%" stop-color="#E7EEF4"/>
+      <stop offset="100%" stop-color="#8893A0"/>
+    </linearGradient>
+    <linearGradient id="panRimGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F5F8FB"/>
+      <stop offset="100%" stop-color="#9BA6B2"/>
+    </linearGradient>
+
+    <!-- Fruit Gradients -->
+    <radialGradient id="redAppleGrad" cx="35%" cy="30%" r="65%">
+      <stop offset="0%" stop-color="#FF7B6B"/>
+      <stop offset="32%" stop-color="#DE2B26"/>
+      <stop offset="78%" stop-color="#A81313"/>
+      <stop offset="100%" stop-color="#6E0909"/>
+    </radialGradient>
+    <radialGradient id="greenAppleGrad" cx="35%" cy="30%" r="65%">
+      <stop offset="0%" stop-color="#B9E76E"/>
+      <stop offset="45%" stop-color="#76B836"/>
+      <stop offset="100%" stop-color="#44781A"/>
+    </radialGradient>
+    <radialGradient id="orangeGrad" cx="34%" cy="28%" r="66%">
+      <stop offset="0%" stop-color="#FFD06B"/>
+      <stop offset="35%" stop-color="#F78F1E"/>
+      <stop offset="80%" stop-color="#D9660A"/>
+      <stop offset="100%" stop-color="#9C4104"/>
+    </radialGradient>
+    <linearGradient id="bananaGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFF07A"/>
+      <stop offset="48%" stop-color="#F5CA2E"/>
+      <stop offset="100%" stop-color="#C99612"/>
+    </linearGradient>
+
+    <!-- Plastic Bag Gradient -->
+    <linearGradient id="bagSheenGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.52"/>
+      <stop offset="45%" stop-color="#E6F2FA" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#CFE4F2" stop-opacity="0.40"/>
+    </linearGradient>
+
+    <!-- Shopper Clothing & Skin Gradients -->
+    <linearGradient id="coatFrontGrad" x1="0" y1="0" x2="1" y2="0.6">
+      <stop offset="0%" stop-color="#E8D8C0"/>
+      <stop offset="50%" stop-color="#D5C0A2"/>
+      <stop offset="100%" stop-color="#B69D7C"/>
+    </linearGradient>
+    <linearGradient id="coatShadowGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#C5AE8E"/>
+      <stop offset="100%" stop-color="#9E8565"/>
+    </linearGradient>
+    <linearGradient id="coatSleeveGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#E5D4BB"/>
+      <stop offset="100%" stop-color="#BFA888"/>
+    </linearGradient>
+    <linearGradient id="skinGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F6CFB5"/>
+      <stop offset="65%" stop-color="#E5B293"/>
+      <stop offset="100%" stop-color="#C98F6F"/>
+    </linearGradient>
+    <linearGradient id="hairGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#4A3228"/>
+      <stop offset="55%" stop-color="#332018"/>
+      <stop offset="100%" stop-color="#1E110C"/>
+    </linearGradient>
+    <linearGradient id="trousersGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#36414F"/>
+      <stop offset="60%" stop-color="#27303B"/>
+      <stop offset="100%" stop-color="#1A2029"/>
+    </linearGradient>
+    <linearGradient id="bootGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#6B4635"/>
+      <stop offset="100%" stop-color="#3E261B"/>
+    </linearGradient>
+
+    <!-- Soft Shadow Filter -->
+    <filter id="softShadow" x="-15%" y="-15%" width="130%" height="130%">
+      <feGaussianBlur stdDeviation="4"/>
+    </filter>
+  </defs>
+
+  <!-- ==================== 1. BACKGROUND: BRIGHT SUPERMARKET ==================== -->
+  <!-- Ceiling & Walls -->
+  <rect x="0" y="0" width="768" height="335" fill="url(#backWallGrad)"/>
+  <polygon points="0,0 768,0 768,78 0,92" fill="url(#ceilingGrad)"/>
+  <line x1="0" y1="92" x2="768" y2="78" stroke="#CDD6E2" stroke-width="2"/>
+
+  <!-- Ceiling beams & recessed bright light panels -->
+  <g opacity="0.88">
+    <polygon points="65,12 205,10 192,42 56,46" fill="url(#lightPanelGrad)" stroke="#D4DCE6" stroke-width="1.5"/>
+    <polygon points="295,8 445,6 436,38 289,41" fill="url(#lightPanelGrad)" stroke="#D4DCE6" stroke-width="1.5"/>
+    <polygon points="535,5 685,3 680,35 532,37" fill="url(#lightPanelGrad)" stroke="#D4DCE6" stroke-width="1.5"/>
+    <polygon points="105,60 220,58 212,78 100,80" fill="url(#lightPanelGrad)" stroke="#D4DCE6" stroke-width="1.2"/>
+    <polygon points="480,52 600,50 595,70 476,72" fill="url(#lightPanelGrad)" stroke="#D4DCE6" stroke-width="1.2"/>
+  </g>
+
+  <!-- Soft ambient sunlight/store light wash -->
+  <rect x="0" y="0" width="768" height="512" fill="url(#ambientGlow)"/>
+
+  <!-- Background Left: Tiered Produce Wall Display (muted depth, no clerk, no carts) -->
+  <g id="bg-left-produce-wall">
+    <polygon points="0,108 198,125 198,328 0,342" fill="#CBD5E1"/>
+    <polygon points="0,108 198,125 198,144 0,130" fill="#5D7A64"/>
+    <!-- Shelf bays -->
+    <polygon points="10,145 186,158 186,204 10,196" fill="#B8C4D0"/>
+    <polygon points="10,208 186,216 186,262 10,258" fill="#B8C4D0"/>
+    <polygon points="10,270 186,274 186,322 10,326" fill="#9AA7B4"/>
+    <!-- Muted produce clusters in background shelves -->
+    <g opacity="0.82">
+      <!-- Top shelf greens -->
+      <ellipse cx="42" cy="176" rx="22" ry="13" fill="#6AA84F"/>
+      <ellipse cx="82" cy="179" rx="24" ry="14" fill="#7CB95E"/>
+      <ellipse cx="124" cy="182" rx="22" ry="13" fill="#5D9943"/>
+      <ellipse cx="162" cy="185" rx="18" ry="11" fill="#85C267"/>
+      <!-- Mid shelf bell peppers / tomatoes -->
+      <circle cx="34" cy="236" r="12" fill="#D9534F"/>
+      <circle cx="56" cy="237" r="11" fill="#E06666"/>
+      <circle cx="80" cy="238" r="12" fill="#F1C232"/>
+      <circle cx="104" cy="240" r="12" fill="#F6D052"/>
+      <circle cx="132" cy="241" r="12" fill="#6AA84F"/>
+      <circle cx="158" cy="242" r="12" fill="#85C267"/>
+    </g>
+    <!-- Lower wooden skirt -->
+    <polygon points="0,295 198,292 198,328 0,342" fill="#A67E53" opacity="0.72"/>
+  </g>
+
+  <!-- Background Center-Back: Clean Supermarket Aisle & Skylight Window -->
+  <g id="bg-center-aisle" opacity="0.85">
+    <rect x="235" y="102" width="235" height="190" rx="4" fill="#DCE4EE"/>
+    <rect x="246" y="112" width="102" height="92" rx="3" fill="#EEF4FA" stroke="#C5D0DD" stroke-width="1.5"/>
+    <rect x="358" y="112" width="102" height="92" rx="3" fill="#EEF4FA" stroke="#C5D0DD" stroke-width="1.5"/>
+    <!-- Distant empty produce stand -->
+    <rect x="248" y="242" width="195" height="65" fill="#C4CCD6"/>
+    <rect x="255" y="232" width="180" height="14" fill="#B5936E"/>
+  </g>
+
+  <!-- Background Right: Refrigerated Produce & Beverage Case (empty, bright, clean) -->
+  <g id="bg-right-fridge">
+    <polygon points="555,112 768,94 768,358 555,332" fill="#C9D3DF"/>
+    <polygon points="555,112 768,94 768,120 555,134" fill="#4E6B5A"/>
+    <!-- Glass doors -->
+    <polygon points="570,142 630,138 630,294 570,290" fill="#E3EDF6" stroke="#8FA0B2" stroke-width="2"/>
+    <polygon points="638,137 702,132 702,300 638,295" fill="#E3EDF6" stroke="#8FA0B2" stroke-width="2"/>
+    <polygon points="710,131 764,127 764,306 710,301" fill="#E3EDF6" stroke="#8FA0B2" stroke-width="2"/>
+    <!-- Subtle shelf lines inside fridge -->
+    <g stroke="#B8C7D6" stroke-width="2">
+      <line x1="574" y1="178" x2="626" y2="176"/>
+      <line x1="574" y1="216" x2="626" y2="215"/>
+      <line x1="574" y1="254" x2="626" y2="254"/>
+      <line x1="642" y1="175" x2="698" y2="173"/>
+      <line x1="642" y1="215" x2="698" y2="214"/>
+      <line x1="642" y1="255" x2="698" y2="255"/>
+      <line x1="714" y1="172" x2="760" y2="170"/>
+      <line x1="714" y1="214" x2="760" y2="213"/>
+      <line x1="714" y1="256" x2="760" y2="256"/>
+    </g>
+    <!-- Soft green/amber produce hints behind glass -->
+    <g opacity="0.55">
+      <rect x="578" y="156" width="42" height="18" rx="4" fill="#7FB865"/>
+      <rect x="578" y="194" width="42" height="18" rx="4" fill="#90C775"/>
+      <rect x="646" y="154" width="46" height="17" rx="4" fill="#8CC470"/>
+      <rect x="646" y="193" width="46" height="18" rx="4" fill="#E8A948"/>
+      <rect x="718" y="151" width="38" height="17" rx="4" fill="#6DA654"/>
+      <rect x="718" y="192" width="38" height="18" rx="4" fill="#D95D53"/>
+    </g>
+    <!-- Diagonal glass reflection highlights -->
+    <polygon points="582,145 604,144 585,288 573,287" fill="#FFFFFF" opacity="0.35"/>
+    <polygon points="652,140 676,138 656,294 642,293" fill="#FFFFFF" opacity="0.35"/>
+    <polygon points="722,134 745,132 726,300 713,299" fill="#FFFFFF" opacity="0.35"/>
+    <!-- Lower kickplate -->
+    <polygon points="555,296 768,312 768,358 555,332" fill="#8996A4"/>
+  </g>
+
+  <!-- Floor with Perspective Tile Lines -->
+  <polygon points="0,335 768,332 768,512 0,512" fill="url(#floorGrad)"/>
+  <g stroke="#CFC8BC" stroke-width="1.2" opacity="0.75">
+    <line x1="0" y1="365" x2="768" y2="362"/>
+    <line x1="0" y1="405" x2="768" y2="402"/>
+    <line x1="0" y1="455" x2="768" y2="452"/>
+    <line x1="120" y1="335" x2="30" y2="512"/>
+    <line x1="260" y1="334" x2="210" y2="512"/>
+    <line x1="400" y1="334" x2="395" y2="512"/>
+    <line x1="540" y1="333" x2="600" y2="512"/>
+    <line x1="665" y1="333" x2="765" y2="512"/>
+  </g>
+
+  <!-- ==================== 2. MIDGROUND: WOODEN PRODUCE COUNTER & BINS ==================== -->
+  <!-- Floor Cast Shadow under Counter -->
+  <polygon points="18,478 446,472 478,496 36,506" fill="#9E9484" opacity="0.45" filter="url(#softShadow)"/>
+
+  <!-- Counter Base & Side -->
+  <polygon points="22,330 436,330 436,482 22,492" fill="url(#woodFrontGrad)"/>
+  <polygon points="436,330 482,306 482,456 436,482" fill="url(#woodSideGrad)"/>
+
+  <!-- Counter Top Wooden Deck -->
+  <polygon points="10,322 72,292 482,292 436,330" fill="url(#woodTopGrad)" stroke="#8A5B32" stroke-width="1.5"/>
+  <!-- Front Wooden Counter Trim -->
+  <polygon points="10,322 436,330 436,348 10,342" fill="#B6804D" stroke="#784C26" stroke-width="1.2"/>
+  <polygon points="436,330 482,306 482,322 436,348" fill="#8C5D33" stroke="#633D1C" stroke-width="1.2"/>
+
+  <!-- Wooden Produce Bins on Top Left of Counter -->
+  <!-- Back-Left Bin (Green Apples) -->
+  <g id="top-bin-green-apples">
+    <polygon points="34,308 82,286 196,286 154,312" fill="#8F5E34" stroke="#633E1F" stroke-width="1.5"/>
+    <polygon points="42,305 84,289 186,289 148,308" fill="#5D3A1D"/>
+    <!-- Green apples piled neatly -->
+    <circle cx="72" cy="296" r="11" fill="url(#greenAppleGrad)"/>
+    <circle cx="94" cy="295" r="11.5" fill="url(#greenAppleGrad)"/>
+    <circle cx="117" cy="295" r="11" fill="url(#greenAppleGrad)"/>
+    <circle cx="140" cy="296" r="11.5" fill="url(#greenAppleGrad)"/>
+    <circle cx="162" cy="295" r="10.5" fill="url(#greenAppleGrad)"/>
+    <circle cx="83" cy="287" r="11" fill="url(#greenAppleGrad)"/>
+    <circle cx="106" cy="286" r="11.5" fill="url(#greenAppleGrad)"/>
+    <circle cx="129" cy="287" r="11" fill="url(#greenAppleGrad)"/>
+    <circle cx="151" cy="287" r="10.5" fill="url(#greenAppleGrad)"/>
+    <!-- Front rim of bin -->
+    <polygon points="34,308 154,312 154,324 34,320" fill="#B98451" stroke="#724824" stroke-width="1.2"/>
+  </g>
+
+  <!-- Front-Left Bin (Loose Red Apples) -->
+  <g id="top-bin-red-apples">
+    <polygon points="168,312 208,288 312,288 278,314" fill="#8F5E34" stroke="#633E1F" stroke-width="1.5"/>
+    <polygon points="175,309 210,291 302,291 273,311" fill="#5D3A1D"/>
+    <!-- Red apples in wooden bin -->
+    <circle cx="202" cy="299" r="11.5" fill="url(#redAppleGrad)"/>
+    <circle cx="224" cy="298" r="12" fill="url(#redAppleGrad)"/>
+    <circle cx="247" cy="299" r="11.5" fill="url(#redAppleGrad)"/>
+    <circle cx="270" cy="298" r="11.5" fill="url(#redAppleGrad)"/>
+    <circle cx="213" cy="289" r="11" fill="url(#redAppleGrad)"/>
+    <circle cx="236" cy="288" r="11.5" fill="url(#redAppleGrad)"/>
+    <circle cx="259" cy="289" r="11" fill="url(#redAppleGrad)"/>
+    <circle cx="282" cy="290" r="10.5" fill="url(#redAppleGrad)"/>
+    <!-- Tiny stems on apples -->
+    <g stroke="#4E3119" stroke-width="1.5" stroke-linecap="round">
+      <line x1="213" y1="278" x2="215" y2="274"/>
+      <line x1="236" y1="277" x2="237" y2="273"/>
+      <line x1="259" y1="278" x2="261" y2="274"/>
+    </g>
+    <!-- Front rim of bin -->
+    <polygon points="168,312 278,314 278,326 168,324" fill="#B98451" stroke="#724824" stroke-width="1.2"/>
+  </g>
+
+  <!-- Recessed Lower Counter Alcove for Crates -->
+  <polygon points="44,364 416,364 416,474 44,482" fill="#462C17"/>
+  <polygon points="44,470 416,464 416,474 44,482" fill="#633F20"/>
+
+  <!-- ==================== 3. LOWER CRATES: ORANGES & BANANAS ==================== -->
+  <!-- Left Crate: Bright Oranges -->
+  <g id="crate-oranges">
+    <!-- Crate interior dark backing -->
+    <polygon points="58,382 218,380 226,466 52,472" fill="url(#crateDarkGrad)"/>
+    <!-- Back row of oranges -->
+    <circle cx="84" cy="396" r="17" fill="url(#orangeGrad)"/>
+    <circle cx="115" cy="394" r="17.5" fill="url(#orangeGrad)"/>
+    <circle cx="147" cy="395" r="17" fill="url(#orangeGrad)"/>
+    <circle cx="179" cy="394" r="17.5" fill="url(#orangeGrad)"/>
+    <circle cx="204" cy="397" r="16" fill="url(#orangeGrad)"/>
+    <!-- Middle row of oranges -->
+    <circle cx="76" cy="416" r="17.5" fill="url(#orangeGrad)"/>
+    <circle cx="107" cy="415" r="18" fill="url(#orangeGrad)"/>
+    <circle cx="139" cy="416" r="18" fill="url(#orangeGrad)"/>
+    <circle cx="171" cy="414" r="17.5" fill="url(#orangeGrad)"/>
+    <circle cx="200" cy="417" r="17" fill="url(#orangeGrad)"/>
+    <!-- Front row of oranges -->
+    <circle cx="90" cy="436" r="17.5" fill="url(#orangeGrad)"/>
+    <circle cx="122" cy="435" r="18" fill="url(#orangeGrad)"/>
+    <circle cx="155" cy="436" r="18" fill="url(#orangeGrad)"/>
+    <circle cx="187" cy="434" r="17.5" fill="url(#orangeGrad)"/>
+    <!-- Subtle citrus dimples & tiny green leaf accents -->
+    <g fill="#4E8C31">
+      <ellipse cx="118" cy="380" rx="5" ry="2.5" transform="rotate(-20 118 380)"/>
+      <ellipse cx="176" cy="398" rx="5" ry="2.5" transform="rotate(18 176 398)"/>
+    </g>
+    <!-- Wooden slatted front of crate -->
+    <polygon points="52,438 224,435 225,450 53,454" fill="url(#crateWoodGrad)" stroke="#754C24" stroke-width="1.3"/>
+    <polygon points="53,456 225,453 226,470 52,474" fill="url(#crateWoodGrad)" stroke="#754C24" stroke-width="1.3"/>
+    <!-- Vertical corner posts -->
+    <rect x="52" y="382" width="11" height="92" fill="#BA8852" stroke="#754C24" stroke-width="1.2"/>
+    <rect x="214" y="380" width="11" height="90" fill="#BA8852" stroke="#754C24" stroke-width="1.2"/>
+  </g>
+
+  <!-- Right Crate: Bright Yellow Bananas -->
+  <g id="crate-bananas">
+    <!-- Crate interior dark backing -->
+    <polygon points="238,380 402,378 404,464 236,466" fill="url(#crateDarkGrad)"/>
+    <!-- Back bunch of bananas -->
+    <g stroke="#9B700A" stroke-width="1">
+      <path d="M254,394 C265,382 288,382 302,395 C295,408 272,409 254,394 Z" fill="url(#bananaGrad)"/>
+      <path d="M262,400 C274,388 297,388 310,402 C302,414 279,415 262,400 Z" fill="url(#bananaGrad)"/>
+      <path d="M322,392 C335,380 360,381 374,395 C366,408 340,408 322,392 Z" fill="url(#bananaGrad)"/>
+      <path d="M332,399 C346,387 371,388 384,402 C376,415 350,415 332,399 Z" fill="url(#bananaGrad)"/>
+    </g>
+    <!-- Foreground curved banana bunches -->
+    <g stroke="#8E6508" stroke-width="1.1">
+      <!-- Left cluster -->
+      <path d="M248,416 C262,428 292,426 308,408 C312,414 306,426 290,434 C272,442 251,434 248,416 Z" fill="url(#bananaGrad)"/>
+      <path d="M256,424 C270,436 300,434 316,415 C320,422 314,434 298,442 C280,450 259,442 256,424 Z" fill="url(#bananaGrad)"/>
+      <path d="M265,431 C279,443 309,441 324,423 C328,430 322,442 306,449 C288,456 268,448 265,431 Z" fill="url(#bananaGrad)"/>
+      <!-- Right cluster -->
+      <path d="M318,415 C332,427 362,425 378,407 C382,413 376,425 360,433 C342,441 321,433 318,415 Z" fill="url(#bananaGrad)"/>
+      <path d="M326,423 C340,435 370,433 386,414 C390,421 384,433 368,441 C350,449 329,441 326,423 Z" fill="url(#bananaGrad)"/>
+      <path d="M336,430 C350,442 379,440 394,422 C398,429 392,440 376,448 C358,455 339,447 336,430 Z" fill="url(#bananaGrad)"/>
+    </g>
+    <!-- Banana stem crowns & dark tips -->
+    <g fill="#6E521C">
+      <rect x="303" y="403" width="11" height="8" rx="2" transform="rotate(-24 303 403)"/>
+      <rect x="373" y="402" width="11" height="8" rx="2" transform="rotate(-24 373 402)"/>
+      <circle cx="249" cy="418" r="2.5"/>
+      <circle cx="319" cy="417" r="2.5"/>
+    </g>
+    <!-- Wooden slatted front of crate -->
+    <polygon points="236,435 404,433 404,448 236,450" fill="url(#crateWoodGrad)" stroke="#754C24" stroke-width="1.3"/>
+    <polygon points="236,452 404,450 404,466 236,468" fill="url(#crateWoodGrad)" stroke="#754C24" stroke-width="1.3"/>
+    <!-- Vertical corner posts -->
+    <rect x="236" y="380" width="11" height="88" fill="#BA8852" stroke="#754C24" stroke-width="1.2"/>
+    <rect x="393" y="378" width="11" height="88" fill="#BA8852" stroke="#754C24" stroke-width="1.2"/>
+  </g>
+
+  <!-- ==================== 4. HANGING ELECTRONIC PRODUCE SCALE ==================== -->
+  <g id="hanging-scale">
+    <!-- Ceiling Mounting Pole -->
+    <rect x="364" y="0" width="12" height="106" fill="url(#steelRodGrad)" stroke="#626D7A" stroke-width="1"/>
+    <rect x="352" y="96" width="36" height="10" rx="3" fill="#7D8896" stroke="#535D69" stroke-width="1"/>
+
+    <!-- Scale Housing (Electronic Head + Dial, ZERO text/numbers) -->
+    <rect x="310" y="104" width="120" height="102" rx="14" fill="url(#scaleBodyGrad)" stroke="#7F8C99" stroke-width="2"/>
+    <rect x="318" y="112" width="104" height="86" rx="9" fill="url(#scaleBezelGrad)"/>
+
+    <!-- Upper Analog Dial Face (clean tick marks & needle, NO numbers) -->
+    <circle cx="370" cy="145" r="26" fill="#F8FAFC" stroke="#9AA7B5" stroke-width="2"/>
+    <circle cx="370" cy="145" r="21" fill="none" stroke="#CBD5E1" stroke-width="1"/>
+    <!-- Radial tick marks around dial -->
+    <g stroke="#334155" stroke-width="1.6" stroke-linecap="round">
+      <line x1="370" y1="122" x2="370" y2="127"/>
+      <line x1="382" y1="125" x2="379" y2="129"/>
+      <line x1="390" y1="134" x2="386" y2="136"/>
+      <line x1="393" y1="145" x2="388" y2="145"/>
+      <line x1="390" y1="156" x2="386" y2="154"/>
+      <line x1="358" y1="125" x2="361" y2="129"/>
+      <line x1="350" y1="134" x2="354" y2="136"/>
+      <line x1="347" y1="145" x2="352" y2="145"/>
+      <line x1="350" y1="156" x2="354" y2="154"/>
+    </g>
+    <!-- Red scale pointer needle -->
+    <line x1="370" y1="145" x2="386" y2="132" stroke="#D93829" stroke-width="2.4" stroke-linecap="round"/>
+    <circle cx="370" cy="145" r="3.5" fill="#1E293B"/>
+
+    <!-- Lower Electronic Backlit LCD Bar Display (pure abstract segments, ZERO digits/letters) -->
+    <rect x="330" y="176" width="80" height="16" rx="3" fill="url(#lcdGlowGrad)" stroke="#487570" stroke-width="1.2"/>
+    <rect x="336" y="180" width="12" height="8" rx="1.5" fill="#1E4D48"/>
+    <rect x="351" y="180" width="12" height="8" rx="1.5" fill="#1E4D48"/>
+    <rect x="366" y="180" width="12" height="8" rx="1.5" fill="#1E4D48"/>
+    <rect x="381" y="180" width="12" height="8" rx="1.5" fill="#1E4D48" opacity="0.45"/>
+    <rect x="396" y="180" width="8" height="8" rx="1.5" fill="#1E4D48" opacity="0.22"/>
+
+    <!-- Suspension Rod / Hook below Scale Body -->
+    <rect x="365" y="206" width="10" height="12" rx="2" fill="#7D8896"/>
+    <!-- Left & Right Metal Suspension Chains/Arms to Weighing Pan -->
+    <line x1="330" y1="206" x2="306" y2="278" stroke="#6E7A88" stroke-width="3.2" stroke-linecap="round"/>
+    <line x1="330" y1="206" x2="306" y2="278" stroke="#D8E2EC" stroke-width="1.1" stroke-linecap="round"/>
+    <line x1="410" y1="206" x2="434" y2="278" stroke="#6E7A88" stroke-width="3.2" stroke-linecap="round"/>
+    <line x1="410" y1="206" x2="434" y2="278" stroke="#D8E2EC" stroke-width="1.1" stroke-linecap="round"/>
+
+    <!-- Soft shadow cast by weighing pan onto counter below -->
+    <ellipse cx="370" cy="308" rx="64" ry="8" fill="#5D3A1B" opacity="0.32" filter="url(#softShadow)"/>
+
+    <!-- Metal Weighing Pan (back rim drawn before bag/apples) -->
+    <ellipse cx="370" cy="279" rx="70" ry="13" fill="#B8C3CE" stroke="#7A8694" stroke-width="1.5"/>
+    <ellipse cx="370" cy="278" rx="63" ry="9" fill="#8C97A3"/>
+  </g>
+
+  <!-- ==================== 5. CLEAR BAG OF WHOLE RED APPLES ON PAN ==================== -->
+  <g id="apples-bag-on-pan">
+    <!-- Subtle dark contact shadow inside pan -->
+    <ellipse cx="370" cy="279" rx="44" ry="6" fill="#4E5863" opacity="0.45"/>
+
+    <!-- Whole Red Apples inside clear bag -->
+    <!-- Back row -->
+    <circle cx="352" cy="250" r="14" fill="url(#redAppleGrad)"/>
+    <circle cx="376" cy="246" r="14.5" fill="url(#redAppleGrad)"/>
+    <circle cx="394" cy="256" r="13.5" fill="url(#redAppleGrad)"/>
+    <!-- Front/bottom row -->
+    <circle cx="344" cy="267" r="14.5" fill="url(#redAppleGrad)"/>
+    <circle cx="368" cy="268" r="15" fill="url(#redAppleGrad)"/>
+    <circle cx="392" cy="268" r="14" fill="url(#redAppleGrad)"/>
+    <!-- Top apple inside gathered neck -->
+    <circle cx="365" cy="236" r="13" fill="url(#redAppleGrad)"/>
+
+    <!-- Whole apple stems & glossy highlights -->
+    <g stroke="#4A2A14" stroke-width="1.5" stroke-linecap="round">
+      <line x1="365" y1="223" x2="367" y2="219"/>
+      <line x1="344" y1="253" x2="345" y2="249"/>
+      <line x1="368" y1="254" x2="370" y2="250"/>
+    </g>
+    <g fill="#FFFFFF" opacity="0.42">
+      <ellipse cx="339" cy="261" rx="3.2" ry="5.5" transform="rotate(-20 339 261)"/>
+      <ellipse cx="362" cy="262" rx="3.5" ry="5.8" transform="rotate(-20 362 262)"/>
+      <ellipse cx="387" cy="263" rx="3" ry="5" transform="rotate(-15 387 263)"/>
+      <ellipse cx="360" cy="231" rx="2.8" ry="4.5" transform="rotate(-15 360 231)"/>
+    </g>
+
+    <!-- Clear Translucent Produce Bag Overlay + Gathered Top Twist -->
+    <path d="M358,207 C363,204 374,204 379,207 L375,221 C393,228 408,244 410,266 C411,277 398,283 370,283 C341,283 328,277 328,266 C329,244 344,228 362,221 Z"
+          fill="url(#bagSheenGrad)" stroke="#C2DCEB" stroke-width="1.6"/>
+    <!-- Bag top ruffle / gathered handles -->
+    <path d="M355,204 C360,196 368,197 370,206 C373,197 381,197 384,205 C380,213 376,216 374,220 L363,220 C360,215 357,210 355,204 Z"
+          fill="#F4FAFF" fill-opacity="0.58" stroke="#BDD8E8" stroke-width="1.3"/>
+    <!-- Plastic crinkle highlight lines -->
+    <path d="M342,238 C336,249 336,262 340,272" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" opacity="0.65"/>
+    <path d="M396,238 C402,248 403,260 399,270" fill="none" stroke="#FFFFFF" stroke-width="1.5" stroke-linecap="round" opacity="0.55"/>
+    <path d="M356,225 C362,230 374,230 381,225" fill="none" stroke="#FFFFFF" stroke-width="1.4" opacity="0.65"/>
+  </g>
+
+  <!-- Metal Pan Front Bowl & Lip (drawn over bottom of bag so bag sits inside pan) -->
+  <path d="M300,279 C300,295 331,302 370,302 C409,302 440,295 440,279 L433,281 C426,289 401,292 370,292 C339,292 314,289 307,281 Z"
+        fill="url(#panGrad)" stroke="#6C7885" stroke-width="1.3"/>
+  <path d="M300,279 C310,289 337,292 370,292 C403,292 430,289 440,279"
+        fill="none" stroke="url(#panRimGrad)" stroke-width="2.5"/>
+
+  <!-- ==================== 6. FEMALE SHOPPER IN BEIGE COAT (ALONE) ==================== -->
+  <g id="female-shopper">
+    <!-- Shopper Floor Shadow -->
+    <ellipse cx="536" cy="492" rx="68" ry="11" fill="#8C8375" opacity="0.48" filter="url(#softShadow)"/>
+
+    <!-- Far (Right) Arm reaching across to hold the gathered top neck of the apple bag -->
+    <path d="M510,212 C474,218 432,216 382,208 L379,224 C432,233 478,236 516,232 Z"
+          fill="#BFA889" stroke="#8F785A" stroke-width="1.2"/>
+    <!-- Far Hand holding the gathered top of the clear apple bag -->
+    <path d="M382,208 C372,205 361,208 358,214 C357,220 367,224 380,223 Z"
+          fill="url(#skinGrad)" stroke="#B07A5B" stroke-width="1"/>
+    <path d="M376,207 C368,203 361,205 360,209 C362,212 370,213 378,212 Z"
+          fill="#F1C3A6" stroke="#B07A5B" stroke-width="0.9"/>
+
+    <!-- Legs & Dark Trousers -->
+    <!-- Left leg (front) -->
+    <path d="M510,368 L502,462 L526,464 L536,370 Z" fill="url(#trousersGrad)"/>
+    <!-- Right leg (slightly back) -->
+    <path d="M542,368 L546,460 L570,460 L566,368 Z" fill="#1F2730"/>
+
+    <!-- Ankle Boots -->
+    <!-- Left boot -->
+    <path d="M500,460 L526,462 L527,484 C527,489 520,491 505,491 C489,491 482,488 483,482 C484,477 494,473 500,460 Z"
+          fill="url(#bootGrad)" stroke="#2E1B12" stroke-width="1.2"/>
+    <!-- Right boot -->
+    <path d="M546,458 L571,458 L573,481 C573,486 565,488 548,488 C533,488 527,485 529,479 C531,474 541,470 546,458 Z"
+          fill="#4A2E20" stroke="#2E1B12" stroke-width="1.2"/>
+
+    <!-- Beige Knee-Length Coat Torso & Skirt -->
+    <path d="M502,202 C518,194 552,194 568,204 C578,236 584,304 590,382 C568,392 518,394 494,382 C498,312 496,248 502,202 Z"
+          fill="url(#coatFrontGrad)" stroke="#9B8263" stroke-width="1.5"/>
+
+    <!-- Coat Lapels & Vertical Seam -->
+    <path d="M518,198 L508,246 L522,254 L532,202 Z" fill="#E6D6BE" stroke="#9B8263" stroke-width="1.1"/>
+    <path d="M544,200 L540,254 L554,244 L556,202 Z" fill="#DFCBB0" stroke="#9B8263" stroke-width="1.1"/>
+    <line x1="522" y1="254" x2="518" y2="386" stroke="#9E8565" stroke-width="1.4"/>
+
+    <!-- Coat Waist Belt & Knot -->
+    <path d="M498,274 C524,282 558,281 580,272 L581,283 C558,292 524,293 497,285 Z"
+          fill="url(#coatShadowGrad)" stroke="#8B7253" stroke-width="1.1"/>
+    <rect x="524" y="274" width="12" height="12" rx="3" fill="#B59B79" stroke="#7A6245" stroke-width="1"/>
+    <!-- Coat buttons -->
+    <circle cx="526" cy="306" r="2.8" fill="#7E6447"/>
+    <circle cx="525" cy="332" r="2.8" fill="#7E6447"/>
+
+    <!-- Neck & Head (looking attentively upward-left at the scale dial/display) -->
+    <path d="M524,182 L546,184 L544,204 C536,207 528,206 522,201 Z" fill="url(#skinGrad)"/>
+    <!-- Head & Facial Profile tilted slightly up-left toward (370, 155) -->
+    <path d="M506,158 C505,141 519,130 537,131 C555,132 563,147 558,166 C554,181 540,188 525,187 C515,186 508,179 506,170 L501,166 L506,161 Z"
+          fill="url(#skinGrad)" stroke="#BF8B6C" stroke-width="1.1"/>
+    <!-- Subtle ear -->
+    <ellipse cx="539" cy="162" rx="4" ry="6" fill="#E3AE8E" stroke="#BE8869" stroke-width="0.9"/>
+    <!-- Attentive eye looking up-left toward scale -->
+    <path d="M512,155 C516,153 520,153 523,155" fill="none" stroke="#3D271E" stroke-width="1.6" stroke-linecap="round"/>
+    <circle cx="515" cy="157" r="2" fill="#2A1A13"/>
+    <!-- Subtle eyebrow & gentle lips -->
+    <path d="M511,149 C515,147 521,147 524,149" fill="none" stroke="#472E23" stroke-width="1.5" stroke-linecap="round"/>
+    <path d="M508,175 C512,176 515,176 517,175" fill="none" stroke="#B4725C" stroke-width="1.5" stroke-linecap="round"/>
+
+    <!-- Hair (neat dark brown hair + low bun at back) -->
+    <path d="M506,150 C505,134 522,123 544,126 C562,129 569,146 564,166 C559,176 551,180 544,177 C546,168 545,157 539,152 C531,146 518,145 506,150 Z"
+          fill="url(#hairGrad)"/>
+    <!-- Low chignon / bun -->
+    <ellipse cx="566" cy="166" rx="10" ry="12" fill="url(#hairGrad)"/>
+    <path d="M524,132 C538,131 552,138 557,151" fill="none" stroke="#6B4D40" stroke-width="1.4" opacity="0.65"/>
+
+    <!-- Near (Left) Arm reaching forward-left to place/steady the bag on the metal pan -->
+    <path d="M548,214 C562,218 567,232 554,248 C535,264 472,265 414,257 L414,273 C476,282 544,282 567,258 C578,244 574,218 558,209 Z"
+          fill="url(#coatSleeveGrad)" stroke="#9B8263" stroke-width="1.4"/>
+    <!-- Sleeve cuff fold -->
+    <path d="M417,256 L416,274" stroke="#8C7354" stroke-width="2"/>
+    <!-- Near Hand gripping/placing right side of apple bag onto weighing pan -->
+    <path d="M415,258 C406,257 397,261 395,266 C394,272 403,275 415,273 Z"
+          fill="url(#skinGrad)" stroke="#B07A5B" stroke-width="1.1"/>
+    <!-- Thumb resting gently along bag -->
+    <path d="M412,258 C404,253 398,255 397,259 C398,262 406,263 413,262 Z"
+          fill="#F1C3A6" stroke="#B07A5B" stroke-width="0.9"/>
+  </g>
+</svg>

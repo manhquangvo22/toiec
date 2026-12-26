@@ -1,0 +1,1732 @@
+{
+  "schema_version": 1,
+  "id": "ets2023_t10_listening",
+  "title": "ETS 2023 — Test 10 (Listening Part 2–4)",
+  "category": "Kho đề ETS 2023",
+  "source": "TRỌN BỘ ĐỀ ETS 2023/ETS 2023 Transcript LC.pdf (Test 10)",
+  "intro_md": "Bộ đề Nghe chuẩn ETS 2023 Test 10 (91 câu · Part 2: 25 câu, Part 3: 36 câu, Part 4: 30 câu). Đáp án khóa 100% theo bảng Answer Key gốc ETS 2023 kèm transcript tiếng Anh chuẩn và giải thích chi tiết tiếng Việt.",
+  "sections": [
+    {
+      "title": "Part 2 — Question-Response (Hỏi – Đáp) (Câu 7–31)",
+      "part_hint": "Part 2",
+      "questions": [
+        {
+          "local_num": 7,
+          "qid": "ETS23_T10_Q007",
+          "part": "Part 2",
+          "stem": "Which theater did you go to?",
+          "options": {
+            "A": "No, it wasn't.",
+            "B": "The one on Oak Ridge Road.",
+            "C": "At six o'clock."
+          },
+          "context_md": "",
+          "correct": "B",
+          "answer_text": "The one on Oak Ridge Road.",
+          "dang_cau": "Câu hỏi Which (Part 2)",
+          "explanation_md": "- **Dịch nghĩa:** Bạn đã đến rạp chiếu phim nào? — (B) Cái ở đường Oak Ridge.\n- **Giải thích:** Câu hỏi dùng \"Which theater\" để hỏi địa điểm/rạp cụ thể, phương án B trả lời trực tiếp rạp ở đường Oak Ridge (\"The one on Oak Ridge Road.\").\n- **Loại trừ:** (A) trả lời Yes/No không phù hợp với câu hỏi Wh-; (C) trả lời thời gian (\"At six o'clock.\") thay vì địa điểm.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2023_T10"
+        },
+        {
+          "local_num": 8,
+          "qid": "ETS23_T10_Q008",
+          "part": "Part 2",
+          "stem": "What's the last day to complete the survey?",
+          "options": {
+            "A": "The customer service number.",
+            "B": "We have a new supplier.",
+            "C": "Wednesday."
+          },
+          "context_md": "",
+          "correct": "C",
+          "answer_text": "Wednesday.",
+          "dang_cau": "Câu hỏi What (Part 2)",
+          "explanation_md": "- **Dịch nghĩa:** Ngày cuối cùng để hoàn thành khảo sát là khi nào? — (C) Thứ Tư.\n- **Giải thích:** Câu hỏi \"What's the last day\" hỏi mốc thời gian hạn chót, phương án C nêu đúng ngày trong tuần (\"Wednesday.\").\n- **Loại trừ:** (A) bẫy từ liên quan (\"survey\" - \"customer service\") và trả lời về số điện thoại; (B) không liên quan đến thời hạn khảo sát.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2023_T10"
+        },
+        {
+          "local_num": 9,
+          "qid": "ETS23_T10_Q009",
+          "part": "Part 2",
+          "stem": "When are you planning to move out of your apartment?",
+          "options": {
+            "A": "Move it to the right, please.",
+            "B": "At the end of next month.",
+            "C": "Here's the floor plan."
+          },
+          "context_md": "",
+          "correct": "B",
+          "answer_text": "At the end of next month.",
+          "dang_cau": "Câu hỏi When (Part 2)",
+          "explanation_md": "- **Dịch nghĩa:** Khi nào bạn định chuyển ra khỏi căn hộ của mình? — (B) Vào cuối tháng tới.\n- **Giải thích:** Câu hỏi \"When\" hỏi thời điểm chuyển đi, phương án B đưa ra mốc thời gian cụ thể (\"At the end of next month.\").\n- **Loại trừ:** (A) lặp lại từ \"move\"; (C) dùng từ cùng gốc \"plan\" với \"planning\" trong câu hỏi.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2023_T10"
+        },
+        {
+          "local_num": 10,
+          "qid": "ETS23_T10_Q010",
+          "part": "Part 2",
+          "stem": "When does the show begin?",
+          "options": {
+            "A": "Yes, I showed her already.",
+            "B": "In the third row.",
+            "C": "It starts in an hour."
+          },
+          "context_md": "",
+          "correct": "C",
+          "answer_text": "It starts in an hour.",
+          "dang_cau": "Câu hỏi When (Part 2)",
+          "explanation_md": "- **Dịch nghĩa:** Chương trình bắt đầu khi nào? — (C) Một tiếng nữa sẽ bắt đầu.\n- **Giải thích:** Câu hỏi \"When\" hỏi thời gian bắt đầu chương trình, phương án C trả lời chính xác khoảng thời gian (\"It starts in an hour.\").\n- **Loại trừ:** (A) trả lời Yes/No không phù hợp với câu hỏi When và dùng từ gần âm/liên quan \"showed\"; (B) chỉ vị trí hàng ghế (\"In the third row.\") liên tưởng từ \"show\".",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2023_T10"
+        },
+        {
+          "local_num": 11,
+          "qid": "ETS23_T10_Q011",
+          "part": "Part 2",
+          "stem": "Who will be leading the new team?",
+          "options": {
+            "A": "Thomas has been selected.",
+            "B": "The news release.",
+            "C": "A brand-new screen."
+          },
+          "context_md": "",
+          "correct": "A",
+          "answer_text": "Thomas has been selected.",
+          "dang_cau": "Câu hỏi Who (Part 2)",
+          "explanation_md": "- **Dịch nghĩa:** Ai sẽ dẫn dắt nhóm mới? — (A) Thomas đã được chọn rồi.\n- **Giải thích:** Câu hỏi \"Who\" hỏi người phụ trách, phương án A nêu tên người được chọn (\"Thomas has been selected.\").\n- **Loại trừ:** (B) bẫy phát âm gần giống \"new\" - \"news\"; (C) lặp lại từ \"new\" (\"brand-new\").",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2023_T10"
+        },
+        {
+          "local_num": 12,
+          "qid": "ETS23_T10_Q012",
+          "part": "Part 2",
+          "stem": "Why was your flight delayed?",
+          "options": {
+            "A": "Because there was bad weather.",
+            "B": "We can reschedule the electrician's visit.",
+            "C": "At the municipal airport."
+          },
+          "context_md": "",
+          "correct": "A",
+          "answer_text": "Because there was bad weather.",
+          "dang_cau": "Câu hỏi Why (Part 2)",
+          "explanation_md": "- **Dịch nghĩa:** Tại sao chuyến bay của bạn bị hoãn? — (A) Vì thời tiết xấu.\n- **Giải thích:** Câu hỏi \"Why\" hỏi lý do chuyến bay bị hoãn, phương án A đưa ra nguyên nhân trực tiếp (\"Because there was bad weather.\").\n- **Loại trừ:** (B) bẫy từ liên quan \"delayed\" - \"reschedule\"; (C) trả lời địa điểm liên tưởng từ \"flight\" (\"airport\").",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2023_T10"
+        },
+        {
+          "local_num": 13,
+          "qid": "ETS23_T10_Q013",
+          "part": "Part 2",
+          "stem": "Where are you planning to open your next store?",
+          "options": {
+            "A": "Next January.",
+            "B": "Yes, in the floor plans.",
+            "C": "Near the city center."
+          },
+          "context_md": "",
+          "correct": "C",
+          "answer_text": "Near the city center.",
+          "dang_cau": "Câu hỏi Where (Part 2)",
+          "explanation_md": "- **Dịch nghĩa:** Bạn định mở cửa hàng tiếp theo ở đâu? — (C) Gần trung tâm thành phố.\n- **Giải thích:** Câu hỏi \"Where\" hỏi địa điểm mở cửa hàng, phương án C trả lời vị trí chính xác (\"Near the city center.\").\n- **Loại trừ:** (A) trả lời thời gian và lặp lại từ \"next\"; (B) trả lời Yes/No không phù hợp với câu hỏi Where.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2023_T10"
+        },
+        {
+          "local_num": 14,
+          "qid": "ETS23_T10_Q014",
+          "part": "Part 2",
+          "stem": "Who designed the uniforms?",
+          "options": {
+            "A": "You can sign in here.",
+            "B": "Yes, we wear them for work.",
+            "C": "A company in Chicago."
+          },
+          "context_md": "",
+          "correct": "C",
+          "answer_text": "A company in Chicago.",
+          "dang_cau": "Câu hỏi Who (Part 2)",
+          "explanation_md": "- **Dịch nghĩa:** Ai đã thiết kế đồng phục vậy? — (C) Một công ty ở Chicago.\n- **Giải thích:** Câu hỏi \"Who\" hỏi người hoặc đơn vị thực hiện, phương án C trả lời tên tổ chức thực hiện (\"A company in Chicago.\").\n- **Loại trừ:** (A) bẫy phát âm gần giống \"designed\" - \"sign\"; (B) trả lời Yes/No không phù hợp với câu hỏi Who.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2023_T10"
+        },
+        {
+          "local_num": 15,
+          "qid": "ETS23_T10_Q015",
+          "part": "Part 2",
+          "stem": "I recommend the vegetarian dinner special.",
+          "options": {
+            "A": "OK, I'll have that.",
+            "B": "Two bags of limes.",
+            "C": "Right by the elevator."
+          },
+          "context_md": "",
+          "correct": "A",
+          "answer_text": "OK, I'll have that.",
+          "dang_cau": "Câu trần thuật (Part 2)",
+          "explanation_md": "- **Dịch nghĩa:** Tôi gợi ý món bữa tối đặc biệt dành cho người ăn chay. — (A) Được, tôi sẽ gọi món đó.\n- **Giải thích:** Trước lời gợi ý món ăn, phương án A đồng ý và chấp nhận lựa chọn (\"OK, I'll have that.\").\n- **Loại trừ:** (B) bẫy từ liên quan bữa ăn (\"limes\"); (C) trả lời vị trí không phù hợp với câu gợi ý.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2023_T10"
+        },
+        {
+          "local_num": 16,
+          "qid": "ETS23_T10_Q016",
+          "part": "Part 2",
+          "stem": "How will we get this order filled in time?",
+          "options": {
+            "A": "Would you like soup or salad?",
+            "B": "Maria goes there, too.",
+            "C": "We'll have to work extra hours."
+          },
+          "context_md": "",
+          "correct": "C",
+          "answer_text": "We'll have to work extra hours.",
+          "dang_cau": "Câu hỏi How (Part 2)",
+          "explanation_md": "- **Dịch nghĩa:** Làm thế nào chúng ta có thể hoàn thành đơn hàng này đúng hạn? — (C) Chúng ta sẽ phải làm thêm giờ.\n- **Giải thích:** Câu hỏi \"How\" hỏi cách thức giải quyết để kịp tiến độ, phương án C đề xuất giải pháp cụ thể (\"We'll have to work extra hours.\").\n- **Loại trừ:** (A) bẫy nghĩa khác của \"order\" (gọi món: \"soup or salad\"); (B) trả lời như cho câu hỏi Who/Where, không liên quan.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2023_T10"
+        },
+        {
+          "local_num": 17,
+          "qid": "ETS23_T10_Q017",
+          "part": "Part 2",
+          "stem": "Do you have the gate code, or should I look it up?",
+          "options": {
+            "A": "It was recently painted.",
+            "B": "I have the number.",
+            "C": "A two-year lease."
+          },
+          "context_md": "",
+          "correct": "B",
+          "answer_text": "I have the number.",
+          "dang_cau": "Câu hỏi lựa chọn (Part 2)",
+          "explanation_md": "- **Dịch nghĩa:** Bạn có mã cổng không, hay để tôi tra cứu? — (B) Tôi có số đó.\n- **Giải thích:** Câu hỏi lựa chọn hỏi người nghe đã có mã chưa hay cần người nói tra giúp, phương án B chọn vế thứ nhất và khẳng định mình có (\"I have the number.\").\n- **Loại trừ:** (A) và (C) đều không liên quan đến việc có hay tra cứu mã cổng.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2023_T10"
+        },
+        {
+          "local_num": 18,
+          "qid": "ETS23_T10_Q018",
+          "part": "Part 2",
+          "stem": "Should we visit the warehouse this week or next week?",
+          "options": {
+            "A": "I'll be at corporate headquarters next week.",
+            "B": "Wow, that's a lot of space!",
+            "C": "A visitor's pass."
+          },
+          "context_md": "",
+          "correct": "A",
+          "answer_text": "I'll be at corporate headquarters next week.",
+          "dang_cau": "Câu hỏi lựa chọn (Part 2)",
+          "explanation_md": "- **Dịch nghĩa:** Chúng ta nên đến thăm nhà kho tuần này hay tuần sau? — (A) Tuần sau tôi sẽ ở trụ sở chính của công ty.\n- **Giải thích:** Trước câu hỏi chọn thời điểm đi nhà kho, phương án A trả lời gián tiếp rằng tuần sau bận ở trụ sở chính (\"I'll be at corporate headquarters next week.\"), ngụ ý nên đi tuần này.\n- **Loại trừ:** (B) bẫy từ liên quan đến nhà kho (\"space\"); (C) dùng từ cùng gốc \"visitor\" với \"visit\" trong câu hỏi.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2023_T10"
+        },
+        {
+          "local_num": 19,
+          "qid": "ETS23_T10_Q019",
+          "part": "Part 2",
+          "stem": "Don't you want to come to the employee luncheon?",
+          "options": {
+            "A": "Yes, I'm looking forward to it.",
+            "B": "The largest conference room.",
+            "C": "A variety of sandwiches."
+          },
+          "context_md": "",
+          "correct": "A",
+          "answer_text": "Yes, I'm looking forward to it.",
+          "dang_cau": "Câu hỏi phủ định (Part 2)",
+          "explanation_md": "- **Dịch nghĩa:** Bạn không muốn đến bữa tiệc trưa của nhân viên sao? — (A) Có chứ, tôi đang rất mong chờ đây.\n- **Giải thích:** Trước câu hỏi phủ định xác nhận mong muốn tham dự, phương án A xác nhận có và bày tỏ sự hào hứng (\"Yes, I'm looking forward to it.\").\n- **Loại trừ:** (B) bẫy liên tưởng từ \"employee\" (\"conference room\"); (C) bẫy liên tưởng từ \"luncheon\" (\"sandwiches\").",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2023_T10"
+        },
+        {
+          "local_num": 20,
+          "qid": "ETS23_T10_Q020",
+          "part": "Part 2",
+          "stem": "Could you recommend a local hair salon?",
+          "options": {
+            "A": "I'll need your receipt to process the refund.",
+            "B": "Yes, the weather's supposed to be nice all week.",
+            "C": "There's a good stylist on Fourteenth Street."
+          },
+          "context_md": "",
+          "correct": "C",
+          "answer_text": "There's a good stylist on Fourteenth Street.",
+          "dang_cau": "Câu yêu cầu/đề nghị (Part 2)",
+          "explanation_md": "- **Dịch nghĩa:** Bạn có thể giới thiệu một tiệm làm tóc gần đây không? — (C) Có một thợ làm tóc giỏi ở phố 14 đấy.\n- **Giải thích:** Đáp lại lời nhờ gợi ý tiệm làm tóc (\"recommend a local hair salon\"), (C) cung cấp địa điểm có thợ giỏi (\"There's a good stylist on Fourteenth Street.\").\n- **Loại trừ:** (A) nói về biên lai hoàn tiền và (B) nói về thời tiết, đều không liên quan đến câu hỏi.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2023_T10"
+        },
+        {
+          "local_num": 21,
+          "qid": "ETS23_T10_Q021",
+          "part": "Part 2",
+          "stem": "I have some documents here for you to sign.",
+          "options": {
+            "A": "It's at four tomorrow.",
+            "B": "I like the design too.",
+            "C": "All right, let me take a look."
+          },
+          "context_md": "",
+          "correct": "C",
+          "answer_text": "All right, let me take a look.",
+          "dang_cau": "Câu trần thuật (Part 2)",
+          "explanation_md": "- **Dịch nghĩa:** Tôi có một số tài liệu ở đây để bạn ký. — (C) Được rồi, để tôi xem qua.\n- **Giải thích:** Trước câu trần thuật báo có tài liệu cần ký (\"some documents here for you to sign\"), (C) đồng ý và bảo sẽ xem qua (\"All right, let me take a look.\").\n- **Loại trừ:** (A) bẫy đồng âm \"for\" / \"four\"; (B) bẫy âm tương tự \"sign\" / \"design\".",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2023_T10"
+        },
+        {
+          "local_num": 22,
+          "qid": "ETS23_T10_Q022",
+          "part": "Part 2",
+          "stem": "Are you planning to dine in, or would you like to take your food with you?",
+          "options": {
+            "A": "Yes, it was delicious.",
+            "B": "Just a little late.",
+            "C": "I should probably get back to the office."
+          },
+          "context_md": "",
+          "correct": "C",
+          "answer_text": "I should probably get back to the office.",
+          "dang_cau": "Câu hỏi lựa chọn (Part 2)",
+          "explanation_md": "- **Dịch nghĩa:** Bạn định ăn tại quán hay muốn mang đồ ăn theo? — (C) Có lẽ tôi nên quay lại văn phòng.\n- **Giải thích:** Câu hỏi lựa chọn ăn tại chỗ hay mang đi (\"dine in, or ... take your food with you\"), (C) trả lời gián tiếp là phải về văn phòng (\"get back to the office\"), ngụ ý mang đi.\n- **Loại trừ:** (A) dùng \"Yes\" nên sai với câu hỏi lựa chọn; (B) liên tưởng từ \"food\" sang \"just a little\" nhưng lệch nghĩa (\"muộn một chút\").",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2023_T10"
+        },
+        {
+          "local_num": 23,
+          "qid": "ETS23_T10_Q023",
+          "part": "Part 2",
+          "stem": "Is this carpet the right size for the room?",
+          "options": {
+            "A": "I'll turn it off when I'm finished.",
+            "B": "I measured it three times.",
+            "C": "The warehouse is on River Street."
+          },
+          "context_md": "",
+          "correct": "B",
+          "answer_text": "I measured it three times.",
+          "dang_cau": "Câu hỏi Yes/No (Part 2)",
+          "explanation_md": "- **Dịch nghĩa:** Tấm thảm này có đúng kích thước cho căn phòng không? — (B) Tôi đã đo nó ba lần rồi.\n- **Giải thích:** Câu hỏi về kích thước thảm (\"right size for the room\"), (B) khẳng định gián tiếp bằng việc đã đo kỹ ba lần (\"I measured it three times.\").\n- **Loại trừ:** (A) nói \"turn it off\" không hợp với tấm thảm; (C) trả lời địa điểm (dùng cho câu hỏi Where).",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2023_T10"
+        },
+        {
+          "local_num": 24,
+          "qid": "ETS23_T10_Q024",
+          "part": "Part 2",
+          "stem": "You're aware that it's been six months since we've done inventory, aren't you?",
+          "options": {
+            "A": "Can you introduce me to Victoria?",
+            "B": "That bottle goes on the top shelf.",
+            "C": "Yes, we're doing it once a year now."
+          },
+          "context_md": "",
+          "correct": "C",
+          "answer_text": "Yes, we're doing it once a year now.",
+          "dang_cau": "Câu hỏi đuôi (Part 2)",
+          "explanation_md": "- **Dịch nghĩa:** Bạn biết là đã sáu tháng kể từ lần cuối chúng ta kiểm kê hàng tồn kho rồi phải không? — (C) Vâng, bây giờ chúng tôi làm mỗi năm một lần.\n- **Giải thích:** Câu hỏi xác nhận đã sáu tháng chưa kiểm kê (\"six months since we've done inventory\"), (C) xác nhận \"Yes\" và bổ sung lịch kiểm kê hiện tại là mỗi năm một lần (\"once a year now\").\n- **Loại trừ:** (A) bẫy phát âm gần giống \"inventory\" / \"Victoria\"; (B) bẫy liên tưởng từ \"inventory\" sang \"shelf\" (kệ hàng).",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2023_T10"
+        },
+        {
+          "local_num": 25,
+          "qid": "ETS23_T10_Q025",
+          "part": "Part 2",
+          "stem": "I need to know who's attending the exposition.",
+          "options": {
+            "A": "Try turning the valve to the left.",
+            "B": "Registrations aren't due until Friday.",
+            "C": "There are samples at booth 215."
+          },
+          "context_md": "",
+          "correct": "B",
+          "answer_text": "Registrations aren't due until Friday.",
+          "dang_cau": "Câu trần thuật (Part 2)",
+          "explanation_md": "- **Dịch nghĩa:** Tôi cần biết những ai sẽ tham dự triển lãm. — (B) Hạn đăng ký đến thứ Sáu mới hết.\n- **Giải thích:** Trước yêu cầu biết danh sách người tham dự (\"who's attending the exposition\"), (B) phản hồi gián tiếp rằng hạn đăng ký chưa kết thúc (\"Registrations aren't due until Friday.\") nên chưa có danh sách chốt.\n- **Loại trừ:** (A) không liên quan ngữ cảnh; (C) bẫy liên tưởng từ \"exposition\" (triển lãm) sang \"booth\" (gian hàng).",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2023_T10"
+        },
+        {
+          "local_num": 26,
+          "qid": "ETS23_T10_Q026",
+          "part": "Part 2",
+          "stem": "This computer is becoming quite slow.",
+          "options": {
+            "A": "Please slow down.",
+            "B": "A computer company.",
+            "C": "Here, you can use mine."
+          },
+          "context_md": "",
+          "correct": "C",
+          "answer_text": "Here, you can use mine.",
+          "dang_cau": "Câu trần thuật (Part 2)",
+          "explanation_md": "- **Dịch nghĩa:** Chiếc máy tính này đang trở nên khá chậm. — (C) Đây, bạn có thể dùng máy của tôi.\n- **Giải thích:** Khi nghe phàn nàn máy tính chậm (\"becoming quite slow\"), (C) đưa ra giải pháp cho mượn máy (\"Here, you can use mine.\").\n- **Loại trừ:** (A) lặp từ \"slow\"; (B) lặp từ \"computer\" nhưng trả lời sai nghĩa (\"Một công ty máy tính\").",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2023_T10"
+        },
+        {
+          "local_num": 27,
+          "qid": "ETS23_T10_Q027",
+          "part": "Part 2",
+          "stem": "Do you know if these towels are 100 percent cotton?",
+          "options": {
+            "A": "These T-shirts should be folded for display.",
+            "B": "Production increased by 80 percent.",
+            "C": "There should be a label stitched on the edge."
+          },
+          "context_md": "",
+          "correct": "C",
+          "answer_text": "There should be a label stitched on the edge.",
+          "dang_cau": "Câu hỏi Yes/No (Part 2)",
+          "explanation_md": "- **Dịch nghĩa:** Bạn có biết những chiếc khăn này có phải 100% cotton không? — (C) Chắc có nhãn được khâu ở mép khăn đấy.\n- **Giải thích:** Trước câu hỏi liệu khăn có phải 100% cotton (\"100 percent cotton\"), (C) gợi ý gián tiếp cách kiểm tra qua nhãn khâu ở mép (\"a label stitched on the edge\").\n- **Loại trừ:** (A) lặp từ \"these\" và nói về áo thun; (B) lặp từ \"percent\" nhưng nói về sản lượng.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2023_T10"
+        },
+        {
+          "local_num": 28,
+          "qid": "ETS23_T10_Q028",
+          "part": "Part 2",
+          "stem": "Shouldn't you send these manuscripts to your editor?",
+          "options": {
+            "A": "Four hundred pages.",
+            "B": "I already e-mailed them to her.",
+            "C": "I should've brought my umbrella."
+          },
+          "context_md": "",
+          "correct": "B",
+          "answer_text": "I already e-mailed them to her.",
+          "dang_cau": "Câu hỏi phủ định (Part 2)",
+          "explanation_md": "- **Dịch nghĩa:** Lẽ ra bạn nên gửi những bản thảo này cho biên tập viên của bạn chứ? — (B) Tôi đã gửi email cho cô ấy rồi.\n- **Giải thích:** Trước câu hỏi nhắc gửi bản thảo (\"send these manuscripts to your editor\"), (B) trả lời rằng đã gửi qua email trước đó (\"I already e-mailed them to her.\").\n- **Loại trừ:** (A) liên tưởng từ \"manuscripts\" sang \"Four hundred pages\"; (C) lặp từ \"should\".",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2023_T10"
+        },
+        {
+          "local_num": 29,
+          "qid": "ETS23_T10_Q029",
+          "part": "Part 2",
+          "stem": "I don't think Mr. Chen is back from his business trip yet.",
+          "options": {
+            "A": "Yes, the waiting room is upstairs.",
+            "B": "I thought check-out time was at noon.",
+            "C": "I saw him just yesterday at the supermarket."
+          },
+          "context_md": "",
+          "correct": "C",
+          "answer_text": "I saw him just yesterday at the supermarket.",
+          "dang_cau": "Câu trần thuật (Part 2)",
+          "explanation_md": "- **Dịch nghĩa:** Tôi không nghĩ ông Chen đã đi công tác về đâu. — (C) Mới hôm qua tôi thấy ông ấy ở siêu thị mà.\n- **Giải thích:** Trước nhận định ông Chen chưa về (\"I don't think Mr. Chen is back\"), (C) phản hồi gián tiếp rằng ông ấy đã về vì mới gặp ở siêu thị hôm qua (\"I saw him just yesterday at the supermarket.\").\n- **Loại trừ:** (A) bẫy phát âm gần giống \"yet\" / \"Yes\"; (B) liên tưởng từ \"business trip\" sang \"check-out time\" (giờ trả phòng).",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2023_T10"
+        },
+        {
+          "local_num": 30,
+          "qid": "ETS23_T10_Q030",
+          "part": "Part 2",
+          "stem": "Where is Barbara's office?",
+          "options": {
+            "A": "Some office supplies, please.",
+            "B": "Oh, the sales team moved downstairs.",
+            "C": "A recent city election."
+          },
+          "context_md": "",
+          "correct": "B",
+          "answer_text": "Oh, the sales team moved downstairs.",
+          "dang_cau": "Câu hỏi Where (Part 2)",
+          "explanation_md": "- **Dịch nghĩa:** Văn phòng của Barbara ở đâu? — (B) Ồ, đội kinh doanh đã chuyển xuống tầng dưới rồi.\n- **Giải thích:** Trả lời câu hỏi vị trí (\"Where is Barbara's office?\"), (B) cho biết vị trí gián tiếp qua việc đội kinh doanh đã dời xuống tầng dưới (\"moved downstairs\").\n- **Loại trừ:** (A) lặp từ \"office\" nhưng nói về văn phòng phẩm; (C) nói về cuộc bầu cử thành phố, không đúng câu hỏi Where.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2023_T10"
+        },
+        {
+          "local_num": 31,
+          "qid": "ETS23_T10_Q031",
+          "part": "Part 2",
+          "stem": "The stage entrance to the theater was moved to Fourteenth Street, wasn't it?",
+          "options": {
+            "A": "Oh, I really like that director's work.",
+            "B": "Sure, I can hand out the programs.",
+            "C": "I know they did some renovations recently."
+          },
+          "context_md": "",
+          "correct": "C",
+          "answer_text": "I know they did some renovations recently.",
+          "dang_cau": "Câu hỏi đuôi (Part 2)",
+          "explanation_md": "- **Dịch nghĩa:** Lối vào sân khấu của nhà hát đã được chuyển sang phố 14 rồi phải không? — (C) Tôi biết gần đây họ có tu sửa lại một số chỗ.\n- **Giải thích:** Trước câu hỏi xác nhận việc chuyển lối vào (\"entrance ... was moved to Fourteenth Street\"), (C) xác nhận gián tiếp bằng thông tin gần đây nhà hát có cải tạo (\"did some renovations recently\").\n- **Loại trừ:** (A) liên tưởng từ \"stage/theater\" sang \"director\"; (B) liên tưởng từ \"stage/theater\" sang \"programs\" (tờ chương trình).",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2023_T10"
+        }
+      ]
+    },
+    {
+      "title": "Part 3 — Conversations (Hội thoại) (Câu 32–70)",
+      "part_hint": "Part 3",
+      "questions": [
+        {
+          "local_num": 32,
+          "qid": "ETS23_T10_Q032",
+          "part": "Part 3",
+          "stem": "Who most likely are the speakers?",
+          "options": {
+            "A": "Chefs",
+            "B": "Florists",
+            "C": "Bank tellers",
+            "D": "Fashion designers"
+          },
+          "context_md": "",
+          "correct": "B",
+          "answer_text": "Florists",
+          "dang_cau": "Nghề nghiệp / Danh tính người nói (Part 3)",
+          "explanation_md": "- **Dịch nghĩa:** Hai người nói có khả năng cao nhất là ai? (A) Đầu bếp / (B) Người bán hoa / (C) Giao dịch viên ngân hàng / (D) Nhà thiết kế thời trang.\n- **Giải thích:** Người phụ nữ nói chưa nhận được lô hoa hồng (\"we haven't received the shipment of roses yet\") và người đàn ông đáp rằng họ cần chúng để cắm hoa cho khách sạn Korkle (\"We need them for the floral arrangements that we're supposed to create for the Korkle Hotel\"), suy ra cả hai làm nghề cắm hoa/bán hoa.\n- **Loại trừ:** (A), (C), (D) không liên quan đến việc nhận hoa hồng và làm lẵng hoa cho khách sạn.",
+          "transcript_md": "**Speakers:** Woman (UK), Man (AU)\n#### Transcript\n**Woman:** Richard, we haven't received the shipment of roses yet.\n**Man:** Oh no! We need them for the floral arrangements that we're supposed to create for the Korkle Hotel.\n**Woman:** I know. We'll have to come up with an alternative solution.\n**Man:** Right. I'll find another source for the flowers. Can you start the arrangements with what we have?\n**Woman:** Yes, of course. But, I will need to leave early today to go to the doctor. Maria will cover the end of my shift.",
+          "answer_key_source": "official_ets2023_T10"
+        },
+        {
+          "local_num": 33,
+          "qid": "ETS23_T10_Q033",
+          "part": "Part 3",
+          "stem": "What does the man say he will do?",
+          "options": {
+            "A": "Send a payment",
+            "B": "Arrange a meeting",
+            "C": "Find another supplier",
+            "D": "Review a checklist"
+          },
+          "context_md": "",
+          "correct": "C",
+          "answer_text": "Find another supplier",
+          "dang_cau": "Hành động tiếp theo (Part 3)",
+          "explanation_md": "- **Dịch nghĩa:** Người đàn ông nói anh ấy sẽ làm gì? (A) Gửi thanh toán / (B) Sắp xếp một cuộc họp / (C) Tìm một nhà cung cấp khác / (D) Xem lại danh sách kiểm tra.\n- **Giải thích:** Người đàn ông nói sẽ tìm nguồn cung hoa khác (\"I'll find another source for the flowers\"), đồng nghĩa với \"Find another supplier\".\n- **Loại trừ:** (A), (B), (D) không được nhắc tới trong hành động tiếp theo của người đàn ông.",
+          "transcript_md": "**Speakers:** Woman (UK), Man (AU)\n#### Transcript\n**Woman:** Richard, we haven't received the shipment of roses yet.\n**Man:** Oh no! We need them for the floral arrangements that we're supposed to create for the Korkle Hotel.\n**Woman:** I know. We'll have to come up with an alternative solution.\n**Man:** Right. I'll find another source for the flowers. Can you start the arrangements with what we have?\n**Woman:** Yes, of course. But, I will need to leave early today to go to the doctor. Maria will cover the end of my shift.",
+          "answer_key_source": "official_ets2023_T10"
+        },
+        {
+          "local_num": 34,
+          "qid": "ETS23_T10_Q034",
+          "part": "Part 3",
+          "stem": "Why does the woman say she will need to leave early?",
+          "options": {
+            "A": "She is going on vacation.",
+            "B": "She is having her car repaired.",
+            "C": "She has a family event.",
+            "D": "She has a medical appointment."
+          },
+          "context_md": "",
+          "correct": "D",
+          "answer_text": "She has a medical appointment.",
+          "dang_cau": "Chi tiết cụ thể (Part 3)",
+          "explanation_md": "- **Dịch nghĩa:** Tại sao người phụ nữ nói cô ấy cần về sớm? (A) Cô ấy sắp đi nghỉ / (B) Cô ấy đang đem xe đi sửa / (C) Cô ấy có sự kiện gia đình / (D) Cô ấy có lịch hẹn khám bệnh.\n- **Giải thích:** Người phụ nữ nói cần về sớm hôm nay để đi khám bác sĩ (\"I will need to leave early today to go to the doctor\"), tương ứng với \"has a medical appointment\".\n- **Loại trừ:** (A), (B), (C) sai với lý do đi khám bác sĩ được nêu trong bài.",
+          "transcript_md": "**Speakers:** Woman (UK), Man (AU)\n#### Transcript\n**Woman:** Richard, we haven't received the shipment of roses yet.\n**Man:** Oh no! We need them for the floral arrangements that we're supposed to create for the Korkle Hotel.\n**Woman:** I know. We'll have to come up with an alternative solution.\n**Man:** Right. I'll find another source for the flowers. Can you start the arrangements with what we have?\n**Woman:** Yes, of course. But, I will need to leave early today to go to the doctor. Maria will cover the end of my shift.",
+          "answer_key_source": "official_ets2023_T10"
+        },
+        {
+          "local_num": 35,
+          "qid": "ETS23_T10_Q035",
+          "part": "Part 3",
+          "stem": "Who most likely is the woman?",
+          "options": {
+            "A": "A receptionist",
+            "B": "A security guard",
+            "C": "A laboratory assistant",
+            "D": "A cashier"
+          },
+          "context_md": "",
+          "correct": "A",
+          "answer_text": "A receptionist",
+          "dang_cau": "Nghề nghiệp / Danh tính người nói (Part 3)",
+          "explanation_md": "- **Dịch nghĩa:** Người phụ nữ có khả năng cao nhất là ai? (A) Lễ tân / (B) Nhân viên bảo vệ / (C) Trợ lý phòng thí nghiệm / (D) Thu ngân.\n- **Giải thích:** Người đàn ông gọi để báo về cuộc hẹn với bác sĩ Kapoor và người phụ nữ kiểm tra lịch hẹn khám định kỳ lúc 10 giờ 30 (\"I have you down for a regular checkup at ten thirty\"), đồng thời nói sẽ báo lại với bác sĩ, cho thấy cô ấy là lễ tân phòng khám.\n- **Loại trừ:** (B), (C), (D) không đảm nhận việc ghi nhận lịch hẹn bệnh nhân và báo lại bác sĩ.",
+          "transcript_md": "**Speakers:** Man (CA), Woman (US)\n#### Transcript\n**Man:** Hello. This is James Davis. I'm calling about my appointment with Dr. Kapoor.\n**Woman:** Right. I have you down for a regular checkup at ten thirty.\n**Man:** Well, it looks like I'm going to be about twenty minutes late. I'm stuck in some slow traffic on the Highland Bridge.\n**Woman:** OK. I'll let the doctor know. And remember, we've moved to a larger office in the medical building. We're on the second floor now.",
+          "answer_key_source": "official_ets2023_T10"
+        },
+        {
+          "local_num": 36,
+          "qid": "ETS23_T10_Q036",
+          "part": "Part 3",
+          "stem": "What problem does the man report?",
+          "options": {
+            "A": "He has lost his identification card.",
+            "B": "Some mail was not delivered.",
+            "C": "He is going to arrive late.",
+            "D": "Some equipment is broken."
+          },
+          "context_md": "",
+          "correct": "C",
+          "answer_text": "He is going to arrive late.",
+          "dang_cau": "Vấn đề gặp phải (Part 3)",
+          "explanation_md": "- **Dịch nghĩa:** Người đàn ông báo cáo vấn đề gì? (A) Anh ấy bị mất thẻ căn cước / (B) Một số thư từ chưa được giao / (C) Anh ấy sẽ đến muộn / (D) Một số thiết bị bị hỏng.\n- **Giải thích:** Người đàn ông nói mình bị kẹt xe trên cầu Highland và có vẻ sẽ đến muộn khoảng 20 phút (\"it looks like I'm going to be about twenty minutes late\").\n- **Loại trừ:** (A), (B), (D) không được đề cập trong cuộc gọi.",
+          "transcript_md": "**Speakers:** Man (CA), Woman (US)\n#### Transcript\n**Man:** Hello. This is James Davis. I'm calling about my appointment with Dr. Kapoor.\n**Woman:** Right. I have you down for a regular checkup at ten thirty.\n**Man:** Well, it looks like I'm going to be about twenty minutes late. I'm stuck in some slow traffic on the Highland Bridge.\n**Woman:** OK. I'll let the doctor know. And remember, we've moved to a larger office in the medical building. We're on the second floor now.",
+          "answer_key_source": "official_ets2023_T10"
+        },
+        {
+          "local_num": 37,
+          "qid": "ETS23_T10_Q037",
+          "part": "Part 3",
+          "stem": "What does the woman remind the man about?",
+          "options": {
+            "A": "A payment option",
+            "B": "A change in location",
+            "C": "Some required paperwork",
+            "D": "An online directory"
+          },
+          "context_md": "",
+          "correct": "B",
+          "answer_text": "A change in location",
+          "dang_cau": "Chi tiết cụ thể (Part 3)",
+          "explanation_md": "- **Dịch nghĩa:** Người phụ nữ nhắc nhở người đàn ông về điều gì? (A) Một tùy chọn thanh toán / (B) Sự thay đổi địa điểm / (C) Một số giấy tờ cần thiết / (D) Một danh bạ trực tuyến.\n- **Giải thích:** Người phụ nữ nhắc rằng phòng khám đã chuyển sang văn phòng lớn hơn ở tòa nhà y tế, hiện ở tầng hai (\"we've moved to a larger office in the medical building. We're on the second floor now\").\n- **Loại trừ:** (A), (C), (D) không phải nội dung cô ấy dặn dò ở cuối hội thoại.",
+          "transcript_md": "**Speakers:** Man (CA), Woman (US)\n#### Transcript\n**Man:** Hello. This is James Davis. I'm calling about my appointment with Dr. Kapoor.\n**Woman:** Right. I have you down for a regular checkup at ten thirty.\n**Man:** Well, it looks like I'm going to be about twenty minutes late. I'm stuck in some slow traffic on the Highland Bridge.\n**Woman:** OK. I'll let the doctor know. And remember, we've moved to a larger office in the medical building. We're on the second floor now.",
+          "answer_key_source": "official_ets2023_T10"
+        },
+        {
+          "local_num": 38,
+          "qid": "ETS23_T10_Q038",
+          "part": "Part 3",
+          "stem": "What are the speakers mainly discussing?",
+          "options": {
+            "A": "Hiring an actor",
+            "B": "Recreating a scene",
+            "C": "Replacing some cameras",
+            "D": "Purchasing some costumes"
+          },
+          "context_md": "",
+          "correct": "A",
+          "answer_text": "Hiring an actor",
+          "dang_cau": "Chủ đề chính (Part 3)",
+          "explanation_md": "- **Dịch nghĩa:** Hai người nói chủ yếu thảo luận về điều gì? (A) Tuyển một diễn viên / (B) Dựng lại một cảnh quay / (C) Thay thế một số máy quay / (D) Mua một số trang phục.\n- **Giải thích:** Người phụ nữ báo nữ diễn viên cho vai chính vừa nhận lời mời khác (\"the actor we were interested in for our film's leading role just called\") và người đàn ông hỏi số người đại diện vì không muốn thay người khác (\"I wouldn't want to replace her\").\n- **Loại trừ:** (B), (C), (D) không phải chủ đề chính của đoạn hội thoại.",
+          "transcript_md": "**Speakers:** Woman (UK), Man (AU)\n#### Transcript\n**Woman:** Riccardo, the actor we were interested in for our film's leading role just called. She received another offer, so she doesn't think she'll be taking the part.\n**Man:** Her audition was fantastic. I wouldn't want to replace her. What's the number of her agent? Maybe I can offer her more money for the role.\n**Woman:** I can get that number for you. By the way, don't forget to look over the hotel options that have been selected for our filming dates. The assistant needs to finalize those arrangements today.",
+          "answer_key_source": "official_ets2023_T10"
+        },
+        {
+          "local_num": 39,
+          "qid": "ETS23_T10_Q039",
+          "part": "Part 3",
+          "stem": "How does the man intend to resolve a problem?",
+          "options": {
+            "A": "By changing a start date",
+            "B": "By doing some research",
+            "C": "By revising a film script",
+            "D": "By negotiating a salary"
+          },
+          "context_md": "",
+          "correct": "D",
+          "answer_text": "By negotiating a salary",
+          "dang_cau": "Giải pháp / Cách thức (Part 3)",
+          "explanation_md": "- **Dịch nghĩa:** Người đàn ông dự định giải quyết vấn đề bằng cách nào? (A) Bằng cách thay đổi ngày bắt đầu / (B) Bằng cách thực hiện nghiên cứu / (C) Bằng cách chỉnh sửa kịch bản phim / (D) Bằng cách thương lượng mức thù lao.\n- **Giải thích:** Người đàn ông xin số người đại diện để có thể đề nghị trả thêm tiền cho vai diễn (\"Maybe I can offer her more money for the role\"), đồng nghĩa với \"negotiating a salary\".\n- **Loại trừ:** (A), (B), (C) không phải phương án người đàn ông đề xuất.",
+          "transcript_md": "**Speakers:** Woman (UK), Man (AU)\n#### Transcript\n**Woman:** Riccardo, the actor we were interested in for our film's leading role just called. She received another offer, so she doesn't think she'll be taking the part.\n**Man:** Her audition was fantastic. I wouldn't want to replace her. What's the number of her agent? Maybe I can offer her more money for the role.\n**Woman:** I can get that number for you. By the way, don't forget to look over the hotel options that have been selected for our filming dates. The assistant needs to finalize those arrangements today.",
+          "answer_key_source": "official_ets2023_T10"
+        },
+        {
+          "local_num": 40,
+          "qid": "ETS23_T10_Q040",
+          "part": "Part 3",
+          "stem": "What does the woman ask the man to look at?",
+          "options": {
+            "A": "A catering contract",
+            "B": "Some flight arrangements",
+            "C": "An employment law",
+            "D": "Some lodging possibilities"
+          },
+          "context_md": "",
+          "correct": "D",
+          "answer_text": "Some lodging possibilities",
+          "dang_cau": "Yêu cầu / Đề nghị (Part 3)",
+          "explanation_md": "- **Dịch nghĩa:** Người phụ nữ yêu cầu người đàn ông xem qua cái gì? (A) Một hợp đồng cung cấp suất ăn / (B) Một số sắp xếp chuyến bay / (C) Một luật lao động / (D) Một số phương án chỗ ở.\n- **Giải thích:** Người phụ nữ nhắc anh ấy xem qua các lựa chọn khách sạn cho những ngày quay phim (\"don't forget to look over the hotel options that have been selected for our filming dates\"), tương ứng với \"lodging possibilities\".\n- **Loại trừ:** (A), (B), (C) sai với \"hotel options\" được đề cập.",
+          "transcript_md": "**Speakers:** Woman (UK), Man (AU)\n#### Transcript\n**Woman:** Riccardo, the actor we were interested in for our film's leading role just called. She received another offer, so she doesn't think she'll be taking the part.\n**Man:** Her audition was fantastic. I wouldn't want to replace her. What's the number of her agent? Maybe I can offer her more money for the role.\n**Woman:** I can get that number for you. By the way, don't forget to look over the hotel options that have been selected for our filming dates. The assistant needs to finalize those arrangements today.",
+          "answer_key_source": "official_ets2023_T10"
+        },
+        {
+          "local_num": 41,
+          "qid": "ETS23_T10_Q041",
+          "part": "Part 3",
+          "stem": "Who is the man?",
+          "options": {
+            "A": "A farmer",
+            "B": "A banker",
+            "C": "A restaurant owner",
+            "D": "A city official"
+          },
+          "context_md": "",
+          "correct": "D",
+          "answer_text": "A city official",
+          "dang_cau": "Nghề nghiệp / Danh tính người nói (Part 3)",
+          "explanation_md": "- **Dịch nghĩa:** Người đàn ông là ai? (A) Một nông dân / (B) Một nhân viên ngân hàng / (C) Một chủ nhà hàng / (D) Một quan chức thành phố.\n- **Giải thích:** Người đàn ông tự giới thiệu mình là John Miller, giám đốc Sở Môi trường của thành phố (\"I'm John Miller, the director of the city's Environmental Department\").\n- **Loại trừ:** (A), (B), (C) sai với chức danh giám đốc sở thuộc thành phố.",
+          "transcript_md": "**Speakers:** Man (AU), Woman (UK)\n#### Transcript\n**Man:** Hello, I'm John Miller, the director of the city's Environmental Department. May I speak with Barbara Anderson from Horizons Landscape Architecture firm?\n**Woman:** Speaking! How can I help you?\n**Man:** I'm pleased to inform you that your firm is being given the annual environmental sustainability award.\n**Woman:** I'm so glad to hear that! In all our projects we're careful to use only native plants that don't require much watering.\n**Man:** And that's been effective in helping conserve water throughout the region.",
+          "answer_key_source": "official_ets2023_T10"
+        },
+        {
+          "local_num": 42,
+          "qid": "ETS23_T10_Q042",
+          "part": "Part 3",
+          "stem": "Why does the man call the woman?",
+          "options": {
+            "A": "To ask her to volunteer",
+            "B": "To hire her as a consultant",
+            "C": "To inform her about an award",
+            "D": "To collect some data"
+          },
+          "context_md": "",
+          "correct": "C",
+          "answer_text": "To inform her about an award",
+          "dang_cau": "Mục đích cuộc gọi (Part 3)",
+          "explanation_md": "- **Dịch nghĩa:** Tại sao người đàn ông gọi cho người phụ nữ? (A) Để mời cô ấy làm tình nguyện / (B) Để thuê cô ấy làm cố vấn / (C) Để thông báo cho cô ấy về một giải thưởng / (D) Để thu thập một số dữ liệu.\n- **Giải thích:** Người đàn ông nói rất vui được thông báo công ty của cô ấy sẽ được trao giải thưởng bền vững môi trường thường niên (\"I'm pleased to inform you that your firm is being given the annual environmental sustainability award\").\n- **Loại trừ:** (A), (B), (D) không phải lý do cuộc gọi.",
+          "transcript_md": "**Speakers:** Man (AU), Woman (UK)\n#### Transcript\n**Man:** Hello, I'm John Miller, the director of the city's Environmental Department. May I speak with Barbara Anderson from Horizons Landscape Architecture firm?\n**Woman:** Speaking! How can I help you?\n**Man:** I'm pleased to inform you that your firm is being given the annual environmental sustainability award.\n**Woman:** I'm so glad to hear that! In all our projects we're careful to use only native plants that don't require much watering.\n**Man:** And that's been effective in helping conserve water throughout the region.",
+          "answer_key_source": "official_ets2023_T10"
+        },
+        {
+          "local_num": 43,
+          "qid": "ETS23_T10_Q043",
+          "part": "Part 3",
+          "stem": "What strategy does the woman's company use?",
+          "options": {
+            "A": "It keeps inventory low.",
+            "B": "It plants native species.",
+            "C": "It reduces paper waste.",
+            "D": "It maintains strong customer relations."
+          },
+          "context_md": "",
+          "correct": "B",
+          "answer_text": "It plants native species.",
+          "dang_cau": "Chi tiết cụ thể (Part 3)",
+          "explanation_md": "- **Dịch nghĩa:** Công ty của người phụ nữ sử dụng chiến lược nào? (A) Giữ lượng hàng tồn kho thấp / (B) Trồng các loài cây bản địa / (C) Giảm rác thải giấy / (D) Duy trì quan hệ khách hàng bền chặt.\n- **Giải thích:** Người phụ nữ chia sẻ rằng trong mọi dự án họ đều cẩn thận chỉ sử dụng cây bản địa ít cần tưới nước (\"we're careful to use only native plants that don't require much watering\"), tương ứng với \"plants native species\".\n- **Loại trừ:** (A), (C), (D) không được nhắc tới trong chiến lược của công ty kiến trúc cảnh quan này.",
+          "transcript_md": "**Speakers:** Man (AU), Woman (UK)\n#### Transcript\n**Man:** Hello, I'm John Miller, the director of the city's Environmental Department. May I speak with Barbara Anderson from Horizons Landscape Architecture firm?\n**Woman:** Speaking! How can I help you?\n**Man:** I'm pleased to inform you that your firm is being given the annual environmental sustainability award.\n**Woman:** I'm so glad to hear that! In all our projects we're careful to use only native plants that don't require much watering.\n**Man:** And that's been effective in helping conserve water throughout the region.",
+          "answer_key_source": "official_ets2023_T10"
+        },
+        {
+          "local_num": 44,
+          "qid": "ETS23_T10_Q044",
+          "part": "Part 3",
+          "stem": "What is causing a change in the speakers' plans?",
+          "options": {
+            "A": "A scheduling conflict",
+            "B": "A last-minute business trip",
+            "C": "Budget reductions",
+            "D": "Upcoming weather conditions"
+          },
+          "context_md": "",
+          "correct": "D",
+          "answer_text": "Upcoming weather conditions",
+          "dang_cau": "Chi tiết cụ thể (Part 3)",
+          "explanation_md": "- **Dịch nghĩa:** Điều gì khiến kế hoạch của hai người nói bị thay đổi? (A) Trùng lịch; (B) Chuyến công tác phút chót; (C) Cắt giảm ngân sách; (D) Điều kiện thời tiết sắp tới.\n- **Giải thích:** Người phụ nữ báo cáo dự báo thời tiết có mưa lớn liên tục cả tuần (\"there's going to be continuous heavy rain throughout the week\") nên họ bàn chuyển buổi dã ngoại vào trong nhà (\"we could move the event indoors\").\n- **Loại trừ:** (A), (B) và (C) không được nhắc đến trong hội thoại.",
+          "transcript_md": "**Speakers:** Woman (UK), Man (CA)\n#### Transcript\n**Woman:** Pierre, I checked the weather report, and there's going to be continuous heavy rain throughout the week.\n**Man:** Oh, no - that'll cause problems for the employee picnic. We rented a tent as light shelter from the afternoon sun, but now it sounds like everything's going to be drenched.\n**Woman:** Well, we could move the event indoors.\n**Man:** True. And that wouldn't affect any of our team-building games we planned for the staff.\n**Woman:** Exactly. OK, so I guess booking the largest conference room is my next step.",
+          "answer_key_source": "official_ets2023_T10"
+        },
+        {
+          "local_num": 45,
+          "qid": "ETS23_T10_Q045",
+          "part": "Part 3",
+          "stem": "Which group is an event intended for?",
+          "options": {
+            "A": "City officials",
+            "B": "Valued customers",
+            "C": "Potential investors",
+            "D": "Company employees"
+          },
+          "context_md": "",
+          "correct": "D",
+          "answer_text": "Company employees",
+          "dang_cau": "Chi tiết cụ thể (Part 3)",
+          "explanation_md": "- **Dịch nghĩa:** Sự kiện này dành cho nhóm đối tượng nào? (A) Quan chức thành phố; (B) Khách hàng thân thiết; (C) Nhà đầu tư tiềm năng; (D) Nhân viên công ty.\n- **Giải thích:** Người đàn ông nhắc đến buổi dã ngoại cho nhân viên (\"the employee picnic\") và các trò chơi gắn kết đội ngũ đã lên kế hoạch cho nhân viên (\"team-building games we planned for the staff\").\n- **Loại trừ:** (A), (B) và (C) không phù hợp với đối tượng tham gia sự kiện là nhân viên nội bộ.",
+          "transcript_md": "**Speakers:** Woman (UK), Man (CA)\n#### Transcript\n**Woman:** Pierre, I checked the weather report, and there's going to be continuous heavy rain throughout the week.\n**Man:** Oh, no - that'll cause problems for the employee picnic. We rented a tent as light shelter from the afternoon sun, but now it sounds like everything's going to be drenched.\n**Woman:** Well, we could move the event indoors.\n**Man:** True. And that wouldn't affect any of our team-building games we planned for the staff.\n**Woman:** Exactly. OK, so I guess booking the largest conference room is my next step.",
+          "answer_key_source": "official_ets2023_T10"
+        },
+        {
+          "local_num": 46,
+          "qid": "ETS23_T10_Q046",
+          "part": "Part 3",
+          "stem": "What will the woman do next?",
+          "options": {
+            "A": "Make a room reservation",
+            "B": "Compose an e-mail",
+            "C": "Book a music group",
+            "D": "Request a refund"
+          },
+          "context_md": "",
+          "correct": "A",
+          "answer_text": "Make a room reservation",
+          "dang_cau": "Hành động tiếp theo (Part 3)",
+          "explanation_md": "- **Dịch nghĩa:** Người phụ nữ sẽ làm gì tiếp theo? (A) Đặt phòng; (B) Soạn một email; (C) Đặt một nhóm nhạc; (D) Yêu cầu hoàn tiền.\n- **Giải thích:** Ở lượt lời cuối, người phụ nữ nói việc tiếp theo của cô là đặt phòng hội nghị lớn nhất (\"so I guess booking the largest conference room is my next step\").\n- **Loại trừ:** (B), (C) và (D) không được đề cập trong bài.",
+          "transcript_md": "**Speakers:** Woman (UK), Man (CA)\n#### Transcript\n**Woman:** Pierre, I checked the weather report, and there's going to be continuous heavy rain throughout the week.\n**Man:** Oh, no - that'll cause problems for the employee picnic. We rented a tent as light shelter from the afternoon sun, but now it sounds like everything's going to be drenched.\n**Woman:** Well, we could move the event indoors.\n**Man:** True. And that wouldn't affect any of our team-building games we planned for the staff.\n**Woman:** Exactly. OK, so I guess booking the largest conference room is my next step.",
+          "answer_key_source": "official_ets2023_T10"
+        },
+        {
+          "local_num": 47,
+          "qid": "ETS23_T10_Q047",
+          "part": "Part 3",
+          "stem": "What field does the woman most likely work in?",
+          "options": {
+            "A": "Health care",
+            "B": "Finance",
+            "C": "Hospitality",
+            "D": "Transportation"
+          },
+          "context_md": "",
+          "correct": "A",
+          "answer_text": "Health care",
+          "dang_cau": "Suy luận nghề nghiệp/lĩnh vực (Part 3)",
+          "explanation_md": "- **Dịch nghĩa:** Người phụ nữ nhiều khả năng làm việc trong lĩnh vực nào? (A) Chăm sóc sức khỏe/Y tế; (B) Tài chính; (C) Dịch vụ nhà hàng-khách sạn; (D) Giao thông vận tải.\n- **Giải thích:** Người phụ nữ hỏi thăm chấn thương mắt cá chân của người đàn ông (\"since you injured your ankle playing basketball. How's it feeling?\"), người đàn ông gọi cô là bác sĩ Smith (\"Hi, Dr. Smith\") và hỏi ý kiến chuyên môn về thời gian bình phục.\n- **Loại trừ:** (B), (C) và (D) không liên quan đến ngữ cảnh khám chữa bệnh.",
+          "transcript_md": "**Speakers:** Woman (UK), Man (CA)\n#### Transcript\n**Woman:** So Felipe, it's been about three weeks since you injured your ankle playing basketball. How's it feeling?\n**Man:** Hi, Dr. Smith. It feels great! My coach and I are wondering if I'll be able to play in the championship game in two weeks? What's your professional opinion? Do you think my ankle will be healed by then?\n**Woman:** Hmm - Things look like they're healing, but you'll need to be evaluated again before game time. Could you come back some time next week?",
+          "answer_key_source": "official_ets2023_T10"
+        },
+        {
+          "local_num": 48,
+          "qid": "ETS23_T10_Q048",
+          "part": "Part 3",
+          "stem": "What most likely is the man's job?",
+          "options": {
+            "A": "Data analyst",
+            "B": "Athlete",
+            "C": "Journalist",
+            "D": "Delivery driver"
+          },
+          "context_md": "",
+          "correct": "B",
+          "answer_text": "Athlete",
+          "dang_cau": "Suy luận nghề nghiệp (Part 3)",
+          "explanation_md": "- **Dịch nghĩa:** Công việc của người đàn ông nhiều khả năng nhất là gì? (A) Chuyên viên phân tích dữ liệu; (B) Vận động viên; (C) Nhà báo; (D) Tài xế giao hàng.\n- **Giải thích:** Người đàn ông bị chấn thương khi chơi bóng rổ và nhắc đến huấn luyện viên cùng trận chung kết sau hai tuần nữa (\"My coach and I are wondering if I'll be able to play in the championship game in two weeks?\").\n- **Loại trừ:** (A), (C) và (D) không phù hợp với chi tiết có huấn luyện viên và thi đấu giải vô địch.",
+          "transcript_md": "**Speakers:** Woman (UK), Man (CA)\n#### Transcript\n**Woman:** So Felipe, it's been about three weeks since you injured your ankle playing basketball. How's it feeling?\n**Man:** Hi, Dr. Smith. It feels great! My coach and I are wondering if I'll be able to play in the championship game in two weeks? What's your professional opinion? Do you think my ankle will be healed by then?\n**Woman:** Hmm - Things look like they're healing, but you'll need to be evaluated again before game time. Could you come back some time next week?",
+          "answer_key_source": "official_ets2023_T10"
+        },
+        {
+          "local_num": 49,
+          "qid": "ETS23_T10_Q049",
+          "part": "Part 3",
+          "stem": "What does the woman say is necessary?",
+          "options": {
+            "A": "A revised report",
+            "B": "A bill payment",
+            "C": "A return visit",
+            "D": "A confidentiality agreement"
+          },
+          "context_md": "",
+          "correct": "C",
+          "answer_text": "A return visit",
+          "dang_cau": "Chi tiết cụ thể (Part 3)",
+          "explanation_md": "- **Dịch nghĩa:** Người phụ nữ nói điều gì là cần thiết? (A) Một báo cáo được chỉnh sửa; (B) Thanh toán hóa đơn; (C) Một buổi tái khám; (D) Một thỏa thuận bảo mật.\n- **Giải thích:** Người phụ nữ nói anh ấy cần được kiểm tra lại trước ngày thi đấu và hẹn tuần sau quay lại (\"you'll need to be evaluated again before game time. Could you come back some time next week?\").\n- **Loại trừ:** (A), (B) và (D) không xuất hiện trong lời khuyên của bác sĩ.",
+          "transcript_md": "**Speakers:** Woman (UK), Man (CA)\n#### Transcript\n**Woman:** So Felipe, it's been about three weeks since you injured your ankle playing basketball. How's it feeling?\n**Man:** Hi, Dr. Smith. It feels great! My coach and I are wondering if I'll be able to play in the championship game in two weeks? What's your professional opinion? Do you think my ankle will be healed by then?\n**Woman:** Hmm - Things look like they're healing, but you'll need to be evaluated again before game time. Could you come back some time next week?",
+          "answer_key_source": "official_ets2023_T10"
+        },
+        {
+          "local_num": 50,
+          "qid": "ETS23_T10_Q050",
+          "part": "Part 3",
+          "stem": "What is being celebrated next Tuesday?",
+          "options": {
+            "A": "A birthday",
+            "B": "A retirement",
+            "C": "A work promotion",
+            "D": "A grand opening"
+          },
+          "context_md": "",
+          "correct": "A",
+          "answer_text": "A birthday",
+          "dang_cau": "Chi tiết cụ thể (Part 3)",
+          "explanation_md": "- **Dịch nghĩa:** Sự kiện gì sẽ được tổ chức vào thứ Ba tuần tới? (A) Một bữa tiệc sinh nhật; (B) Một buổi nghỉ hưu; (C) Một dịp thăng chức; (D) Một lễ khai trương.\n- **Giải thích:** Người đàn ông đặt bánh cho bữa tiệc văn phòng vào thứ Ba tới vì quản lý của anh ấy bước sang tuổi 40 (\"for an office party next Tuesday. My manager is turning 40 years old!\").\n- **Loại trừ:** (B), (C) và (D) sai với thông tin mừng tuổi 40 của quản lý.",
+          "transcript_md": "**Speakers:** Man (AU), Woman (UK)\n#### Transcript\n**Man:** Hello, my name's Alonso Fontana. I'd like to order a chocolate cake with strawberry sauce for an office party next Tuesday. My manager is turning 40 years old!\n**Woman:** OK. Will you need candles too?\n**Man:** No, we already have those.\n**Woman:** That'll be twenty dollars. For an extra five dollars, we can deliver the cake. Would you be interested in that?\n**Man:** Well, our budget is limited.\n**Woman:** I understand. OK, we'll have it ready on Tuesday morning.\n**Man:** Oh, also, I have a colleague who is allergic to nuts. That won't be a problem, will it?\n**Woman:** No - we don't make any desserts with nut products in them.",
+          "answer_key_source": "official_ets2023_T10"
+        },
+        {
+          "local_num": 51,
+          "qid": "ETS23_T10_Q051",
+          "part": "Part 3",
+          "stem": "Why does the man say, \"our budget is limited\"?",
+          "options": {
+            "A": "To request more funding",
+            "B": "To question a decision",
+            "C": "To complain about a price",
+            "D": "To decline an offer"
+          },
+          "context_md": "",
+          "correct": "D",
+          "answer_text": "To decline an offer",
+          "dang_cau": "Hàm ý câu nói (Part 3)",
+          "explanation_md": "- **Dịch nghĩa:** Tại sao người đàn ông lại nói \"ngân sách của chúng tôi có hạn\"? (A) Để xin thêm kinh phí; (B) Để chất vấn một quyết định; (C) Để phàn nàn về giá cả; (D) Để từ chối một lời đề nghị.\n- **Giải thích:** Người phụ nữ đề nghị giao bánh tận nơi với phí thêm 5 đô la (\"For an extra five dollars, we can deliver the cake. Would you be interested in that?\") và người đàn ông đáp lại rằng ngân sách có hạn (\"Well, our budget is limited\") nhằm khéo léo từ chối dịch vụ giao hàng.\n- **Loại trừ:** (A), (B) và (C) không phản ánh đúng mục đích từ chối lời mời trả thêm phí giao bánh.",
+          "transcript_md": "**Speakers:** Man (AU), Woman (UK)\n#### Transcript\n**Man:** Hello, my name's Alonso Fontana. I'd like to order a chocolate cake with strawberry sauce for an office party next Tuesday. My manager is turning 40 years old!\n**Woman:** OK. Will you need candles too?\n**Man:** No, we already have those.\n**Woman:** That'll be twenty dollars. For an extra five dollars, we can deliver the cake. Would you be interested in that?\n**Man:** Well, our budget is limited.\n**Woman:** I understand. OK, we'll have it ready on Tuesday morning.\n**Man:** Oh, also, I have a colleague who is allergic to nuts. That won't be a problem, will it?\n**Woman:** No - we don't make any desserts with nut products in them.",
+          "answer_key_source": "official_ets2023_T10"
+        },
+        {
+          "local_num": 52,
+          "qid": "ETS23_T10_Q052",
+          "part": "Part 3",
+          "stem": "What does the man ask the woman about?",
+          "options": {
+            "A": "Some decorations",
+            "B": "Some ingredients",
+            "C": "A pickup location",
+            "D": "The time a store opens"
+          },
+          "context_md": "",
+          "correct": "B",
+          "answer_text": "Some ingredients",
+          "dang_cau": "Chi tiết cụ thể (Part 3)",
+          "explanation_md": "- **Dịch nghĩa:** Người đàn ông hỏi người phụ nữ về điều gì? (A) Một số đồ trang trí; (B) Một số thành phần nguyên liệu; (C) Địa điểm nhận hàng; (D) Giờ mở cửa hàng.\n- **Giải thích:** Người đàn ông nói có đồng nghiệp bị dị ứng với các loại hạt (\"I have a colleague who is allergic to nuts. That won't be a problem, will it?\") để hỏi về thành phần trong bánh.\n- **Loại trừ:** (A) nến trang trí do người phụ nữ chủ động hỏi trước; (C) và (D) không được hỏi.",
+          "transcript_md": "**Speakers:** Man (AU), Woman (UK)\n#### Transcript\n**Man:** Hello, my name's Alonso Fontana. I'd like to order a chocolate cake with strawberry sauce for an office party next Tuesday. My manager is turning 40 years old!\n**Woman:** OK. Will you need candles too?\n**Man:** No, we already have those.\n**Woman:** That'll be twenty dollars. For an extra five dollars, we can deliver the cake. Would you be interested in that?\n**Man:** Well, our budget is limited.\n**Woman:** I understand. OK, we'll have it ready on Tuesday morning.\n**Man:** Oh, also, I have a colleague who is allergic to nuts. That won't be a problem, will it?\n**Woman:** No - we don't make any desserts with nut products in them.",
+          "answer_key_source": "official_ets2023_T10"
+        },
+        {
+          "local_num": 53,
+          "qid": "ETS23_T10_Q053",
+          "part": "Part 3",
+          "stem": "Where do the speakers most likely work?",
+          "options": {
+            "A": "At a bank",
+            "B": "At an advertising firm",
+            "C": "At an employment agency",
+            "D": "At a printing company"
+          },
+          "context_md": "",
+          "correct": "D",
+          "answer_text": "At a printing company",
+          "dang_cau": "Suy luận địa điểm (Part 3)",
+          "explanation_md": "- **Dịch nghĩa:** Hai người nói nhiều khả năng làm việc ở đâu nhất? (A) Tại một ngân hàng; (B) Tại một công ty quảng cáo; (C) Tại một công ty giới thiệu việc làm; (D) Tại một công ty in ấn.\n- **Giải thích:** Người đàn ông cho biết khách hàng đặt đơn gấp in 3.000 tờ rơi và sách nhỏ in màu trước thứ Sáu (\"They want three thousand full-color brochures and booklets printed by Friday\").\n- **Loại trừ:** (A), (B) và (C) không phù hợp với công việc trực tiếp nhận in ấn số lượng lớn.",
+          "transcript_md": "**Speakers:** Man (AU), Woman (US)\n#### Transcript\n**Man:** Noriko, we just received a call from the Croyden Company.\n**Woman:** Great. We've been trying to get their business. Did they place an order?\n**Man:** Yes, a rush request. They want three thousand full-color brochures and booklets printed by Friday.\n**Woman:** Four of our people are on vacation.\n**Man:** We really need to do this. What about increasing the rate we pay for overtime, just for this job? That would motivate staff to work some extra hours.",
+          "answer_key_source": "official_ets2023_T10"
+        },
+        {
+          "local_num": 54,
+          "qid": "ETS23_T10_Q054",
+          "part": "Part 3",
+          "stem": "Why does the woman say, \"Four of our people are on vacation\"?",
+          "options": {
+            "A": "To apologize for an error",
+            "B": "To express concern about an order",
+            "C": "To suggest that a meeting be canceled",
+            "D": "To explain a company policy"
+          },
+          "context_md": "",
+          "correct": "B",
+          "answer_text": "To express concern about an order",
+          "dang_cau": "Hàm ý câu nói (Part 3)",
+          "explanation_md": "- **Dịch nghĩa:** Tại sao người phụ nữ lại nói \"Bốn nhân viên của chúng ta đang đi nghỉ phép\"? (A) Để xin lỗi về một sai sót; (B) Để bày tỏ sự lo ngại về một đơn hàng; (C) Để đề xuất hủy một cuộc họp; (D) Để giải thích chính sách công ty.\n- **Giải thích:** Ngay sau khi nghe đây là đơn hàng gấp cần hoàn thành trước thứ Sáu (\"a rush request... printed by Friday\"), cô nêu việc thiếu bốn nhân sự (\"Four of our people are on vacation\") để bày tỏ lo lắng về khả năng đáp ứng đơn hàng đúng hạn.\n- **Loại trừ:** (A), (C) và (D) không đúng với ngữ cảnh lo thiếu người làm đơn gấp.",
+          "transcript_md": "**Speakers:** Man (AU), Woman (US)\n#### Transcript\n**Man:** Noriko, we just received a call from the Croyden Company.\n**Woman:** Great. We've been trying to get their business. Did they place an order?\n**Man:** Yes, a rush request. They want three thousand full-color brochures and booklets printed by Friday.\n**Woman:** Four of our people are on vacation.\n**Man:** We really need to do this. What about increasing the rate we pay for overtime, just for this job? That would motivate staff to work some extra hours.",
+          "answer_key_source": "official_ets2023_T10"
+        },
+        {
+          "local_num": 55,
+          "qid": "ETS23_T10_Q055",
+          "part": "Part 3",
+          "stem": "What does the man suggest offering to motivate employees?",
+          "options": {
+            "A": "Increased time off",
+            "B": "Free meals",
+            "C": "Renovated work spaces",
+            "D": "Extra pay"
+          },
+          "context_md": "",
+          "correct": "D",
+          "answer_text": "Extra pay",
+          "dang_cau": "Chi tiết cụ thể (Part 3)",
+          "explanation_md": "- **Dịch nghĩa:** Người đàn ông đề xuất cung cấp gì để tạo động lực cho nhân viên? (A) Tăng thời gian nghỉ; (B) Bữa ăn miễn phí; (C) Không gian làm việc được cải tạo; (D) Trả thêm lương.\n- **Giải thích:** Người đàn ông gợi ý tăng mức lương làm thêm giờ riêng cho công việc này (\"What about increasing the rate we pay for overtime, just for this job? That would motivate staff to work some extra hours\").\n- **Loại trừ:** (A), (B) và (C) không được nhắc đến trong đề xuất của người đàn ông.",
+          "transcript_md": "**Speakers:** Man (AU), Woman (US)\n#### Transcript\n**Man:** Noriko, we just received a call from the Croyden Company.\n**Woman:** Great. We've been trying to get their business. Did they place an order?\n**Man:** Yes, a rush request. They want three thousand full-color brochures and booklets printed by Friday.\n**Woman:** Four of our people are on vacation.\n**Man:** We really need to do this. What about increasing the rate we pay for overtime, just for this job? That would motivate staff to work some extra hours.",
+          "answer_key_source": "official_ets2023_T10"
+        },
+        {
+          "local_num": 56,
+          "qid": "ETS23_T10_Q056",
+          "part": "Part 3",
+          "stem": "What is the main topic of the conversation?",
+          "options": {
+            "A": "A leadership reorganization plan",
+            "B": "An office relocation project",
+            "C": "An energy efficiency initiative",
+            "D": "An employee retirement plan"
+          },
+          "context_md": "",
+          "correct": "C",
+          "answer_text": "An energy efficiency initiative",
+          "dang_cau": "Ý chính / Chủ đề (Part 3)",
+          "explanation_md": "- **Dịch nghĩa:** Chủ đề chính của cuộc hội thoại là gì?\n- **Giải thích:** Người đàn ông đầu tiên mở đầu bằng việc nhắc đến mục tiêu của dự án: \"we started this initiative with the aim of increasing energy efficiency in the office.\" (chúng tôi bắt đầu sáng kiến này với mục đích tăng hiệu quả sử dụng năng lượng trong văn phòng).\n- **Loại trừ:** (A) tái cơ cấu lãnh đạo, (B) chuyển địa điểm văn phòng và (D) kế hoạch nghỉ hưu của nhân viên đều không được nhắc đến.",
+          "transcript_md": "**Speakers:** Man 1 (AU), Man 2 (CA), Woman (UK)\n#### Transcript\n**Man 1:** So, we started this initiative with the aim of increasing energy efficiency in the office. Jerome, you're leading the project. How's it going?\n**Man 2:** We're making progress. More efficient lighting has been installed throughout the building. And we've significantly reduced paper usage, so we're running the printers less often.\n**Woman:** Yes, everyone seems motivated by the monthly challenge, especially after the accounting department won gift certificates last month.\n**Man 1:** It's great that employees are responding positively to the contest.\n**Man 2:** Now that we've tackled some easier changes, for the next phase I think we should consider overhauling the building's heating system.\n**Woman:** Good idea. I'm going to hire a contractor to help with that. I'll get some bids from different companies.",
+          "answer_key_source": "official_ets2023_T10"
+        },
+        {
+          "local_num": 57,
+          "qid": "ETS23_T10_Q057",
+          "part": "Part 3",
+          "stem": "According to the woman, what are employees responding positively to?",
+          "options": {
+            "A": "An office relocation",
+            "B": "A revised vacation policy",
+            "C": "A monthly contest",
+            "D": "An employee survey"
+          },
+          "context_md": "",
+          "correct": "C",
+          "answer_text": "A monthly contest",
+          "dang_cau": "Chi tiết cụ thể (Part 3)",
+          "explanation_md": "- **Dịch nghĩa:** Theo người phụ nữ, nhân viên đang phản hồi tích cực với điều gì?\n- **Giải thích:** Người phụ nữ nói: \"everyone seems motivated by the monthly challenge, especially after the accounting department won gift certificates last month.\" và người đàn ông đầu tiên đồng tình gọi đó là \"the contest\" (\"monthly challenge\" = \"A monthly contest\").\n- **Loại trừ:** (A) chuyển văn phòng, (B) chính sách nghỉ phép sửa đổi và (D) khảo sát nhân viên không được đề cập.",
+          "transcript_md": "**Speakers:** Man 1 (AU), Man 2 (CA), Woman (UK)\n#### Transcript\n**Man 1:** So, we started this initiative with the aim of increasing energy efficiency in the office. Jerome, you're leading the project. How's it going?\n**Man 2:** We're making progress. More efficient lighting has been installed throughout the building. And we've significantly reduced paper usage, so we're running the printers less often.\n**Woman:** Yes, everyone seems motivated by the monthly challenge, especially after the accounting department won gift certificates last month.\n**Man 1:** It's great that employees are responding positively to the contest.\n**Man 2:** Now that we've tackled some easier changes, for the next phase I think we should consider overhauling the building's heating system.\n**Woman:** Good idea. I'm going to hire a contractor to help with that. I'll get some bids from different companies.",
+          "answer_key_source": "official_ets2023_T10"
+        },
+        {
+          "local_num": 58,
+          "qid": "ETS23_T10_Q058",
+          "part": "Part 3",
+          "stem": "What does the woman plan to do?",
+          "options": {
+            "A": "Lease some equipment",
+            "B": "Hire a contractor",
+            "C": "Pause item production",
+            "D": "Research some competitors"
+          },
+          "context_md": "",
+          "correct": "B",
+          "answer_text": "Hire a contractor",
+          "dang_cau": "Kế hoạch / Hành động tiếp theo (Part 3)",
+          "explanation_md": "- **Dịch nghĩa:** Người phụ nữ dự định sẽ làm gì?\n- **Giải thích:** Ở lượt lời cuối cùng, người phụ nữ nói: \"I'm going to hire a contractor to help with that. I'll get some bids from different companies.\" (Tôi sẽ thuê một nhà thầu để hỗ trợ việc đó).\n- **Loại trừ:** (A) thuê thiết bị, (C) tạm dừng sản xuất và (D) nghiên cứu đối thủ cạnh tranh không xuất hiện trong bài nghe.",
+          "transcript_md": "**Speakers:** Man 1 (AU), Man 2 (CA), Woman (UK)\n#### Transcript\n**Man 1:** So, we started this initiative with the aim of increasing energy efficiency in the office. Jerome, you're leading the project. How's it going?\n**Man 2:** We're making progress. More efficient lighting has been installed throughout the building. And we've significantly reduced paper usage, so we're running the printers less often.\n**Woman:** Yes, everyone seems motivated by the monthly challenge, especially after the accounting department won gift certificates last month.\n**Man 1:** It's great that employees are responding positively to the contest.\n**Man 2:** Now that we've tackled some easier changes, for the next phase I think we should consider overhauling the building's heating system.\n**Woman:** Good idea. I'm going to hire a contractor to help with that. I'll get some bids from different companies.",
+          "answer_key_source": "official_ets2023_T10"
+        },
+        {
+          "local_num": 59,
+          "qid": "ETS23_T10_Q059",
+          "part": "Part 3",
+          "stem": "Where is the conversation most likely taking place?",
+          "options": {
+            "A": "At a zoo",
+            "B": "At a beach",
+            "C": "At a park",
+            "D": "At a farm"
+          },
+          "context_md": "",
+          "correct": "D",
+          "answer_text": "At a farm",
+          "dang_cau": "Địa điểm (Part 3)",
+          "explanation_md": "- **Dịch nghĩa:** Cuộc hội thoại có khả năng cao nhất đang diễn ra ở đâu?\n- **Giải thích:** Người đàn ông nói ông ấy đã mua đất bên kia sông để mở rộng trồng trọt và muốn xây cầu cho máy kéo đi qua: \"I've purchased the land on the other side of the river to expand my vegetable crops, and I'd like to build a bridge to drive my tractor across the water.\" Chi tiết \"vegetable crops\" (hoa màu/rau) và \"tractor\" (máy kéo) cho thấy địa điểm là một trang trại.\n- **Loại trừ:** (A) sở thú, (B) bãi biển và (C) công viên không phù hợp với bối cảnh trồng trọt và chạy máy kéo.",
+          "transcript_md": "**Speakers:** Man (CA), Woman 1 (US), Woman 2 (UK)\n#### Transcript\n**Man:** Thanks to both of you for coming out this morning. I've purchased the land on the other side of the river to expand my vegetable crops, and I'd like to build a bridge to drive my tractor across the water.\n**Woman 1:** That's definitely the type of building project we do. We'll start today by measuring the span of the river and the height and slope of the riverbank. Right, Adriana?\n**Woman 2:** Right. Now, do you have a specific location in mind? If not, we can make that decision ourselves. That area by the oak tree looks nice and flat. Let's walk over there.",
+          "answer_key_source": "official_ets2023_T10"
+        },
+        {
+          "local_num": 60,
+          "qid": "ETS23_T10_Q060",
+          "part": "Part 3",
+          "stem": "What are the women going to do today?",
+          "options": {
+            "A": "Take some measurements",
+            "B": "Pour some concrete",
+            "C": "Calculate a price estimate",
+            "D": "Clear some trees"
+          },
+          "context_md": "",
+          "correct": "A",
+          "answer_text": "Take some measurements",
+          "dang_cau": "Kế hoạch / Hành động tiếp theo (Part 3)",
+          "explanation_md": "- **Dịch nghĩa:** Hai người phụ nữ sẽ làm gì hôm nay?\n- **Giải thích:** Người phụ nữ thứ nhất nói: \"We'll start today by measuring the span of the river and the height and slope of the riverbank. Right, Adriana?\" và Adriana xác nhận \"Right.\" (\"measuring...\" = \"Take some measurements\").\n- **Loại trừ:** (B) đổ bê tông, (C) tính toán báo giá và (D) chặt cây không phải là việc họ thực hiện hôm nay.",
+          "transcript_md": "**Speakers:** Man (CA), Woman 1 (US), Woman 2 (UK)\n#### Transcript\n**Man:** Thanks to both of you for coming out this morning. I've purchased the land on the other side of the river to expand my vegetable crops, and I'd like to build a bridge to drive my tractor across the water.\n**Woman 1:** That's definitely the type of building project we do. We'll start today by measuring the span of the river and the height and slope of the riverbank. Right, Adriana?\n**Woman 2:** Right. Now, do you have a specific location in mind? If not, we can make that decision ourselves. That area by the oak tree looks nice and flat. Let's walk over there.",
+          "answer_key_source": "official_ets2023_T10"
+        },
+        {
+          "local_num": 61,
+          "qid": "ETS23_T10_Q061",
+          "part": "Part 3",
+          "stem": "What does Adriana point out about some land?",
+          "options": {
+            "A": "It is dry.",
+            "B": "It is flat.",
+            "C": "It is sandy.",
+            "D": "It is surrounded by a fence."
+          },
+          "context_md": "",
+          "correct": "B",
+          "answer_text": "It is flat.",
+          "dang_cau": "Chi tiết cụ thể (Part 3)",
+          "explanation_md": "- **Dịch nghĩa:** Adriana chỉ ra điều gì về một khu đất?\n- **Giải thích:** Người phụ nữ thứ hai (Adriana) nhận xét về khu đất gần cây sồi: \"That area by the oak tree looks nice and flat.\" (Khu vực cạnh cây sồi đó trông đẹp và bằng phẳng).\n- **Loại trừ:** (A) khô cằn, (C) nhiều cát và (D) có hàng rào bao quanh không được đề cập.",
+          "transcript_md": "**Speakers:** Man (CA), Woman 1 (US), Woman 2 (UK)\n#### Transcript\n**Man:** Thanks to both of you for coming out this morning. I've purchased the land on the other side of the river to expand my vegetable crops, and I'd like to build a bridge to drive my tractor across the water.\n**Woman 1:** That's definitely the type of building project we do. We'll start today by measuring the span of the river and the height and slope of the riverbank. Right, Adriana?\n**Woman 2:** Right. Now, do you have a specific location in mind? If not, we can make that decision ourselves. That area by the oak tree looks nice and flat. Let's walk over there.",
+          "answer_key_source": "official_ets2023_T10"
+        },
+        {
+          "local_num": 62,
+          "qid": "ETS23_T10_Q062",
+          "part": "Part 3",
+          "stem": "Why is the man traveling?",
+          "options": {
+            "A": "To view a property",
+            "B": "To participate in an interview",
+            "C": "To give a talk",
+            "D": "To visit family"
+          },
+          "context_md": "### Graphic - Questions 62-64\n\n| Flight | Status |\n| :--- | :--- |\n| Flight 105 | Delayed |\n| Flight 451 | On time |\n| Flight 57 | Canceled |\n| Flight 23 | Boarding |",
+          "correct": "C",
+          "answer_text": "To give a talk",
+          "dang_cau": "Nguyên nhân / Mục đích (Part 3)",
+          "explanation_md": "- **Dịch nghĩa:** Tại sao người đàn ông lại đi công tác/du lịch?\n- **Giải thích:** Người đàn ông cho biết mục đích chuyến đi tới Chicago ngay ở câu đầu: \"I'm supposed to be in Chicago to deliver a lecture tonight.\" (\"deliver a lecture\" đồng nghĩa với \"give a talk\").\n- **Loại trừ:** (A) xem bất động sản, (B) tham gia phỏng vấn và (D) thăm gia đình không được nhắc tới.",
+          "transcript_md": "**Speakers:** Man (CA), Woman (UK)\n#### Transcript\n**Man:** Hi. I wanted to check the status of my flight - I'm supposed to be in Chicago to deliver a lecture tonight.\n**Woman:** Could I please see your boarding pass?\n**Man:** Sure, it's right here.\n**Woman:** Thank you. Unfortunately your flight is delayed by an hour due to a late connecting flight.\n**Man:** OK, that's fine. I was just worried it might be canceled.\n**Woman:** To make up for the delay, the airline's offering all passengers on the flight a free meal voucher for any restaurant in the food court.\n**Man:** Oh, that's a nice surprise!",
+          "answer_key_source": "official_ets2023_T10"
+        },
+        {
+          "local_num": 63,
+          "qid": "ETS23_T10_Q063",
+          "part": "Part 3",
+          "stem": "Look at the graphic. Which flight did the man book?",
+          "options": {
+            "A": "Flight 105",
+            "B": "Flight 451",
+            "C": "Flight 57",
+            "D": "Flight 23"
+          },
+          "context_md": "### Graphic - Questions 62-64\n\n| Flight | Status |\n| :--- | :--- |\n| Flight 105 | Delayed |\n| Flight 451 | On time |\n| Flight 57 | Canceled |\n| Flight 23 | Boarding |",
+          "correct": "A",
+          "answer_text": "Flight 105",
+          "dang_cau": "Kết hợp bảng biểu (Part 3)",
+          "explanation_md": "- **Dịch nghĩa:** Nhìn vào bảng thông tin. Người đàn ông đã đặt chuyến bay nào?\n- **Giải thích:** Người phụ nữ thông báo sau khi xem thẻ lên máy bay của anh ấy: \"Unfortunately your flight is delayed by an hour due to a late connecting flight.\" Đối chiếu với bảng thông tin, chuyến bay có trạng thái `Delayed` là `Flight 105`.\n- **Loại trừ:** (B) Flight 451 đang `On time`, (C) Flight 57 bị `Canceled` và (D) Flight 23 đang `Boarding`.",
+          "transcript_md": "**Speakers:** Man (CA), Woman (UK)\n#### Transcript\n**Man:** Hi. I wanted to check the status of my flight - I'm supposed to be in Chicago to deliver a lecture tonight.\n**Woman:** Could I please see your boarding pass?\n**Man:** Sure, it's right here.\n**Woman:** Thank you. Unfortunately your flight is delayed by an hour due to a late connecting flight.\n**Man:** OK, that's fine. I was just worried it might be canceled.\n**Woman:** To make up for the delay, the airline's offering all passengers on the flight a free meal voucher for any restaurant in the food court.\n**Man:** Oh, that's a nice surprise!",
+          "answer_key_source": "official_ets2023_T10"
+        },
+        {
+          "local_num": 64,
+          "qid": "ETS23_T10_Q064",
+          "part": "Part 3",
+          "stem": "Why is the man surprised?",
+          "options": {
+            "A": "A refund will be issued.",
+            "B": "A departure gate has changed.",
+            "C": "A meal will not be served on a flight.",
+            "D": "A voucher will be provided."
+          },
+          "context_md": "### Graphic - Questions 62-64\n\n| Flight | Status |\n| :--- | :--- |\n| Flight 105 | Delayed |\n| Flight 451 | On time |\n| Flight 57 | Canceled |\n| Flight 23 | Boarding |",
+          "correct": "D",
+          "answer_text": "A voucher will be provided.",
+          "dang_cau": "Nguyên nhân / Lý do (Part 3)",
+          "explanation_md": "- **Dịch nghĩa:** Tại sao người đàn ông lại ngạc nhiên?\n- **Giải thích:** Người phụ nữ nói: \"the airline's offering all passengers on the flight a free meal voucher for any restaurant in the food court.\" và người đàn ông đáp lại: \"Oh, that's a nice surprise!\" (\"free meal voucher\" = \"A voucher will be provided\").\n- **Loại trừ:** (A) hoàn tiền, (B) đổi cổng khởi hành và (C) không phục vụ suất ăn trên chuyến bay không được nhắc đến.",
+          "transcript_md": "**Speakers:** Man (CA), Woman (UK)\n#### Transcript\n**Man:** Hi. I wanted to check the status of my flight - I'm supposed to be in Chicago to deliver a lecture tonight.\n**Woman:** Could I please see your boarding pass?\n**Man:** Sure, it's right here.\n**Woman:** Thank you. Unfortunately your flight is delayed by an hour due to a late connecting flight.\n**Man:** OK, that's fine. I was just worried it might be canceled.\n**Woman:** To make up for the delay, the airline's offering all passengers on the flight a free meal voucher for any restaurant in the food court.\n**Man:** Oh, that's a nice surprise!",
+          "answer_key_source": "official_ets2023_T10"
+        },
+        {
+          "local_num": 65,
+          "qid": "ETS23_T10_Q065",
+          "part": "Part 3",
+          "stem": "Why does the woman want to change an advertising strategy?",
+          "options": {
+            "A": "A competitor has revised a prototype.",
+            "B": "Some costs are too high.",
+            "C": "A project was delayed.",
+            "D": "A product is not selling well."
+          },
+          "context_md": "### Graphic - Questions 65-67\n\n**Cost per 1,000 People**\n\n| Media Type | Cost per 1,000 People |\n| :--- | :--- |\n| Television | $28 |\n| Newspaper | $16 |\n| Radio | $10 |\n| Social media | $2.50 |",
+          "correct": "D",
+          "answer_text": "A product is not selling well.",
+          "dang_cau": "Nguyên nhân / Lý do (Part 3)",
+          "explanation_md": "- **Dịch nghĩa:** Tại sao người phụ nữ muốn thay đổi chiến lược quảng cáo?\n- **Giải thích:** Người phụ nữ mở đầu cuộc nói chuyện: \"sales of our pet food aren't as good as we'd hoped. I want to change our advertising strategy.\" (doanh số thức ăn thú cưng không tốt như kỳ vọng).\n- **Loại trừ:** (A) đối thủ chỉnh sửa nguyên mẫu, (B) một số chi phí quá cao và (C) dự án bị trì hoãn không phải nguyên nhân được nêu.",
+          "transcript_md": "**Speakers:** Woman (UK), Man (AU)\n#### Transcript\n**Woman:** Mark, as you know, sales of our pet food aren't as good as we'd hoped. I want to change our advertising strategy. Do you have a breakdown of advertising costs for different types of media?\n**Man:** Sure. This graph shows how many dollars we'll have to spend to reach 1,000 people.\n**Woman:** Social media seems like the obvious choice, but that's how we've been advertising. We can cheaply advertise to a lot of people that way, but they aren't buying.\n**Man:** Exactly. I think we're better off spending sixteen dollars per thousand people. It's pricier, but research shows that those people are more likely to buy the product.\n**Woman:** OK. Please ask Paul to start drafting a new ad.",
+          "answer_key_source": "official_ets2023_T10"
+        },
+        {
+          "local_num": 66,
+          "qid": "ETS23_T10_Q066",
+          "part": "Part 3",
+          "stem": "Look at the graphic. What type of media do the speakers decide to use for advertising?",
+          "options": {
+            "A": "Television",
+            "B": "Newspaper",
+            "C": "Radio",
+            "D": "Social media"
+          },
+          "context_md": "### Graphic - Questions 65-67\n\n**Cost per 1,000 People**\n\n| Media Type | Cost per 1,000 People |\n| :--- | :--- |\n| Television | $28 |\n| Newspaper | $16 |\n| Radio | $10 |\n| Social media | $2.50 |",
+          "correct": "B",
+          "answer_text": "Newspaper",
+          "dang_cau": "Kết hợp biểu đồ (Part 3)",
+          "explanation_md": "- **Dịch nghĩa:** Nhìn vào biểu đồ. Hai người nói quyết định sử dụng loại hình truyền thông nào để quảng cáo?\n- **Giải thích:** Người đàn ông đề xuất: \"I think we're better off spending sixteen dollars per thousand people.\" và người phụ nữ đồng ý (\"OK.\"). Đối chiếu biểu đồ `Cost per 1,000 People`, mức chi phí `$16` ứng với `Newspaper`.\n- **Loại trừ:** (A) Television có chi phí `$28`, (C) Radio có chi phí `$10` và (D) Social media có chi phí `$2.50` (họ muốn đổi khỏi kênh này).",
+          "transcript_md": "**Speakers:** Woman (UK), Man (AU)\n#### Transcript\n**Woman:** Mark, as you know, sales of our pet food aren't as good as we'd hoped. I want to change our advertising strategy. Do you have a breakdown of advertising costs for different types of media?\n**Man:** Sure. This graph shows how many dollars we'll have to spend to reach 1,000 people.\n**Woman:** Social media seems like the obvious choice, but that's how we've been advertising. We can cheaply advertise to a lot of people that way, but they aren't buying.\n**Man:** Exactly. I think we're better off spending sixteen dollars per thousand people. It's pricier, but research shows that those people are more likely to buy the product.\n**Woman:** OK. Please ask Paul to start drafting a new ad.",
+          "answer_key_source": "official_ets2023_T10"
+        },
+        {
+          "local_num": 67,
+          "qid": "ETS23_T10_Q067",
+          "part": "Part 3",
+          "stem": "What will the man most likely do?",
+          "options": {
+            "A": "Hire an extra employee",
+            "B": "Conduct a customer survey",
+            "C": "Prepare a slideshow",
+            "D": "Contact a colleague"
+          },
+          "context_md": "### Graphic - Questions 65-67\n\n**Cost per 1,000 People**\n\n| Media Type | Cost per 1,000 People |\n| :--- | :--- |\n| Television | $28 |\n| Newspaper | $16 |\n| Radio | $10 |\n| Social media | $2.50 |",
+          "correct": "D",
+          "answer_text": "Contact a colleague",
+          "dang_cau": "Hành động tiếp theo (Part 3)",
+          "explanation_md": "- **Dịch nghĩa:** Người đàn ông có khả năng cao nhất sẽ làm gì?\n- **Giải thích:** Ở cuối cuộc hội thoại, người phụ nữ nhờ người đàn ông liên hệ với một đồng nghiệp tên Paul: \"Please ask Paul to start drafting a new ad.\" (\"ask Paul\" tương ứng với \"Contact a colleague\").\n- **Loại trừ:** (A) thuê thêm nhân viên, (B) khảo sát khách hàng và (C) chuẩn bị bản trình chiếu không được yêu cầu.",
+          "transcript_md": "**Speakers:** Woman (UK), Man (AU)\n#### Transcript\n**Woman:** Mark, as you know, sales of our pet food aren't as good as we'd hoped. I want to change our advertising strategy. Do you have a breakdown of advertising costs for different types of media?\n**Man:** Sure. This graph shows how many dollars we'll have to spend to reach 1,000 people.\n**Woman:** Social media seems like the obvious choice, but that's how we've been advertising. We can cheaply advertise to a lot of people that way, but they aren't buying.\n**Man:** Exactly. I think we're better off spending sixteen dollars per thousand people. It's pricier, but research shows that those people are more likely to buy the product.\n**Woman:** OK. Please ask Paul to start drafting a new ad.",
+          "answer_key_source": "official_ets2023_T10"
+        }
+      ]
+    },
+    {
+      "title": "Part 4 — Talks (Bài nói ngắn) (Câu 71–100)",
+      "part_hint": "Part 4",
+      "questions": [
+        {
+          "local_num": 71,
+          "qid": "ETS23_T10_Q071",
+          "part": "Part 4",
+          "stem": "Where does the tour take place?",
+          "options": {
+            "A": "At an art museum",
+            "B": "At an amusement park",
+            "C": "At a zoo",
+            "D": "At a nature park"
+          },
+          "context_md": "",
+          "correct": "D",
+          "answer_text": "At a nature park",
+          "dang_cau": "Địa điểm (Part 4)",
+          "explanation_md": "- **Dịch nghĩa:** Chuyến tham quan diễn ra ở đâu? (A) Tại một bảo tàng nghệ thuật / (B) Tại một công viên giải trí / (C) Tại một sở thú / (D) Tại một công viên thiên nhiên.\n- **Giải thích:** Ngay đầu bài nói, hướng dẫn viên chào mừng mọi người đến Công viên Thiên nhiên Watanabe (\"Welcome, everyone, to Watanabe Nature Park\"), nên địa điểm là công viên thiên nhiên.\n- **Loại trừ:** (A) bảo tàng nghệ thuật, (B) công viên giải trí và (C) sở thú đều không được nhắc đến trong bài nói về chuyến đi bộ đường dài buổi sáng.",
+          "transcript_md": "**Speakers:** Woman (US)\n#### Transcript\nWelcome, everyone, to Watanabe Nature Park. I'm happy you all joined us for our morning hiking tour. I recommend stopping at the top of the mountain for bird-watching. We may even be able to see some hawks or eagles flying overhead. You can return to the Visitor Center at your own pace, but please be back by twelve noon so we can all have lunch together at the picnic tables.",
+          "answer_key_source": "official_ets2023_T10"
+        },
+        {
+          "local_num": 72,
+          "qid": "ETS23_T10_Q072",
+          "part": "Part 4",
+          "stem": "What activity does the speaker recommend?",
+          "options": {
+            "A": "Renting a bicycle",
+            "B": "Taking photographs",
+            "C": "Watching birds",
+            "D": "Buying souvenirs"
+          },
+          "context_md": "",
+          "correct": "C",
+          "answer_text": "Watching birds",
+          "dang_cau": "Chi tiết cụ thể (Part 4)",
+          "explanation_md": "- **Dịch nghĩa:** Người nói gợi ý hoạt động nào? (A) Thuê xe đạp / (B) Chụp ảnh / (C) Ngắm chim / (D) Mua quà lưu niệm.\n- **Giải thích:** Người nói khuyên mọi người dừng chân trên đỉnh núi để ngắm chim (\"I recommend stopping at the top of the mountain for bird-watching\"), đồng nghĩa với \"Watching birds\".\n- **Loại trừ:** (A) thuê xe đạp, (B) chụp ảnh và (D) mua quà lưu niệm không được đề cập trong đoạn hướng dẫn.",
+          "transcript_md": "**Speakers:** Woman (US)\n#### Transcript\nWelcome, everyone, to Watanabe Nature Park. I'm happy you all joined us for our morning hiking tour. I recommend stopping at the top of the mountain for bird-watching. We may even be able to see some hawks or eagles flying overhead. You can return to the Visitor Center at your own pace, but please be back by twelve noon so we can all have lunch together at the picnic tables.",
+          "answer_key_source": "official_ets2023_T10"
+        },
+        {
+          "local_num": 73,
+          "qid": "ETS23_T10_Q073",
+          "part": "Part 4",
+          "stem": "Why should the listeners meet the speaker at noon?",
+          "options": {
+            "A": "To eat lunch",
+            "B": "To return some equipment",
+            "C": "To take a group photo",
+            "D": "To see a performance"
+          },
+          "context_md": "",
+          "correct": "A",
+          "answer_text": "To eat lunch",
+          "dang_cau": "Mục đích / Lý do (Part 4)",
+          "explanation_md": "- **Dịch nghĩa:** Tại sao người nghe nên gặp lại người nói vào buổi trưa? (A) Để ăn trưa / (B) Để trả lại một số thiết bị / (C) Để chụp ảnh nhóm / (D) Để xem một buổi biểu diễn.\n- **Giải thích:** Cuối bài nói, người nói dặn mọi người quay lại trước 12 giờ trưa để cùng ăn trưa tại bàn dã ngoại (\"please be back by twelve noon so we can all have lunch together at the picnic tables\").\n- **Loại trừ:** (B) trả thiết bị, (C) chụp ảnh nhóm và (D) xem biểu diễn đều không phải lý do tập trung lúc 12 giờ trưa.",
+          "transcript_md": "**Speakers:** Woman (US)\n#### Transcript\nWelcome, everyone, to Watanabe Nature Park. I'm happy you all joined us for our morning hiking tour. I recommend stopping at the top of the mountain for bird-watching. We may even be able to see some hawks or eagles flying overhead. You can return to the Visitor Center at your own pace, but please be back by twelve noon so we can all have lunch together at the picnic tables.",
+          "answer_key_source": "official_ets2023_T10"
+        },
+        {
+          "local_num": 74,
+          "qid": "ETS23_T10_Q074",
+          "part": "Part 4",
+          "stem": "Who is the speaker?",
+          "options": {
+            "A": "A real estate agent",
+            "B": "A construction worker",
+            "C": "An interior decorator",
+            "D": "A building inspector"
+          },
+          "context_md": "",
+          "correct": "A",
+          "answer_text": "A real estate agent",
+          "dang_cau": "Danh tính người nói (Part 4)",
+          "explanation_md": "- **Dịch nghĩa:** Người nói là ai? (A) Một nhân viên môi giới bất động sản / (B) Một công nhân xây dựng / (C) Một nhà trang trí nội thất / (D) Một thanh tra xây dựng.\n- **Giải thích:** Người nói tự giới thiệu tên và nghề nghiệp ngay đầu tin nhắn thoại: \"It's Richard, your real estate agent\".\n- **Loại trừ:** (B) công nhân xây dựng, (C) nhà trang trí nội thất và (D) thanh tra xây dựng không phù hợp với lời tự giới thiệu và mục đích chụp ảnh đăng tin bán nhà.",
+          "transcript_md": "**Speakers:** Man (CA)\n#### Transcript\nHi, Ms. Wang. It's Richard, your real estate agent. I'm supposed to take pictures of your house today for your online listing, but I can't get in. I know we usually keep the key in a special place by the front door, but we did have a cleaning crew come yesterday. I have the number of the company, so I'll call them after this. While I wait to gain access to the house, I'll start taking photos of the exterior. I'll send them to you. Please decide which ones you want to use for your listing.",
+          "answer_key_source": "official_ets2023_T10"
+        },
+        {
+          "local_num": 75,
+          "qid": "ETS23_T10_Q075",
+          "part": "Part 4",
+          "stem": "Why does the speaker say, \"we did have a cleaning crew come yesterday\"?",
+          "options": {
+            "A": "To emphasize an accomplishment",
+            "B": "To disagree with a decision",
+            "C": "To suggest an explanation",
+            "D": "To complain about a cost"
+          },
+          "context_md": "",
+          "correct": "C",
+          "answer_text": "To suggest an explanation",
+          "dang_cau": "Hàm ý câu nói (Part 4)",
+          "explanation_md": "- **Dịch nghĩa:** Tại sao người nói lại nói \"hôm qua chúng ta đúng là đã có đội dọn dẹp đến\"? (A) Để nhấn mạnh một thành tựu / (B) Để không đồng tình với một quyết định / (C) Để đưa ra một lời giải thích / (D) Để phàn nàn về chi phí.\n- **Giải thích:** Richard nói anh không vào được nhà dù chìa khóa thường để ở chỗ riêng cạnh cửa trước (\"I can't get in. I know we usually keep the key in a special place by the front door, but we did have a cleaning crew come yesterday\"), hàm ý giải thích lý do có thể chiếc chìa khóa đang không ở chỗ cũ (nhân viên dọn dẹp cầm hoặc cất đi).\n- **Loại trừ:** (A) không phải khoe thành tích, (B) không phản đối quyết định thuê dọn dẹp và (D) không hề nhắc đến tiền bạc hay chi phí.",
+          "transcript_md": "**Speakers:** Man (CA)\n#### Transcript\nHi, Ms. Wang. It's Richard, your real estate agent. I'm supposed to take pictures of your house today for your online listing, but I can't get in. I know we usually keep the key in a special place by the front door, but we did have a cleaning crew come yesterday. I have the number of the company, so I'll call them after this. While I wait to gain access to the house, I'll start taking photos of the exterior. I'll send them to you. Please decide which ones you want to use for your listing.",
+          "answer_key_source": "official_ets2023_T10"
+        },
+        {
+          "local_num": 76,
+          "qid": "ETS23_T10_Q076",
+          "part": "Part 4",
+          "stem": "What does the speaker tell the listener to do?",
+          "options": {
+            "A": "Choose some photos",
+            "B": "Check a schedule",
+            "C": "Submit a payment",
+            "D": "Apply for a permit"
+          },
+          "context_md": "",
+          "correct": "A",
+          "answer_text": "Choose some photos",
+          "dang_cau": "Yêu cầu / Hành động (Part 4)",
+          "explanation_md": "- **Dịch nghĩa:** Người nói bảo người nghe làm gì? (A) Chọn một số bức ảnh / (B) Kiểm tra lịch trình / (C) Nộp khoản thanh toán / (D) Xin giấy phép.\n- **Giải thích:** Cuối tin nhắn, người nói cho biết sẽ gửi ảnh chụp bên ngoài ngôi nhà và nhờ cô Wang chọn ảnh để đăng tin (\"I'll send them to you. Please decide which ones you want to use for your listing\").\n- **Loại trừ:** (B) kiểm tra lịch trình, (C) thanh toán và (D) xin giấy phép không được yêu cầu trong đoạn ghi âm.",
+          "transcript_md": "**Speakers:** Man (CA)\n#### Transcript\nHi, Ms. Wang. It's Richard, your real estate agent. I'm supposed to take pictures of your house today for your online listing, but I can't get in. I know we usually keep the key in a special place by the front door, but we did have a cleaning crew come yesterday. I have the number of the company, so I'll call them after this. While I wait to gain access to the house, I'll start taking photos of the exterior. I'll send them to you. Please decide which ones you want to use for your listing.",
+          "answer_key_source": "official_ets2023_T10"
+        },
+        {
+          "local_num": 77,
+          "qid": "ETS23_T10_Q077",
+          "part": "Part 4",
+          "stem": "What are the listeners preparing for?",
+          "options": {
+            "A": "A sports competition",
+            "B": "A music festival",
+            "C": "A company picnic",
+            "D": "A harvest fair"
+          },
+          "context_md": "",
+          "correct": "B",
+          "answer_text": "A music festival",
+          "dang_cau": "Chi tiết cụ thể (Part 4)",
+          "explanation_md": "- **Dịch nghĩa:** Người nghe đang chuẩn bị cho sự kiện gì? (A) Một cuộc thi thể thao / (B) Một lễ hội âm nhạc / (C) Một buổi dã ngoại công ty / (D) Một hội chợ mùa thu hoạch.\n- **Giải thích:** Người nói nhắc nhở nhóm rằng lễ hội âm nhạc sẽ bắt đầu sau hai tiếng nữa (\"the music festival is starting in two hours, and we still have a lot to do before then\").\n- **Loại trừ:** (A) cuộc thi thể thao, (C) dã ngoại công ty và (D) hội chợ thu hoạch không xuất hiện trong nội dung chuẩn bị.",
+          "transcript_md": "**Speakers:** Woman (US)\n#### Transcript\nOK, everyone. As you know, the music festival is starting in two hours, and we still have a lot to do before then. The food vendors should be arriving soon. I'll have Maria direct them to their proper locations. I'm going to help the musicians with their equipment and sound tests. In case of rain, remember, our plan is to hold the event indoors, in the building over there. But, really, we haven't had a day this nice in a while.",
+          "answer_key_source": "official_ets2023_T10"
+        },
+        {
+          "local_num": 78,
+          "qid": "ETS23_T10_Q078",
+          "part": "Part 4",
+          "stem": "What will Maria be responsible for?",
+          "options": {
+            "A": "Setting out extra chairs",
+            "B": "Collecting event tickets",
+            "C": "Putting up some decorations",
+            "D": "Showing vendors where they need to be"
+          },
+          "context_md": "",
+          "correct": "D",
+          "answer_text": "Showing vendors where they need to be",
+          "dang_cau": "Chi tiết cụ thể (Part 4)",
+          "explanation_md": "- **Dịch nghĩa:** Maria sẽ chịu trách nhiệm việc gì? (A) Xếp thêm ghế / (B) Thu vé sự kiện / (C) Treo đồ trang trí / (D) Chỉ dẫn các quầy hàng đến đúng vị trí.\n- **Giải thích:** Người nói phân công Maria hướng dẫn các quầy bán đồ ăn đến đúng vị trí của họ (\"I'll have Maria direct them to their proper locations\"), tương ứng với \"Showing vendors where they need to be\".\n- **Loại trừ:** (A) xếp ghế, (B) thu vé và (C) trang trí không được nhắc đến trong nhiệm vụ của Maria hay của người nói.",
+          "transcript_md": "**Speakers:** Woman (US)\n#### Transcript\nOK, everyone. As you know, the music festival is starting in two hours, and we still have a lot to do before then. The food vendors should be arriving soon. I'll have Maria direct them to their proper locations. I'm going to help the musicians with their equipment and sound tests. In case of rain, remember, our plan is to hold the event indoors, in the building over there. But, really, we haven't had a day this nice in a while.",
+          "answer_key_source": "official_ets2023_T10"
+        },
+        {
+          "local_num": 79,
+          "qid": "ETS23_T10_Q079",
+          "part": "Part 4",
+          "stem": "What does the speaker mean when she says, \"we haven't had a day this nice in a while\"?",
+          "options": {
+            "A": "Some tests may not be necessary.",
+            "B": "She is excited about an outing with friends.",
+            "C": "An event will probably not need to be moved.",
+            "D": "The weather has been unusually cold recently."
+          },
+          "context_md": "",
+          "correct": "C",
+          "answer_text": "An event will probably not need to be moved.",
+          "dang_cau": "Hàm ý câu nói (Part 4)",
+          "explanation_md": "- **Dịch nghĩa:** Người nói có ý gì khi nói \"lâu rồi chúng ta mới có một ngày đẹp trời thế này\"? (A) Một số buổi thử nghiệm có thể không cần thiết / (B) Cô ấy hào hứng với buổi đi chơi cùng bạn bè / (C) Sự kiện có lẽ sẽ không cần phải dời chỗ / (D) Thời tiết gần đây lạnh bất thường.\n- **Giải thích:** Trước đó người nói nhắc kế hoạch chuyển vào trong nhà nếu trời mưa (\"In case of rain, remember, our plan is to hold the event indoors\"), rồi nhận xét thời tiết hôm nay rất đẹp (\"we haven't had a day this nice in a while\"), ngụ ý trời sẽ không mưa nên có lẽ không phải dời sự kiện vào trong nhà.\n- **Loại trừ:** (A) việc thử âm thanh vẫn diễn ra bình thường, (B) đây là sự kiện lễ hội âm nhạc chứ không phải đi chơi với bạn bè, và (D) người nói không đề cập thời tiết gần đây bị lạnh.",
+          "transcript_md": "**Speakers:** Woman (US)\n#### Transcript\nOK, everyone. As you know, the music festival is starting in two hours, and we still have a lot to do before then. The food vendors should be arriving soon. I'll have Maria direct them to their proper locations. I'm going to help the musicians with their equipment and sound tests. In case of rain, remember, our plan is to hold the event indoors, in the building over there. But, really, we haven't had a day this nice in a while.",
+          "answer_key_source": "official_ets2023_T10"
+        },
+        {
+          "local_num": 80,
+          "qid": "ETS23_T10_Q080",
+          "part": "Part 4",
+          "stem": "Where does the speech most likely take place?",
+          "options": {
+            "A": "At a wellness fair",
+            "B": "At an employee luncheon",
+            "C": "At a training seminar",
+            "D": "At a press conference"
+          },
+          "context_md": "",
+          "correct": "D",
+          "answer_text": "At a press conference",
+          "dang_cau": "Địa điểm (Part 4)",
+          "explanation_md": "- **Dịch nghĩa:** Bài phát biểu có khả năng diễn ra ở đâu nhất? (A) Tại một hội chợ sức khỏe / (B) Tại bữa trưa của nhân viên / (C) Tại một hội thảo đào tạo / (D) Tại một cuộc họp báo.\n- **Giải thích:** Người nói cảm ơn các phóng viên tin tức đã có mặt chiều nay để nghe công bố sáng kiến toàn cầu mới (\"thank the news reporters who've joined me this afternoon, as I announce our latest global initiative\"), cho thấy đây là buổi họp báo.\n- **Loại trừ:** (A) hội chợ sức khỏe, (B) bữa trưa nhân viên và (C) hội thảo đào tạo không phù hợp với đối tượng tham dự là các phóng viên báo chí.",
+          "transcript_md": "**Speakers:** Man (AU)\n#### Transcript\nOn behalf of Travers International, I'd like to thank the news reporters who've joined me this afternoon, as I announce our latest global initiative. Travers is conscious of the impact our ships and tankers have on the environment. As a leader in the ocean shipping industry, we're promising to reduce our waste emissions by twenty percent in the next five years. This will significantly decrease the amount of carbon released into the oceans. I'm very proud of this initiative. I believe it will impact the environment in a positive way.",
+          "answer_key_source": "official_ets2023_T10"
+        },
+        {
+          "local_num": 81,
+          "qid": "ETS23_T10_Q081",
+          "part": "Part 4",
+          "stem": "What industry does the speaker work in?",
+          "options": {
+            "A": "Fishing",
+            "B": "Tourism",
+            "C": "Shipping",
+            "D": "Health care"
+          },
+          "context_md": "",
+          "correct": "C",
+          "answer_text": "Shipping",
+          "dang_cau": "Ngành nghề (Part 4)",
+          "explanation_md": "- **Dịch nghĩa:** Người nói làm việc trong ngành nào? (A) Đánh bắt cá / (B) Du lịch / (C) Vận tải biển / (D) Chăm sóc sức khỏe.\n- **Giải thích:** Người nói khẳng định công ty là đơn vị dẫn đầu trong ngành vận tải biển (\"As a leader in the ocean shipping industry\") và nhắc đến tàu thuyền, tàu chở dầu (\"ships and tankers\").\n- **Loại trừ:** (A) đánh bắt cá, (B) du lịch và (D) y tế đều không liên quan đến hoạt động vận tải biển của Travers International.",
+          "transcript_md": "**Speakers:** Man (AU)\n#### Transcript\nOn behalf of Travers International, I'd like to thank the news reporters who've joined me this afternoon, as I announce our latest global initiative. Travers is conscious of the impact our ships and tankers have on the environment. As a leader in the ocean shipping industry, we're promising to reduce our waste emissions by twenty percent in the next five years. This will significantly decrease the amount of carbon released into the oceans. I'm very proud of this initiative. I believe it will impact the environment in a positive way.",
+          "answer_key_source": "official_ets2023_T10"
+        },
+        {
+          "local_num": 82,
+          "qid": "ETS23_T10_Q082",
+          "part": "Part 4",
+          "stem": "What does the speaker say he is proud of?",
+          "options": {
+            "A": "A hiring process",
+            "B": "An environmental initiative",
+            "C": "Funding innovative research",
+            "D": "Supporting local businesses"
+          },
+          "context_md": "",
+          "correct": "B",
+          "answer_text": "An environmental initiative",
+          "dang_cau": "Chi tiết cụ thể (Part 4)",
+          "explanation_md": "- **Dịch nghĩa:** Người nói cho biết ông tự hào về điều gì? (A) Một quy trình tuyển dụng / (B) Một sáng kiến vì môi trường / (C) Việc tài trợ nghiên cứu đổi mới / (D) Việc hỗ trợ các doanh nghiệp địa phương.\n- **Giải thích:** Sau khi trình bày kế hoạch giảm 20% lượng khí thải và giảm lượng carbon thải ra đại dương, người nói nói ông rất tự hào về sáng kiến này và tin nó sẽ tác động tích cực đến môi trường (\"I'm very proud of this initiative. I believe it will impact the environment in a positive way\").\n- **Loại trừ:** (A) quy trình tuyển dụng, (C) tài trợ nghiên cứu và (D) hỗ trợ doanh nghiệp địa phương không được nhắc đến trong bài phát biểu.",
+          "transcript_md": "**Speakers:** Man (AU)\n#### Transcript\nOn behalf of Travers International, I'd like to thank the news reporters who've joined me this afternoon, as I announce our latest global initiative. Travers is conscious of the impact our ships and tankers have on the environment. As a leader in the ocean shipping industry, we're promising to reduce our waste emissions by twenty percent in the next five years. This will significantly decrease the amount of carbon released into the oceans. I'm very proud of this initiative. I believe it will impact the environment in a positive way.",
+          "answer_key_source": "official_ets2023_T10"
+        },
+        {
+          "local_num": 83,
+          "qid": "ETS23_T10_Q083",
+          "part": "Part 4",
+          "stem": "What industry does the speaker most likely work in?",
+          "options": {
+            "A": "Publishing",
+            "B": "Advertising",
+            "C": "Film",
+            "D": "Hospitality"
+          },
+          "context_md": "",
+          "correct": "A",
+          "answer_text": "Publishing",
+          "dang_cau": "Nghề nghiệp / Lĩnh vực (Part 4)",
+          "explanation_md": "- **Dịch nghĩa:** Người nói nhiều khả năng làm việc trong lĩnh vực nào? (A) Xuất bản / (B) Quảng cáo / (C) Điện ảnh / (D) Nhà hàng - khách sạn\n- **Giải thích:** Người nói gọi từ nhà xuất bản Blue Tern Press để mời viết lời giới thiệu cho ấn bản mới của một cuốn tiểu thuyết (\"I'm calling from Blue Tern Press to ask if you'd be willing to write an introduction for a new edition... We'd like to print a new edition\").\n- **Loại trừ:** (B), (C), (D) không được nhắc đến trong tin nhắn thoại.",
+          "transcript_md": "**Speakers:** Woman (US)\n#### Transcript\nGood afternoon. I'm calling from Blue Tern Press to ask if you'd be willing to write an introduction for a new edition of the eighteenth-century novel Hillsbrook Hall. As you know, another version of the manuscript - handwritten and edited by the author - was recently discovered. We'd like to print a new edition of Hillsbrook Hall based on the newly discovered manuscript. As an expert in eighteenth-century literature, we'd like you to write the introduction. If you're interested, call me back as soon as possible to talk about a contract for this project.",
+          "answer_key_source": "official_ets2023_T10"
+        },
+        {
+          "local_num": 84,
+          "qid": "ETS23_T10_Q084",
+          "part": "Part 4",
+          "stem": "What does the speaker say recently happened?",
+          "options": {
+            "A": "A book was made into a film.",
+            "B": "A new executive was hired.",
+            "C": "A manuscript was found.",
+            "D": "An anniversary celebration was held."
+          },
+          "context_md": "",
+          "correct": "C",
+          "answer_text": "A manuscript was found.",
+          "dang_cau": "Chi tiết cụ thể (Part 4)",
+          "explanation_md": "- **Dịch nghĩa:** Người nói cho biết điều gì vừa mới xảy ra? (A) Một cuốn sách được chuyển thể thành phim. / (B) Một giám đốc mới được tuyển dụng. / (C) Một bản thảo đã được tìm thấy. / (D) Một lễ kỷ niệm đã được tổ chức.\n- **Giải thích:** Người nói nhắc đến việc một phiên bản bản thảo viết tay do tác giả chỉnh sửa vừa được phát hiện gần đây (\"another version of the manuscript—handwritten and edited by the author—was recently discovered\").\n- **Loại trừ:** (A), (B), (D) không xuất hiện trong bài nghe.",
+          "transcript_md": "**Speakers:** Woman (US)\n#### Transcript\nGood afternoon. I'm calling from Blue Tern Press to ask if you'd be willing to write an introduction for a new edition of the eighteenth-century novel Hillsbrook Hall. As you know, another version of the manuscript - handwritten and edited by the author - was recently discovered. We'd like to print a new edition of Hillsbrook Hall based on the newly discovered manuscript. As an expert in eighteenth-century literature, we'd like you to write the introduction. If you're interested, call me back as soon as possible to talk about a contract for this project.",
+          "answer_key_source": "official_ets2023_T10"
+        },
+        {
+          "local_num": 85,
+          "qid": "ETS23_T10_Q085",
+          "part": "Part 4",
+          "stem": "Why does the speaker want the listener to call her back?",
+          "options": {
+            "A": "To finalize a design",
+            "B": "To confirm a guest list",
+            "C": "To discuss a contract",
+            "D": "To develop a timeline"
+          },
+          "context_md": "",
+          "correct": "C",
+          "answer_text": "To discuss a contract",
+          "dang_cau": "Mục đích / Lý do (Part 4)",
+          "explanation_md": "- **Dịch nghĩa:** Tại sao người nói muốn người nghe gọi lại cho mình? (A) Để hoàn thiện thiết kế / (B) Để xác nhận danh sách khách mời / (C) Để thảo luận về hợp đồng / (D) Để xây dựng lịch trình\n- **Giải thích:** Cuối tin nhắn, người nói đề nghị người nghe gọi lại sớm nhất có thể để trao đổi về hợp đồng cho dự án (\"If you're interested, call me back as soon as possible to talk about a contract for this project\").\n- **Loại trừ:** (A), (B), (D) không phải mục đích gọi lại được nêu ra.",
+          "transcript_md": "**Speakers:** Woman (US)\n#### Transcript\nGood afternoon. I'm calling from Blue Tern Press to ask if you'd be willing to write an introduction for a new edition of the eighteenth-century novel Hillsbrook Hall. As you know, another version of the manuscript - handwritten and edited by the author - was recently discovered. We'd like to print a new edition of Hillsbrook Hall based on the newly discovered manuscript. As an expert in eighteenth-century literature, we'd like you to write the introduction. If you're interested, call me back as soon as possible to talk about a contract for this project.",
+          "answer_key_source": "official_ets2023_T10"
+        },
+        {
+          "local_num": 86,
+          "qid": "ETS23_T10_Q086",
+          "part": "Part 4",
+          "stem": "What is the speaker currently working on?",
+          "options": {
+            "A": "Listing some job duties",
+            "B": "Correcting errors in a report",
+            "C": "Updating an equipment manual",
+            "D": "Designing a new company logo"
+          },
+          "context_md": "",
+          "correct": "A",
+          "answer_text": "Listing some job duties",
+          "dang_cau": "Chi tiết cụ thể (Part 4)",
+          "explanation_md": "- **Dịch nghĩa:** Người nói hiện đang làm việc gì? (A) Liệt kê một số nhiệm vụ công việc / (B) Sửa lỗi trong một báo cáo / (C) Cập nhật sách hướng dẫn thiết bị / (D) Thiết kế logo mới cho công ty\n- **Giải thích:** Để việc bàn giao diễn ra suôn sẻ, người nói đang lập danh sách các đầu việc thuộc vai trò thư ký (\"I'm making a list of what the secretary role entails\").\n- **Loại trừ:** (B), (C), (D) không được đề cập trong đoạn trích cuộc họp.",
+          "transcript_md": "**Speakers:** Man (AU)\n#### Transcript\nGood afternoon, everyone. I've recently announced I'm stepping down as board secretary for Winfield Paper Company, and as you know, Ji-Min Choi will be taking over my role. To make the transition easier, I'm making a list of what the secretary role entails. This will also allow me to document the changes that we've wanted to make to this role. For example, remember in October the board discussed storing meeting minutes in a secure, online location? I'm including that information. After I leave, I'll be available to assist Ji-Min with any questions that may come up.",
+          "answer_key_source": "official_ets2023_T10"
+        },
+        {
+          "local_num": 87,
+          "qid": "ETS23_T10_Q087",
+          "part": "Part 4",
+          "stem": "What did the board talk about in October?",
+          "options": {
+            "A": "Purchasing some software",
+            "B": "Changing a meeting time",
+            "C": "Keeping some documents online",
+            "D": "Opening a new branch location"
+          },
+          "context_md": "",
+          "correct": "C",
+          "answer_text": "Keeping some documents online",
+          "dang_cau": "Chi tiết cụ thể (Part 4)",
+          "explanation_md": "- **Dịch nghĩa:** Hội đồng quản trị đã bàn về việc gì vào tháng Mười? (A) Mua phần mềm / (B) Thay đổi giờ họp / (C) Lưu trữ tài liệu trực tuyến / (D) Mở chi nhánh mới\n- **Giải thích:** Người nói nhắc lại cuộc thảo luận vào tháng Mười của hội đồng về việc lưu trữ biên bản cuộc họp ở một vị trí trực tuyến an toàn (\"remember in October the board discussed storing meeting minutes in a secure, online location?\").\n- **Loại trừ:** (A), (B), (D) không xuất hiện trong bài nói.",
+          "transcript_md": "**Speakers:** Man (AU)\n#### Transcript\nGood afternoon, everyone. I've recently announced I'm stepping down as board secretary for Winfield Paper Company, and as you know, Ji-Min Choi will be taking over my role. To make the transition easier, I'm making a list of what the secretary role entails. This will also allow me to document the changes that we've wanted to make to this role. For example, remember in October the board discussed storing meeting minutes in a secure, online location? I'm including that information. After I leave, I'll be available to assist Ji-Min with any questions that may come up.",
+          "answer_key_source": "official_ets2023_T10"
+        },
+        {
+          "local_num": 88,
+          "qid": "ETS23_T10_Q088",
+          "part": "Part 4",
+          "stem": "What will the speaker be available to do?",
+          "options": {
+            "A": "Issue a press release",
+            "B": "Assist a colleague",
+            "C": "Create a progress report",
+            "D": "Revise a client contract"
+          },
+          "context_md": "",
+          "correct": "B",
+          "answer_text": "Assist a colleague",
+          "dang_cau": "Hành động tương lai (Part 4)",
+          "explanation_md": "- **Dịch nghĩa:** Người nói sẽ sẵn sàng làm việc gì? (A) Phát hành thông cáo báo chí / (B) Hỗ trợ đồng nghiệp / (C) Tạo báo cáo tiến độ / (D) Chỉnh sửa hợp đồng khách hàng\n- **Giải thích:** Cuối bài nói, người nói cho biết sau khi rời đi sẽ vẫn sẵn sàng hỗ trợ Ji-Min nếu có thắc mắc phát sinh (\"After I leave, I'll be available to assist Ji-Min with any questions that may come up\").\n- **Loại trừ:** (A), (C), (D) không được nhắc tới.",
+          "transcript_md": "**Speakers:** Man (AU)\n#### Transcript\nGood afternoon, everyone. I've recently announced I'm stepping down as board secretary for Winfield Paper Company, and as you know, Ji-Min Choi will be taking over my role. To make the transition easier, I'm making a list of what the secretary role entails. This will also allow me to document the changes that we've wanted to make to this role. For example, remember in October the board discussed storing meeting minutes in a secure, online location? I'm including that information. After I leave, I'll be available to assist Ji-Min with any questions that may come up.",
+          "answer_key_source": "official_ets2023_T10"
+        },
+        {
+          "local_num": 89,
+          "qid": "ETS23_T10_Q089",
+          "part": "Part 4",
+          "stem": "What did the listener buy?",
+          "options": {
+            "A": "A software program",
+            "B": "A tablet computer",
+            "C": "An advertising service",
+            "D": "A video camera"
+          },
+          "context_md": "",
+          "correct": "A",
+          "answer_text": "A software program",
+          "dang_cau": "Chi tiết cụ thể (Part 4)",
+          "explanation_md": "- **Dịch nghĩa:** Người nghe đã mua thứ gì? (A) Một chương trình phần mềm / (B) Một máy tính bảng / (C) Một dịch vụ quảng cáo / (D) Một máy quay phim\n- **Giải thích:** Mở đầu video hướng dẫn, người nói cho biết người xem gần đây đã mua Karoo, một chương trình phần mềm hiện đại (\"you've recently purchased Karoo, a state-of-the-art software program that manages different collections of data\").\n- **Loại trừ:** (B), (C), (D) sai so với sản phẩm phần mềm được nhắc đến.",
+          "transcript_md": "**Speakers:** Man (CA)\n#### Transcript\nHello! If you're watching this online video, then you've recently purchased Karoo, a state-of-the-art software program that manages different collections of data. Karoo increases the efficiency of how companies share information - both internally with staff and externally with clients. In this video, I'll walk you through the steps to setting up the program. Before getting started, I suggest reopening this video on a device other than the one where you're installing the program. That way, you can use the chat function on this Web site to contact a live agent if you need to.",
+          "answer_key_source": "official_ets2023_T10"
+        },
+        {
+          "local_num": 90,
+          "qid": "ETS23_T10_Q090",
+          "part": "Part 4",
+          "stem": "According to the speaker, how will the product improve a business?",
+          "options": {
+            "A": "It will make sharing information easier.",
+            "B": "It will ensure security.",
+            "C": "It will help attract more clients.",
+            "D": "It will collect customer data."
+          },
+          "context_md": "",
+          "correct": "A",
+          "answer_text": "It will make sharing information easier.",
+          "dang_cau": "Chi tiết cụ thể (Part 4)",
+          "explanation_md": "- **Dịch nghĩa:** Theo người nói, sản phẩm sẽ cải thiện doanh nghiệp như thế nào? (A) Giúp việc chia sẻ thông tin dễ dàng hơn. / (B) Đảm bảo tính bảo mật. / (C) Giúp thu hút thêm khách hàng. / (D) Thu thập dữ liệu khách hàng.\n- **Giải thích:** Người nói giải thích Karoo giúp tăng hiệu quả chia sẻ thông tin của doanh nghiệp cả nội bộ lẫn với khách hàng (\"Karoo increases the efficiency of how companies share information—both internally with staff and externally with clients\").\n- **Loại trừ:** (B), (C) không được nhắc đến; (D) gây nhiễu từ chi tiết \"manages different collections of data\".",
+          "transcript_md": "**Speakers:** Man (CA)\n#### Transcript\nHello! If you're watching this online video, then you've recently purchased Karoo, a state-of-the-art software program that manages different collections of data. Karoo increases the efficiency of how companies share information - both internally with staff and externally with clients. In this video, I'll walk you through the steps to setting up the program. Before getting started, I suggest reopening this video on a device other than the one where you're installing the program. That way, you can use the chat function on this Web site to contact a live agent if you need to.",
+          "answer_key_source": "official_ets2023_T10"
+        },
+        {
+          "local_num": 91,
+          "qid": "ETS23_T10_Q091",
+          "part": "Part 4",
+          "stem": "What does the speaker recommend?",
+          "options": {
+            "A": "Writing down a serial number",
+            "B": "Using a second device",
+            "C": "Restarting a machine",
+            "D": "Conducting a quality test"
+          },
+          "context_md": "",
+          "correct": "B",
+          "answer_text": "Using a second device",
+          "dang_cau": "Lời khuyên / Đề xuất (Part 4)",
+          "explanation_md": "- **Dịch nghĩa:** Người nói khuyến nghị điều gì? (A) Ghi lại số sê-ri / (B) Sử dụng một thiết bị thứ hai / (C) Khởi động lại máy / (D) Tiến hành kiểm tra chất lượng\n- **Giải thích:** Trước khi bắt đầu cài đặt, người nói gợi ý mở lại video này trên một thiết bị khác với thiết bị đang dùng để cài chương trình (\"I suggest reopening this video on a device other than the one where you're installing the program\").\n- **Loại trừ:** (A), (C), (D) không được đề cập trong lời khuyên của người nói.",
+          "transcript_md": "**Speakers:** Man (CA)\n#### Transcript\nHello! If you're watching this online video, then you've recently purchased Karoo, a state-of-the-art software program that manages different collections of data. Karoo increases the efficiency of how companies share information - both internally with staff and externally with clients. In this video, I'll walk you through the steps to setting up the program. Before getting started, I suggest reopening this video on a device other than the one where you're installing the program. That way, you can use the chat function on this Web site to contact a live agent if you need to.",
+          "answer_key_source": "official_ets2023_T10"
+        },
+        {
+          "local_num": 92,
+          "qid": "ETS23_T10_Q092",
+          "part": "Part 4",
+          "stem": "Where does the speaker most likely work?",
+          "options": {
+            "A": "At a television station",
+            "B": "At a publishing company",
+            "C": "At an advertising agency",
+            "D": "At a tour company"
+          },
+          "context_md": "",
+          "correct": "A",
+          "answer_text": "At a television station",
+          "dang_cau": "Suy luận nơi làm việc (Part 4)",
+          "explanation_md": "- **Dịch nghĩa:** Người nói có khả năng làm việc ở đâu nhất? (A) Tại một đài truyền hình; (B) Tại một công ty xuất bản; (C) Tại một công ty quảng cáo; (D) Tại một công ty du lịch.\n- **Giải thích:** Người nói đề cập đến việc tập trung ngân sách cho chương trình phát sóng đêm muộn sau bản tin địa phương và làm chương trình trò chuyện 90 phút: \"we should focus more of our budget on late-night programming. Local news ends at eleven o'clock, and we could follow that with a 90-minute talk show.\" Điều này cho thấy người nói làm ở đài truyền hình.\n- **Loại trừ:** (B) công ty xuất bản, (C) công ty quảng cáo (chỉ nhắc đến việc các nhà quảng cáo sẽ tranh giành khung giờ này) và (D) công ty du lịch không phù hợp ngữ cảnh phát sóng truyền hình.",
+          "transcript_md": "**Speakers:** Man (AU)\n#### Transcript\nI think going into the new year, we should focus more of our budget on late-night programming. Local news ends at eleven o'clock, and we could follow that with a 90-minute talk show. Viewers these days are staying up much later in search of something funny to watch. We just need a great host, and advertisers will be fighting for this time slot. It's usually a real challenge to find new talent, but a comedy club just opened up in the arts district. Now, changing topics, I'd like to share some good news. A few of you have been chosen to receive the director's award for outstanding leadership. Please stand when I call your names.",
+          "answer_key_source": "official_ets2023_T10"
+        },
+        {
+          "local_num": 93,
+          "qid": "ETS23_T10_Q093",
+          "part": "Part 4",
+          "stem": "Why does the speaker say, \"a comedy club just opened up in the arts district\"?",
+          "options": {
+            "A": "To express surprise about a timeline",
+            "B": "To complain about a location",
+            "C": "To suggest a solution to a problem",
+            "D": "To apologize for a mistake"
+          },
+          "context_md": "",
+          "correct": "C",
+          "answer_text": "To suggest a solution to a problem",
+          "dang_cau": "Hàm ý câu nói (Part 4)",
+          "explanation_md": "- **Dịch nghĩa:** Tại sao người nói lại nói \"một câu lạc bộ hài kịch vừa mới mở ở khu nghệ thuật\"? (A) Để bày tỏ sự ngạc nhiên về mốc thời gian; (B) Để phàn nàn về một địa điểm; (C) Để gợi ý giải pháp cho một vấn đề; (D) Để xin lỗi về một sai sót.\n- **Giải thích:** Trước đó người nói nêu khó khăn trong việc tìm người dẫn chương trình tài năng: \"It's usually a real challenge to find new talent, but a comedy club just opened up in the arts district.\" Do đó, câu nói nhằm gợi ý nơi có thể tìm nhân tài mới cho chương trình.\n- **Loại trừ:** (A) bày tỏ ngạc nhiên về thời gian, (B) phàn nàn về vị trí và (D) xin lỗi về lỗi lầm đều sai với mạch lập luận của người nói.",
+          "transcript_md": "**Speakers:** Man (AU)\n#### Transcript\nI think going into the new year, we should focus more of our budget on late-night programming. Local news ends at eleven o'clock, and we could follow that with a 90-minute talk show. Viewers these days are staying up much later in search of something funny to watch. We just need a great host, and advertisers will be fighting for this time slot. It's usually a real challenge to find new talent, but a comedy club just opened up in the arts district. Now, changing topics, I'd like to share some good news. A few of you have been chosen to receive the director's award for outstanding leadership. Please stand when I call your names.",
+          "answer_key_source": "official_ets2023_T10"
+        },
+        {
+          "local_num": 94,
+          "qid": "ETS23_T10_Q094",
+          "part": "Part 4",
+          "stem": "What will the speaker do next?",
+          "options": {
+            "A": "Announce award winners",
+            "B": "Distribute invitations",
+            "C": "Play a video",
+            "D": "Ask for volunteers"
+          },
+          "context_md": "",
+          "correct": "A",
+          "answer_text": "Announce award winners",
+          "dang_cau": "Hành động tiếp theo (Part 4)",
+          "explanation_md": "- **Dịch nghĩa:** Người nói sẽ làm gì tiếp theo? (A) Công bố những người thắng giải; (B) Phát thiệp mời; (C) Chiếu một đoạn video; (D) Kêu gọi tình nguyện viên.\n- **Giải thích:** Cuối bài nói, người nói thông báo một số người có mặt đã được chọn nhận giải thưởng lãnh đạo xuất sắc và yêu cầu đứng dậy khi được gọi tên: \"A few of you have been chosen to receive the director's award for outstanding leadership. Please stand when I call your names.\"\n- **Loại trừ:** (B) phát thiệp mời, (C) chiếu video và (D) kêu gọi tình nguyện viên không được nhắc đến ở cuối bài nói.",
+          "transcript_md": "**Speakers:** Man (AU)\n#### Transcript\nI think going into the new year, we should focus more of our budget on late-night programming. Local news ends at eleven o'clock, and we could follow that with a 90-minute talk show. Viewers these days are staying up much later in search of something funny to watch. We just need a great host, and advertisers will be fighting for this time slot. It's usually a real challenge to find new talent, but a comedy club just opened up in the arts district. Now, changing topics, I'd like to share some good news. A few of you have been chosen to receive the director's award for outstanding leadership. Please stand when I call your names.",
+          "answer_key_source": "official_ets2023_T10"
+        },
+        {
+          "local_num": 95,
+          "qid": "ETS23_T10_Q095",
+          "part": "Part 4",
+          "stem": "What is being advertised for monthly delivery?",
+          "options": {
+            "A": "Office supplies",
+            "B": "Potted plants",
+            "C": "Best-selling books",
+            "D": "International snacks"
+          },
+          "context_md": "### Graphic - Questions 95-97\n\n**Subscription Options**\n\n| Plan | Price | Visual |\n| --- | --- | --- |\n| 1 month | $10.00 | 1 box |\n| 2 months | $18.00 | 2 boxes |\n| 3 months | $25.00 | 3 boxes |\n| 6 months | $45.00 | 6 boxes |",
+          "correct": "D",
+          "answer_text": "International snacks",
+          "dang_cau": "Ý chính / Chủ đề (Part 4)",
+          "explanation_md": "- **Dịch nghĩa:** Thứ gì đang được quảng cáo để giao hàng hằng tháng? (A) Đồ dùng văn phòng; (B) Cây trồng trong chậu; (C) Sách bán chạy nhất; (D) Đồ ăn vặt quốc tế.\n- **Giải thích:** Người nói quảng cáo dịch vụ giao đồ ăn vặt từ khắp nơi trên thế giới mỗi tháng: \"Each month, our team assembles a variety of snacks from different parts of the world and delivers them to your door.\" Cụm \"snacks from different parts of the world\" được diễn đạt lại thành \"International snacks\".\n- **Loại trừ:** (A) đồ dùng văn phòng, (B) cây trồng chậu và (C) sách bán chạy đều sai vì bài quảng cáo nói về dịch vụ giao đồ ăn vặt (snack delivery service).",
+          "transcript_md": "**Speakers:** Woman (US)\n#### Transcript\nDo you like trying new things? Then Samantha's new snack delivery service is for you. Each month, our team assembles a variety of snacks from different parts of the world and delivers them to your door. Best of all, starting in January, we're packaging our snacks in cooled containers. This refrigerated shipping allows us to offer a bigger selection of foods. Just go to the Web site and choose how many months you'd like to sign up for. Right now, we're offering a special promotion. To qualify, just subscribe for at least three months, and you'll receive an extra box for free!",
+          "answer_key_source": "official_ets2023_T10"
+        },
+        {
+          "local_num": 96,
+          "qid": "ETS23_T10_Q096",
+          "part": "Part 4",
+          "stem": "What does the speaker say will be available in January?",
+          "options": {
+            "A": "Weekend delivery",
+            "B": "Free gift wrapping",
+            "C": "Refrigerated shipping",
+            "D": "Online tracking"
+          },
+          "context_md": "### Graphic - Questions 95-97\n\n**Subscription Options**\n\n| Plan | Price | Visual |\n| --- | --- | --- |\n| 1 month | $10.00 | 1 box |\n| 2 months | $18.00 | 2 boxes |\n| 3 months | $25.00 | 3 boxes |\n| 6 months | $45.00 | 6 boxes |",
+          "correct": "C",
+          "answer_text": "Refrigerated shipping",
+          "dang_cau": "Chi tiết cụ thể (Part 4)",
+          "explanation_md": "- **Dịch nghĩa:** Người nói cho biết điều gì sẽ có từ tháng Giêng? (A) Giao hàng cuối tuần; (B) Gói quà miễn phí; (C) Vận chuyển làm lạnh; (D) Theo dõi trực tuyến.\n- **Giải thích:** Người nói thông báo từ tháng Một sẽ đóng gói đồ ăn vặt trong thùng làm mát: \"starting in January, we're packaging our snacks in cooled containers. This refrigerated shipping allows us to offer a bigger selection of foods.\"\n- **Loại trừ:** (A) giao hàng cuối tuần, (B) gói quà miễn phí và (D) theo dõi trực tuyến không được nhắc tới trong bài nói.",
+          "transcript_md": "**Speakers:** Woman (US)\n#### Transcript\nDo you like trying new things? Then Samantha's new snack delivery service is for you. Each month, our team assembles a variety of snacks from different parts of the world and delivers them to your door. Best of all, starting in January, we're packaging our snacks in cooled containers. This refrigerated shipping allows us to offer a bigger selection of foods. Just go to the Web site and choose how many months you'd like to sign up for. Right now, we're offering a special promotion. To qualify, just subscribe for at least three months, and you'll receive an extra box for free!",
+          "answer_key_source": "official_ets2023_T10"
+        },
+        {
+          "local_num": 97,
+          "qid": "ETS23_T10_Q097",
+          "part": "Part 4",
+          "stem": "Look at the graphic. What is the smallest subscription amount needed to receive an extra box?",
+          "options": {
+            "A": "$10.00",
+            "B": "$18.00",
+            "C": "$25.00",
+            "D": "$45.00"
+          },
+          "context_md": "### Graphic - Questions 95-97\n\n**Subscription Options**\n\n| Plan | Price | Visual |\n| --- | --- | --- |\n| 1 month | $10.00 | 1 box |\n| 2 months | $18.00 | 2 boxes |\n| 3 months | $25.00 | 3 boxes |\n| 6 months | $45.00 | 6 boxes |",
+          "correct": "C",
+          "answer_text": "$25.00",
+          "dang_cau": "Kết hợp biểu đồ (Part 4)",
+          "explanation_md": "- **Dịch nghĩa:** Nhìn vào hình minh họa. Mức tiền đăng ký nhỏ nhất cần thiết để nhận thêm một hộp miễn phí là bao nhiêu? (A) $10.00; (B) $18.00; (C) $25.00; (D) $45.00.\n- **Giải thích:** Người nói cho biết điều kiện nhận thêm hộp miễn phí: \"To qualify, just subscribe for at least three months, and you'll receive an extra box for free!\" Đối chiếu bảng Subscription Options, gói tối thiểu 3 tháng (3 months) có giá là `$25.00`.\n- **Loại trừ:** (A) $10.00 (1 tháng) và (B) $18.00 (2 tháng) chưa đủ tối thiểu 3 tháng; (D) $45.00 (6 tháng) không phải mức nhỏ nhất.",
+          "transcript_md": "**Speakers:** Woman (US)\n#### Transcript\nDo you like trying new things? Then Samantha's new snack delivery service is for you. Each month, our team assembles a variety of snacks from different parts of the world and delivers them to your door. Best of all, starting in January, we're packaging our snacks in cooled containers. This refrigerated shipping allows us to offer a bigger selection of foods. Just go to the Web site and choose how many months you'd like to sign up for. Right now, we're offering a special promotion. To qualify, just subscribe for at least three months, and you'll receive an extra box for free!",
+          "answer_key_source": "official_ets2023_T10"
+        },
+        {
+          "local_num": 98,
+          "qid": "ETS23_T10_Q098",
+          "part": "Part 4",
+          "stem": "What is the topic of the workshop?",
+          "options": {
+            "A": "Arranging flowers",
+            "B": "Making candles",
+            "C": "Painting pictures",
+            "D": "Decorating cakes"
+          },
+          "context_md": "### Graphic - Questions 98-100\n\n> Computer Screen (Online Video Workshop Interface)\n> - Video grid showing 8 participant silhouettes (2 rows x 4 columns)\n> - Bottom toolbar buttons:\n\n| Button | Label |\n| --- | --- |\n| 1 | Share Screen |\n| 2 | Captions |\n| 3 | Breakout Rooms |\n| 4 | Chat |",
+          "correct": "B",
+          "answer_text": "Making candles",
+          "dang_cau": "Ý chính / Chủ đề (Part 4)",
+          "explanation_md": "- **Dịch nghĩa:** Chủ đề của buổi hội thảo là gì? (A) Cắm hoa; (B) Làm nến; (C) Vẽ tranh; (D) Trang trí bánh.\n- **Giải thích:** Ngay câu mở đầu, người nói chào mừng người tham gia buổi hội thảo trực tuyến về làm nến: \"Thanks for joining this online workshop on making candles. Today, we'll focus on scented candles.\"\n- **Loại trừ:** (A) cắm hoa, (C) vẽ tranh và (D) trang trí bánh không được đề cập trong bài nói.",
+          "transcript_md": "**Speakers:** Man (AU)\n#### Transcript\nThanks for joining this online workshop on making candles. Today, we'll focus on scented candles. As always, please write questions in the chat box, and we'll answer them as we go. Good news - we've just enabled automatic captioning, so if you'd like to use this new feature, please click the \"Captions\" button on the screen. Finally, if you'd like to see more content like this, please consider subscribing to our Web site for five dollars a month. We release exclusive video content each week for our subscribers. Let's get started with the first step - choosing a color.",
+          "answer_key_source": "official_ets2023_T10"
+        },
+        {
+          "local_num": 99,
+          "qid": "ETS23_T10_Q099",
+          "part": "Part 4",
+          "stem": "Look at the graphic. Which button represents a new feature of the software program?",
+          "options": {
+            "A": "Button 1",
+            "B": "Button 2",
+            "C": "Button 3",
+            "D": "Button 4"
+          },
+          "context_md": "### Graphic - Questions 98-100\n\n> Computer Screen (Online Video Workshop Interface)\n> - Video grid showing 8 participant silhouettes (2 rows x 4 columns)\n> - Bottom toolbar buttons:\n\n| Button | Label |\n| --- | --- |\n| 1 | Share Screen |\n| 2 | Captions |\n| 3 | Breakout Rooms |\n| 4 | Chat |",
+          "correct": "B",
+          "answer_text": "Button 2",
+          "dang_cau": "Kết hợp biểu đồ (Part 4)",
+          "explanation_md": "- **Dịch nghĩa:** Nhìn vào hình minh họa. Nút nào đại diện cho một tính năng mới của chương trình phần mềm? (A) Nút 1; (B) Nút 2; (C) Nút 3; (D) Nút 4.\n- **Giải thích:** Người nói giới thiệu tính năng tạo phụ đề tự động mới bật và hướng dẫn nhấn nút \"Captions\": \"we've just enabled automatic captioning, so if you'd like to use this new feature, please click the \"Captions\" button on the screen.\" Trên hình giao diện máy tính, \"Captions\" tương ứng với nút số 2.\n- **Loại trừ:** (A) Button 1 là Share Screen, (C) Button 3 là Breakout Rooms và (D) Button 4 là Chat đều không phải nút phụ đề (Captions).",
+          "transcript_md": "**Speakers:** Man (AU)\n#### Transcript\nThanks for joining this online workshop on making candles. Today, we'll focus on scented candles. As always, please write questions in the chat box, and we'll answer them as we go. Good news - we've just enabled automatic captioning, so if you'd like to use this new feature, please click the \"Captions\" button on the screen. Finally, if you'd like to see more content like this, please consider subscribing to our Web site for five dollars a month. We release exclusive video content each week for our subscribers. Let's get started with the first step - choosing a color.",
+          "answer_key_source": "official_ets2023_T10"
+        },
+        {
+          "local_num": 100,
+          "qid": "ETS23_T10_Q100",
+          "part": "Part 4",
+          "stem": "What does the speaker say is a benefit of subscribing?",
+          "options": {
+            "A": "Additional video content",
+            "B": "Individual instruction",
+            "C": "Discounted supplies",
+            "D": "Networking opportunities"
+          },
+          "context_md": "### Graphic - Questions 98-100\n\n> Computer Screen (Online Video Workshop Interface)\n> - Video grid showing 8 participant silhouettes (2 rows x 4 columns)\n> - Bottom toolbar buttons:\n\n| Button | Label |\n| --- | --- |\n| 1 | Share Screen |\n| 2 | Captions |\n| 3 | Breakout Rooms |\n| 4 | Chat |",
+          "correct": "A",
+          "answer_text": "Additional video content",
+          "dang_cau": "Chi tiết cụ thể (Part 4)",
+          "explanation_md": "- **Dịch nghĩa:** Người nói cho biết lợi ích của việc đăng ký theo dõi là gì? (A) Nội dung video bổ sung; (B) Hướng dẫn cá nhân; (C) Vật tư giảm giá; (D) Cơ hội kết nối mạng lưới.\n- **Giải thích:** Người nói đề cập quyền lợi dành cho người đăng ký trang web là nội dung video độc quyền hằng tuần: \"if you'd like to see more content like this, please consider subscribing to our Web site for five dollars a month. We release exclusive video content each week for our subscribers.\"\n- **Loại trừ:** (B) hướng dẫn riêng, (C) giảm giá nguyên liệu và (D) cơ hội giao lưu kết nối không được nhắc đến như quyền lợi gói đăng ký.",
+          "transcript_md": "**Speakers:** Man (AU)\n#### Transcript\nThanks for joining this online workshop on making candles. Today, we'll focus on scented candles. As always, please write questions in the chat box, and we'll answer them as we go. Good news - we've just enabled automatic captioning, so if you'd like to use this new feature, please click the \"Captions\" button on the screen. Finally, if you'd like to see more content like this, please consider subscribing to our Web site for five dollars a month. We release exclusive video content each week for our subscribers. Let's get started with the first step - choosing a color.",
+          "answer_key_source": "official_ets2023_T10"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,4764 @@
+{
+  "meta": {
+    "version": "1.0",
+    "created_at": "2026-12-23T17:25:10+00:00",
+    "updated_at": "2026-12-25T12:15:17+00:00",
+    "base_date": "2026-12-24",
+    "sr_intervals_days": [
+      1,
+      3,
+      7,
+      14
+    ],
+    "ets_part_shares": {
+      "Part 1": 0.03,
+      "Part 2": 0.125,
+      "Part 3": 0.195,
+      "Part 4": 0.15,
+      "Part 5": 0.15,
+      "Part 6": 0.08,
+      "Part 7": 0.27
+    },
+    "source_csv": "/home/quang/toeic_study/toeic_plan/normalized_errors.csv",
+    "source_stats": "/home/quang/toeic_study/toeic_plan/stats_report.json"
+  },
+  "part_metrics": {
+    "Part 1": {
+      "answered": 6,
+      "wrong": 0,
+      "error_rate": 0.0,
+      "single_part_sec_per_q": null,
+      "ets_target_sec_per_q": 30.0,
+      "sample_insufficient": true,
+      "live_logged_correct": 0,
+      "live_logged_wrong": 0
+    },
+    "Part 2": {
+      "answered": 75,
+      "wrong": 21,
+      "error_rate": 0.28,
+      "single_part_sec_per_q": 106.18,
+      "ets_target_sec_per_q": 22.0,
+      "sample_insufficient": false,
+      "live_logged_correct": 8,
+      "live_logged_wrong": 3
+    },
+    "Part 3": {
+      "answered": 48,
+      "wrong": 5,
+      "error_rate": 0.104167,
+      "single_part_sec_per_q": 122.06,
+      "ets_target_sec_per_q": 26.0,
+      "sample_insufficient": false,
+      "live_logged_correct": 1,
+      "live_logged_wrong": 2
+    },
+    "Part 4": {
+      "answered": 60,
+      "wrong": 18,
+      "error_rate": 0.3,
+      "single_part_sec_per_q": 92.1,
+      "ets_target_sec_per_q": 30.0,
+      "sample_insufficient": false,
+      "live_logged_correct": 0,
+      "live_logged_wrong": 0
+    },
+    "Part 5": {
+      "answered": 150,
+      "wrong": 52,
+      "error_rate": 0.346667,
+      "single_part_sec_per_q": 58.52,
+      "ets_target_sec_per_q": 23.0,
+      "sample_insufficient": false,
+      "live_logged_correct": 9,
+      "live_logged_wrong": 5
+    },
+    "Part 6": {
+      "answered": 48,
+      "wrong": 11,
+      "error_rate": 0.229167,
+      "single_part_sec_per_q": 171.44,
+      "ets_target_sec_per_q": 32.5,
+      "sample_insufficient": false,
+      "live_logged_correct": 0,
+      "live_logged_wrong": 0
+    },
+    "Part 7": {
+      "answered": 43,
+      "wrong": 14,
+      "error_rate": 0.325581,
+      "single_part_sec_per_q": 301.49,
+      "ets_target_sec_per_q": 58.0,
+      "sample_insufficient": false,
+      "live_logged_correct": 1,
+      "live_logged_wrong": 3
+    }
+  },
+  "items": {
+    "A1_Q101": {
+      "id": "A1_Q101",
+      "part": "Part 5",
+      "dang_cau": "Từ vựng (nghĩa / collocation)",
+      "de_bai": "Emergency contact numbers listed in personnel files must remain _____ even when an employee moves or transfers to another department. || A. permanent | B. final | C. eventual | D. current",
+      "toi_chon": "A",
+      "dap_an_dung": "D",
+      "nguyen_nhan_sai": "thiếu từ vựng",
+      "giai_doan": "2026 (Gần đây: Lượt 1-18)",
+      "de_thi": "TOEIC LR Collection 2 Test 2",
+      "cau_so": "101",
+      "source_ids": [
+        "A1_Q101"
+      ],
+      "active": true,
+      "graduated": false,
+      "mistake_count": 1,
+      "streak_correct": 1,
+      "sr_stage_index": 1,
+      "next_review_date": "2026-12-27",
+      "priority_tier": "★",
+      "repetition_weight": 1.0,
+      "needs_sister_question": false,
+      "history": [
+        {
+          "date": "2026-12-23",
+          "result": "wrong",
+          "chosen": "A"
+        },
+        {
+          "date": "2026-12-24",
+          "result": "correct",
+          "chosen": "D"
+        }
+      ]
+    },
+    "A1_Q103": {
+      "id": "A1_Q103",
+      "part": "Part 5",
+      "dang_cau": "Ngữ pháp: Cấu trúc câu / So sánh / Lượng từ",
+      "de_bai": "According to the facilities report released last week, staff assigned to the newly equipped fourth floor printed documents _____ throughout the six-week trial than colleagues on any other floor. || A. frequency | B. frequent | C. more frequently | D. frequently",
+      "toi_chon": "D",
+      "dap_an_dung": "C",
+      "nguyen_nhan_sai": "bẫy",
+      "giai_doan": "2026 (Gần đây: Lượt 1-18)",
+      "de_thi": "TOEIC LR Collection 2 Test 2",
+      "cau_so": "103",
+      "source_ids": [
+        "A1_Q103"
+      ],
+      "active": true,
+      "graduated": false,
+      "mistake_count": 1,
+      "streak_correct": 1,
+      "sr_stage_index": 1,
+      "next_review_date": "2026-12-27",
+      "priority_tier": "★",
+      "repetition_weight": 1.0,
+      "needs_sister_question": false,
+      "history": [
+        {
+          "date": "2026-12-23",
+          "result": "wrong",
+          "chosen": "D"
+        },
+        {
+          "date": "2026-12-24",
+          "result": "correct",
+          "chosen": "C"
+        }
+      ]
+    },
+    "A1_Q104": {
+      "id": "A1_Q104",
+      "part": "Part 5",
+      "dang_cau": "Từ vựng (nghĩa / collocation)",
+      "de_bai": "Because a crew must replace a main valve early Tuesday morning, households along Bramwell Road will be _____ in advance to fill several containers with drinking water. || A. suggested | B. informed | C. notified | D. advised",
+      "toi_chon": "A",
+      "dap_an_dung": "D",
+      "nguyen_nhan_sai": "hổng ngữ pháp",
+      "giai_doan": "2026 (Gần đây: Lượt 1-18)",
+      "de_thi": "TOEIC LR Collection 2 Test 2",
+      "cau_so": "104",
+      "source_ids": [
+        "A1_Q104"
+      ],
+      "active": true,
+      "graduated": false,
+      "mistake_count": 1,
+      "streak_correct": 0,
+      "sr_stage_index": 0,
+      "next_review_date": "2026-12-24",
+      "priority_tier": "★",
+      "repetition_weight": 1.0,
+      "needs_sister_question": false,
+      "history": [
+        {
+          "date": "2026-12-23",
+          "result": "wrong",
+          "chosen": "A"
+        }
+      ]
+    },
+    "A1_Q112": {
+      "id": "A1_Q112",
+      "part": "Part 5",
+      "dang_cau": "Từ vựng (nghĩa / collocation)",
+      "de_bai": "Because the driver's account of the damage differed from the repair shop's report, the claims office could not _____ a final decision until an inspector examined the vehicle. || A. arrive | B. reach | C. conclude | D. settle",
+      "toi_chon": "A",
+      "dap_an_dung": "B",
+      "nguyen_nhan_sai": "thiếu từ vựng",
+      "giai_doan": "2026 (Gần đây: Lượt 1-18)",
+      "de_thi": "TOEIC LR Collection 2 Test 2",
+      "cau_so": "112",
+      "source_ids": [
+        "A1_Q112"
+      ],
+      "active": true,
+      "graduated": false,
+      "mistake_count": 2,
+      "streak_correct": 0,
+      "sr_stage_index": 0,
+      "next_review_date": "2026-12-25",
+      "priority_tier": "★★",
+      "repetition_weight": 1.8,
+      "needs_sister_question": true,
+      "history": [
+        {
+          "date": "2026-12-23",
+          "result": "wrong",
+          "chosen": "C"
+        },
+        {
+          "date": "2026-12-24",
+          "result": "wrong",
+          "chosen": "A"
+        }
+      ]
+    },
+    "A1_Q119": {
+      "id": "A1_Q119",
+      "part": "Part 5",
+      "dang_cau": "Ngữ pháp: Đại từ / Đại từ quan hệ",
+      "de_bai": "Under the revised payroll procedure, employees _____ recorded hours differ from the posted schedule must submit a signed correction form before Thursday afternoon. || A. who | B. whom | C. whose | D. their",
+      "toi_chon": "A",
+      "dap_an_dung": "C",
+      "nguyen_nhan_sai": "hổng ngữ pháp",
+      "giai_doan": "2026 (Gần đây: Lượt 1-18)",
+      "de_thi": "TOEIC LR Collection 2 Test 2",
+      "cau_so": "119",
+      "source_ids": [
+        "A1_Q119"
+      ],
+      "active": true,
+      "graduated": false,
+      "mistake_count": 1,
+      "streak_correct": 1,
+      "sr_stage_index": 1,
+      "next_review_date": "2026-12-27",
+      "priority_tier": "★",
+      "repetition_weight": 1.0,
+      "needs_sister_question": false,
+      "history": [
+        {
+          "date": "2026-12-23",
+          "result": "wrong",
+          "chosen": "A"
+        },
+        {
+          "date": "2026-12-24",
+          "result": "correct",
+          "chosen": "C"
+        }
+      ]
+    },
+    "A1_Q120": {
+      "id": "A1_Q120",
+      "part": "Part 5",
+      "dang_cau": "Từ vựng (nghĩa / collocation)",
+      "de_bai": "Because the packing line cannot run while its conveyor belt is being replaced, the maintenance crew will complete the work overnight on Saturday to keep production downtime to a _____. || A. decrease | B. standstill | C. minimum | D. reduction",
+      "toi_chon": "B",
+      "dap_an_dung": "C",
+      "nguyen_nhan_sai": "thiếu từ vựng",
+      "giai_doan": "2026 (Gần đây: Lượt 1-18)",
+      "de_thi": "TOEIC LR Collection 2 Test 2",
+      "cau_so": "120",
+      "source_ids": [
+        "A1_Q120"
+      ],
+      "active": true,
+      "graduated": false,
+      "mistake_count": 1,
+      "streak_correct": 0,
+      "sr_stage_index": 0,
+      "next_review_date": "2026-12-24",
+      "priority_tier": "★",
+      "repetition_weight": 1.0,
+      "needs_sister_question": false,
+      "history": [
+        {
+          "date": "2026-12-23",
+          "result": "wrong",
+          "chosen": "B"
+        }
+      ]
+    },
+    "A1_Q125": {
+      "id": "A1_Q125",
+      "part": "Part 5",
+      "dang_cau": "Từ vựng (nghĩa / collocation)",
+      "de_bai": "Subscribers who do not recognize a charge on their monthly bill may ask the billing office for a full _____ of the individual fees applied during the previous month. || A. breakdown | B. estimate | C. reminder | D. copy",
+      "toi_chon": "B",
+      "dap_an_dung": "A",
+      "nguyen_nhan_sai": "thiếu từ vựng",
+      "giai_doan": "2026 (Gần đây: Lượt 1-18)",
+      "de_thi": "TOEIC LR Collection 2 Test 2",
+      "cau_so": "125",
+      "source_ids": [
+        "A1_Q125"
+      ],
+      "active": true,
+      "graduated": false,
+      "mistake_count": 1,
+      "streak_correct": 0,
+      "sr_stage_index": 0,
+      "next_review_date": "2026-12-24",
+      "priority_tier": "★",
+      "repetition_weight": 1.0,
+      "needs_sister_question": false,
+      "history": [
+        {
+          "date": "2026-12-23",
+          "result": "wrong",
+          "chosen": "B"
+        }
+      ]
+    },
+    "A1_Q126": {
+      "id": "A1_Q126",
+      "part": "Part 5",
+      "dang_cau": "Từ vựng (nghĩa / collocation)",
+      "de_bai": "While the rear parking area is being resurfaced this month, the afternoon shuttle will collect passengers at a temporary _____ marked beside the main lobby entrance. || A. stop | B. route | C. seat | D. step",
+      "toi_chon": "B",
+      "dap_an_dung": "A",
+      "nguyen_nhan_sai": "thiếu từ vựng",
+      "giai_doan": "2026 (Gần đây: Lượt 1-18)",
+      "de_thi": "TOEIC LR Collection 2 Test 2",
+      "cau_so": "126",
+      "source_ids": [
+        "A1_Q126"
+      ],
+      "active": true,
+      "graduated": false,
+      "mistake_count": 1,
+      "streak_correct": 0,
+      "sr_stage_index": 0,
+      "next_review_date": "2026-12-24",
+      "priority_tier": "★",
+      "repetition_weight": 1.0,
+      "needs_sister_question": false,
+      "history": [
+        {
+          "date": "2026-12-23",
+          "result": "wrong",
+          "chosen": "B"
+        }
+      ]
+    },
+    "A1_Q127": {
+      "id": "A1_Q127",
+      "part": "Part 5",
+      "dang_cau": "Từ vựng (nghĩa / collocation)",
+      "de_bai": "The tree-planting dates now posted on the parks department's website remain _____ because several local schools have not yet confirmed how many students will take part. || A. hesitant | B. premature | C. reluctant | D. provisional",
+      "toi_chon": "C",
+      "dap_an_dung": "D",
+      "nguyen_nhan_sai": "thiếu từ vựng",
+      "giai_doan": "2026 (Gần đây: Lượt 1-18)",
+      "de_thi": "TOEIC LR Collection 2 Test 2",
+      "cau_so": "127",
+      "source_ids": [
+        "A1_Q127"
+      ],
+      "active": true,
+      "graduated": false,
+      "mistake_count": 1,
+      "streak_correct": 0,
+      "sr_stage_index": 0,
+      "next_review_date": "2026-12-24",
+      "priority_tier": "★",
+      "repetition_weight": 1.0,
+      "needs_sister_question": false,
+      "history": [
+        {
+          "date": "2026-12-23",
+          "result": "wrong",
+          "chosen": "C"
+        }
+      ]
+    },
+    "A2_Q131": {
+      "id": "A2_Q131",
+      "part": "Part 6",
+      "dang_cau": "Ngữ pháp: Đại từ / Giới từ / Khác",
+      "de_bai": "A. In | B. Until | C. For | D. During || [Ngữ cảnh/Transcript]: From: Waverly Business Park Shuttle OfficeTo: All Shuttle RidersDate: March 5Subject: Expanded Shuttle Service to Hutton GateWe are pleased to announce that --(131)-- the next three weeks, the shuttle will gradually extend its route to a new pickup point at Hutton Gate on the south side. The shuttle, which --(132)-- only the north entrance for several years, will begin serving it as well.Starting March 18, Hutton Gate departures will run every fifteen minutes during peak hours. A rider survey sh...",
+      "toi_chon": "A",
+      "dap_an_dung": "D",
+      "nguyen_nhan_sai": "hổng ngữ pháp",
+      "giai_doan": "2026 (Gần đây: Lượt 1-18)",
+      "de_thi": "TOEIC LR Collection 2 Test 1",
+      "cau_so": "131",
+      "source_ids": [
+        "A2_Q131"
+      ],
+      "active": true,
+      "graduated": false,
+      "mistake_count": 1,
+      "streak_correct": 0,
+      "sr_stage_index": 0,
+      "next_review_date": "2026-12-29",
+      "priority_tier": "★",
+      "repetition_weight": 1.0,
+      "needs_sister_question": false,
+      "history": [
+        {
+          "date": "2026-12-16",
+          "result": "wrong",
+          "chosen": "A"
+        }
+      ]
+    },
+    "A2_Q138": {
+      "id": "A2_Q138",
+      "part": "Part 6",
+      "dang_cau": "Điền câu vào đoạn văn",
+      "de_bai": "A. As soon as I receive it, I will confirm your delivery date | B. Our workstation models come in several standard surface sizes | C. Your invoice will follow once the workstations have shipped | D. Until then, your order cannot move forward in production || [Ngữ cảnh/Transcript]: From: Raymond AlcottTo: Gina HewittDate: March 14Subject: Workstation Order WO-4817Dear Ms. Hewitt,Thank you for submitting your order for 40 adjustable workstations last Tuesday. We --(135)-- it in our system immediately. Your order has been assigned reference number WO-4817.Unfortunately, the form does not include a complete list of --(136)-- for the desk surfaces. Because each panel is cut to the exact size you request, we require the --(137)-- details before work can begin. If we receive the...",
+      "toi_chon": "D",
+      "dap_an_dung": "A",
+      "nguyen_nhan_sai": "đọc hiểu sai",
+      "giai_doan": "2026 (Gần đây: Lượt 1-18)",
+      "de_thi": "TOEIC LR Collection 2 Test 1",
+      "cau_so": "138",
+      "source_ids": [
+        "A2_Q138"
+      ],
+      "active": true,
+      "graduated": false,
+      "mistake_count": 1,
+      "streak_correct": 0,
+      "sr_stage_index": 0,
+      "next_review_date": "2026-12-29",
+      "priority_tier": "★",
+      "repetition_weight": 1.0,
+      "needs_sister_question": false,
+      "history": [
+        {
+          "date": "2026-12-16",
+          "result": "wrong",
+          "chosen": "D"
+        }
+      ]
+    },
+    "A2_Q146": {
+      "id": "A2_Q146",
+      "part": "Part 6",
+      "dang_cau": "Điền câu vào đoạn văn",
+      "de_bai": "A. This year's survey drew the largest response the program has ever recorded | B. The alliance also intends to repaint several storefronts next spring | C. The survey was conducted online and by mail this year | D. Mr. Novak has led the alliance since its founding || [Ngữ cảnh/Transcript]: The Stanton Downtown Business Alliance released the results of its yearly shopper survey on Monday. Gordon Novak, the alliance's president, announced that participating stores --(143)-- later evening hours on a trial basis. The new schedule is set to begin on October 1 and will last eight weeks.Nearly 60 percent of --(144)-- identified limited evening access as the greatest obstacle to shopping downtown. Many said that current closing times left too little time for an after-work visit.Beginning ...",
+      "toi_chon": "B",
+      "dap_an_dung": "A",
+      "nguyen_nhan_sai": "đọc hiểu sai",
+      "giai_doan": "2026 (Gần đây: Lượt 1-18)",
+      "de_thi": "TOEIC LR Collection 2 Test 1",
+      "cau_so": "146",
+      "source_ids": [
+        "A2_Q146"
+      ],
+      "active": true,
+      "graduated": false,
+      "mistake_count": 1,
+      "streak_correct": 0,
+      "sr_stage_index": 0,
+      "next_review_date": "2026-12-29",
+      "priority_tier": "★",
+      "repetition_weight": 1.0,
+      "needs_sister_question": false,
+      "history": [
+        {
+          "date": "2026-12-16",
+          "result": "wrong",
+          "chosen": "B"
+        }
+      ]
+    },
+    "A3_Q103": {
+      "id": "A3_Q103",
+      "part": "Part 5",
+      "dang_cau": "Từ vựng (nghĩa / collocation)",
+      "de_bai": "The research team's report provided useful _____ into recent changes in customer purchasing habits nationwide. || A. overview | B. conclusion | C. insight | D. feedback",
+      "toi_chon": "A",
+      "dap_an_dung": "C",
+      "nguyen_nhan_sai": "thiếu từ vựng",
+      "giai_doan": "2026 (Gần đây: Lượt 1-18)",
+      "de_thi": "TOEIC LR Collection 4 Test 2",
+      "cau_so": "103",
+      "source_ids": [
+        "A3_Q103"
+      ],
+      "active": true,
+      "graduated": false,
+      "mistake_count": 1,
+      "streak_correct": 0,
+      "sr_stage_index": 0,
+      "next_review_date": "2026-12-24",
+      "priority_tier": "★",
+      "repetition_weight": 1.0,
+      "needs_sister_question": false,
+      "history": [
+        {
+          "date": "2026-12-16",
+          "result": "wrong",
+          "chosen": "A"
+        }
+      ]
+    },
+    "A3_Q105": {
+      "id": "A3_Q105",
+      "part": "Part 5",
+      "dang_cau": "Ngữ pháp: Giới từ",
+      "de_bai": "Customers may collect their dry-cleaned clothing _____ 3 P.M. and 7 P.M. on weekdays. || A. during | B. between | C. from | D. until",
+      "toi_chon": "A",
+      "dap_an_dung": "B",
+      "nguyen_nhan_sai": "hổng ngữ pháp",
+      "giai_doan": "2026 (Gần đây: Lượt 1-18)",
+      "de_thi": "TOEIC LR Collection 4 Test 2",
+      "cau_so": "105",
+      "source_ids": [
+        "A3_Q105"
+      ],
+      "active": true,
+      "graduated": false,
+      "mistake_count": 1,
+      "streak_correct": 0,
+      "sr_stage_index": 0,
+      "next_review_date": "2026-12-24",
+      "priority_tier": "★",
+      "repetition_weight": 1.0,
+      "needs_sister_question": false,
+      "history": [
+        {
+          "date": "2026-12-16",
+          "result": "wrong",
+          "chosen": "A"
+        }
+      ]
+    },
+    "A3_Q107": {
+      "id": "A3_Q107",
+      "part": "Part 5",
+      "dang_cau": "Từ loại (Word form)",
+      "de_bai": "The reports that our consultants prepare each week must be _____ for busy clients. || A. concise | B. concisely | C. conciseness | D. concision",
+      "toi_chon": "D",
+      "dap_an_dung": "A",
+      "nguyen_nhan_sai": "hổng ngữ pháp",
+      "giai_doan": "2026 (Gần đây: Lượt 1-18)",
+      "de_thi": "TOEIC LR Collection 4 Test 2",
+      "cau_so": "107",
+      "source_ids": [
+        "A3_Q107"
+      ],
+      "active": true,
+      "graduated": false,
+      "mistake_count": 1,
+      "streak_correct": 0,
+      "sr_stage_index": 0,
+      "next_review_date": "2026-12-24",
+      "priority_tier": "★",
+      "repetition_weight": 1.0,
+      "needs_sister_question": false,
+      "history": [
+        {
+          "date": "2026-12-16",
+          "result": "wrong",
+          "chosen": "D"
+        }
+      ]
+    },
+    "A3_Q108": {
+      "id": "A3_Q108",
+      "part": "Part 5",
+      "dang_cau": "Từ vựng (nghĩa / collocation)",
+      "de_bai": "The neighborhood stationery shop introduced its new customer loyalty program _____ last April, but member enrollments have already exceeded the owner's annual target. || A. yet | B. soon | C. much | D. only",
+      "toi_chon": "B",
+      "dap_an_dung": "D",
+      "nguyen_nhan_sai": "thiếu từ vựng",
+      "giai_doan": "2026 (Gần đây: Lượt 1-18)",
+      "de_thi": "TOEIC LR Collection 4 Test 2",
+      "cau_so": "108",
+      "source_ids": [
+        "A3_Q108"
+      ],
+      "active": true,
+      "graduated": false,
+      "mistake_count": 1,
+      "streak_correct": 0,
+      "sr_stage_index": 0,
+      "next_review_date": "2026-12-24",
+      "priority_tier": "★",
+      "repetition_weight": 1.0,
+      "needs_sister_question": false,
+      "history": [
+        {
+          "date": "2026-12-16",
+          "result": "wrong",
+          "chosen": "B"
+        }
+      ]
+    },
+    "A3_Q111": {
+      "id": "A3_Q111",
+      "part": "Part 5",
+      "dang_cau": "Từ loại (Word form)",
+      "de_bai": "During the planning meeting, senior managers asked the director to take an _____ role in the redesign. || A. activity | B. activate | C. active | D. actively",
+      "toi_chon": "B",
+      "dap_an_dung": "C",
+      "nguyen_nhan_sai": "hổng ngữ pháp",
+      "giai_doan": "2026 (Gần đây: Lượt 1-18)",
+      "de_thi": "TOEIC LR Collection 4 Test 2",
+      "cau_so": "111",
+      "source_ids": [
+        "A3_Q111"
+      ],
+      "active": true,
+      "graduated": false,
+      "mistake_count": 1,
+      "streak_correct": 0,
+      "sr_stage_index": 0,
+      "next_review_date": "2026-12-24",
+      "priority_tier": "★",
+      "repetition_weight": 1.0,
+      "needs_sister_question": false,
+      "history": [
+        {
+          "date": "2026-12-16",
+          "result": "wrong",
+          "chosen": "B"
+        }
+      ]
+    },
+    "A3_Q116": {
+      "id": "A3_Q116",
+      "part": "Part 5",
+      "dang_cau": "Ngữ pháp: Dạng động từ (V-ing / to-V / Phân từ)",
+      "de_bai": "Employees who take personal phone calls at shared desks risk _____ their coworkers during the busiest hours. || A. distraction | B. distracts | C. distracted | D. distracting",
+      "toi_chon": "B",
+      "dap_an_dung": "D",
+      "nguyen_nhan_sai": "hổng ngữ pháp",
+      "giai_doan": "2026 (Gần đây: Lượt 1-18)",
+      "de_thi": "TOEIC LR Collection 4 Test 2",
+      "cau_so": "116",
+      "source_ids": [
+        "A3_Q116"
+      ],
+      "active": true,
+      "graduated": false,
+      "mistake_count": 1,
+      "streak_correct": 0,
+      "sr_stage_index": 0,
+      "next_review_date": "2026-12-24",
+      "priority_tier": "★",
+      "repetition_weight": 1.0,
+      "needs_sister_question": false,
+      "history": [
+        {
+          "date": "2026-12-16",
+          "result": "wrong",
+          "chosen": "B"
+        }
+      ]
+    },
+    "A3_Q118": {
+      "id": "A3_Q118",
+      "part": "Part 5",
+      "dang_cau": "Ngữ pháp: Cấu trúc câu / So sánh / Lượng từ",
+      "de_bai": "_____ customer complaints have decreased steadily indicates that the recent staff training program is proving effective across every service team. || A. Even though | B. Because of | C. The fact that | D. As a result",
+      "toi_chon": "B",
+      "dap_an_dung": "C",
+      "nguyen_nhan_sai": "hổng ngữ pháp",
+      "giai_doan": "2026 (Gần đây: Lượt 1-18)",
+      "de_thi": "TOEIC LR Collection 4 Test 2",
+      "cau_so": "118",
+      "source_ids": [
+        "A3_Q118"
+      ],
+      "active": true,
+      "graduated": false,
+      "mistake_count": 1,
+      "streak_correct": 0,
+      "sr_stage_index": 0,
+      "next_review_date": "2026-12-24",
+      "priority_tier": "★",
+      "repetition_weight": 1.0,
+      "needs_sister_question": false,
+      "history": [
+        {
+          "date": "2026-12-16",
+          "result": "wrong",
+          "chosen": "B"
+        }
+      ]
+    },
+    "A3_Q123": {
+      "id": "A3_Q123",
+      "part": "Part 5",
+      "dang_cau": "Ngữ pháp: Liên từ / Trạng từ nối",
+      "de_bai": "_____ the extremely tight schedule, the marketing team still completed the brochure design before the printer's deadline. || A. Although | B. Following | C. Nevertheless | D. Despite",
+      "toi_chon": "A",
+      "dap_an_dung": "D",
+      "nguyen_nhan_sai": "hổng ngữ pháp",
+      "giai_doan": "2026 (Gần đây: Lượt 1-18)",
+      "de_thi": "TOEIC LR Collection 4 Test 2",
+      "cau_so": "123",
+      "source_ids": [
+        "A3_Q123"
+      ],
+      "active": true,
+      "graduated": false,
+      "mistake_count": 1,
+      "streak_correct": 0,
+      "sr_stage_index": 0,
+      "next_review_date": "2026-12-24",
+      "priority_tier": "★",
+      "repetition_weight": 1.0,
+      "needs_sister_question": false,
+      "history": [
+        {
+          "date": "2026-12-16",
+          "result": "wrong",
+          "chosen": "A"
+        }
+      ]
+    },
+    "A3_Q124": {
+      "id": "A3_Q124",
+      "part": "Part 5",
+      "dang_cau": "Từ loại (Word form)",
+      "de_bai": "After reviewing the complaint reports carefully, the manager introduced several _____ measures across the hotel. || A. decisive | B. decisively | C. decides | D. decide",
+      "toi_chon": "B",
+      "dap_an_dung": "A",
+      "nguyen_nhan_sai": "hổng ngữ pháp",
+      "giai_doan": "2026 (Gần đây: Lượt 1-18)",
+      "de_thi": "TOEIC LR Collection 4 Test 2",
+      "cau_so": "124",
+      "source_ids": [
+        "A3_Q124"
+      ],
+      "active": true,
+      "graduated": false,
+      "mistake_count": 1,
+      "streak_correct": 0,
+      "sr_stage_index": 0,
+      "next_review_date": "2026-12-24",
+      "priority_tier": "★",
+      "repetition_weight": 1.0,
+      "needs_sister_question": false,
+      "history": [
+        {
+          "date": "2026-12-16",
+          "result": "wrong",
+          "chosen": "B"
+        }
+      ]
+    },
+    "A3_Q125": {
+      "id": "A3_Q125",
+      "part": "Part 5",
+      "dang_cau": "Từ vựng (nghĩa / collocation)",
+      "de_bai": "At the director's _____, the internal policy was revised and circulated to all department heads before the meeting. || A. opinion | B. suggestion | C. guidance | D. impression",
+      "toi_chon": "C",
+      "dap_an_dung": "B",
+      "nguyen_nhan_sai": "thiếu từ vựng",
+      "giai_doan": "2026 (Gần đây: Lượt 1-18)",
+      "de_thi": "TOEIC LR Collection 4 Test 2",
+      "cau_so": "125",
+      "source_ids": [
+        "A3_Q125"
+      ],
+      "active": true,
+      "graduated": false,
+      "mistake_count": 1,
+      "streak_correct": 0,
+      "sr_stage_index": 0,
+      "next_review_date": "2026-12-25",
+      "priority_tier": "★",
+      "repetition_weight": 1.0,
+      "needs_sister_question": false,
+      "history": [
+        {
+          "date": "2026-12-16",
+          "result": "wrong",
+          "chosen": "C"
+        }
+      ]
+    },
+    "A3_Q129": {
+      "id": "A3_Q129",
+      "part": "Part 5",
+      "dang_cau": "Từ vựng (nghĩa / collocation)",
+      "de_bai": "Among staff, the most common _____ about the upcoming office move are longer commutes and smaller desks. || A. improvements | B. incentives | C. arrangements | D. concerns",
+      "toi_chon": "C",
+      "dap_an_dung": "D",
+      "nguyen_nhan_sai": "thiếu từ vựng",
+      "giai_doan": "2026 (Gần đây: Lượt 1-18)",
+      "de_thi": "TOEIC LR Collection 4 Test 2",
+      "cau_so": "129",
+      "source_ids": [
+        "A3_Q129"
+      ],
+      "active": true,
+      "graduated": false,
+      "mistake_count": 1,
+      "streak_correct": 0,
+      "sr_stage_index": 0,
+      "next_review_date": "2026-12-25",
+      "priority_tier": "★",
+      "repetition_weight": 1.0,
+      "needs_sister_question": false,
+      "history": [
+        {
+          "date": "2026-12-16",
+          "result": "wrong",
+          "chosen": "C"
+        }
+      ]
+    },
+    "A4_Q178": {
+      "id": "A4_Q178",
+      "part": "Part 7",
+      "dang_cau": "Đọc hiểu đa đoạn (Double / Triple passage)",
+      "de_bai": "What most likely is AHU-04? || A. A unit that cools a meeting room | B. A fan that ventilates several offices | C. A platform that provides roof access | D. A panel that controls the system || [Trích đoạn/Transcript]: From: Dominic HalloranTo: Beatrice ManningSubject: Cooling problem, Ashfield Conference RoomDate: October 14Dear Ms. Manning,I am writing to report a persistent cooling failure in the Ashfield Conference Room, which serves as the primary client meeting space for Thornwood & Associates here in Suite 402. For the past several days the room has been u...",
+      "toi_chon": "B",
+      "dap_an_dung": "A",
+      "nguyen_nhan_sai": "đọc hiểu sai",
+      "giai_doan": "2026 (Gần đây: Lượt 1-18)",
+      "de_thi": "TOEIC LR Collection 1 Test 4",
+      "cau_so": "178",
+      "source_ids": [
+        "A4_Q178"
+      ],
+      "active": true,
+      "graduated": false,
+      "mistake_count": 1,
+      "streak_correct": 0,
+      "sr_stage_index": 0,
+      "next_review_date": "2026-12-29",
+      "priority_tier": "★",
+      "repetition_weight": 1.0,
+      "needs_sister_question": false,
+      "history": [
+        {
+          "date": "2026-12-07",
+          "result": "wrong",
+          "chosen": "B"
+        }
+      ]
+    },
+    "A4_Q179": {
+      "id": "A4_Q179",
+      "part": "Part 7",
+      "dang_cau": "Suy luận (Inference)",
+      "de_bai": "What is indicated about Thornwood & Associates? || A. It has occupied the building for many years | B. It shares Suite 402 with another firm | C. It occupies several floors of the building | D. It employs legal professionals || [Trích đoạn/Transcript]: From: Dominic HalloranTo: Beatrice ManningSubject: Cooling problem, Ashfield Conference RoomDate: October 14Dear Ms. Manning,I am writing to report a persistent cooling failure in the Ashfield Conference Room, which serves as the primary client meeting space for Thornwood & Associates here in Suite 402. For the past several days the room has been u...",
+      "toi_chon": "B",
+      "dap_an_dung": "D",
+      "nguyen_nhan_sai": "đọc hiểu sai",
+      "giai_doan": "2026 (Gần đây: Lượt 1-18)",
+      "de_thi": "TOEIC LR Collection 1 Test 4",
+      "cau_so": "179",
+      "source_ids": [
+        "A4_Q179"
+      ],
+      "active": true,
+      "graduated": false,
+      "mistake_count": 1,
+      "streak_correct": 0,
+      "sr_stage_index": 0,
+      "next_review_date": "2026-12-29",
+      "priority_tier": "★",
+      "repetition_weight": 1.0,
+      "needs_sister_question": false,
+      "history": [
+        {
+          "date": "2026-12-07",
+          "result": "wrong",
+          "chosen": "B"
+        }
+      ]
+    },
+    "A5_Q133": {
+      "id": "A5_Q133",
+      "part": "Part 6",
+      "dang_cau": "Điền câu vào đoạn văn",
+      "de_bai": "A. Recent client feedback has been favorable | B. Do not attempt to transfer files manually | C. Our former tool worked well until this year | D. Book the annual retreat by Friday morning || [Ngữ cảnh/Transcript]: To: Design TeamFrom: Blake Sinclair, Operations LeadDate: October 15Subject: ProjectStream Rollout on November 3On November 3, our design team will move from our current tracking tool to ProjectStream, a new project-management platform selected after several months of review. The change will give us clearer scheduling views, simpler client reporting, and better version control across teams. --(131)--, please complete the online training module before October 31. Once you have finished the module...",
+      "toi_chon": "C",
+      "dap_an_dung": "B",
+      "nguyen_nhan_sai": "đọc hiểu sai",
+      "giai_doan": "2026 (Gần đây: Lượt 1-18)",
+      "de_thi": "TOEIC LR Collection 1 Test 4",
+      "cau_so": "133",
+      "source_ids": [
+        "A5_Q133"
+      ],
+      "active": true,
+      "graduated": false,
+      "mistake_count": 1,
+      "streak_correct": 0,
+      "sr_stage_index": 0,
+      "next_review_date": "2026-12-29",
+      "priority_tier": "★",
+      "repetition_weight": 1.0,
+      "needs_sister_question": false,
+      "history": [
+        {
+          "date": "2026-12-07",
+          "result": "wrong",
+          "chosen": "C"
+        }
+      ]
+    },
+    "A5_Q139": {
+      "id": "A5_Q139",
+      "part": "Part 6",
+      "dang_cau": "Từ vựng theo ngữ cảnh",
+      "de_bai": "A. ceremony | B. program | C. proposal | D. survey || [Ngữ cảnh/Transcript]: From: Wendy KesslerTo: All StaffDate: October 3Subject: Quarterly Peer Excellence AwardDear colleagues,The nomination window for our quarterly Peer Excellence Award is now open at Ellery Design Group. This --(139)-- celebrates team members whose steady efforts shape our studio culture and elevate the quality of our work. Any employee may be nominated for --(140)-- work on client projects, thoughtful mentoring of junior architects, or improvements to shared internal processes. --(141)-- examples ...",
+      "toi_chon": "A",
+      "dap_an_dung": "B",
+      "nguyen_nhan_sai": "bẫy",
+      "giai_doan": "2026 (Gần đây: Lượt 1-18)",
+      "de_thi": "TOEIC LR Collection 1 Test 4",
+      "cau_so": "139",
+      "source_ids": [
+        "A5_Q139"
+      ],
+      "active": true,
+      "graduated": false,
+      "mistake_count": 1,
+      "streak_correct": 0,
+      "sr_stage_index": 0,
+      "next_review_date": "2026-12-29",
+      "priority_tier": "★",
+      "repetition_weight": 1.0,
+      "needs_sister_question": false,
+      "history": [
+        {
+          "date": "2026-12-07",
+          "result": "wrong",
+          "chosen": "A"
+        }
+      ]
+    },
+    "A5_Q146": {
+      "id": "A5_Q146",
+      "part": "Part 6",
+      "dang_cau": "Ngữ pháp: Liên từ / Trạng từ nối",
+      "de_bai": "A. Likewise | B. Furthermore | C. Meanwhile | D. Nevertheless || [Ngữ cảnh/Transcript]: To: All Warehouse StaffFrom: Vincent Marlowe, Operations ManagerDate: March 4Re: Annual Inventory CountOur annual inventory count takes place next Tuesday and Wednesday. Zones A and B will be counted on Tuesday and Zones C and D on Wednesday.The --(143)-- needed for this task will be provided at every counting station. Handheld scanners, tally sheets, and markers --(144)-- at each station by 7:00 A.M. --(145)--. Please confirm this code matches your zone before you begin.During the count, scan e...",
+      "toi_chon": "B",
+      "dap_an_dung": "D",
+      "nguyen_nhan_sai": "đọc hiểu sai",
+      "giai_doan": "2026 (Gần đây: Lượt 1-18)",
+      "de_thi": "TOEIC LR Collection 1 Test 4",
+      "cau_so": "146",
+      "source_ids": [
+        "A5_Q146"
+      ],
+      "active": true,
+      "graduated": false,
+      "mistake_count": 1,
+      "streak_correct": 0,
+      "sr_stage_index": 0,
+      "next_review_date": "2026-12-29",
+      "priority_tier": "★",
+      "repetition_weight": 1.0,
+      "needs_sister_question": false,
+      "history": [
+        {
+          "date": "2026-12-07",
+          "result": "wrong",
+          "chosen": "B"
+        }
+      ]
+    },
+    "A6_Q106": {
+      "id": "A6_Q106",
+      "part": "Part 5",
+      "dang_cau": "Từ vựng (nghĩa / collocation)",
+      "de_bai": "Customers who are dissatisfied with a purchase from Winslow Home Goods may ship the item back to the warehouse within thirty days under the store's generous _____ policy. || A. warranty | B. delivery | C. return | D. cancellation",
+      "toi_chon": "A",
+      "dap_an_dung": "C",
+      "nguyen_nhan_sai": "thiếu từ vựng",
+      "giai_doan": "2026 (Gần đây: Lượt 1-18)",
+      "de_thi": "TOEIC LR Collection 1 Test 4",
+      "cau_so": "106",
+      "source_ids": [
+        "A6_Q106"
+      ],
+      "active": true,
+      "graduated": false,
+      "mistake_count": 1,
+      "streak_correct": 0,
+      "sr_stage_index": 0,
+      "next_review_date": "2026-12-25",
+      "priority_tier": "★",
+      "repetition_weight": 1.0,
+      "needs_sister_question": false,
+      "history": [
+        {
+          "date": "2026-12-07",
+          "result": "wrong",
+          "chosen": "A"
+        }
+      ]
+    },
+    "A6_Q113": {
+      "id": "A6_Q113",
+      "part": "Part 5",
+      "dang_cau": "Ngữ pháp: Dạng động từ (V-ing / to-V / Phân từ)",
+      "de_bai": "New customers receive a welcome discount after _____ up for the store's monthly newsletter through its main website. || A. sign | B. signs | C. signing | D. signed",
+      "toi_chon": "D",
+      "dap_an_dung": "C",
+      "nguyen_nhan_sai": "hổng ngữ pháp",
+      "giai_doan": "2026 (Gần đây: Lượt 1-18)",
+      "de_thi": "TOEIC LR Collection 1 Test 4",
+      "cau_so": "113",
+      "source_ids": [
+        "A6_Q113"
+      ],
+      "active": true,
+      "graduated": false,
+      "mistake_count": 1,
+      "streak_correct": 0,
+      "sr_stage_index": 0,
+      "next_review_date": "2026-12-25",
+      "priority_tier": "★",
+      "repetition_weight": 1.0,
+      "needs_sister_question": false,
+      "history": [
+        {
+          "date": "2026-12-07",
+          "result": "wrong",
+          "chosen": "D"
+        }
+      ]
+    },
+    "A6_Q114": {
+      "id": "A6_Q114",
+      "part": "Part 5",
+      "dang_cau": "Từ loại (Word form)",
+      "de_bai": "Once the renovation begins next month, there will be _____ access to the parking garage. || A. restricted | B. restriction | C. restrict | D. restricts",
+      "toi_chon": "C",
+      "dap_an_dung": "A",
+      "nguyen_nhan_sai": "hổng ngữ pháp",
+      "giai_doan": "2026 (Gần đây: Lượt 1-18)",
+      "de_thi": "TOEIC LR Collection 1 Test 4",
+      "cau_so": "114",
+      "source_ids": [
+        "A6_Q114"
+      ],
+      "active": true,
+      "graduated": false,
+      "mistake_count": 1,
+      "streak_correct": 0,
+      "sr_stage_index": 0,
+      "next_review_date": "2026-12-25",
+      "priority_tier": "★",
+      "repetition_weight": 1.0,
+      "needs_sister_question": false,
+      "history": [
+        {
+          "date": "2026-12-07",
+          "result": "wrong",
+          "chosen": "C"
+        }
+      ]
+    },
+    "A6_Q125": {
+      "id": "A6_Q125",
+      "part": "Part 5",
+      "dang_cau": "Ngữ pháp: Đại từ / Đại từ quan hệ",
+      "de_bai": "_____ marks the third consecutive quarter that our downtown branch has exceeded its monthly sales targets by a significant margin. || A. These | B. those | C. This | D. that",
+      "toi_chon": "A",
+      "dap_an_dung": "C",
+      "nguyen_nhan_sai": "hổng ngữ pháp",
+      "giai_doan": "2026 (Gần đây: Lượt 1-18)",
+      "de_thi": "TOEIC LR Collection 1 Test 4",
+      "cau_so": "125",
+      "source_ids": [
+        "A6_Q125"
+      ],
+      "active": true,
+      "graduated": false,
+      "mistake_count": 1,
+      "streak_correct": 0,
+      "sr_stage_index": 0,
+      "next_review_date": "2026-12-25",
+      "priority_tier": "★",
+      "repetition_weight": 1.0,
+      "needs_sister_question": false,
+      "history": [
+        {
+          "date": "2026-12-07",
+          "result": "wrong",
+          "chosen": "A"
+        }
+      ]
+    },
+    "A6_Q126": {
+      "id": "A6_Q126",
+      "part": "Part 5",
+      "dang_cau": "Từ loại (Word form)",
+      "de_bai": "Ms. Ostrowski was accountable for the annual sales _____ at Meridian Retail Group. || A. analyze | B. analysis | C. analytical | D. analytically",
+      "toi_chon": "C",
+      "dap_an_dung": "B",
+      "nguyen_nhan_sai": "hổng ngữ pháp",
+      "giai_doan": "2026 (Gần đây: Lượt 1-18)",
+      "de_thi": "TOEIC LR Collection 1 Test 4",
+      "cau_so": "126",
+      "source_ids": [
+        "A6_Q126"
+      ],
+      "active": true,
+      "graduated": false,
+      "mistake_count": 1,
+      "streak_correct": 0,
+      "sr_stage_index": 0,
+      "next_review_date": "2026-12-25",
+      "priority_tier": "★",
+      "repetition_weight": 1.0,
+      "needs_sister_question": false,
+      "history": [
+        {
+          "date": "2026-12-07",
+          "result": "wrong",
+          "chosen": "C"
+        }
+      ]
+    },
+    "A6_Q127": {
+      "id": "A6_Q127",
+      "part": "Part 5",
+      "dang_cau": "Từ vựng (nghĩa / collocation)",
+      "de_bai": "All requests for early contract termination will be reviewed and either approved or denied at the sole _____ of the regional director. || A. judgment | B. preference | C. discretion | D. choice",
+      "toi_chon": "B",
+      "dap_an_dung": "C",
+      "nguyen_nhan_sai": "thiếu từ vựng",
+      "giai_doan": "2026 (Gần đây: Lượt 1-18)",
+      "de_thi": "TOEIC LR Collection 1 Test 4",
+      "cau_so": "127",
+      "source_ids": [
+        "A6_Q127"
+      ],
+      "active": true,
+      "graduated": false,
+      "mistake_count": 1,
+      "streak_correct": 0,
+      "sr_stage_index": 0,
+      "next_review_date": "2026-12-25",
+      "priority_tier": "★",
+      "repetition_weight": 1.0,
+      "needs_sister_question": false,
+      "history": [
+        {
+          "date": "2026-12-07",
+          "result": "wrong",
+          "chosen": "B"
+        }
+      ]
+    },
+    "A6_Q130": {
+      "id": "A6_Q130",
+      "part": "Part 5",
+      "dang_cau": "Từ loại (Word form)",
+      "de_bai": "The operations department at Harnett Industrial is _____ modernizing its supply-chain network. || A. progress | B. progressively | C. progressive | D. progresses",
+      "toi_chon": "C",
+      "dap_an_dung": "B",
+      "nguyen_nhan_sai": "hổng ngữ pháp",
+      "giai_doan": "2026 (Gần đây: Lượt 1-18)",
+      "de_thi": "TOEIC LR Collection 1 Test 4",
+      "cau_so": "130",
+      "source_ids": [
+        "A6_Q130"
+      ],
+      "active": true,
+      "graduated": false,
+      "mistake_count": 1,
+      "streak_correct": 0,
+      "sr_stage_index": 0,
+      "next_review_date": "2026-12-25",
+      "priority_tier": "★",
+      "repetition_weight": 1.0,
+      "needs_sister_question": false,
+      "history": [
+        {
+          "date": "2026-12-07",
+          "result": "wrong",
+          "chosen": "C"
+        }
+      ]
+    },
+    "A7_Q65": {
+      "id": "A7_Q65",
+      "part": "Part 3",
+      "dang_cau": "Chủ đề / Mục đích",
+      "de_bai": "What are the speakers mainly discussing? || A. Increasing service on a bus route | B. Constructing an employee parking lot | C. Revising the current fare policy | D. Ordering additional company buses || [Trích đoạn/Transcript]: Hiện Transcript W1: I'm glad you could stop by, Glenn. I'm a bit worried about the parking situation. The lot fills up before nine every morning, and I really think we need to get more of those commuters onto our buses instead. M1: I understand the concern, Nora, but the numbers are actually encouraging. If you look at this chart, the route we adde...",
+      "toi_chon": "D",
+      "dap_an_dung": "A",
+      "nguyen_nhan_sai": "bẫy",
+      "giai_doan": "2026 (Gần đây: Lượt 1-18)",
+      "de_thi": "TOEIC LR Collection 1 Test 7",
+      "cau_so": "65",
+      "source_ids": [
+        "A7_Q65"
+      ],
+      "active": true,
+      "graduated": false,
+      "mistake_count": 1,
+      "streak_correct": 0,
+      "sr_stage_index": 0,
+      "next_review_date": "2026-12-30",
+      "priority_tier": "★",
+      "repetition_weight": 1.0,
+      "needs_sister_question": false,
+      "history": [
+        {
+          "date": "2026-12-01",
+          "result": "wrong",
+          "chosen": "D"
+        }
+      ]
+    },
+    "A8_Q29": {
+      "id": "A8_Q29",
+      "part": "Part 2",
+      "dang_cau": "Câu hỏi đuôi (Tag)",
+      "de_bai": "A. | B. | C. || [Ngữ cảnh/Transcript]: 00:00 Hiện Transcript You've already backed up the server files, haven't you?(A) The system's been down all morning.(B) No, the printouts haven't been collected.(C) About twenty gigabytes total.",
+      "toi_chon": "B",
+      "dap_an_dung": "A",
+      "nguyen_nhan_sai": "bẫy",
+      "giai_doan": "2026 (Gần đây: Lượt 1-18)",
+      "de_thi": "TOEIC LR Collection 1 Test 7",
+      "cau_so": "29",
+      "source_ids": [
+        "A8_Q29"
+      ],
+      "active": true,
+      "graduated": false,
+      "mistake_count": 1,
+      "streak_correct": 0,
+      "sr_stage_index": 0,
+      "next_review_date": "2026-12-26",
+      "priority_tier": "★",
+      "repetition_weight": 1.0,
+      "needs_sister_question": false,
+      "history": [
+        {
+          "date": "2026-12-01",
+          "result": "wrong",
+          "chosen": "B"
+        }
+      ]
+    },
+    "A8_Q30": {
+      "id": "A8_Q30",
+      "part": "Part 2",
+      "dang_cau": "Câu hỏi WHY",
+      "de_bai": "A. | B. | C. || [Ngữ cảnh/Transcript]: 00:00 Hiện Transcript Why did you close your register so early tonight?(A) Because there weren't any shoppers left.(B) Just past the produce section.(C) We close at ten on weekends.",
+      "toi_chon": "C",
+      "dap_an_dung": "A",
+      "nguyen_nhan_sai": "bẫy",
+      "giai_doan": "2026 (Gần đây: Lượt 1-18)",
+      "de_thi": "TOEIC LR Collection 1 Test 7",
+      "cau_so": "30",
+      "source_ids": [
+        "A8_Q30"
+      ],
+      "active": true,
+      "graduated": false,
+      "mistake_count": 1,
+      "streak_correct": 0,
+      "sr_stage_index": 0,
+      "next_review_date": "2026-12-27",
+      "priority_tier": "★",
+      "repetition_weight": 1.0,
+      "needs_sister_question": false,
+      "history": [
+        {
+          "date": "2026-12-01",
+          "result": "wrong",
+          "chosen": "C"
+        }
+      ]
+    },
+    "A9_Q41": {
+      "id": "A9_Q41",
+      "part": "Part 3",
+      "dang_cau": "Danh tính / Địa điểm",
+      "de_bai": "Who most likely is the man? || A. A program coordinator | B. A course instructor | C. A committee member | D. A photography student || [Trích đoạn/Transcript]: Hiện Transcript M1: Good morning. This is Colton Reeves—I lead several photography workshops at the Westbrook Adult Learning Center. I'm calling to propose adding a new evening course next term.W1: Hello, Colton. I'm Sylvia Warren, the program coordinator. That sounds interesting—what did you have in mind?M1: A beginner digital photography class. E...",
+      "toi_chon": "A",
+      "dap_an_dung": "B",
+      "nguyen_nhan_sai": "bẫy",
+      "giai_doan": "2026 (Gần đây: Lượt 1-18)",
+      "de_thi": "TOEIC LR Collection 1 Test 5",
+      "cau_so": "41",
+      "source_ids": [
+        "A9_Q41"
+      ],
+      "active": true,
+      "graduated": false,
+      "mistake_count": 1,
+      "streak_correct": 0,
+      "sr_stage_index": 0,
+      "next_review_date": "2026-12-30",
+      "priority_tier": "★",
+      "repetition_weight": 1.0,
+      "needs_sister_question": false,
+      "history": [
+        {
+          "date": "2026-11-23",
+          "result": "wrong",
+          "chosen": "A"
+        }
+      ]
+    },
+    "A9_Q54": {
+      "id": "A9_Q54",
+      "part": "Part 3",
+      "dang_cau": "Hàm ý câu nói (Implied meaning)",
+      "de_bai": "What does the man imply when he says, \"I really can't be without one that long\"? || A. He would like a device to use temporarily. | B. He thinks the repair is too expensive. | C. He wants the repair done more quickly. | D. He plans to buy his own replacement. || [Trích đoạn/Transcript]: Hiện Transcript M1: Good morning. I dropped my tablet last week — the screen is cracked and it's completely unresponsive now.W1: I'm sorry to hear that. A screen replacement runs about eighty dollars and takes roughly three days.M1: Three days? I use it for all my delivery work, so I really can't be without one that long.W1: In that case, I'd recom...",
+      "toi_chon": "C",
+      "dap_an_dung": "A",
+      "nguyen_nhan_sai": "bẫy",
+      "giai_doan": "2026 (Gần đây: Lượt 1-18)",
+      "de_thi": "TOEIC LR Collection 1 Test 5",
+      "cau_so": "54",
+      "source_ids": [
+        "A9_Q54"
+      ],
+      "active": true,
+      "graduated": false,
+      "mistake_count": 1,
+      "streak_correct": 0,
+      "sr_stage_index": 0,
+      "next_review_date": "2026-12-30",
+      "priority_tier": "★",
+      "repetition_weight": 1.0,
+      "needs_sister_question": false,
+      "history": [
+        {
+          "date": "2026-11-23",
+          "result": "wrong",
+          "chosen": "C"
+        }
+      ]
+    },
+    "A9_Q56": {
+      "id": "A9_Q56",
+      "part": "Part 3",
+      "dang_cau": "Danh tính / Địa điểm",
+      "de_bai": "Where does the man most likely work? || A. At an auto repair shop | B. At a car rental agency | C. At a car dealership | D. At an auto parts store || [Trích đoạn/Transcript]: Hiện Transcript M1: Good afternoon, welcome to Meadowcrest Motors. I'm Colin. How can I help you?W1: Hi. I noticed your advertisement in the weekend paper, and I'd love to come try out the Trailmark SUV that's featured in it. Would that be possible?M1: Certainly. That model has been in high demand lately, so I only have two left on the lot right no...",
+      "toi_chon": "B",
+      "dap_an_dung": "C",
+      "nguyen_nhan_sai": "nghe không ra",
+      "giai_doan": "2026 (Gần đây: Lượt 1-18)",
+      "de_thi": "TOEIC LR Collection 1 Test 5",
+      "cau_so": "56",
+      "source_ids": [
+        "A9_Q56"
+      ],
+      "active": true,
+      "graduated": false,
+      "mistake_count": 1,
+      "streak_correct": 0,
+      "sr_stage_index": 0,
+      "next_review_date": "2026-12-30",
+      "priority_tier": "★",
+      "repetition_weight": 1.0,
+      "needs_sister_question": false,
+      "history": [
+        {
+          "date": "2026-11-23",
+          "result": "wrong",
+          "chosen": "B"
+        }
+      ]
+    },
+    "A9_Q64": {
+      "id": "A9_Q64",
+      "part": "Part 3",
+      "dang_cau": "Chi tiết hội thoại",
+      "de_bai": "What does the man recommend the woman do? || A. Rent compacting equipment | B. Schedule a second delivery | C. Collect the order herself | D. Order additional stone || [Trích đoạn/Transcript]: Hiện Transcript W1: Hi, is this Stonebridge Aggregates? I'm putting in a new patio out back where our old flower bed used to be, and I'll need some crushed stone for the base. Do you deliver?M1: Yes, we deliver right across the area. How much stone are you thinking?W1: Well, the patio's about three hundred square feet, so I figure I'll need around ...",
+      "toi_chon": "B",
+      "dap_an_dung": "D",
+      "nguyen_nhan_sai": "bẫy",
+      "giai_doan": "2026 (Gần đây: Lượt 1-18)",
+      "de_thi": "TOEIC LR Collection 1 Test 5",
+      "cau_so": "64",
+      "source_ids": [
+        "A9_Q64"
+      ],
+      "active": true,
+      "graduated": false,
+      "mistake_count": 1,
+      "streak_correct": 0,
+      "sr_stage_index": 0,
+      "next_review_date": "2026-12-30",
+      "priority_tier": "★",
+      "repetition_weight": 1.0,
+      "needs_sister_question": false,
+      "history": [
+        {
+          "date": "2026-11-23",
+          "result": "wrong",
+          "chosen": "B"
+        }
+      ]
+    },
+    "A11_Q80": {
+      "id": "A11_Q80",
+      "part": "Part 4",
+      "dang_cau": "Chủ đề / Mục đích",
+      "de_bai": "Why does the speaker congratulate the listener? || A. She won an award. | B. She gave a presentation. | C. She started a business. | D. She finalized a contract. || [Trích đoạn/Transcript]: Hiện Transcript M: Hi, Bianca — congratulations on the industry award they announced last night! It's wonderful to see your work getting that kind of recognition. And business here has been really strong lately, too. That booth we set up at the trade exhibition last month must have paid off. Ever since the show closed, we've been flooded with email...",
+      "toi_chon": "B",
+      "dap_an_dung": "A",
+      "nguyen_nhan_sai": "nghe không ra",
+      "giai_doan": "2026 (Gần đây: Lượt 1-18)",
+      "de_thi": "TOEIC LR Collection 1 Test 4",
+      "cau_so": "80",
+      "source_ids": [
+        "A11_Q80"
+      ],
+      "active": true,
+      "graduated": false,
+      "mistake_count": 1,
+      "streak_correct": 0,
+      "sr_stage_index": 0,
+      "next_review_date": "2026-12-28",
+      "priority_tier": "★",
+      "repetition_weight": 1.0,
+      "needs_sister_question": false,
+      "history": [
+        {
+          "date": "2026-11-23",
+          "result": "wrong",
+          "chosen": "B"
+        }
+      ]
+    },
+    "A11_Q82": {
+      "id": "A11_Q82",
+      "part": "Part 4",
+      "dang_cau": "Hàm ý câu nói (Implied meaning)",
+      "de_bai": "What does the speaker imply when he says, \"almost every one of these new requests is for small product shots for their websites\"? || A. Demand for the studio's usual work is growing. | B. The studio should consider changing the services it offers. | C. He will personally handle the new projects. | D. He is worried about a new policy. || [Trích đoạn/Transcript]: Hiện Transcript M: Hi, Bianca — congratulations on the industry award they announced last night! It's wonderful to see your work getting that kind of recognition. And business here has been really strong lately, too. That booth we set up at the trade exhibition last month must have paid off. Ever since the show closed, we've been flooded with email...",
+      "toi_chon": "A",
+      "dap_an_dung": "B",
+      "nguyen_nhan_sai": "bẫy",
+      "giai_doan": "2026 (Gần đây: Lượt 1-18)",
+      "de_thi": "TOEIC LR Collection 1 Test 4",
+      "cau_so": "82",
+      "source_ids": [
+        "A11_Q82"
+      ],
+      "active": true,
+      "graduated": false,
+      "mistake_count": 1,
+      "streak_correct": 0,
+      "sr_stage_index": 0,
+      "next_review_date": "2026-12-28",
+      "priority_tier": "★",
+      "repetition_weight": 1.0,
+      "needs_sister_question": false,
+      "history": [
+        {
+          "date": "2026-11-23",
+          "result": "wrong",
+          "chosen": "A"
+        }
+      ]
+    },
+    "A11_Q85": {
+      "id": "A11_Q85",
+      "part": "Part 4",
+      "dang_cau": "Chi tiết bài nói",
+      "de_bai": "According to the speaker, why will the firm's schedule be demanding? || A. A rival firm is competing for the work. | B. Several designers are unavailable. | C. A client wants to review early plans soon. | D. The project's budget was recently cut. || [Trích đoạn/Transcript]: Hiện Transcript M: As principal of Brenton Landscape Studio, I'm thrilled to share that we've been chosen over three rival firms to design the new riverside park for the city of Ashcombe. This is the largest municipal contract our firm has ever taken on — nearly forty acres along the waterfront — and it will put our work in front of the whole commu...",
+      "toi_chon": "B",
+      "dap_an_dung": "C",
+      "nguyen_nhan_sai": "nghe không ra",
+      "giai_doan": "2026 (Gần đây: Lượt 1-18)",
+      "de_thi": "TOEIC LR Collection 1 Test 4",
+      "cau_so": "85",
+      "source_ids": [
+        "A11_Q85"
+      ],
+      "active": true,
+      "graduated": false,
+      "mistake_count": 1,
+      "streak_correct": 0,
+      "sr_stage_index": 0,
+      "next_review_date": "2026-12-28",
+      "priority_tier": "★",
+      "repetition_weight": 1.0,
+      "needs_sister_question": false,
+      "history": [
+        {
+          "date": "2026-11-23",
+          "result": "wrong",
+          "chosen": "B"
+        }
+      ]
+    },
+    "A11_Q87": {
+      "id": "A11_Q87",
+      "part": "Part 4",
+      "dang_cau": "Hàm ý câu nói (Implied meaning)",
+      "de_bai": "What does the speaker mean when he says, \"that response blew me away\"? || A. He is overwhelmed by the workload. | B. He doubts the survey's accuracy. | C. He was impressed by the feedback. | D. He wants more subscriber responses. || [Trích đoạn/Transcript]: Hiện Transcript M: Let's get started — I'll keep this brief. As you know, next month's issue goes to print on the twenty-fifth. For that issue, we've decided to build every article around one central theme: remote-work practices in mid-sized companies. In our latest reader survey, nearly seventy percent of subscribers asked for more coverage of fle...",
+      "toi_chon": "D",
+      "dap_an_dung": "C",
+      "nguyen_nhan_sai": "thiếu từ vựng",
+      "giai_doan": "2026 (Gần đây: Lượt 1-18)",
+      "de_thi": "TOEIC LR Collection 1 Test 4",
+      "cau_so": "87",
+      "source_ids": [
+        "A11_Q87"
+      ],
+      "active": true,
+      "graduated": false,
+      "mistake_count": 1,
+      "streak_correct": 0,
+      "sr_stage_index": 0,
+      "next_review_date": "2026-12-28",
+      "priority_tier": "★",
+      "repetition_weight": 1.0,
+      "needs_sister_question": false,
+      "history": [
+        {
+          "date": "2026-11-23",
+          "result": "wrong",
+          "chosen": "D"
+        }
+      ]
+    },
+    "A11_Q89": {
+      "id": "A11_Q89",
+      "part": "Part 4",
+      "dang_cau": "Chủ đề / Mục đích",
+      "de_bai": "Why is the speaker addressing the staff? || A. To announce a change in ticket prices | B. To recruit volunteers for an event | C. To introduce a newly hired employee | D. To review last year's attendance || [Trích đoạn/Transcript]: Hiện Transcript M: The next item on our agenda is staffing for the Family Art Weekend, which takes place on the sixth and seventh of next month. Based on advance ticket reservations, we're anticipating around four hundred visitors over the two days, so we really can't afford gaps in coverage. We'll need volunteers for two roles: a hands-on craft ta...",
+      "toi_chon": "C",
+      "dap_an_dung": "B",
+      "nguyen_nhan_sai": "nghe không ra",
+      "giai_doan": "2026 (Gần đây: Lượt 1-18)",
+      "de_thi": "TOEIC LR Collection 1 Test 4",
+      "cau_so": "89",
+      "source_ids": [
+        "A11_Q89"
+      ],
+      "active": true,
+      "graduated": false,
+      "mistake_count": 1,
+      "streak_correct": 0,
+      "sr_stage_index": 0,
+      "next_review_date": "2026-12-28",
+      "priority_tier": "★",
+      "repetition_weight": 1.0,
+      "needs_sister_question": false,
+      "history": [
+        {
+          "date": "2026-11-23",
+          "result": "wrong",
+          "chosen": "C"
+        }
+      ]
+    },
+    "A11_Q92": {
+      "id": "A11_Q92",
+      "part": "Part 4",
+      "dang_cau": "Danh tính / Đối tượng / Địa điểm",
+      "de_bai": "In which field does the speaker most likely work? || A. Public transportation | B. Warehouse operations | C. Courier services | D. Property management || [Trích đoạn/Transcript]: Hiện Transcript W: Hi, David. This is Yasmin calling from Northline Parcel Express. I stopped by your address around two o'clock this afternoon to deliver a package, but no one came to the door. Now, our company requires a signature for items marked as high value. So, I wasn't able to leave the box on the step, and I've brought it back to our depot...",
+      "toi_chon": "A",
+      "dap_an_dung": "C",
+      "nguyen_nhan_sai": "thiếu từ vựng",
+      "giai_doan": "2026 (Gần đây: Lượt 1-18)",
+      "de_thi": "TOEIC LR Collection 1 Test 4",
+      "cau_so": "92",
+      "source_ids": [
+        "A11_Q92"
+      ],
+      "active": true,
+      "graduated": false,
+      "mistake_count": 1,
+      "streak_correct": 0,
+      "sr_stage_index": 0,
+      "next_review_date": "2026-12-28",
+      "priority_tier": "★",
+      "repetition_weight": 1.0,
+      "needs_sister_question": false,
+      "history": [
+        {
+          "date": "2026-11-23",
+          "result": "wrong",
+          "chosen": "A"
+        }
+      ]
+    },
+    "A11_Q95": {
+      "id": "A11_Q95",
+      "part": "Part 4",
+      "dang_cau": "Danh tính / Đối tượng / Địa điểm",
+      "de_bai": "What kind of company does the speaker most likely work for? || A. An airline company | B. An accounting firm | C. An event-planning company | D. A travel agency || [Trích đoạn/Transcript]: Hiện Transcript M: Hello, Ms. Ridley, this is Douglas Whittaker calling from Cavendish Associates. I'm following up on the trip you asked me to arrange for next Thursday. I've now looked at all four airlines that fly that route and compared their schedules side by side. Based on what you told me, I'd recommend booking the earliest morning departure...",
+      "toi_chon": "A",
+      "dap_an_dung": "D",
+      "nguyen_nhan_sai": "bẫy",
+      "giai_doan": "2026 (Gần đây: Lượt 1-18)",
+      "de_thi": "TOEIC LR Collection 1 Test 4",
+      "cau_so": "95",
+      "source_ids": [
+        "A11_Q95"
+      ],
+      "active": true,
+      "graduated": false,
+      "mistake_count": 1,
+      "streak_correct": 0,
+      "sr_stage_index": 0,
+      "next_review_date": "2026-12-28",
+      "priority_tier": "★",
+      "repetition_weight": 1.0,
+      "needs_sister_question": false,
+      "history": [
+        {
+          "date": "2026-11-23",
+          "result": "wrong",
+          "chosen": "A"
+        }
+      ]
+    },
+    "A11_Q98": {
+      "id": "A11_Q98",
+      "part": "Part 4",
+      "dang_cau": "Kết hợp bảng biểu / Hình ảnh",
+      "de_bai": "Look at the graphic. When will the opening ceremony take place? || A. On Monday | B. On Tuesday | C. On Wednesday | D. On Thursday || [Trích đoạn/Transcript]: Hiện Transcript W: You're listening to KVRT Community Radio, your home for local events and neighborhood news. This week we're excited about the Waterside Food Truck Festival, and here's a little tip for planning your visit: the official opening ceremony will be held on the day of the week that brings in the most food trucks, so check the schedule ...",
+      "toi_chon": "A",
+      "dap_an_dung": "C",
+      "nguyen_nhan_sai": "chưa rõ",
+      "giai_doan": "2026 (Gần đây: Lượt 1-18)",
+      "de_thi": "TOEIC LR Collection 1 Test 4",
+      "cau_so": "98",
+      "source_ids": [
+        "A11_Q98"
+      ],
+      "active": true,
+      "graduated": false,
+      "mistake_count": 1,
+      "streak_correct": 0,
+      "sr_stage_index": 0,
+      "next_review_date": "2026-12-28",
+      "priority_tier": "★",
+      "repetition_weight": 1.0,
+      "needs_sister_question": false,
+      "history": [
+        {
+          "date": "2026-11-23",
+          "result": "wrong",
+          "chosen": "A"
+        }
+      ]
+    },
+    "A11_Q99": {
+      "id": "A11_Q99",
+      "part": "Part 4",
+      "dang_cau": "Danh tính / Đối tượng / Địa điểm",
+      "de_bai": "Where is the festival being held? || A. At a downtown convention center | B. At a lakeside campground | C. At a renovated train depot | D. At a repurposed waterfront site || [Trích đoạn/Transcript]: Hiện Transcript W: You're listening to KVRT Community Radio, your home for local events and neighborhood news. This week we're excited about the Waterside Food Truck Festival, and here's a little tip for planning your visit: the official opening ceremony will be held on the day of the week that brings in the most food trucks, so check the schedule ...",
+      "toi_chon": "B",
+      "dap_an_dung": "D",
+      "nguyen_nhan_sai": "thiếu từ vựng",
+      "giai_doan": "2026 (Gần đây: Lượt 1-18)",
+      "de_thi": "TOEIC LR Collection 1 Test 4",
+      "cau_so": "99",
+      "source_ids": [
+        "A11_Q99"
+      ],
+      "active": true,
+      "graduated": false,
+      "mistake_count": 1,
+      "streak_correct": 0,
+      "sr_stage_index": 0,
+      "next_review_date": "2026-12-28",
+      "priority_tier": "★",
+      "repetition_weight": 1.0,
+      "needs_sister_question": false,
+      "history": [
+        {
+          "date": "2026-11-23",
+          "result": "wrong",
+          "chosen": "B"
+        }
+      ]
+    },
+    "A12_Q7": {
+      "id": "A12_Q7",
+      "part": "Part 2",
+      "dang_cau": "Câu hỏi WHERE",
+      "de_bai": "A. | B. | C. || [Ngữ cảnh/Transcript]: Hiện Transcript Where did Bridget put the floor plans for the client meeting?(A) She stacked them on the drafting table.(B) So the client could review the layout.(C) A long line at the print room.",
+      "toi_chon": "C",
+      "dap_an_dung": "A",
+      "nguyen_nhan_sai": "bẫy",
+      "giai_doan": "2026 (Gần đây: Lượt 1-18)",
+      "de_thi": "TOEIC LR Collection 1 Test 4",
+      "cau_so": "7",
+      "source_ids": [
+        "A12_Q7"
+      ],
+      "active": true,
+      "graduated": false,
+      "mistake_count": 1,
+      "streak_correct": 0,
+      "sr_stage_index": 0,
+      "next_review_date": "2026-12-27",
+      "priority_tier": "★",
+      "repetition_weight": 1.0,
+      "needs_sister_question": false,
+      "history": [
+        {
+          "date": "2026-11-19",
+          "result": "wrong",
+          "chosen": "C"
+        }
+      ]
+    },
+    "A12_Q8": {
+      "id": "A12_Q8",
+      "part": "Part 2",
+      "dang_cau": "Câu hỏi WHAT",
+      "de_bai": "A. | B. | C. || [Ngữ cảnh/Transcript]: Hiện Transcript Which song did you want me to mix first?(A) Thanks, I appreciate the update.(B) With the studio microphone.(C) The ballad we recorded yesterday.",
+      "toi_chon": "B",
+      "dap_an_dung": "C",
+      "nguyen_nhan_sai": "bẫy",
+      "giai_doan": "2026 (Gần đây: Lượt 1-18)",
+      "de_thi": "TOEIC LR Collection 1 Test 4",
+      "cau_so": "8",
+      "source_ids": [
+        "A12_Q8"
+      ],
+      "active": true,
+      "graduated": false,
+      "mistake_count": 1,
+      "streak_correct": 0,
+      "sr_stage_index": 0,
+      "next_review_date": "2026-12-27",
+      "priority_tier": "★",
+      "repetition_weight": 1.0,
+      "needs_sister_question": false,
+      "history": [
+        {
+          "date": "2026-11-19",
+          "result": "wrong",
+          "chosen": "B"
+        }
+      ]
+    },
+    "A12_Q10": {
+      "id": "A12_Q10",
+      "part": "Part 2",
+      "dang_cau": "Câu trần thuật / Gợi ý / Yêu cầu",
+      "de_bai": "A. | B. | C. || [Ngữ cảnh/Transcript]: Hiện Transcript I liked the old floor plan much better.(A) The new one gets much more natural light.(B) My chair is right next to the window.(C) Actually, I rarely come up to this floor.",
+      "toi_chon": "C",
+      "dap_an_dung": "A",
+      "nguyen_nhan_sai": "bẫy",
+      "giai_doan": "2026 (Gần đây: Lượt 1-18)",
+      "de_thi": "TOEIC LR Collection 1 Test 4",
+      "cau_so": "10",
+      "source_ids": [
+        "A12_Q10"
+      ],
+      "active": true,
+      "graduated": false,
+      "mistake_count": 1,
+      "streak_correct": 0,
+      "sr_stage_index": 0,
+      "next_review_date": "2026-12-27",
+      "priority_tier": "★",
+      "repetition_weight": 1.0,
+      "needs_sister_question": false,
+      "history": [
+        {
+          "date": "2026-11-19",
+          "result": "wrong",
+          "chosen": "C"
+        }
+      ]
+    },
+    "A12_Q12": {
+      "id": "A12_Q12",
+      "part": "Part 2",
+      "dang_cau": "Câu trần thuật / Gợi ý / Yêu cầu",
+      "de_bai": "A. | B. | C. || [Ngữ cảnh/Transcript]: Hiện Transcript I don't think we'll have time to change before our dinner reservation.(A) Yes, I've already got change from the front desk.(B) Your room key is ready at the front desk.(C) There's a restroom with mirrors just past the elevators.",
+      "toi_chon": "A",
+      "dap_an_dung": "C",
+      "nguyen_nhan_sai": "bẫy",
+      "giai_doan": "2026 (Gần đây: Lượt 1-18)",
+      "de_thi": "TOEIC LR Collection 1 Test 4",
+      "cau_so": "12",
+      "source_ids": [
+        "A12_Q12"
+      ],
+      "active": true,
+      "graduated": false,
+      "mistake_count": 1,
+      "streak_correct": 0,
+      "sr_stage_index": 0,
+      "next_review_date": "2026-12-27",
+      "priority_tier": "★",
+      "repetition_weight": 1.0,
+      "needs_sister_question": false,
+      "history": [
+        {
+          "date": "2026-11-19",
+          "result": "wrong",
+          "chosen": "A"
+        }
+      ]
+    },
+    "A12_Q13": {
+      "id": "A12_Q13",
+      "part": "Part 2",
+      "dang_cau": "Câu trần thuật / Gợi ý / Yêu cầu",
+      "de_bai": "A. | B. | C. || [Ngữ cảnh/Transcript]: Hiện Transcript The rooftop solar panels are almost fully installed.(A) The panel meets again on Thursday morning.(B) You'd better check with the electrician.(C) We won't be paying nearly as much for power.",
+      "toi_chon": "B",
+      "dap_an_dung": "C",
+      "nguyen_nhan_sai": "bẫy",
+      "giai_doan": "2026 (Gần đây: Lượt 1-18)",
+      "de_thi": "TOEIC LR Collection 1 Test 4",
+      "cau_so": "13",
+      "source_ids": [
+        "A12_Q13"
+      ],
+      "active": true,
+      "graduated": false,
+      "mistake_count": 1,
+      "streak_correct": 0,
+      "sr_stage_index": 0,
+      "next_review_date": "2026-12-27",
+      "priority_tier": "★",
+      "repetition_weight": 1.0,
+      "needs_sister_question": false,
+      "history": [
+        {
+          "date": "2026-11-19",
+          "result": "wrong",
+          "chosen": "B"
+        }
+      ]
+    },
+    "A12_Q16": {
+      "id": "A12_Q16",
+      "part": "Part 2",
+      "dang_cau": "Câu trần thuật / Gợi ý / Yêu cầu",
+      "de_bai": "A. | B. | C. || [Ngữ cảnh/Transcript]: Hiện Transcript We're hiring a few more line cooks for the summer.(A) My cousin's been looking for kitchen work.(B) The stew's been simmering since noon.(C) They hired a new dishwasher last month.",
+      "toi_chon": "C",
+      "dap_an_dung": "A",
+      "nguyen_nhan_sai": "bẫy",
+      "giai_doan": "2026 (Gần đây: Lượt 1-18)",
+      "de_thi": "TOEIC LR Collection 1 Test 4",
+      "cau_so": "16",
+      "source_ids": [
+        "A12_Q16"
+      ],
+      "active": true,
+      "graduated": false,
+      "mistake_count": 1,
+      "streak_correct": 0,
+      "sr_stage_index": 0,
+      "next_review_date": "2026-12-27",
+      "priority_tier": "★",
+      "repetition_weight": 1.0,
+      "needs_sister_question": false,
+      "history": [
+        {
+          "date": "2026-11-19",
+          "result": "wrong",
+          "chosen": "C"
+        }
+      ]
+    },
+    "A12_Q17": {
+      "id": "A12_Q17",
+      "part": "Part 2",
+      "dang_cau": "Câu trần thuật / Gợi ý / Yêu cầu",
+      "de_bai": "A. | B. | C. || [Ngữ cảnh/Transcript]: Hiện Transcript Our copy editor is leaving for another publisher next month.(A) We can push the deadline back.(B) A permanent position, I believe.(C) He'll be hard to replace.",
+      "toi_chon": "B",
+      "dap_an_dung": "C",
+      "nguyen_nhan_sai": "bẫy",
+      "giai_doan": "2026 (Gần đây: Lượt 1-18)",
+      "de_thi": "TOEIC LR Collection 1 Test 4",
+      "cau_so": "17",
+      "source_ids": [
+        "A12_Q17"
+      ],
+      "active": true,
+      "graduated": false,
+      "mistake_count": 1,
+      "streak_correct": 0,
+      "sr_stage_index": 0,
+      "next_review_date": "2026-12-27",
+      "priority_tier": "★",
+      "repetition_weight": 1.0,
+      "needs_sister_question": false,
+      "history": [
+        {
+          "date": "2026-11-19",
+          "result": "wrong",
+          "chosen": "B"
+        }
+      ]
+    },
+    "A12_Q23": {
+      "id": "A12_Q23",
+      "part": "Part 2",
+      "dang_cau": "Câu hỏi WHEN",
+      "de_bai": "A. | B. | C. || [Ngữ cảnh/Transcript]: Hiện Transcript When will the swimming pool reopen?(A) They're still replacing the tile around the edge.(B) Would you like a schedule of our fitness classes?(C) The main doors open at six each morning.",
+      "toi_chon": "C",
+      "dap_an_dung": "A",
+      "nguyen_nhan_sai": "bẫy",
+      "giai_doan": "2026 (Gần đây: Lượt 1-18)",
+      "de_thi": "TOEIC LR Collection 1 Test 4",
+      "cau_so": "23",
+      "source_ids": [
+        "A12_Q23"
+      ],
+      "active": true,
+      "graduated": false,
+      "mistake_count": 1,
+      "streak_correct": 0,
+      "sr_stage_index": 0,
+      "next_review_date": "2026-12-27",
+      "priority_tier": "★",
+      "repetition_weight": 1.0,
+      "needs_sister_question": false,
+      "history": [
+        {
+          "date": "2026-11-19",
+          "result": "wrong",
+          "chosen": "C"
+        }
+      ]
+    },
+    "A12_Q24": {
+      "id": "A12_Q24",
+      "part": "Part 2",
+      "dang_cau": "Câu hỏi HOW",
+      "de_bai": "A. | B. | C. || [Ngữ cảnh/Transcript]: Hiện Transcript How did you like yesterday's yoga class?(A) A yoga mat, please.(B) I ended up skipping it.(C) Yes, I signed up.",
+      "toi_chon": "A",
+      "dap_an_dung": "B",
+      "nguyen_nhan_sai": "bẫy",
+      "giai_doan": "2026 (Gần đây: Lượt 1-18)",
+      "de_thi": "TOEIC LR Collection 1 Test 4",
+      "cau_so": "24",
+      "source_ids": [
+        "A12_Q24"
+      ],
+      "active": true,
+      "graduated": false,
+      "mistake_count": 1,
+      "streak_correct": 0,
+      "sr_stage_index": 0,
+      "next_review_date": "2026-12-27",
+      "priority_tier": "★",
+      "repetition_weight": 1.0,
+      "needs_sister_question": false,
+      "history": [
+        {
+          "date": "2026-11-19",
+          "result": "wrong",
+          "chosen": "A"
+        }
+      ]
+    },
+    "A12_Q25": {
+      "id": "A12_Q25",
+      "part": "Part 2",
+      "dang_cau": "Câu hỏi WHERE",
+      "de_bai": "A. | B. | C. || [Ngữ cảnh/Transcript]: Hiện Transcript Where do we leave the outgoing packages for pickup?(A) The courier picks up at four.(B) On the shelf by the loading door.(C) Yes, I've packed them already.",
+      "toi_chon": "A",
+      "dap_an_dung": "B",
+      "nguyen_nhan_sai": "bẫy",
+      "giai_doan": "2026 (Gần đây: Lượt 1-18)",
+      "de_thi": "TOEIC LR Collection 1 Test 4",
+      "cau_so": "25",
+      "source_ids": [
+        "A12_Q25"
+      ],
+      "active": true,
+      "graduated": false,
+      "mistake_count": 1,
+      "streak_correct": 0,
+      "sr_stage_index": 0,
+      "next_review_date": "2026-12-27",
+      "priority_tier": "★",
+      "repetition_weight": 1.0,
+      "needs_sister_question": false,
+      "history": [
+        {
+          "date": "2026-11-19",
+          "result": "wrong",
+          "chosen": "A"
+        }
+      ]
+    },
+    "A12_Q28": {
+      "id": "A12_Q28",
+      "part": "Part 2",
+      "dang_cau": "Câu hỏi YES/NO",
+      "de_bai": "A. | B. | C. || [Ngữ cảnh/Transcript]: Hiện Transcript Will you be at Saturday's park cleanup?(A) Sure, it was last Saturday.(B) Yes, I'll see you there.(C) It's parked out front.",
+      "toi_chon": "A",
+      "dap_an_dung": "B",
+      "nguyen_nhan_sai": "bẫy",
+      "giai_doan": "2026 (Gần đây: Lượt 1-18)",
+      "de_thi": "TOEIC LR Collection 1 Test 4",
+      "cau_so": "28",
+      "source_ids": [
+        "A12_Q28"
+      ],
+      "active": true,
+      "graduated": false,
+      "mistake_count": 1,
+      "streak_correct": 0,
+      "sr_stage_index": 0,
+      "next_review_date": "2026-12-27",
+      "priority_tier": "★",
+      "repetition_weight": 1.0,
+      "needs_sister_question": false,
+      "history": [
+        {
+          "date": "2026-11-19",
+          "result": "wrong",
+          "chosen": "A"
+        }
+      ]
+    },
+    "A13_Q183": {
+      "id": "A13_Q183",
+      "part": "Part 7",
+      "dang_cau": "Tìm thông tin chi tiết (Detail)",
+      "de_bai": "What does Ms. Callahan offer to do for Professor Reyes? || A. Add a designated pickup name to the order | B. Deliver the readers directly to his department office | C. Provide an access code for the locker bay | D. Verify the professor's identity at pickup || [Trích đoạn/Transcript]: From: Bridget Callahan, Millbrook College BookstoreTo: Professor Nathan ReyesSubject: Course Reader PreparationReference: Order MC-2287Dear Professor Reyes,Thank you for your request last week. The forty bound course readers for your Environmental Policy seminar have now been printed and assembled, and they are ready for you to collect.Please note ...",
+      "toi_chon": "B",
+      "dap_an_dung": "A",
+      "nguyen_nhan_sai": "bẫy",
+      "giai_doan": "2026 (Gần đây: Lượt 1-18)",
+      "de_thi": "TOEIC LR Collection 1 Test 6",
+      "cau_so": "183",
+      "source_ids": [
+        "A13_Q183"
+      ],
+      "active": true,
+      "graduated": false,
+      "mistake_count": 1,
+      "streak_correct": 0,
+      "sr_stage_index": 0,
+      "next_review_date": "2026-12-30",
+      "priority_tier": "★",
+      "repetition_weight": 1.0,
+      "needs_sister_question": false,
+      "history": [
+        {
+          "date": "2026-09-28",
+          "result": "wrong",
+          "chosen": "B"
+        }
+      ]
+    },
+    "A13_Q185": {
+      "id": "A13_Q185",
+      "part": "Part 7",
+      "dang_cau": "Đọc hiểu đa đoạn (Double / Triple passage)",
+      "de_bai": "What is suggested about the surplus copies mentioned in the e-mail? || A. They can be placed in the self-service locker bay. | B. They must be handled on Tuesdays or Thursdays. | C. They will be brought to the professor by a representative. | D. They cannot be delivered through the department office service. || [Trích đoạn/Transcript]: From: Bridget Callahan, Millbrook College BookstoreTo: Professor Nathan ReyesSubject: Course Reader PreparationReference: Order MC-2287Dear Professor Reyes,Thank you for your request last week. The forty bound course readers for your Environmental Policy seminar have now been printed and assembled, and they are ready for you to collect.Please note ...",
+      "toi_chon": "B",
+      "dap_an_dung": "D",
+      "nguyen_nhan_sai": "bẫy",
+      "giai_doan": "2026 (Gần đây: Lượt 1-18)",
+      "de_thi": "TOEIC LR Collection 1 Test 6",
+      "cau_so": "185",
+      "source_ids": [
+        "A13_Q185"
+      ],
+      "active": true,
+      "graduated": false,
+      "mistake_count": 1,
+      "streak_correct": 0,
+      "sr_stage_index": 0,
+      "next_review_date": "2026-12-30",
+      "priority_tier": "★",
+      "repetition_weight": 1.0,
+      "needs_sister_question": false,
+      "history": [
+        {
+          "date": "2026-09-28",
+          "result": "wrong",
+          "chosen": "B"
+        }
+      ]
+    },
+    "A13_Q186": {
+      "id": "A13_Q186",
+      "part": "Part 7",
+      "dang_cau": "Đọc hiểu đa đoạn (Double / Triple passage)",
+      "de_bai": "What is most likely true about Ms. Espinoza? || A. She plans to move to another country soon | B. Her requested changes will affect her current bill | C. Her requested changes will appear on her next monthly bill | D. She activated a new mobile phone in the past thirty days || [Trích đoạn/Transcript]: Crestline WirelessAccount Option Change GuidelinesAccount holders may adjust several monthly service options without visiting a store.Your plan tier and monthly data allowance may be changed at any time, and you may switch between paper and electronic billing whenever you wish. Certain other adjustments, however, require an account that has been ac...",
+      "toi_chon": "A",
+      "dap_an_dung": "C",
+      "nguyen_nhan_sai": "đọc hiểu sai",
+      "giai_doan": "2026 (Gần đây: Lượt 1-18)",
+      "de_thi": "TOEIC LR Collection 1 Test 6",
+      "cau_so": "186",
+      "source_ids": [
+        "A13_Q186"
+      ],
+      "active": true,
+      "graduated": false,
+      "mistake_count": 1,
+      "streak_correct": 0,
+      "sr_stage_index": 0,
+      "next_review_date": "2026-12-30",
+      "priority_tier": "★",
+      "repetition_weight": 1.0,
+      "needs_sister_question": false,
+      "history": [
+        {
+          "date": "2026-09-28",
+          "result": "wrong",
+          "chosen": "A"
+        }
+      ]
+    },
+    "A14_Q72": {
+      "id": "A14_Q72",
+      "part": "Part 4",
+      "dang_cau": "Chi tiết bài nói",
+      "de_bai": "What problem does the speaker mention? || A. A delivery will be late | B. A price has increased | C. An item is unavailable | D. A store will be closed || [Trích đoạn/Transcript]: 00:00 Hiện Transcript M: Hello, this is Adrian from Larkhill Flowers. I'm calling about the large arrangement you ordered for your anniversary party this weekend. Unfortunately, I have some news about one of the flowers on your list. The white peonies you asked for are out of season right now, so we simply can't get them from our suppliers in time....",
+      "toi_chon": "A",
+      "dap_an_dung": "C",
+      "nguyen_nhan_sai": "bẫy",
+      "giai_doan": "2026 (Gần đây: Lượt 1-18)",
+      "de_thi": "TOEIC LR Collection 1 Test 10",
+      "cau_so": "72",
+      "source_ids": [
+        "A14_Q72"
+      ],
+      "active": true,
+      "graduated": false,
+      "mistake_count": 1,
+      "streak_correct": 0,
+      "sr_stage_index": 0,
+      "next_review_date": "2026-12-28",
+      "priority_tier": "★",
+      "repetition_weight": 1.0,
+      "needs_sister_question": false,
+      "history": [
+        {
+          "date": "2026-09-23",
+          "result": "wrong",
+          "chosen": "A"
+        }
+      ]
+    },
+    "A14_Q76": {
+      "id": "A14_Q76",
+      "part": "Part 4",
+      "dang_cau": "Chi tiết bài nói",
+      "de_bai": "Why does the speaker recommend visiting the counter? || A. To try the machine themselves | B. To sign up for a class | C. To request a price quote | D. To arrange a home delivery || [Trích đoạn/Transcript]: 00:00 Hiện Transcript W: Hi everyone, and thanks so much for gathering here at Braemar Fitness this afternoon. I'd love to introduce our newest piece of equipment, the Torrent rowing machine. Many shoppers tell me they'd love to work out at home but simply don't have the room. That's exactly the problem this model was designed to solve. Unlike our ...",
+      "toi_chon": "C",
+      "dap_an_dung": "D",
+      "nguyen_nhan_sai": "nghe không ra",
+      "giai_doan": "2026 (Gần đây: Lượt 1-18)",
+      "de_thi": "TOEIC LR Collection 1 Test 10",
+      "cau_so": "76",
+      "source_ids": [
+        "A14_Q76"
+      ],
+      "active": true,
+      "graduated": false,
+      "mistake_count": 1,
+      "streak_correct": 0,
+      "sr_stage_index": 0,
+      "next_review_date": "2026-12-28",
+      "priority_tier": "★",
+      "repetition_weight": 1.0,
+      "needs_sister_question": false,
+      "history": [
+        {
+          "date": "2026-09-23",
+          "result": "wrong",
+          "chosen": "C"
+        }
+      ]
+    },
+    "A14_Q83": {
+      "id": "A14_Q83",
+      "part": "Part 4",
+      "dang_cau": "Danh tính / Đối tượng / Địa điểm",
+      "de_bai": "What kind of business does the speaker most likely work for? || A. An interior design studio | B. A furniture maker | C. A lumber supplier | D. A delivery company || [Trích đoạn/Transcript]: 00:00 Hiện Transcript W: Hello, this is Lydia Corben at Timberline Workshop, returning your call about the dining table you commissioned from us last month. I'm updating you on where things stand. The seasoned oak we'd been waiting on from our supplier finally came in this morning, so our craftsmen can begin construction on schedule. Before they st...",
+      "toi_chon": "C",
+      "dap_an_dung": "B",
+      "nguyen_nhan_sai": "bẫy",
+      "giai_doan": "2026 (Gần đây: Lượt 1-18)",
+      "de_thi": "TOEIC LR Collection 1 Test 10",
+      "cau_so": "83",
+      "source_ids": [
+        "A14_Q83"
+      ],
+      "active": true,
+      "graduated": false,
+      "mistake_count": 1,
+      "streak_correct": 0,
+      "sr_stage_index": 0,
+      "next_review_date": "2026-12-28",
+      "priority_tier": "★",
+      "repetition_weight": 1.0,
+      "needs_sister_question": false,
+      "history": [
+        {
+          "date": "2026-09-23",
+          "result": "wrong",
+          "chosen": "C"
+        }
+      ]
+    },
+    "A14_Q84": {
+      "id": "A14_Q84",
+      "part": "Part 4",
+      "dang_cau": "Chi tiết bài nói",
+      "de_bai": "According to the speaker, what recently happened? || A. A delivery date was set | B. Construction has begun | C. Some materials were received | D. A supplier was changed || [Trích đoạn/Transcript]: 00:00 Hiện Transcript W: Hello, this is Lydia Corben at Timberline Workshop, returning your call about the dining table you commissioned from us last month. I'm updating you on where things stand. The seasoned oak we'd been waiting on from our supplier finally came in this morning, so our craftsmen can begin construction on schedule. Before they st...",
+      "toi_chon": "A",
+      "dap_an_dung": "C",
+      "nguyen_nhan_sai": "nghe không ra",
+      "giai_doan": "2026 (Gần đây: Lượt 1-18)",
+      "de_thi": "TOEIC LR Collection 1 Test 10",
+      "cau_so": "84",
+      "source_ids": [
+        "A14_Q84"
+      ],
+      "active": true,
+      "graduated": false,
+      "mistake_count": 1,
+      "streak_correct": 0,
+      "sr_stage_index": 0,
+      "next_review_date": "2026-12-28",
+      "priority_tier": "★",
+      "repetition_weight": 1.0,
+      "needs_sister_question": false,
+      "history": [
+        {
+          "date": "2026-09-23",
+          "result": "wrong",
+          "chosen": "A"
+        }
+      ]
+    },
+    "A14_Q88": {
+      "id": "A14_Q88",
+      "part": "Part 4",
+      "dang_cau": "Hàm ý câu nói (Implied meaning)",
+      "de_bai": "What does the speaker imply when she says, \"we'll time our walk to arrive just before then\"? || A. She is apologizing for a schedule change | B. She thinks the demonstration will be crowded | C. She wants the group to keep moving to stay on schedule | D. She wants listeners to sign up for a later session || [Trích đoạn/Transcript]: 00:00 Hiện Transcript W: Good morning, everyone, and welcome to Cranmere Glassworks. There's a small change to today's route — our main furnace area is being serviced this morning, so we'll begin in the design studio instead. There you'll watch our artists shaping the glass by hand into bowls and vases. As you look around, please don't touch any of...",
+      "toi_chon": "B",
+      "dap_an_dung": "C",
+      "nguyen_nhan_sai": "nghe không ra",
+      "giai_doan": "2026 (Gần đây: Lượt 1-18)",
+      "de_thi": "TOEIC LR Collection 1 Test 10",
+      "cau_so": "88",
+      "source_ids": [
+        "A14_Q88"
+      ],
+      "active": true,
+      "graduated": false,
+      "mistake_count": 1,
+      "streak_correct": 0,
+      "sr_stage_index": 0,
+      "next_review_date": "2026-12-28",
+      "priority_tier": "★",
+      "repetition_weight": 1.0,
+      "needs_sister_question": false,
+      "history": [
+        {
+          "date": "2026-09-23",
+          "result": "wrong",
+          "chosen": "B"
+        }
+      ]
+    },
+    "A14_Q93": {
+      "id": "A14_Q93",
+      "part": "Part 4",
+      "dang_cau": "Chi tiết bài nói",
+      "de_bai": "What will the speaker mainly explain today? || A. Guiding new employees | B. Overseeing the activity zones | C. Arranging staff work shifts | D. Registering arriving visitors || [Trích đoạn/Transcript]: 00:00 Hiện Transcript W: Good morning, everyone, and welcome to the team. I'm so glad to have all of you joining us as attendants here. This is one of the busiest weekend leisure spots in the area, with our foam pit, climbing wall, and jumping zones packed with families. For your first few weeks, you'll work right alongside our experienced staff, w...",
+      "toi_chon": "A",
+      "dap_an_dung": "D",
+      "nguyen_nhan_sai": "bẫy",
+      "giai_doan": "2026 (Gần đây: Lượt 1-18)",
+      "de_thi": "TOEIC LR Collection 1 Test 10",
+      "cau_so": "93",
+      "source_ids": [
+        "A14_Q93"
+      ],
+      "active": true,
+      "graduated": false,
+      "mistake_count": 1,
+      "streak_correct": 0,
+      "sr_stage_index": 0,
+      "next_review_date": "2026-12-29",
+      "priority_tier": "★",
+      "repetition_weight": 1.0,
+      "needs_sister_question": false,
+      "history": [
+        {
+          "date": "2026-09-23",
+          "result": "wrong",
+          "chosen": "A"
+        }
+      ]
+    },
+    "A14_Q95": {
+      "id": "A14_Q95",
+      "part": "Part 4",
+      "dang_cau": "Chi tiết bài nói",
+      "de_bai": "Why does the speaker want to order more bags? || A. More people will attend than expected. | B. A lower price applies to larger orders. | C. The conference has been rescheduled. | D. The first order was printed incorrectly. || [Trích đoạn/Transcript]: 00:00 Hiện Transcript W: Hi Martin, this is Gwen Aldridge calling about the tote bag order we discussed last week for the Riverside Educators Conference. Our final headcount came in well above the number we first estimated, so a larger batch makes more sense now. We'd figured on about a hundred bags at the start, but with these new numbers, I'd lik...",
+      "toi_chon": "C",
+      "dap_an_dung": "A",
+      "nguyen_nhan_sai": "nghe không ra",
+      "giai_doan": "2026 (Gần đây: Lượt 1-18)",
+      "de_thi": "TOEIC LR Collection 1 Test 10",
+      "cau_so": "95",
+      "source_ids": [
+        "A14_Q95"
+      ],
+      "active": true,
+      "graduated": false,
+      "mistake_count": 1,
+      "streak_correct": 0,
+      "sr_stage_index": 0,
+      "next_review_date": "2026-12-29",
+      "priority_tier": "★",
+      "repetition_weight": 1.0,
+      "needs_sister_question": false,
+      "history": [
+        {
+          "date": "2026-09-23",
+          "result": "wrong",
+          "chosen": "C"
+        }
+      ]
+    },
+    "A14_Q97": {
+      "id": "A14_Q97",
+      "part": "Part 4",
+      "dang_cau": "Chi tiết bài nói",
+      "de_bai": "What does the speaker ask the listener to send her? || A. An updated price list | B. A copy of the invoice | C. A list of the attendees | D. A preview of the artwork || [Trích đoạn/Transcript]: 00:00 Hiện Transcript W: Hi Martin, this is Gwen Aldridge calling about the tote bag order we discussed last week for the Riverside Educators Conference. Our final headcount came in well above the number we first estimated, so a larger batch makes more sense now. We'd figured on about a hundred bags at the start, but with these new numbers, I'd lik...",
+      "toi_chon": "B",
+      "dap_an_dung": "D",
+      "nguyen_nhan_sai": "thiếu từ vựng",
+      "giai_doan": "2026 (Gần đây: Lượt 1-18)",
+      "de_thi": "TOEIC LR Collection 1 Test 10",
+      "cau_so": "97",
+      "source_ids": [
+        "A14_Q97"
+      ],
+      "active": true,
+      "graduated": false,
+      "mistake_count": 1,
+      "streak_correct": 0,
+      "sr_stage_index": 0,
+      "next_review_date": "2026-12-29",
+      "priority_tier": "★",
+      "repetition_weight": 1.0,
+      "needs_sister_question": false,
+      "history": [
+        {
+          "date": "2026-09-23",
+          "result": "wrong",
+          "chosen": "B"
+        }
+      ]
+    },
+    "A14_Q99": {
+      "id": "A14_Q99",
+      "part": "Part 4",
+      "dang_cau": "Kết hợp bảng biểu / Hình ảnh",
+      "de_bai": "Look at the graphic. In which service area does the listener most likely live? || A. Northside Zone | B. Eastgate Zone | C. Southbank Zone | D. Westmill Zone || [Trích đoạn/Transcript]: 00:00 Hiện Transcript W: Hi, this is Marta Ellison from Alderford Courier, calling about the dining set you ordered. Your order is ready and left our Westmill warehouse first thing this morning. Deliveries to most of the city take two or three business days. But your neighborhood is on our express route, so your set will reach you the very next day...",
+      "toi_chon": "B",
+      "dap_an_dung": "A",
+      "nguyen_nhan_sai": "chưa rõ",
+      "giai_doan": "2026 (Gần đây: Lượt 1-18)",
+      "de_thi": "TOEIC LR Collection 1 Test 10",
+      "cau_so": "99",
+      "source_ids": [
+        "A14_Q99"
+      ],
+      "active": true,
+      "graduated": false,
+      "mistake_count": 1,
+      "streak_correct": 0,
+      "sr_stage_index": 0,
+      "next_review_date": "2026-12-29",
+      "priority_tier": "★",
+      "repetition_weight": 1.0,
+      "needs_sister_question": false,
+      "history": [
+        {
+          "date": "2026-09-23",
+          "result": "wrong",
+          "chosen": "B"
+        }
+      ]
+    },
+    "A15_Q187": {
+      "id": "A15_Q187",
+      "part": "Part 7",
+      "dang_cau": "Tìm thông tin chi tiết (Detail)",
+      "de_bai": "According to the article, what is one reason readers might choose Halden Framing Studio? || A. It has several branches in nearby towns. | B. It offers free delivery within Marwick. | C. Its staff frame pieces at customers' homes. | D. It uses the materials the article recommends. || [Trích đoạn/Transcript]: Protecting the Art You Love: Small Steps That Make a Difference MARWICK (March 14)—A favorite painting or a framed family photograph can lose its color, and much of its value, faster than most owners expect. Living Spaces Monthly spoke with framing specialist Nadia Sorensen about the simple habits that keep artwork looking its best for decades. Her...",
+      "toi_chon": "B",
+      "dap_an_dung": "D",
+      "nguyen_nhan_sai": "đọc hiểu sai",
+      "giai_doan": "2026 (Gần đây: Lượt 1-18)",
+      "de_thi": "TOEIC LR Collection 1 Test 3",
+      "cau_so": "187",
+      "source_ids": [
+        "A15_Q187"
+      ],
+      "active": true,
+      "graduated": false,
+      "mistake_count": 1,
+      "streak_correct": 0,
+      "sr_stage_index": 0,
+      "next_review_date": "2026-12-30",
+      "priority_tier": "★",
+      "repetition_weight": 1.0,
+      "needs_sister_question": false,
+      "history": [
+        {
+          "date": "2026-09-18",
+          "result": "wrong",
+          "chosen": "B"
+        }
+      ]
+    },
+    "A15_Q190": {
+      "id": "A15_Q190",
+      "part": "Part 7",
+      "dang_cau": "Đọc hiểu đa đoạn (Double / Triple passage)",
+      "de_bai": "What is suggested about Mr. Mercer? || A. He plans to collect the frame on Wednesday. | B. He prefers glass that reflects light. | C. He is not yet a paying member. | D. He is a member of Halden Framing Studio. || [Trích đoạn/Transcript]: Protecting the Art You Love: Small Steps That Make a Difference MARWICK (March 14)—A favorite painting or a framed family photograph can lose its color, and much of its value, faster than most owners expect. Living Spaces Monthly spoke with framing specialist Nadia Sorensen about the simple habits that keep artwork looking its best for decades. Her...",
+      "toi_chon": "A",
+      "dap_an_dung": "D",
+      "nguyen_nhan_sai": "bẫy",
+      "giai_doan": "2026 (Gần đây: Lượt 1-18)",
+      "de_thi": "TOEIC LR Collection 1 Test 3",
+      "cau_so": "190",
+      "source_ids": [
+        "A15_Q190"
+      ],
+      "active": true,
+      "graduated": false,
+      "mistake_count": 1,
+      "streak_correct": 0,
+      "sr_stage_index": 0,
+      "next_review_date": "2026-12-30",
+      "priority_tier": "★",
+      "repetition_weight": 1.0,
+      "needs_sister_question": false,
+      "history": [
+        {
+          "date": "2026-09-18",
+          "result": "wrong",
+          "chosen": "A"
+        }
+      ]
+    },
+    "A15_Q191": {
+      "id": "A15_Q191",
+      "part": "Part 7",
+      "dang_cau": "Chủ đề / Mục đích (Main idea)",
+      "de_bai": "Why was the message sent to Ms. Tanner? || A. To remind a customer to arrive early | B. To notify a customer of an included add-on | C. To acknowledge a confirmed reservation | D. To instruct a customer on what to present || [Trích đoạn/Transcript]: Wrenford Botanical Gardens — Booking ConfirmationThank you for your booking. Your reservation has been confirmed with the details shown below.Reference number: WBG-40318Name on booking: Rebecca TannerProgram: Wrenford Heritage Garden WalkGuide: Margaret AinsleyDate: 8 AprilStart time: 10:30 A.M.Meeting point: Rosewood Gate visitor pavilionParty siz...",
+      "toi_chon": "A",
+      "dap_an_dung": "C",
+      "nguyen_nhan_sai": "bẫy",
+      "giai_doan": "2026 (Gần đây: Lượt 1-18)",
+      "de_thi": "TOEIC LR Collection 1 Test 3",
+      "cau_so": "191",
+      "source_ids": [
+        "A15_Q191"
+      ],
+      "active": true,
+      "graduated": false,
+      "mistake_count": 1,
+      "streak_correct": 0,
+      "sr_stage_index": 0,
+      "next_review_date": "2026-12-30",
+      "priority_tier": "★",
+      "repetition_weight": 1.0,
+      "needs_sister_question": false,
+      "history": [
+        {
+          "date": "2026-09-18",
+          "result": "wrong",
+          "chosen": "A"
+        }
+      ]
+    },
+    "A15_Q195": {
+      "id": "A15_Q195",
+      "part": "Part 7",
+      "dang_cau": "Đọc hiểu đa đoạn (Double / Triple passage)",
+      "de_bai": "What is suggested in Mr. Voss's review? || A. A café adjoins the gardens' exit | B. An extra charge applied to the tea and cake | C. The greenhouse now houses rare species | D. The tour started later than first announced || [Trích đoạn/Transcript]: Wrenford Botanical Gardens — Booking ConfirmationThank you for your booking. Your reservation has been confirmed with the details shown below.Reference number: WBG-40318Name on booking: Rebecca TannerProgram: Wrenford Heritage Garden WalkGuide: Margaret AinsleyDate: 8 AprilStart time: 10:30 A.M.Meeting point: Rosewood Gate visitor pavilionParty siz...",
+      "toi_chon": "A",
+      "dap_an_dung": "D",
+      "nguyen_nhan_sai": "bẫy",
+      "giai_doan": "2026 (Gần đây: Lượt 1-18)",
+      "de_thi": "TOEIC LR Collection 1 Test 3",
+      "cau_so": "195",
+      "source_ids": [
+        "A15_Q195"
+      ],
+      "active": true,
+      "graduated": false,
+      "mistake_count": 1,
+      "streak_correct": 0,
+      "sr_stage_index": 0,
+      "next_review_date": "2026-12-30",
+      "priority_tier": "★",
+      "repetition_weight": 1.0,
+      "needs_sister_question": false,
+      "history": [
+        {
+          "date": "2026-09-18",
+          "result": "wrong",
+          "chosen": "A"
+        }
+      ]
+    },
+    "A15_Q196": {
+      "id": "A15_Q196",
+      "part": "Part 7",
+      "dang_cau": "Suy luận (Inference)",
+      "de_bai": "Based on the first e-mail, what is most likely true about Riverbend Indoor Recreation Centre? || A. It requires groups to pay a membership fee. | B. It is run by a local government office. | C. It hosts mainly outdoor activities. | D. It began operating recently. || [Trích đoạn/Transcript]: To: Teresa WardFrom: Colin BaxterDate: April 3Subject: Your group outingAttachment: Booking formDear Ms. Ward,Thank you for choosing Riverbend Indoor Recreation Centre for your company's team-building outing. Since opening our doors earlier this year, we have welcomed a steadily growing number of corporate groups, and we are delighted to arrange yo...",
+      "toi_chon": "C",
+      "dap_an_dung": "D",
+      "nguyen_nhan_sai": "đọc hiểu sai",
+      "giai_doan": "2026 (Gần đây: Lượt 1-18)",
+      "de_thi": "TOEIC LR Collection 1 Test 3",
+      "cau_so": "196",
+      "source_ids": [
+        "A15_Q196"
+      ],
+      "active": true,
+      "graduated": false,
+      "mistake_count": 1,
+      "streak_correct": 0,
+      "sr_stage_index": 0,
+      "next_review_date": "2026-12-30",
+      "priority_tier": "★",
+      "repetition_weight": 1.0,
+      "needs_sister_question": false,
+      "history": [
+        {
+          "date": "2026-09-18",
+          "result": "wrong",
+          "chosen": "C"
+        }
+      ]
+    },
+    "A15_Q199": {
+      "id": "A15_Q199",
+      "part": "Part 7",
+      "dang_cau": "Đọc hiểu đa đoạn (Double / Triple passage)",
+      "de_bai": "What can be concluded about the upcoming outing? || A. It will be missing at least one group member. | B. It will require attendees to bring some equipment. | C. It will be open to the general public. | D. It will be featured in a local publication. || [Trích đoạn/Transcript]: To: Teresa WardFrom: Colin BaxterDate: April 3Subject: Your group outingAttachment: Booking formDear Ms. Ward,Thank you for choosing Riverbend Indoor Recreation Centre for your company's team-building outing. Since opening our doors earlier this year, we have welcomed a steadily growing number of corporate groups, and we are delighted to arrange yo...",
+      "toi_chon": "B",
+      "dap_an_dung": "A",
+      "nguyen_nhan_sai": "đọc hiểu sai",
+      "giai_doan": "2026 (Gần đây: Lượt 1-18)",
+      "de_thi": "TOEIC LR Collection 1 Test 3",
+      "cau_so": "199",
+      "source_ids": [
+        "A15_Q199"
+      ],
+      "active": true,
+      "graduated": false,
+      "mistake_count": 1,
+      "streak_correct": 0,
+      "sr_stage_index": 0,
+      "next_review_date": "2026-12-30",
+      "priority_tier": "★",
+      "repetition_weight": 1.0,
+      "needs_sister_question": false,
+      "history": [
+        {
+          "date": "2026-09-18",
+          "result": "wrong",
+          "chosen": "B"
+        }
+      ]
+    },
+    "A16_Q103": {
+      "id": "A16_Q103",
+      "part": "Part 5",
+      "dang_cau": "Ngữ pháp: Đại từ / Đại từ quan hệ",
+      "de_bai": "Once the seasonal staff had been trained on the register system, they were able to close the store by _____ each evening. || A. them | B. they | C. themselves | D. their",
+      "toi_chon": "A",
+      "dap_an_dung": "C",
+      "nguyen_nhan_sai": "hổng ngữ pháp",
+      "giai_doan": "2026 (Gần đây: Lượt 1-18)",
+      "de_thi": "TOEIC LR Collection 1 Test 10",
+      "cau_so": "103",
+      "source_ids": [
+        "A16_Q103"
+      ],
+      "active": true,
+      "graduated": false,
+      "mistake_count": 1,
+      "streak_correct": 0,
+      "sr_stage_index": 0,
+      "next_review_date": "2026-12-25",
+      "priority_tier": "★",
+      "repetition_weight": 1.0,
+      "needs_sister_question": false,
+      "history": [
+        {
+          "date": "2026-09-01",
+          "result": "wrong",
+          "chosen": "A"
+        }
+      ]
+    },
+    "A16_Q105": {
+      "id": "A16_Q105",
+      "part": "Part 5",
+      "dang_cau": "Ngữ pháp: Đại từ / Đại từ quan hệ",
+      "de_bai": "Early next year, Marden Office Supplies will publish a revised product catalog, _____ lists every item currently stocked in the central warehouse. || A. when | B. because | C. although | D. which",
+      "toi_chon": "A",
+      "dap_an_dung": "D",
+      "nguyen_nhan_sai": "hổng ngữ pháp",
+      "giai_doan": "2026 (Gần đây: Lượt 1-18)",
+      "de_thi": "TOEIC LR Collection 1 Test 10",
+      "cau_so": "105",
+      "source_ids": [
+        "A16_Q105"
+      ],
+      "active": true,
+      "graduated": false,
+      "mistake_count": 1,
+      "streak_correct": 0,
+      "sr_stage_index": 0,
+      "next_review_date": "2026-12-25",
+      "priority_tier": "★",
+      "repetition_weight": 1.0,
+      "needs_sister_question": false,
+      "history": [
+        {
+          "date": "2026-09-01",
+          "result": "wrong",
+          "chosen": "A"
+        }
+      ]
+    },
+    "A16_Q106": {
+      "id": "A16_Q106",
+      "part": "Part 5",
+      "dang_cau": "Từ vựng (nghĩa / collocation)",
+      "de_bai": "The backup power system at the data center has proven remarkably _____ this year, running through several outages without a single failure. || A. affordable | B. adaptable | C. dependable | D. removable",
+      "toi_chon": "B",
+      "dap_an_dung": "C",
+      "nguyen_nhan_sai": "thiếu từ vựng",
+      "giai_doan": "2026 (Gần đây: Lượt 1-18)",
+      "de_thi": "TOEIC LR Collection 1 Test 10",
+      "cau_so": "106",
+      "source_ids": [
+        "A16_Q106"
+      ],
+      "active": true,
+      "graduated": false,
+      "mistake_count": 1,
+      "streak_correct": 0,
+      "sr_stage_index": 0,
+      "next_review_date": "2026-12-25",
+      "priority_tier": "★",
+      "repetition_weight": 1.0,
+      "needs_sister_question": false,
+      "history": [
+        {
+          "date": "2026-09-01",
+          "result": "wrong",
+          "chosen": "B"
+        }
+      ]
+    },
+    "A16_Q108": {
+      "id": "A16_Q108",
+      "part": "Part 5",
+      "dang_cau": "Từ vựng (nghĩa / collocation)",
+      "de_bai": "Please place the returned items on a _____ shelf so they are not mixed with the new stock. || A. spacious | B. sturdy | C. portable | D. separate",
+      "toi_chon": "A",
+      "dap_an_dung": "D",
+      "nguyen_nhan_sai": "thiếu từ vựng",
+      "giai_doan": "2026 (Gần đây: Lượt 1-18)",
+      "de_thi": "TOEIC LR Collection 1 Test 10",
+      "cau_so": "108",
+      "source_ids": [
+        "A16_Q108"
+      ],
+      "active": true,
+      "graduated": false,
+      "mistake_count": 1,
+      "streak_correct": 0,
+      "sr_stage_index": 0,
+      "next_review_date": "2026-12-25",
+      "priority_tier": "★",
+      "repetition_weight": 1.0,
+      "needs_sister_question": false,
+      "history": [
+        {
+          "date": "2026-09-01",
+          "result": "wrong",
+          "chosen": "A"
+        }
+      ]
+    },
+    "A16_Q109": {
+      "id": "A16_Q109",
+      "part": "Part 5",
+      "dang_cau": "Ngữ pháp: Đại từ / Đại từ quan hệ",
+      "de_bai": "The neatly arranged desk beside the window is _____, so please leave Ms. Calloway's belongings exactly where they are. || A. she | B. her | C. herself | D. hers",
+      "toi_chon": "B",
+      "dap_an_dung": "D",
+      "nguyen_nhan_sai": "hổng ngữ pháp",
+      "giai_doan": "2026 (Gần đây: Lượt 1-18)",
+      "de_thi": "TOEIC LR Collection 1 Test 10",
+      "cau_so": "109",
+      "source_ids": [
+        "A16_Q109"
+      ],
+      "active": true,
+      "graduated": false,
+      "mistake_count": 1,
+      "streak_correct": 0,
+      "sr_stage_index": 0,
+      "next_review_date": "2026-12-25",
+      "priority_tier": "★",
+      "repetition_weight": 1.0,
+      "needs_sister_question": false,
+      "history": [
+        {
+          "date": "2026-09-01",
+          "result": "wrong",
+          "chosen": "B"
+        }
+      ]
+    },
+    "A16_Q110": {
+      "id": "A16_Q110",
+      "part": "Part 5",
+      "dang_cau": "Từ loại (Word form)",
+      "de_bai": "Team leaders who complete the leadership program are considered highly _____ employees and become eligible for a management position. || A. valued | B. value | C. values | D. valuation",
+      "toi_chon": "B",
+      "dap_an_dung": "A",
+      "nguyen_nhan_sai": "hổng ngữ pháp",
+      "giai_doan": "2026 (Gần đây: Lượt 1-18)",
+      "de_thi": "TOEIC LR Collection 1 Test 10",
+      "cau_so": "110",
+      "source_ids": [
+        "A16_Q110"
+      ],
+      "active": true,
+      "graduated": false,
+      "mistake_count": 1,
+      "streak_correct": 0,
+      "sr_stage_index": 0,
+      "next_review_date": "2026-12-25",
+      "priority_tier": "★",
+      "repetition_weight": 1.0,
+      "needs_sister_question": false,
+      "history": [
+        {
+          "date": "2026-09-01",
+          "result": "wrong",
+          "chosen": "B"
+        }
+      ]
+    },
+    "A16_Q113": {
+      "id": "A16_Q113",
+      "part": "Part 5",
+      "dang_cau": "Từ vựng (nghĩa / collocation)",
+      "de_bai": "Widely known for its extensive plant selection, the garden center _____ offers a convenient delivery service for large orders placed online. || A. only | B. once | C. also | D. ever",
+      "toi_chon": "B",
+      "dap_an_dung": "C",
+      "nguyen_nhan_sai": "thiếu từ vựng",
+      "giai_doan": "2026 (Gần đây: Lượt 1-18)",
+      "de_thi": "TOEIC LR Collection 1 Test 10",
+      "cau_so": "113",
+      "source_ids": [
+        "A16_Q113"
+      ],
+      "active": true,
+      "graduated": false,
+      "mistake_count": 1,
+      "streak_correct": 0,
+      "sr_stage_index": 0,
+      "next_review_date": "2026-12-25",
+      "priority_tier": "★",
+      "repetition_weight": 1.0,
+      "needs_sister_question": false,
+      "history": [
+        {
+          "date": "2026-09-01",
+          "result": "wrong",
+          "chosen": "B"
+        }
+      ]
+    },
+    "A16_Q116": {
+      "id": "A16_Q116",
+      "part": "Part 5",
+      "dang_cau": "Ngữ pháp: Đại từ / Đại từ quan hệ",
+      "de_bai": "Under Brookvale Electronics' new returns policy, a defective item will be exchanged free of charge, _____ it may be. || A. whoever | B. whatever | C. everything | D. anyone",
+      "toi_chon": "C",
+      "dap_an_dung": "B",
+      "nguyen_nhan_sai": "hổng ngữ pháp",
+      "giai_doan": "2026 (Gần đây: Lượt 1-18)",
+      "de_thi": "TOEIC LR Collection 1 Test 10",
+      "cau_so": "116",
+      "source_ids": [
+        "A16_Q116"
+      ],
+      "active": true,
+      "graduated": false,
+      "mistake_count": 1,
+      "streak_correct": 0,
+      "sr_stage_index": 0,
+      "next_review_date": "2026-12-25",
+      "priority_tier": "★",
+      "repetition_weight": 1.0,
+      "needs_sister_question": false,
+      "history": [
+        {
+          "date": "2026-09-01",
+          "result": "wrong",
+          "chosen": "C"
+        }
+      ]
+    },
+    "A16_Q119": {
+      "id": "A16_Q119",
+      "part": "Part 5",
+      "dang_cau": "Từ vựng (nghĩa / collocation)",
+      "de_bai": "The reservation platform at Halloway Inn _____ every guest a unique confirmation number once the online booking is completed. || A. assigns | B. explains | C. delivers | D. announces",
+      "toi_chon": "C",
+      "dap_an_dung": "A",
+      "nguyen_nhan_sai": "thiếu từ vựng",
+      "giai_doan": "2026 (Gần đây: Lượt 1-18)",
+      "de_thi": "TOEIC LR Collection 1 Test 10",
+      "cau_so": "119",
+      "source_ids": [
+        "A16_Q119"
+      ],
+      "active": true,
+      "graduated": false,
+      "mistake_count": 1,
+      "streak_correct": 0,
+      "sr_stage_index": 0,
+      "next_review_date": "2026-12-25",
+      "priority_tier": "★",
+      "repetition_weight": 1.0,
+      "needs_sister_question": false,
+      "history": [
+        {
+          "date": "2026-09-01",
+          "result": "wrong",
+          "chosen": "C"
+        }
+      ]
+    },
+    "A16_Q120": {
+      "id": "A16_Q120",
+      "part": "Part 5",
+      "dang_cau": "Ngữ pháp: Giới từ",
+      "de_bai": "The new directional signs have been installed _____ the exhibition hall to guide visitors to each gallery. || A. near | B. along | C. throughout | D. toward",
+      "toi_chon": "A",
+      "dap_an_dung": "C",
+      "nguyen_nhan_sai": "thiếu từ vựng",
+      "giai_doan": "2026 (Gần đây: Lượt 1-18)",
+      "de_thi": "TOEIC LR Collection 1 Test 10",
+      "cau_so": "120",
+      "source_ids": [
+        "A16_Q120"
+      ],
+      "active": true,
+      "graduated": false,
+      "mistake_count": 1,
+      "streak_correct": 0,
+      "sr_stage_index": 0,
+      "next_review_date": "2026-12-26",
+      "priority_tier": "★",
+      "repetition_weight": 1.0,
+      "needs_sister_question": false,
+      "history": [
+        {
+          "date": "2026-09-01",
+          "result": "wrong",
+          "chosen": "A"
+        }
+      ]
+    },
+    "A16_Q121": {
+      "id": "A16_Q121",
+      "part": "Part 5",
+      "dang_cau": "Ngữ pháp: Giới từ",
+      "de_bai": "Guests entering Hollowcreek Adventure Park are asked to continue _____ the paved walkway until they reach the ticket booths near the main plaza. || A. presently | B. along | C. elsewhere | D. certainly",
+      "toi_chon": "D",
+      "dap_an_dung": "B",
+      "nguyen_nhan_sai": "hổng ngữ pháp",
+      "giai_doan": "2026 (Gần đây: Lượt 1-18)",
+      "de_thi": "TOEIC LR Collection 1 Test 10",
+      "cau_so": "121",
+      "source_ids": [
+        "A16_Q121"
+      ],
+      "active": true,
+      "graduated": false,
+      "mistake_count": 1,
+      "streak_correct": 0,
+      "sr_stage_index": 0,
+      "next_review_date": "2026-12-26",
+      "priority_tier": "★",
+      "repetition_weight": 1.0,
+      "needs_sister_question": false,
+      "history": [
+        {
+          "date": "2026-09-01",
+          "result": "wrong",
+          "chosen": "D"
+        }
+      ]
+    },
+    "A16_Q122": {
+      "id": "A16_Q122",
+      "part": "Part 5",
+      "dang_cau": "Từ vựng (nghĩa / collocation)",
+      "de_bai": "Thanks to its simplified layout, the new booking portal at Blueharbor Travel lets agents handle large group reservations far more _____ than the previous system did. || A. easily | B. nearly | C. hardly | D. rarely",
+      "toi_chon": "C",
+      "dap_an_dung": "A",
+      "nguyen_nhan_sai": "thiếu từ vựng",
+      "giai_doan": "2026 (Gần đây: Lượt 1-18)",
+      "de_thi": "TOEIC LR Collection 1 Test 10",
+      "cau_so": "122",
+      "source_ids": [
+        "A16_Q122"
+      ],
+      "active": true,
+      "graduated": false,
+      "mistake_count": 1,
+      "streak_correct": 0,
+      "sr_stage_index": 0,
+      "next_review_date": "2026-12-26",
+      "priority_tier": "★",
+      "repetition_weight": 1.0,
+      "needs_sister_question": false,
+      "history": [
+        {
+          "date": "2026-09-01",
+          "result": "wrong",
+          "chosen": "C"
+        }
+      ]
+    },
+    "A16_Q124": {
+      "id": "A16_Q124",
+      "part": "Part 5",
+      "dang_cau": "Từ vựng (nghĩa / collocation)",
+      "de_bai": "The reception chairs supplied by Halcombe Interiors are built from a _____ material that easily withstands heavy daily use. || A. washable | B. versatile | C. removable | D. durable",
+      "toi_chon": "A",
+      "dap_an_dung": "D",
+      "nguyen_nhan_sai": "thiếu từ vựng",
+      "giai_doan": "2026 (Gần đây: Lượt 1-18)",
+      "de_thi": "TOEIC LR Collection 1 Test 10",
+      "cau_so": "124",
+      "source_ids": [
+        "A16_Q124"
+      ],
+      "active": true,
+      "graduated": false,
+      "mistake_count": 1,
+      "streak_correct": 0,
+      "sr_stage_index": 0,
+      "next_review_date": "2026-12-26",
+      "priority_tier": "★",
+      "repetition_weight": 1.0,
+      "needs_sister_question": false,
+      "history": [
+        {
+          "date": "2026-09-01",
+          "result": "wrong",
+          "chosen": "A"
+        }
+      ]
+    },
+    "A16_Q127": {
+      "id": "A16_Q127",
+      "part": "Part 5",
+      "dang_cau": "Từ vựng (nghĩa / collocation)",
+      "de_bai": "Among first-time travelers, the pocket guidebook from Oakmont Visitor Center is the most widely _____ reference available. || A. estimated | B. presumed | C. reported | D. consulted",
+      "toi_chon": "B",
+      "dap_an_dung": "D",
+      "nguyen_nhan_sai": "thiếu từ vựng",
+      "giai_doan": "2026 (Gần đây: Lượt 1-18)",
+      "de_thi": "TOEIC LR Collection 1 Test 10",
+      "cau_so": "127",
+      "source_ids": [
+        "A16_Q127"
+      ],
+      "active": true,
+      "graduated": false,
+      "mistake_count": 1,
+      "streak_correct": 0,
+      "sr_stage_index": 0,
+      "next_review_date": "2026-12-26",
+      "priority_tier": "★",
+      "repetition_weight": 1.0,
+      "needs_sister_question": false,
+      "history": [
+        {
+          "date": "2026-09-01",
+          "result": "wrong",
+          "chosen": "B"
+        }
+      ]
+    },
+    "A16_Q129": {
+      "id": "A16_Q129",
+      "part": "Part 5",
+      "dang_cau": "Từ vựng (nghĩa / collocation)",
+      "de_bai": "The coordinator at Wexford Group emailed a detailed trip _____ to every conference attendee yesterday. || A. destination | B. itinerary | C. reservation | D. excursion",
+      "toi_chon": "C",
+      "dap_an_dung": "B",
+      "nguyen_nhan_sai": "thiếu từ vựng",
+      "giai_doan": "2026 (Gần đây: Lượt 1-18)",
+      "de_thi": "TOEIC LR Collection 1 Test 10",
+      "cau_so": "129",
+      "source_ids": [
+        "A16_Q129"
+      ],
+      "active": true,
+      "graduated": false,
+      "mistake_count": 1,
+      "streak_correct": 0,
+      "sr_stage_index": 0,
+      "next_review_date": "2026-12-26",
+      "priority_tier": "★",
+      "repetition_weight": 1.0,
+      "needs_sister_question": false,
+      "history": [
+        {
+          "date": "2026-09-01",
+          "result": "wrong",
+          "chosen": "C"
+        }
+      ]
+    },
+    "A16_Q133": {
+      "id": "A16_Q133",
+      "part": "Part 6",
+      "dang_cau": "Ngữ pháp: Đại từ / Giới từ / Khác",
+      "de_bai": "A. While | B. Soon | C. Upon | D. Therefore || [Ngữ cảnh/Transcript]: To: All EmployeesFrom: Naomi Prescott, Human ResourcesDate: March 14Subject: New On-Site Fitness RoomWe are pleased to --(131)-- a new on-site fitness room for all staff members. The company has renovated a former storage area on the ground floor to create this space. --(132)--. The room will house cardio machines, free weights, and a stretching corner, and it will be open from six in the morning until nine at night. Membership is free of charge, though access does require a completed registrati...",
+      "toi_chon": "A",
+      "dap_an_dung": "C",
+      "nguyen_nhan_sai": "hổng ngữ pháp",
+      "giai_doan": "2026 (Gần đây: Lượt 1-18)",
+      "de_thi": "TOEIC LR Collection 1 Test 10",
+      "cau_so": "133",
+      "source_ids": [
+        "A16_Q133"
+      ],
+      "active": true,
+      "graduated": false,
+      "mistake_count": 1,
+      "streak_correct": 0,
+      "sr_stage_index": 0,
+      "next_review_date": "2026-12-29",
+      "priority_tier": "★",
+      "repetition_weight": 1.0,
+      "needs_sister_question": false,
+      "history": [
+        {
+          "date": "2026-09-01",
+          "result": "wrong",
+          "chosen": "A"
+        }
+      ]
+    },
+    "A16_Q138": {
+      "id": "A16_Q138",
+      "part": "Part 6",
+      "dang_cau": "Điền câu vào đoạn văn",
+      "de_bai": "A. Once the remaining six vans are swapped out, every route will run on electric power | B. For now, the gasoline vans will stay in service as the store's main vehicles | C. The store also plans to open a much larger bakery section early next spring | D. Delivery fees will rise slightly to help cover the cost of the new electric vans || [Ngữ cảnh/Transcript]: Maybrook Grocers Turns to Electric Delivery VansIn Castleton, Maybrook Grocers has begun replacing its delivery fleet with electric vans, marking an early step in a broad plan to update how it carries groceries to local homes.The switch follows a steady rise in fuel prices over the past two years. Although the electric vans carry a higher price up front, owners said the mounting --(135)-- of running older gasoline vans had cut into the store's earnings.Marcus Follett, who owns the store, has bac...",
+      "toi_chon": "B",
+      "dap_an_dung": "A",
+      "nguyen_nhan_sai": "đọc hiểu sai",
+      "giai_doan": "2026 (Gần đây: Lượt 1-18)",
+      "de_thi": "TOEIC LR Collection 1 Test 10",
+      "cau_so": "138",
+      "source_ids": [
+        "A16_Q138"
+      ],
+      "active": true,
+      "graduated": false,
+      "mistake_count": 1,
+      "streak_correct": 0,
+      "sr_stage_index": 0,
+      "next_review_date": "2026-12-29",
+      "priority_tier": "★",
+      "repetition_weight": 1.0,
+      "needs_sister_question": false,
+      "history": [
+        {
+          "date": "2026-09-01",
+          "result": "wrong",
+          "chosen": "B"
+        }
+      ]
+    },
+    "A16_Q140": {
+      "id": "A16_Q140",
+      "part": "Part 6",
+      "dang_cau": "Ngữ pháp: Thì / Chia động từ",
+      "de_bai": "A. includes | B. is included | C. included | D. including || [Ngữ cảnh/Transcript]: From: memberservices@rondelcarshare.comTo: j.farrell@homemail.comDate: March 4Subject: Welcome to Rondel Car ShareDear Ms. Farrell,Welcome to Rondel Car Share. Your enrollment is now complete, and your account is ready to use.Your membership card is the key to every trip. When you arrive at a parking bay, hold the card to the reader and it will --(139)-- the doors of the vehicle you have booked. No paperwork or spare keys are needed.Every plan --(140)-- fuel, insurance, and basic cleaning in the...",
+      "toi_chon": "B",
+      "dap_an_dung": "A",
+      "nguyen_nhan_sai": "hổng ngữ pháp",
+      "giai_doan": "2026 (Gần đây: Lượt 1-18)",
+      "de_thi": "TOEIC LR Collection 1 Test 10",
+      "cau_so": "140",
+      "source_ids": [
+        "A16_Q140"
+      ],
+      "active": true,
+      "graduated": false,
+      "mistake_count": 1,
+      "streak_correct": 0,
+      "sr_stage_index": 0,
+      "next_review_date": "2026-12-29",
+      "priority_tier": "★",
+      "repetition_weight": 1.0,
+      "needs_sister_question": false,
+      "history": [
+        {
+          "date": "2026-09-01",
+          "result": "wrong",
+          "chosen": "B"
+        }
+      ]
+    },
+    "A16_Q144": {
+      "id": "A16_Q144",
+      "part": "Part 6",
+      "dang_cau": "Ngữ pháp: Đại từ / Giới từ / Khác",
+      "de_bai": "A. Both | B. Neither | C. Whether | D. Every || [Ngữ cảnh/Transcript]: To: All StaffFrom: Nathaniel Boyd, Office CoordinatorDate: October 9Re: Volunteer Park Cleanup DayAs part of our Green Neighbors Initiative, our office is coordinating a volunteer cleanup at Harlow Green Park, a shared community space that has been neglected in recent months, and we warmly encourage every staff member to take part.Since the Initiative was first proposed, interest --(143)-- steadily for the past two weeks, and additional colleagues sign up each day.--(144)-- employees and their i...",
+      "toi_chon": "D",
+      "dap_an_dung": "A",
+      "nguyen_nhan_sai": "hổng ngữ pháp",
+      "giai_doan": "2026 (Gần đây: Lượt 1-18)",
+      "de_thi": "TOEIC LR Collection 1 Test 10",
+      "cau_so": "144",
+      "source_ids": [
+        "A16_Q144"
+      ],
+      "active": true,
+      "graduated": false,
+      "mistake_count": 1,
+      "streak_correct": 0,
+      "sr_stage_index": 0,
+      "next_review_date": "2026-12-29",
+      "priority_tier": "★",
+      "repetition_weight": 1.0,
+      "needs_sister_question": false,
+      "history": [
+        {
+          "date": "2026-09-01",
+          "result": "wrong",
+          "chosen": "D"
+        }
+      ]
+    },
+    "A16_Q145": {
+      "id": "A16_Q145",
+      "part": "Part 6",
+      "dang_cau": "Điền câu vào đoạn văn",
+      "de_bai": "A. A sign-up sheet is posted outside the staff break room | B. Taking part offers rewards that reach far beyond the morning | C. The neighborhood association has thanked our office before | D. Each department will clean a separate part of the park || [Ngữ cảnh/Transcript]: To: All StaffFrom: Nathaniel Boyd, Office CoordinatorDate: October 9Re: Volunteer Park Cleanup DayAs part of our Green Neighbors Initiative, our office is coordinating a volunteer cleanup at Harlow Green Park, a shared community space that has been neglected in recent months, and we warmly encourage every staff member to take part.Since the Initiative was first proposed, interest --(143)-- steadily for the past two weeks, and additional colleagues sign up each day.--(144)-- employees and their i...",
+      "toi_chon": "D",
+      "dap_an_dung": "B",
+      "nguyen_nhan_sai": "đọc hiểu sai",
+      "giai_doan": "2026 (Gần đây: Lượt 1-18)",
+      "de_thi": "TOEIC LR Collection 1 Test 10",
+      "cau_so": "145",
+      "source_ids": [
+        "A16_Q145"
+      ],
+      "active": true,
+      "graduated": false,
+      "mistake_count": 1,
+      "streak_correct": 0,
+      "sr_stage_index": 0,
+      "next_review_date": "2026-12-29",
+      "priority_tier": "★",
+      "repetition_weight": 1.0,
+      "needs_sister_question": false,
+      "history": [
+        {
+          "date": "2026-09-01",
+          "result": "wrong",
+          "chosen": "D"
+        }
+      ]
+    },
+    "A16_Q147": {
+      "id": "A16_Q147",
+      "part": "Part 7",
+      "dang_cau": "Suy luận (Inference)",
+      "de_bai": "What type of business most likely distributed this flyer? || A. A bowling center | B. A snack bar | C. A fitness club | D. A party-planning service || [Trích đoạn/Transcript]: Play More, Save More at Cedar Lanes!Pick the pass that keeps you and your friends on the lanes all season long.PassPriceGames IncludedStarter Pass$6010 gamesRegular Pass$11024 gamesSeason Pass$180Unlimited gamesA player who visits weekly and pays our regular $9 single-game rate would spend far more across the season; with the Season Pass, that same...",
+      "toi_chon": "B",
+      "dap_an_dung": "A",
+      "nguyen_nhan_sai": "bẫy",
+      "giai_doan": "2026 (Gần đây: Lượt 1-18)",
+      "de_thi": "TOEIC LR Collection 1 Test 10",
+      "cau_so": "147",
+      "source_ids": [
+        "A16_Q147"
+      ],
+      "active": true,
+      "graduated": false,
+      "mistake_count": 1,
+      "streak_correct": 0,
+      "sr_stage_index": 0,
+      "next_review_date": "2026-12-30",
+      "priority_tier": "★",
+      "repetition_weight": 1.0,
+      "needs_sister_question": false,
+      "history": [
+        {
+          "date": "2026-09-01",
+          "result": "wrong",
+          "chosen": "B"
+        }
+      ]
+    },
+    "A16_Q148": {
+      "id": "A16_Q148",
+      "part": "Part 7",
+      "dang_cau": "Tìm thông tin chi tiết (Detail)",
+      "de_bai": "How much can someone who visits every week save over the season by choosing the top pass tier? || A. $60 | B. $110 | C. $180 | D. $240 || [Trích đoạn/Transcript]: Play More, Save More at Cedar Lanes!Pick the pass that keeps you and your friends on the lanes all season long.PassPriceGames IncludedStarter Pass$6010 gamesRegular Pass$11024 gamesSeason Pass$180Unlimited gamesA player who visits weekly and pays our regular $9 single-game rate would spend far more across the season; with the Season Pass, that same...",
+      "toi_chon": "C",
+      "dap_an_dung": "D",
+      "nguyen_nhan_sai": "bẫy",
+      "giai_doan": "2026 (Gần đây: Lượt 1-18)",
+      "de_thi": "TOEIC LR Collection 1 Test 10",
+      "cau_so": "148",
+      "source_ids": [
+        "A16_Q148"
+      ],
+      "active": true,
+      "graduated": false,
+      "mistake_count": 1,
+      "streak_correct": 0,
+      "sr_stage_index": 0,
+      "next_review_date": "2026-12-30",
+      "priority_tier": "★",
+      "repetition_weight": 1.0,
+      "needs_sister_question": false,
+      "history": [
+        {
+          "date": "2026-09-01",
+          "result": "wrong",
+          "chosen": "C"
+        }
+      ]
+    },
+    "A16_Q149": {
+      "id": "A16_Q149",
+      "part": "Part 7",
+      "dang_cau": "Chủ đề / Mục đích (Main idea)",
+      "de_bai": "What is the purpose of the advertisement? || A. To announce a permanent reduction in service prices | B. To explain the terms of a service guarantee | C. To recruit experienced painters for a growing company | D. To encourage local businesses to arrange office repainting || [Trích đoạn/Transcript]: Give Your Office a Fresh New Look with Brightwall Commercial PaintingIs your workspace looking tired and dated? A clean, modern coat of paint shows clients that you take your work seriously.We offer two repainting packages designed for local companies. The Weekday package repaints a single suite and is finished after regular hours, while the Whole ...",
+      "toi_chon": "C",
+      "dap_an_dung": "D",
+      "nguyen_nhan_sai": "đọc hiểu sai",
+      "giai_doan": "2026 (Gần đây: Lượt 1-18)",
+      "de_thi": "TOEIC LR Collection 1 Test 10",
+      "cau_so": "149",
+      "source_ids": [
+        "A16_Q149"
+      ],
+      "active": true,
+      "graduated": false,
+      "mistake_count": 1,
+      "streak_correct": 0,
+      "sr_stage_index": 0,
+      "next_review_date": "2026-12-30",
+      "priority_tier": "★",
+      "repetition_weight": 1.0,
+      "needs_sister_question": false,
+      "history": [
+        {
+          "date": "2026-09-01",
+          "result": "wrong",
+          "chosen": "C"
+        }
+      ]
+    },
+    "A17_Q7": {
+      "id": "A17_Q7",
+      "part": "Part 2",
+      "dang_cau": "Câu hỏi HOW",
+      "de_bai": "A. | B. | C. || [Ngữ cảnh/Transcript]: How will the crew get the new copier up to the fourth floor?(A) Yes, by four o'clock.(B) The copier's on the fourth floor.(C) They'll use the freight elevator.",
+      "toi_chon": "B",
+      "dap_an_dung": "C",
+      "nguyen_nhan_sai": "bẫy",
+      "giai_doan": "2026 (Gần đây: Lượt 1-18)",
+      "de_thi": "TOEIC LR Collection 1 Test 1",
+      "cau_so": "7",
+      "source_ids": [
+        "A17_Q7"
+      ],
+      "active": true,
+      "graduated": false,
+      "mistake_count": 1,
+      "streak_correct": 0,
+      "sr_stage_index": 0,
+      "next_review_date": "2026-12-28",
+      "priority_tier": "★",
+      "repetition_weight": 1.0,
+      "needs_sister_question": false,
+      "history": [
+        {
+          "date": "2026-08-31",
+          "result": "wrong",
+          "chosen": "B"
+        }
+      ]
+    },
+    "A17_Q11": {
+      "id": "A17_Q11",
+      "part": "Part 2",
+      "dang_cau": "Câu hỏi lựa chọn (OR)",
+      "de_bai": "A. | B. | C. || [Ngữ cảnh/Transcript]: Which main dish should we serve at the company lunch?(A) Yes, the caterer already confirmed everything.(B) Why don't we go with the grilled chicken?(C) Sometime next Friday, probably.",
+      "toi_chon": "A",
+      "dap_an_dung": "B",
+      "nguyen_nhan_sai": "nghe không ra",
+      "giai_doan": "2026 (Gần đây: Lượt 1-18)",
+      "de_thi": "TOEIC LR Collection 1 Test 1",
+      "cau_so": "11",
+      "source_ids": [
+        "A17_Q11"
+      ],
+      "active": true,
+      "graduated": false,
+      "mistake_count": 1,
+      "streak_correct": 0,
+      "sr_stage_index": 0,
+      "next_review_date": "2026-12-27",
+      "priority_tier": "★",
+      "repetition_weight": 1.0,
+      "needs_sister_question": false,
+      "history": [
+        {
+          "date": "2026-08-31",
+          "result": "wrong",
+          "chosen": "A"
+        }
+      ]
+    },
+    "A17_Q12": {
+      "id": "A17_Q12",
+      "part": "Part 2",
+      "dang_cau": "Câu hỏi đuôi (Tag)",
+      "de_bai": "A. | B. | C. || [Ngữ cảnh/Transcript]: The checkout time isn't any later than eleven, is it?(A) Yes, it was quite spacious.(B) No, everyone has to be out by then.(C) You can leave your bags with us.",
+      "toi_chon": "A",
+      "dap_an_dung": "B",
+      "nguyen_nhan_sai": "nghe không ra",
+      "giai_doan": "2026 (Gần đây: Lượt 1-18)",
+      "de_thi": "TOEIC LR Collection 1 Test 1",
+      "cau_so": "12",
+      "source_ids": [
+        "A17_Q12"
+      ],
+      "active": true,
+      "graduated": false,
+      "mistake_count": 1,
+      "streak_correct": 0,
+      "sr_stage_index": 0,
+      "next_review_date": "2026-12-27",
+      "priority_tier": "★",
+      "repetition_weight": 1.0,
+      "needs_sister_question": false,
+      "history": [
+        {
+          "date": "2026-08-31",
+          "result": "wrong",
+          "chosen": "A"
+        }
+      ]
+    },
+    "A17_Q15": {
+      "id": "A17_Q15",
+      "part": "Part 2",
+      "dang_cau": "Câu hỏi HOW",
+      "de_bai": "A. | B. | C. || [Ngữ cảnh/Transcript]: How do you like the main course so far?(A) Of course, help yourself.(B) It's absolutely delicious.(C) At the new place downtown.",
+      "toi_chon": "C",
+      "dap_an_dung": "B",
+      "nguyen_nhan_sai": "nghe không ra",
+      "giai_doan": "2026 (Gần đây: Lượt 1-18)",
+      "de_thi": "TOEIC LR Collection 1 Test 1",
+      "cau_so": "15",
+      "source_ids": [
+        "A17_Q15"
+      ],
+      "active": true,
+      "graduated": false,
+      "mistake_count": 1,
+      "streak_correct": 0,
+      "sr_stage_index": 0,
+      "next_review_date": "2026-12-27",
+      "priority_tier": "★",
+      "repetition_weight": 1.0,
+      "needs_sister_question": false,
+      "history": [
+        {
+          "date": "2026-08-31",
+          "result": "wrong",
+          "chosen": "C"
+        }
+      ]
+    },
+    "A17_Q21": {
+      "id": "A17_Q21",
+      "part": "Part 2",
+      "dang_cau": "Câu hỏi YES/NO",
+      "de_bai": "A. | B. | C. || [Ngữ cảnh/Transcript]: Did all the seedlings make it through last night's frost?(A) Just the ones we covered survived.(B) The frosting was a bit too sweet.(C) I make breakfast for everyone here.",
+      "toi_chon": "B",
+      "dap_an_dung": "A",
+      "nguyen_nhan_sai": "bẫy",
+      "giai_doan": "2026 (Gần đây: Lượt 1-18)",
+      "de_thi": "TOEIC LR Collection 1 Test 1",
+      "cau_so": "21",
+      "source_ids": [
+        "A17_Q21"
+      ],
+      "active": true,
+      "graduated": false,
+      "mistake_count": 1,
+      "streak_correct": 0,
+      "sr_stage_index": 0,
+      "next_review_date": "2026-12-27",
+      "priority_tier": "★",
+      "repetition_weight": 1.0,
+      "needs_sister_question": false,
+      "history": [
+        {
+          "date": "2026-08-31",
+          "result": "wrong",
+          "chosen": "B"
+        }
+      ]
+    },
+    "A17_Q22": {
+      "id": "A17_Q22",
+      "part": "Part 2",
+      "dang_cau": "Câu hỏi WHEN",
+      "de_bai": "A. | B. | C. || [Ngữ cảnh/Transcript]: When's the deadline for renewing our parking permit?(A) The facilities team would know that.(B) In the newer parking structure.(C) Yes, I renewed mine last month.",
+      "toi_chon": "C",
+      "dap_an_dung": "A",
+      "nguyen_nhan_sai": "bẫy",
+      "giai_doan": "2026 (Gần đây: Lượt 1-18)",
+      "de_thi": "TOEIC LR Collection 1 Test 1",
+      "cau_so": "22",
+      "source_ids": [
+        "A17_Q22"
+      ],
+      "active": true,
+      "graduated": false,
+      "mistake_count": 1,
+      "streak_correct": 0,
+      "sr_stage_index": 0,
+      "next_review_date": "2026-12-27",
+      "priority_tier": "★",
+      "repetition_weight": 1.0,
+      "needs_sister_question": false,
+      "history": [
+        {
+          "date": "2026-08-31",
+          "result": "wrong",
+          "chosen": "C"
+        }
+      ]
+    },
+    "A17_Q28": {
+      "id": "A17_Q28",
+      "part": "Part 2",
+      "dang_cau": "Câu hỏi YES/NO",
+      "de_bai": "A. | B. | C. || [Ngữ cảnh/Transcript]: Didn't we already check in online for this flight?(A) No, I'll have the chicken, please.(B) I did it from my phone last night.(C) Gate twenty-two, near the coffee shop.",
+      "toi_chon": "A",
+      "dap_an_dung": "B",
+      "nguyen_nhan_sai": "nghe không ra",
+      "giai_doan": "2026 (Gần đây: Lượt 1-18)",
+      "de_thi": "TOEIC LR Collection 1 Test 1",
+      "cau_so": "28",
+      "source_ids": [
+        "A17_Q28"
+      ],
+      "active": true,
+      "graduated": false,
+      "mistake_count": 1,
+      "streak_correct": 0,
+      "sr_stage_index": 0,
+      "next_review_date": "2026-12-28",
+      "priority_tier": "★",
+      "repetition_weight": 1.0,
+      "needs_sister_question": false,
+      "history": [
+        {
+          "date": "2026-08-31",
+          "result": "wrong",
+          "chosen": "A"
+        }
+      ]
+    },
+    "A17_Q30": {
+      "id": "A17_Q30",
+      "part": "Part 2",
+      "dang_cau": "Câu trần thuật / Gợi ý / Yêu cầu",
+      "de_bai": "A. | B. | C. || [Ngữ cảnh/Transcript]: Can you show me how to use the postage meter?(A) It costs about fifty cents to send that.(B) Ramon usually takes care of all that.(C) Where do the outgoing packages go?",
+      "toi_chon": "A",
+      "dap_an_dung": "B",
+      "nguyen_nhan_sai": "nghe không ra",
+      "giai_doan": "2026 (Gần đây: Lượt 1-18)",
+      "de_thi": "TOEIC LR Collection 1 Test 1",
+      "cau_so": "30",
+      "source_ids": [
+        "A17_Q30"
+      ],
+      "active": true,
+      "graduated": false,
+      "mistake_count": 1,
+      "streak_correct": 0,
+      "sr_stage_index": 0,
+      "next_review_date": "2026-12-28",
+      "priority_tier": "★",
+      "repetition_weight": 1.0,
+      "needs_sister_question": false,
+      "history": [
+        {
+          "date": "2026-08-31",
+          "result": "wrong",
+          "chosen": "A"
+        }
+      ]
+    },
+    "A18_Q106": {
+      "id": "A18_Q106",
+      "part": "Part 5",
+      "dang_cau": "Ngữ pháp: Đại từ / Đại từ quan hệ",
+      "de_bai": "The artist sent _____ best pieces to the gallery to be reviewed by the owner. || A. him | B. himself | C. his | D. he",
+      "toi_chon": "D",
+      "dap_an_dung": "C",
+      "nguyen_nhan_sai": "hổng ngữ pháp",
+      "giai_doan": "2026 (Gần đây: Lượt 1-18)",
+      "de_thi": "Sample TOEIC Test 8",
+      "cau_so": "106",
+      "source_ids": [
+        "A18_Q106"
+      ],
+      "active": true,
+      "graduated": false,
+      "mistake_count": 1,
+      "streak_correct": 0,
+      "sr_stage_index": 0,
+      "next_review_date": "2026-12-26",
+      "priority_tier": "★",
+      "repetition_weight": 1.0,
+      "needs_sister_question": false,
+      "history": [
+        {
+          "date": "2026-08-29",
+          "result": "wrong",
+          "chosen": "D"
+        }
+      ]
+    },
+    "A18_Q107": {
+      "id": "A18_Q107",
+      "part": "Part 5",
+      "dang_cau": "Từ loại (Word form)",
+      "de_bai": "The figures that accompany the financial statement should be _____ to the spending category. || A. relevance | B. relevantly | C. more relevantly | D. relevant",
+      "toi_chon": "A",
+      "dap_an_dung": "D",
+      "nguyen_nhan_sai": "hổng ngữ pháp",
+      "giai_doan": "2026 (Gần đây: Lượt 1-18)",
+      "de_thi": "Sample TOEIC Test 8",
+      "cau_so": "107",
+      "source_ids": [
+        "A18_Q107"
+      ],
+      "active": true,
+      "graduated": false,
+      "mistake_count": 1,
+      "streak_correct": 0,
+      "sr_stage_index": 0,
+      "next_review_date": "2026-12-26",
+      "priority_tier": "★",
+      "repetition_weight": 1.0,
+      "needs_sister_question": false,
+      "history": [
+        {
+          "date": "2026-08-29",
+          "result": "wrong",
+          "chosen": "A"
+        }
+      ]
+    },
+    "A18_Q108": {
+      "id": "A18_Q108",
+      "part": "Part 5",
+      "dang_cau": "Từ vựng (nghĩa / collocation)",
+      "de_bai": "The building owner purchased the property _____ three months ago, but she has already spent a great deal of money on renovations. || A. yet | B. just | C. few | D. still",
+      "toi_chon": "A",
+      "dap_an_dung": "B",
+      "nguyen_nhan_sai": "thiếu từ vựng",
+      "giai_doan": "2026 (Gần đây: Lượt 1-18)",
+      "de_thi": "Sample TOEIC Test 8",
+      "cau_so": "108",
+      "source_ids": [
+        "A18_Q108"
+      ],
+      "active": true,
+      "graduated": false,
+      "mistake_count": 1,
+      "streak_correct": 0,
+      "sr_stage_index": 0,
+      "next_review_date": "2026-12-26",
+      "priority_tier": "★",
+      "repetition_weight": 1.0,
+      "needs_sister_question": false,
+      "history": [
+        {
+          "date": "2026-08-29",
+          "result": "wrong",
+          "chosen": "A"
+        }
+      ]
+    },
+    "A18_Q109": {
+      "id": "A18_Q109",
+      "part": "Part 5",
+      "dang_cau": "Từ vựng (nghĩa / collocation)",
+      "de_bai": "We would like to discuss this problem honestly and _____ at the next staff meeting. || A. rarely | B. tiredly | C. openly | D. highly",
+      "toi_chon": "D",
+      "dap_an_dung": "C",
+      "nguyen_nhan_sai": "thiếu từ vựng",
+      "giai_doan": "2026 (Gần đây: Lượt 1-18)",
+      "de_thi": "Sample TOEIC Test 8",
+      "cau_so": "109",
+      "source_ids": [
+        "A18_Q109"
+      ],
+      "active": true,
+      "graduated": false,
+      "mistake_count": 1,
+      "streak_correct": 0,
+      "sr_stage_index": 0,
+      "next_review_date": "2026-12-26",
+      "priority_tier": "★",
+      "repetition_weight": 1.0,
+      "needs_sister_question": false,
+      "history": [
+        {
+          "date": "2026-08-29",
+          "result": "wrong",
+          "chosen": "D"
+        }
+      ]
+    },
+    "A18_Q112": {
+      "id": "A18_Q112",
+      "part": "Part 5",
+      "dang_cau": "Ngữ pháp: Liên từ / Trạng từ nối",
+      "de_bai": "_____ that the insulation has been replaced, the building is much more energy-efficient. || A. Now | B. For | C. As | D. Though",
+      "toi_chon": "C",
+      "dap_an_dung": "A",
+      "nguyen_nhan_sai": "hổng ngữ pháp",
+      "giai_doan": "2026 (Gần đây: Lượt 1-18)",
+      "de_thi": "Sample TOEIC Test 8",
+      "cau_so": "112",
+      "source_ids": [
+        "A18_Q112"
+      ],
+      "active": true,
+      "graduated": false,
+      "mistake_count": 1,
+      "streak_correct": 0,
+      "sr_stage_index": 0,
+      "next_review_date": "2026-12-26",
+      "priority_tier": "★",
+      "repetition_weight": 1.0,
+      "needs_sister_question": false,
+      "history": [
+        {
+          "date": "2026-08-29",
+          "result": "wrong",
+          "chosen": "C"
+        }
+      ]
+    },
+    "A18_Q113": {
+      "id": "A18_Q113",
+      "part": "Part 5",
+      "dang_cau": "Từ vựng (nghĩa / collocation)",
+      "de_bai": "Mr. Sims needs a more _____ vehicle for commuting from his suburban home to his office downtown. || A. expressive | B. reliable | C. partial | D. extreme",
+      "toi_chon": "C",
+      "dap_an_dung": "B",
+      "nguyen_nhan_sai": "thiếu từ vựng",
+      "giai_doan": "2026 (Gần đây: Lượt 1-18)",
+      "de_thi": "Sample TOEIC Test 8",
+      "cau_so": "113",
+      "source_ids": [
+        "A18_Q113"
+      ],
+      "active": true,
+      "graduated": false,
+      "mistake_count": 1,
+      "streak_correct": 0,
+      "sr_stage_index": 0,
+      "next_review_date": "2026-12-26",
+      "priority_tier": "★",
+      "repetition_weight": 1.0,
+      "needs_sister_question": false,
+      "history": [
+        {
+          "date": "2026-08-29",
+          "result": "wrong",
+          "chosen": "C"
+        }
+      ]
+    },
+    "A18_Q114": {
+      "id": "A18_Q114",
+      "part": "Part 5",
+      "dang_cau": "Từ loại (Word form)",
+      "de_bai": "The company _____ lowered its prices to outsell its competitors and attract more customers. || A. strategy | B. strategically | C. strategies | D. strategic",
+      "toi_chon": "A",
+      "dap_an_dung": "B",
+      "nguyen_nhan_sai": "hổng ngữ pháp",
+      "giai_doan": "2026 (Gần đây: Lượt 1-18)",
+      "de_thi": "Sample TOEIC Test 8",
+      "cau_so": "114",
+      "source_ids": [
+        "A18_Q114"
+      ],
+      "active": true,
+      "graduated": false,
+      "mistake_count": 1,
+      "streak_correct": 0,
+      "sr_stage_index": 0,
+      "next_review_date": "2026-12-26",
+      "priority_tier": "★",
+      "repetition_weight": 1.0,
+      "needs_sister_question": false,
+      "history": [
+        {
+          "date": "2026-08-29",
+          "result": "wrong",
+          "chosen": "A"
+        }
+      ]
+    },
+    "A18_Q122": {
+      "id": "A18_Q122",
+      "part": "Part 5",
+      "dang_cau": "Từ vựng (nghĩa / collocation)",
+      "de_bai": "The guidelines for the monthly publication are _____ revised to adapt to the changing readers. || A. courteously | B. initially | C. periodically | D. physically",
+      "toi_chon": "D",
+      "dap_an_dung": "C",
+      "nguyen_nhan_sai": "thiếu từ vựng",
+      "giai_doan": "2026 (Gần đây: Lượt 1-18)",
+      "de_thi": "Sample TOEIC Test 8",
+      "cau_so": "122",
+      "source_ids": [
+        "A18_Q122"
+      ],
+      "active": true,
+      "graduated": false,
+      "mistake_count": 1,
+      "streak_correct": 0,
+      "sr_stage_index": 0,
+      "next_review_date": "2026-12-26",
+      "priority_tier": "★",
+      "repetition_weight": 1.0,
+      "needs_sister_question": false,
+      "history": [
+        {
+          "date": "2026-08-29",
+          "result": "wrong",
+          "chosen": "D"
+        }
+      ]
+    },
+    "A18_Q126": {
+      "id": "A18_Q126",
+      "part": "Part 5",
+      "dang_cau": "Từ loại (Word form)",
+      "de_bai": "The upscale boutique Jane's Closet is known for selling the most stylish _____ for young professionals. || A. accessorized | B. accessorize | C. accessorizes | D. accessories",
+      "toi_chon": "B",
+      "dap_an_dung": "D",
+      "nguyen_nhan_sai": "hổng ngữ pháp",
+      "giai_doan": "2026 (Gần đây: Lượt 1-18)",
+      "de_thi": "Sample TOEIC Test 8",
+      "cau_so": "126",
+      "source_ids": [
+        "A18_Q126"
+      ],
+      "active": true,
+      "graduated": false,
+      "mistake_count": 1,
+      "streak_correct": 0,
+      "sr_stage_index": 0,
+      "next_review_date": "2026-12-26",
+      "priority_tier": "★",
+      "repetition_weight": 1.0,
+      "needs_sister_question": false,
+      "history": [
+        {
+          "date": "2026-08-29",
+          "result": "wrong",
+          "chosen": "B"
+        }
+      ]
+    },
+    "A18_Q129": {
+      "id": "A18_Q129",
+      "part": "Part 5",
+      "dang_cau": "Từ vựng (nghĩa / collocation)",
+      "de_bai": "The riskiest _____ of the development of new medications are the trials with human subjects. || A. proceeds | B. perspectives | C. installments | D. stages",
+      "toi_chon": "A",
+      "dap_an_dung": "D",
+      "nguyen_nhan_sai": "thiếu từ vựng",
+      "giai_doan": "2026 (Gần đây: Lượt 1-18)",
+      "de_thi": "Sample TOEIC Test 8",
+      "cau_so": "129",
+      "source_ids": [
+        "A18_Q129"
+      ],
+      "active": true,
+      "graduated": false,
+      "mistake_count": 1,
+      "streak_correct": 0,
+      "sr_stage_index": 0,
+      "next_review_date": "2026-12-26",
+      "priority_tier": "★",
+      "repetition_weight": 1.0,
+      "needs_sister_question": false,
+      "history": [
+        {
+          "date": "2026-08-29",
+          "result": "wrong",
+          "chosen": "A"
+        }
+      ]
+    },
+    "A19_Q158": {
+      "id": "A19_Q158",
+      "part": "Part 7",
+      "dang_cau": "Suy luận (Inference)",
+      "de_bai": "Who most likely is Ms. Johnson? || A. A store manager | B. A customer | C. A product developer | D. A marketing specialist || [Trích đoạn/Transcript]: To: Stacey Johnson (sjohnson@toplineelec.com)From: Josh Fleck (jfleck@toplineelec.com)Date: October 22Subject: Strategic PlanningDear Ms. Johnson,District Management at Topline Electronics would like to inform you about a new development that will be affecting your store. Another competing consumer electronics store will be opening in the Crayville...",
+      "toi_chon": "D",
+      "dap_an_dung": "A",
+      "nguyen_nhan_sai": "bẫy",
+      "giai_doan": "2024-2025 (Cũ: Lượt 19-24)",
+      "de_thi": "Sample TOEIC Test 8",
+      "cau_so": "158",
+      "source_ids": [
+        "A19_Q158"
+      ],
+      "active": false,
+      "graduated": false,
+      "mistake_count": 1,
+      "streak_correct": 0,
+      "sr_stage_index": 0,
+      "next_review_date": null,
+      "priority_tier": "★",
+      "repetition_weight": 1.0,
+      "needs_sister_question": false,
+      "history": [
+        {
+          "date": "2025-08-04",
+          "result": "wrong",
+          "chosen": "D"
+        }
+      ]
+    },
+    "A19_Q159": {
+      "id": "A19_Q159",
+      "part": "Part 7",
+      "dang_cau": "Suy luận (Inference)",
+      "de_bai": "What is indicated about Topline Electronics? || A. It recently opened a new store location. | B. It will be relocated to the Crayville area. | C. It is concerned about market competition. | D. It was nominated for an annual award. || [Trích đoạn/Transcript]: To: Stacey Johnson (sjohnson@toplineelec.com)From: Josh Fleck (jfleck@toplineelec.com)Date: October 22Subject: Strategic PlanningDear Ms. Johnson,District Management at Topline Electronics would like to inform you about a new development that will be affecting your store. Another competing consumer electronics store will be opening in the Crayville...",
+      "toi_chon": "B",
+      "dap_an_dung": "C",
+      "nguyen_nhan_sai": "đọc hiểu sai",
+      "giai_doan": "2024-2025 (Cũ: Lượt 19-24)",
+      "de_thi": "Sample TOEIC Test 8",
+      "cau_so": "159",
+      "source_ids": [
+        "A19_Q159"
+      ],
+      "active": false,
+      "graduated": false,
+      "mistake_count": 1,
+      "streak_correct": 0,
+      "sr_stage_index": 0,
+      "next_review_date": null,
+      "priority_tier": "★",
+      "repetition_weight": 1.0,
+      "needs_sister_question": false,
+      "history": [
+        {
+          "date": "2025-08-04",
+          "result": "wrong",
+          "chosen": "B"
+        }
+      ]
+    },
+    "A19_Q160": {
+      "id": "A19_Q160",
+      "part": "Part 7",
+      "dang_cau": "Câu hỏi NOT / TRUE",
+      "de_bai": "What is Ms. Johnson NOT instructed to do? || A. Add new information to a website | B. Hire additional staff | C. Contact Management if necessary | D. Arrange a sale display area || [Trích đoạn/Transcript]: To: Stacey Johnson (sjohnson@toplineelec.com)From: Josh Fleck (jfleck@toplineelec.com)Date: October 22Subject: Strategic PlanningDear Ms. Johnson,District Management at Topline Electronics would like to inform you about a new development that will be affecting your store. Another competing consumer electronics store will be opening in the Crayville...",
+      "toi_chon": "D",
+      "dap_an_dung": "B",
+      "nguyen_nhan_sai": "đọc hiểu sai",
+      "giai_doan": "2024-2025 (Cũ: Lượt 19-24)",
+      "de_thi": "Sample TOEIC Test 8",
+      "cau_so": "160",
+      "source_ids": [
+        "A19_Q160"
+      ],
+      "active": false,
+      "graduated": false,
+      "mistake_count": 1,
+      "streak_correct": 0,
+      "sr_stage_index": 0,
+      "next_review_date": null,
+      "priority_tier": "★",
+      "repetition_weight": 1.0,
+      "needs_sister_question": false,
+      "history": [
+        {
+          "date": "2025-08-04",
+          "result": "wrong",
+          "chosen": "D"
+        }
+      ]
+    },
+    "A20_Q155": {
+      "id": "A20_Q155",
+      "part": "Part 7",
+      "dang_cau": "Suy luận (Inference)",
+      "de_bai": "What is indicated about the old courthouse? || A. Branford Construction wants to renovate the building. | B. The residents want to turn the building into a shopping mall. | C. It may become a public library or school. | D. It may be destroyed. || [Trích đoạn/Transcript]: Community VictoryAfter a months-long battle to stop the development of a new shopping mall on the location of the former Rivervalley Courthouse, residents, local businesses, and civic groups are cheering the decision to keep the 150-year-old building intact. —[1]— \"We're dissappointed,\" added Branford Construction's CEO. \"We felt that the community...",
+      "toi_chon": "A",
+      "dap_an_dung": "C",
+      "nguyen_nhan_sai": "đọc hiểu sai",
+      "giai_doan": "2024-2025 (Cũ: Lượt 19-24)",
+      "de_thi": "Sample TOEIC Test 8",
+      "cau_so": "155",
+      "source_ids": [
+        "A20_Q155"
+      ],
+      "active": false,
+      "graduated": false,
+      "mistake_count": 1,
+      "streak_correct": 0,
+      "sr_stage_index": 0,
+      "next_review_date": null,
+      "priority_tier": "★",
+      "repetition_weight": 1.0,
+      "needs_sister_question": false,
+      "history": [
+        {
+          "date": "2025-08-03",
+          "result": "wrong",
+          "chosen": "A"
+        }
+      ]
+    },
+    "A20_Q157": {
+      "id": "A20_Q157",
+      "part": "Part 7",
+      "dang_cau": "Tìm thông tin chi tiết (Detail)",
+      "de_bai": "What is suggested about the fundraising efforts? || A. The community made a lot of money from the land. | B. It has been occuring online. | C. The city government has been helping. | D. They haven't raised enough money. || [Trích đoạn/Transcript]: Community VictoryAfter a months-long battle to stop the development of a new shopping mall on the location of the former Rivervalley Courthouse, residents, local businesses, and civic groups are cheering the decision to keep the 150-year-old building intact. —[1]— \"We're dissappointed,\" added Branford Construction's CEO. \"We felt that the community...",
+      "toi_chon": "D",
+      "dap_an_dung": "B",
+      "nguyen_nhan_sai": "đọc hiểu sai",
+      "giai_doan": "2024-2025 (Cũ: Lượt 19-24)",
+      "de_thi": "Sample TOEIC Test 8",
+      "cau_so": "157",
+      "source_ids": [
+        "A20_Q157"
+      ],
+      "active": false,
+      "graduated": false,
+      "mistake_count": 1,
+      "streak_correct": 0,
+      "sr_stage_index": 0,
+      "next_review_date": null,
+      "priority_tier": "★",
+      "repetition_weight": 1.0,
+      "needs_sister_question": false,
+      "history": [
+        {
+          "date": "2025-08-03",
+          "result": "wrong",
+          "chosen": "D"
+        }
+      ]
+    },
+    "A21_Q147": {
+      "id": "A21_Q147",
+      "part": "Part 7",
+      "dang_cau": "Suy luận (Inference)",
+      "de_bai": "What is indicated about the seminar? || A. It will feature speaker James Taylor. | B. It is held annually. | C. Its fee is more expensive than the last one. | D. It is designed for women. || [Trích đoạn/Transcript]: To: employees@simnetsolutions.comFrom: management@simnetsolutions.comSubject: Seminar OpportunityDate: February 5 Dear Female Employees, Only one week remains until registration will be closed for the Women's Leadership Seminar. This seminar is offered free of charge to all of our female employees at Simnet Solutions. To accommodate our female empl...",
+      "toi_chon": "A",
+      "dap_an_dung": "D",
+      "nguyen_nhan_sai": "bẫy",
+      "giai_doan": "2024-2025 (Cũ: Lượt 19-24)",
+      "de_thi": "Sample TOEIC Test 8",
+      "cau_so": "147",
+      "source_ids": [
+        "A22_Q147",
+        "A21_Q147"
+      ],
+      "active": false,
+      "graduated": false,
+      "mistake_count": 2,
+      "streak_correct": 0,
+      "sr_stage_index": 0,
+      "next_review_date": null,
+      "priority_tier": "★★",
+      "repetition_weight": 1.8,
+      "needs_sister_question": true,
+      "history": [
+        {
+          "date": "2025-02-13",
+          "result": "wrong",
+          "chosen": "A"
+        },
+        {
+          "date": "2025-03-18",
+          "result": "wrong",
+          "chosen": "A"
+        }
+      ]
+    },
+    "A21_Q148": {
+      "id": "A21_Q148",
+      "part": "Part 7",
+      "dang_cau": "Tìm thông tin chi tiết (Detail)",
+      "de_bai": "When will the free registration offer end? || A. On February 5 | B. On February 12 | C. On February 21 | D. On February 23 || [Trích đoạn/Transcript]: To: employees@simnetsolutions.comFrom: management@simnetsolutions.comSubject: Seminar OpportunityDate: February 5 Dear Female Employees, Only one week remains until registration will be closed for the Women's Leadership Seminar. This seminar is offered free of charge to all of our female employees at Simnet Solutions. To accommodate our female empl...",
+      "toi_chon": "D",
+      "dap_an_dung": "B",
+      "nguyen_nhan_sai": "bẫy",
+      "giai_doan": "2024-2025 (Cũ: Lượt 19-24)",
+      "de_thi": "Sample TOEIC Test 8",
+      "cau_so": "148",
+      "source_ids": [
+        "A22_Q148",
+        "A21_Q148"
+      ],
+      "active": false,
+      "graduated": false,
+      "mistake_count": 2,
+      "streak_correct": 0,
+      "sr_stage_index": 0,
+      "next_review_date": null,
+      "priority_tier": "★★",
+      "repetition_weight": 1.8,
+      "needs_sister_question": true,
+      "history": [
+        {
+          "date": "2025-02-13",
+          "result": "wrong",
+          "chosen": "D"
+        },
+        {
+          "date": "2025-03-18",
+          "result": "wrong",
+          "chosen": "D"
+        }
+      ]
+    },
+    "A21_Q149": {
+      "id": "A21_Q149",
+      "part": "Part 7",
+      "dang_cau": "Suy luận (Inference)",
+      "de_bai": "Where most likely is Nancy? || A. At a conference room | B. At the IT department | C. In the supply room | D. In her office || [Trích đoạn/Transcript]: Kyle 2:42Nancy, it's Kyle. I'm in conference room B setting up for the meeting at 5. The projector doesn't work. Can you search for another in the supply room?Nancy 2:45Hey. No problem, I'm headed there now.Kyle 2:46Thanks, I really appreciate it.Nancy 2:57Kyle, there are no projectors here. I've called the IT department and asked if they have any ...",
+      "toi_chon": "A",
+      "dap_an_dung": "C",
+      "nguyen_nhan_sai": "đọc hiểu sai",
+      "giai_doan": "2024-2025 (Cũ: Lượt 19-24)",
+      "de_thi": "Sample TOEIC Test 8",
+      "cau_so": "149",
+      "source_ids": [
+        "A22_Q149",
+        "A21_Q149"
+      ],
+      "active": false,
+      "graduated": false,
+      "mistake_count": 2,
+      "streak_correct": 0,
+      "sr_stage_index": 0,
+      "next_review_date": null,
+      "priority_tier": "★★",
+      "repetition_weight": 1.8,
+      "needs_sister_question": true,
+      "history": [
+        {
+          "date": "2025-02-13",
+          "result": "wrong",
+          "chosen": "B"
+        },
+        {
+          "date": "2025-03-18",
+          "result": "wrong",
+          "chosen": "A"
+        }
+      ]
+    },
+    "A21_Q153": {
+      "id": "A21_Q153",
+      "part": "Part 7",
+      "dang_cau": "Suy luận (Inference)",
+      "de_bai": "What kind of business are the items most likely intended for? || A. A shopping mall | B. A bakery | C. An appliance store | D. A convenience store || [Trích đoạn/Transcript]: Gilmore Good BuyOrder ConfirmationName: Jenny CollinsCustomer ID: F833JAddress: 808 Columbus Avenue, New York, NY 10025Order date: August 22Item(s)PriceSpringform pans (5 @ $5.00 each)$25.004 oz. cocoa butter$10.99Confectioner's glaze (3 @ $5.90 each)*$17.70Cupcake pans (2 @ $4.00 each)$8.00Merchandise Total$61.69Delivery$8.99Total$70.68Payment: Cr...",
+      "toi_chon": "D",
+      "dap_an_dung": "B",
+      "nguyen_nhan_sai": "thiếu từ vựng",
+      "giai_doan": "2024-2025 (Cũ: Lượt 19-24)",
+      "de_thi": "Sample TOEIC Test 8",
+      "cau_so": "153",
+      "source_ids": [
+        "A21_Q153"
+      ],
+      "active": false,
+      "graduated": false,
+      "mistake_count": 1,
+      "streak_correct": 0,
+      "sr_stage_index": 0,
+      "next_review_date": null,
+      "priority_tier": "★",
+      "repetition_weight": 1.0,
+      "needs_sister_question": false,
+      "history": [
+        {
+          "date": "2025-03-18",
+          "result": "wrong",
+          "chosen": "D"
+        }
+      ]
+    },
+    "A23_Q1": {
+      "id": "A23_Q1",
+      "part": "Part 1",
+      "dang_cau": "Tranh tả người",
+      "de_bai": "A. | B. | C. | D. || [Ngữ cảnh/Transcript]: (A) The woman is talking on the phone.(B) The woman is using her cell phone.(C) The woman is typing on the laptop.(D) The woman is writing in her notebook.",
+      "toi_chon": "D",
+      "dap_an_dung": "A",
+      "nguyen_nhan_sai": "chưa rõ",
+      "giai_doan": "2024-2025 (Cũ: Lượt 19-24)",
+      "de_thi": "Sample TOEIC Test 8",
+      "cau_so": "1",
+      "source_ids": [
+        "A24_Q1",
+        "A23_Q1"
+      ],
+      "active": false,
+      "graduated": false,
+      "mistake_count": 2,
+      "streak_correct": 0,
+      "sr_stage_index": 0,
+      "next_review_date": null,
+      "priority_tier": "★★",
+      "repetition_weight": 1.8,
+      "needs_sister_question": true,
+      "history": [
+        {
+          "date": "2024-08-25",
+          "result": "wrong",
+          "chosen": "C"
+        },
+        {
+          "date": "2024-08-25",
+          "result": "wrong",
+          "chosen": "D"
+        }
+      ]
+    },
+    "A23_Q4": {
+      "id": "A23_Q4",
+      "part": "Part 1",
+      "dang_cau": "Tranh tả người",
+      "de_bai": "A. | B. | C. | D. || [Ngữ cảnh/Transcript]: (A) The man is using a screwdriver to screw a nail into the building frame.(B) The man is hammering something into a building frame.(C) The man is making the frame with his hand.(D) The man is wearing protective glasses.",
+      "toi_chon": "C",
+      "dap_an_dung": "B",
+      "nguyen_nhan_sai": "chưa rõ",
+      "giai_doan": "2024-2025 (Cũ: Lượt 19-24)",
+      "de_thi": "Sample TOEIC Test 8",
+      "cau_so": "4",
+      "source_ids": [
+        "A24_Q4",
+        "A23_Q4"
+      ],
+      "active": false,
+      "graduated": false,
+      "mistake_count": 2,
+      "streak_correct": 0,
+      "sr_stage_index": 0,
+      "next_review_date": null,
+      "priority_tier": "★★",
+      "repetition_weight": 1.8,
+      "needs_sister_question": true,
+      "history": [
+        {
+          "date": "2024-08-25",
+          "result": "wrong",
+          "chosen": "A"
+        },
+        {
+          "date": "2024-08-25",
+          "result": "wrong",
+          "chosen": "C"
+        }
+      ]
+    },
+    "A23_Q7": {
+      "id": "A23_Q7",
+      "part": "Part 2",
+      "dang_cau": "Câu hỏi WHERE",
+      "de_bai": "A. | B. | C. || [Ngữ cảnh/Transcript]: Where was the company picnic held?(A) In April.(B) Refreshments will be provided.(C) At a park next to a lake.",
+      "toi_chon": "A",
+      "dap_an_dung": "C",
+      "nguyen_nhan_sai": "nghe không ra",
+      "giai_doan": "2024-2025 (Cũ: Lượt 19-24)",
+      "de_thi": "Sample TOEIC Test 8",
+      "cau_so": "7",
+      "source_ids": [
+        "A23_Q7"
+      ],
+      "active": false,
+      "graduated": false,
+      "mistake_count": 1,
+      "streak_correct": 0,
+      "sr_stage_index": 0,
+      "next_review_date": null,
+      "priority_tier": "★",
+      "repetition_weight": 1.0,
+      "needs_sister_question": false,
+      "history": [
+        {
+          "date": "2024-08-25",
+          "result": "wrong",
+          "chosen": "A"
+        }
+      ]
+    },
+    "A23_Q8": {
+      "id": "A23_Q8",
+      "part": "Part 2",
+      "dang_cau": "Câu hỏi WHO",
+      "de_bai": "A. | B. | C. || [Ngữ cảnh/Transcript]: Who's working at the front desk today?(A) That's a difficult request.(B) It's Katie Miller.(C) Make room on your desk.",
+      "toi_chon": "C",
+      "dap_an_dung": "B",
+      "nguyen_nhan_sai": "bẫy",
+      "giai_doan": "2024-2025 (Cũ: Lượt 19-24)",
+      "de_thi": "Sample TOEIC Test 8",
+      "cau_so": "8",
+      "source_ids": [
+        "A24_Q8",
+        "A23_Q8"
+      ],
+      "active": false,
+      "graduated": false,
+      "mistake_count": 2,
+      "streak_correct": 0,
+      "sr_stage_index": 0,
+      "next_review_date": null,
+      "priority_tier": "★★",
+      "repetition_weight": 1.8,
+      "needs_sister_question": true,
+      "history": [
+        {
+          "date": "2024-08-25",
+          "result": "wrong",
+          "chosen": "C"
+        },
+        {
+          "date": "2024-08-25",
+          "result": "wrong",
+          "chosen": "C"
+        }
+      ]
+    },
+    "A23_Q9": {
+      "id": "A23_Q9",
+      "part": "Part 2",
+      "dang_cau": "Câu hỏi lựa chọn (OR)",
+      "de_bai": "A. | B. | C. || [Ngữ cảnh/Transcript]: Would you like to work together or separately?(A) Actually, I prefer working alone.(B) Let's gather the company's data.(C) Before next Friday.",
+      "toi_chon": "C",
+      "dap_an_dung": "A",
+      "nguyen_nhan_sai": "nghe không ra",
+      "giai_doan": "2024-2025 (Cũ: Lượt 19-24)",
+      "de_thi": "Sample TOEIC Test 8",
+      "cau_so": "9",
+      "source_ids": [
+        "A24_Q9",
+        "A23_Q9"
+      ],
+      "active": false,
+      "graduated": false,
+      "mistake_count": 2,
+      "streak_correct": 0,
+      "sr_stage_index": 0,
+      "next_review_date": null,
+      "priority_tier": "★★",
+      "repetition_weight": 1.8,
+      "needs_sister_question": true,
+      "history": [
+        {
+          "date": "2024-08-25",
+          "result": "wrong",
+          "chosen": "B"
+        },
+        {
+          "date": "2024-08-25",
+          "result": "wrong",
+          "chosen": "C"
+        }
+      ]
+    },
+    "A24_Q3": {
+      "id": "A24_Q3",
+      "part": "Part 1",
+      "dang_cau": "Tranh tả người",
+      "de_bai": "A. | B. | C. | D. || [Ngữ cảnh/Transcript]: (A) The man is holding some seafood.(B) The woman is baking a crab.(C) They are scared of the crab.(D) The family is shopping for breakfast.",
+      "toi_chon": "D",
+      "dap_an_dung": "A",
+      "nguyen_nhan_sai": "chưa rõ",
+      "giai_doan": "2024-2025 (Cũ: Lượt 19-24)",
+      "de_thi": "Sample TOEIC Test 8",
+      "cau_so": "3",
+      "source_ids": [
+        "A24_Q3"
+      ],
+      "active": false,
+      "graduated": false,
+      "mistake_count": 1,
+      "streak_correct": 0,
+      "sr_stage_index": 0,
+      "next_review_date": null,
+      "priority_tier": "★",
+      "repetition_weight": 1.0,
+      "needs_sister_question": false,
+      "history": [
+        {
+          "date": "2024-08-25",
+          "result": "wrong",
+          "chosen": "D"
+        }
+      ]
+    },
+    "A24_Q5": {
+      "id": "A24_Q5",
+      "part": "Part 1",
+      "dang_cau": "Tranh tả vật / khung cảnh",
+      "de_bai": "A. | B. | C. | D. || [Ngữ cảnh/Transcript]: (A) There are some tables and chairs outdoors.(B) There are some people sitting at the tables.(C) There are plastic umbrellas on the tables.(D) There are many flowers in the garden.",
+      "toi_chon": "B",
+      "dap_an_dung": "A",
+      "nguyen_nhan_sai": "chưa rõ",
+      "giai_doan": "2024-2025 (Cũ: Lượt 19-24)",
+      "de_thi": "Sample TOEIC Test 8",
+      "cau_so": "5",
+      "source_ids": [
+        "A24_Q5"
+      ],
+      "active": false,
+      "graduated": false,
+      "mistake_count": 1,
+      "streak_correct": 0,
+      "sr_stage_index": 0,
+      "next_review_date": null,
+      "priority_tier": "★",
+      "repetition_weight": 1.0,
+      "needs_sister_question": false,
+      "history": [
+        {
+          "date": "2024-08-25",
+          "result": "wrong",
+          "chosen": "B"
+        }
+      ]
+    },
+    "A24_Q10": {
+      "id": "A24_Q10",
+      "part": "Part 2",
+      "dang_cau": "Câu hỏi YES/NO",
+      "de_bai": "A. | B. | C. || [Ngữ cảnh/Transcript]: Have you introduced yourself to the new employee?(A) A new reward system will be introduced soon.(B) No, I've been too busy today.(C) Nice to meet you.",
+      "toi_chon": "A",
+      "dap_an_dung": "B",
+      "nguyen_nhan_sai": "bẫy",
+      "giai_doan": "2024-2025 (Cũ: Lượt 19-24)",
+      "de_thi": "Sample TOEIC Test 8",
+      "cau_so": "10",
+      "source_ids": [
+        "A24_Q10"
+      ],
+      "active": false,
+      "graduated": false,
+      "mistake_count": 1,
+      "streak_correct": 0,
+      "sr_stage_index": 0,
+      "next_review_date": null,
+      "priority_tier": "★",
+      "repetition_weight": 1.0,
+      "needs_sister_question": false,
+      "history": [
+        {
+          "date": "2024-08-25",
+          "result": "wrong",
+          "chosen": "A"
+        }
+      ]
+    },
+    "MINI_20261224_Q07": {
+      "id": "MINI_20261224_Q07",
+      "part": "Part 5",
+      "dang_cau": "Ngữ pháp: Giới từ",
+      "de_bai": "Free wireless Internet access is now available _____ the entire passenger terminal, including all boarding gates and lounges. || A. during | B. throughout | C. between | D. until",
+      "toi_chon": "A",
+      "dap_an_dung": "B",
+      "nguyen_nhan_sai": "hổng ngữ pháp",
+      "giai_doan": "Live Practice",
+      "de_thi": "",
+      "cau_so": "",
+      "source_ids": [
+        "MINI_20261224_Q07"
+      ],
+      "active": true,
+      "graduated": false,
+      "mistake_count": 1,
+      "streak_correct": 0,
+      "sr_stage_index": 0,
+      "next_review_date": "2026-12-25",
+      "priority_tier": "★",
+      "repetition_weight": 1.0,
+      "needs_sister_question": false,
+      "history": [
+        {
+          "date": "2026-12-24",
+          "result": "wrong",
+          "chosen": "A"
+        }
+      ]
+    },
+    "MINI_20261224_Q08": {
+      "id": "MINI_20261224_Q08",
+      "part": "Part 5",
+      "dang_cau": "Từ vựng (nghĩa / collocation)",
+      "de_bai": "To _____ the tight production deadline, the assembly plant added an extra weekend shift for all packaging staff. || A. meet | B. attend | C. visit | D. arrive",
+      "toi_chon": "B",
+      "dap_an_dung": "A",
+      "nguyen_nhan_sai": "thiếu từ vựng",
+      "giai_doan": "Live Practice",
+      "de_thi": "",
+      "cau_so": "",
+      "source_ids": [
+        "MINI_20261224_Q08"
+      ],
+      "active": true,
+      "graduated": false,
+      "mistake_count": 1,
+      "streak_correct": 0,
+      "sr_stage_index": 0,
+      "next_review_date": "2026-12-25",
+      "priority_tier": "★",
+      "repetition_weight": 1.0,
+      "needs_sister_question": false,
+      "history": [
+        {
+          "date": "2026-12-24",
+          "result": "wrong",
+          "chosen": "B"
+        }
+      ]
+    },
+    "W1_D6L_Q05": {
+      "id": "W1_D6L_Q05",
+      "part": "Part 2",
+      "dang_cau": "Câu hỏi đuôi (Tag Question)",
+      "de_bai": "The quarterly audit report is due by five o'clock today, isn't it? || A. No, the weather forecast predicts heavy rain tonight. | B. She reported a broken hinge on the cabinet door. | C. Actually, Mr. Kim extended the deadline until noon on Monday.",
+      "toi_chon": "B",
+      "dap_an_dung": "C",
+      "nguyen_nhan_sai": "sai khi luyện đề",
+      "giai_doan": "Live Practice",
+      "de_thi": "",
+      "cau_so": "",
+      "source_ids": [
+        "W1_D6L_Q05"
+      ],
+      "active": true,
+      "graduated": false,
+      "mistake_count": 2,
+      "streak_correct": 0,
+      "sr_stage_index": 0,
+      "next_review_date": "2026-12-26",
+      "priority_tier": "★★",
+      "repetition_weight": 1.8,
+      "needs_sister_question": true,
+      "history": [
+        {
+          "date": "2026-12-24",
+          "result": "wrong",
+          "chosen": "B"
+        },
+        {
+          "date": "2026-12-25",
+          "result": "wrong",
+          "chosen": "B"
+        }
+      ]
+    },
+    "P2_V3_Q07": {
+      "id": "P2_V3_Q07",
+      "part": "Part 5",
+      "dang_cau": "Từ vựng & Collocation — Danh từ số ít (4 danh từ)",
+      "de_bai": "Before approving mass production in Vietnam, the industrial design team tested a working _____ of the cordless vacuum for noise levels. || A. manuscript | B. prototype | C. directory | D. voucher",
+      "toi_chon": "A",
+      "dap_an_dung": "B",
+      "nguyen_nhan_sai": "sai khi luyện đề",
+      "giai_doan": "Live Practice",
+      "de_thi": "",
+      "cau_so": "",
+      "source_ids": [
+        "P2_V3_Q07"
+      ],
+      "active": true,
+      "graduated": false,
+      "mistake_count": 1,
+      "streak_correct": 1,
+      "sr_stage_index": 1,
+      "next_review_date": "2026-12-28",
+      "priority_tier": "★",
+      "repetition_weight": 1.0,
+      "needs_sister_question": false,
+      "history": [
+        {
+          "date": "2026-12-24",
+          "result": "wrong",
+          "chosen": "A"
+        },
+        {
+          "date": "2026-12-25",
+          "result": "correct",
+          "chosen": "B"
+        }
+      ]
+    },
+    "SR_HIST_06": {
+      "id": "SR_HIST_06",
+      "part": "Part 7",
+      "dang_cau": "Part 7 — Suy luận (Inference) loại hình doanh nghiệp từ danh mục hàng hóa.",
+      "de_bai": "What kind of business does Ms. Morales most likely operate? || A. A glassware factory | B. A tailoring studio | C. A flower shop | D. A courier agency",
+      "toi_chon": "A",
+      "dap_an_dung": "C",
+      "nguyen_nhan_sai": "sai khi luyện đề",
+      "giai_doan": "Live Practice",
+      "de_thi": "",
+      "cau_so": "",
+      "source_ids": [
+        "SR_HIST_06"
+      ],
+      "active": true,
+      "graduated": false,
+      "mistake_count": 2,
+      "streak_correct": 0,
+      "sr_stage_index": 0,
+      "next_review_date": "2026-12-26",
+      "priority_tier": "★★",
+      "repetition_weight": 1.8,
+      "needs_sister_question": true,
+      "history": [
+        {
+          "date": "2026-12-24",
+          "result": "wrong",
+          "chosen": "A"
+        },
+        {
+          "date": "2026-12-25",
+          "result": "wrong",
+          "chosen": "A"
+        }
+      ]
+    },
+    "P4S_Q01": {
+      "id": "P4S_Q01",
+      "part": "Part 2",
+      "dang_cau": "Part 2 — Câu hỏi `Where` (Phản hồi gián tiếp: đẩy sang người phụ trách)",
+      "de_bai": "Where should I store the extra cartons of printer toner? || A. We printed fifty color brochures this morning. | B. Yes, the cartridge is almost empty. | C. Ask Marcus—he reorganizes the supply room every Friday.",
+      "toi_chon": "B",
+      "dap_an_dung": "C",
+      "nguyen_nhan_sai": "sai khi luyện đề",
+      "giai_doan": "Live Practice",
+      "de_thi": "",
+      "cau_so": "",
+      "source_ids": [
+        "P4S_Q01"
+      ],
+      "active": true,
+      "graduated": false,
+      "mistake_count": 1,
+      "streak_correct": 0,
+      "sr_stage_index": 0,
+      "next_review_date": "2026-12-26",
+      "priority_tier": "★",
+      "repetition_weight": 1.0,
+      "needs_sister_question": false,
+      "history": [
+        {
+          "date": "2026-12-25",
+          "result": "wrong",
+          "chosen": "B"
+        }
+      ]
+    },
+    "P5G_M4_Q07": {
+      "id": "P5G_M4_Q07",
+      "part": "Part 5",
+      "dang_cau": "Lượng từ so sánh với danh từ không đếm được (`significantly + less + Uncountable N`)",
+      "de_bai": "Thanks to the redesigned boarding gates at Terminal C, international passengers now spend significantly _____ time waiting in customs queues. || A. fewer | B. few | C. least | D. less",
+      "toi_chon": "B",
+      "dap_an_dung": "D",
+      "nguyen_nhan_sai": "sai khi luyện đề",
+      "giai_doan": "Live Practice",
+      "de_thi": "",
+      "cau_so": "",
+      "source_ids": [
+        "P5G_M4_Q07"
+      ],
+      "active": true,
+      "graduated": false,
+      "mistake_count": 1,
+      "streak_correct": 0,
+      "sr_stage_index": 0,
+      "next_review_date": "2026-12-26",
+      "priority_tier": "★",
+      "repetition_weight": 1.0,
+      "needs_sister_question": false,
+      "history": [
+        {
+          "date": "2026-12-25",
+          "result": "wrong",
+          "chosen": "B"
+        }
+      ]
+    },
+    "P7S_Q04": {
+      "id": "P7S_Q04",
+      "part": "Part 7",
+      "dang_cau": "Tìm chi tiết yêu cầu / hành động (*Request Detail*)",
+      "de_bai": "What does Ms. Lindholm ask Mr. Okafor to do before 11:00 A.M. on Thursday? || A. Forward an updated price estimate from a supplier | B. Measure the noise level of the redesigned motor casing | C. Book Conference Room B for the afternoon session | D. Prepare a slide presentation for the vice president",
+      "toi_chon": "B",
+      "dap_an_dung": "A",
+      "nguyen_nhan_sai": "sai khi luyện đề",
+      "giai_doan": "Live Practice",
+      "de_thi": "",
+      "cau_so": "",
+      "source_ids": [
+        "P7S_Q04"
+      ],
+      "active": true,
+      "graduated": false,
+      "mistake_count": 1,
+      "streak_correct": 0,
+      "sr_stage_index": 0,
+      "next_review_date": "2026-12-26",
+      "priority_tier": "★",
+      "repetition_weight": 1.0,
+      "needs_sister_question": false,
+      "history": [
+        {
+          "date": "2026-12-25",
+          "result": "wrong",
+          "chosen": "B"
+        }
+      ]
+    },
+    "ETS23_T01_Q050": {
+      "id": "ETS23_T01_Q050",
+      "part": "Part 3",
+      "dang_cau": "Bối cảnh / Sự kiện (Part 3)",
+      "de_bai": "What are the speakers preparing for? || A. An interview | B. A food delivery | C. A special event | D. An inspection",
+      "toi_chon": "B",
+      "dap_an_dung": "C",
+      "nguyen_nhan_sai": "sai khi luyện đề",
+      "giai_doan": "Live Practice",
+      "de_thi": "",
+      "cau_so": "",
+      "source_ids": [
+        "ETS23_T01_Q050"
+      ],
+      "active": true,
+      "graduated": false,
+      "mistake_count": 1,
+      "streak_correct": 0,
+      "sr_stage_index": 0,
+      "next_review_date": "2026-12-26",
+      "priority_tier": "★",
+      "repetition_weight": 1.0,
+      "needs_sister_question": false,
+      "history": [
+        {
+          "date": "2026-12-25",
+          "result": "wrong",
+          "chosen": "B"
+        }
+      ]
+    },
+    "ETS23_T01_Q052": {
+      "id": "ETS23_T01_Q052",
+      "part": "Part 3",
+      "dang_cau": "Hành động tiếp theo (Part 3)",
+      "de_bai": "What will the speakers most likely do next? || A. Review a guest list | B. Meet with a photographer | C. Take a break | D. Taste some food",
+      "toi_chon": "D",
+      "dap_an_dung": "A",
+      "nguyen_nhan_sai": "sai khi luyện đề",
+      "giai_doan": "Live Practice",
+      "de_thi": "",
+      "cau_so": "",
+      "source_ids": [
+        "ETS23_T01_Q052"
+      ],
+      "active": true,
+      "graduated": false,
+      "mistake_count": 1,
+      "streak_correct": 0,
+      "sr_stage_index": 0,
+      "next_review_date": "2026-12-26",
+      "priority_tier": "★",
+      "repetition_weight": 1.0,
+      "needs_sister_question": false,
+      "history": [
+        {
+          "date": "2026-12-25",
+          "result": "wrong",
+          "chosen": "D"
+        }
+      ]
+    }
+  }
+}

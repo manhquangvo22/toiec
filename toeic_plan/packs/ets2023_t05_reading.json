@@ -1,0 +1,1719 @@
+{
+  "schema_version": 1,
+  "id": "ets2023_t05_reading",
+  "title": "ETS 2023 — Test 05 (Reading Part 5–7)",
+  "category": "Kho đề ETS 2023",
+  "source": "READING/2023/PART5/T5/ĐỀ READING.docx, READING/2023/PART6/T5/READING.docx + ETS 2023 TEST 5.pdf + ETS 2023 TEST 5.pdf",
+  "intro_md": "Bộ đề Đọc hiểu chuẩn ETS 2023 Test 05 (89 câu · Part 5: 30 câu, Part 6: 16 câu, Part 7: 43 câu). Đáp án khóa 100% theo bảng Answer Key gốc ETS 2023 kèm giải thích chi tiết tiếng Việt.",
+  "sections": [
+    {
+      "title": "Part 5 — Incomplete Sentences (Hoàn thành câu) (Câu 101–130)",
+      "part_hint": "Part 5",
+      "questions": [
+        {
+          "local_num": 101,
+          "qid": "ETS23_T05_Q101",
+          "part": "Part 5",
+          "stem": "Pering Township _____ enough money to build a new library next year.",
+          "options": {
+            "A": "raised",
+            "B": "convinced",
+            "C": "observed",
+            "D": "tackled"
+          },
+          "context_md": "",
+          "correct": "A",
+          "answer_text": "raised",
+          "dang_cau": "Từ vựng (Động từ)",
+          "explanation_md": "- **Dịch nghĩa:** Thị trấn Pering đã quyên góp đủ tiền để xây dựng một thư viện mới vào năm tới.\n- **Giải thích:** Động từ `raise` kết hợp với `money` tạo thành cụm cố định `raise money` (quyên góp/gây quỹ tiền), phù hợp với ngữ cảnh xây dựng thư viện công cộng.\n- **Loại trừ:** `B. convinced` (thuyết phục); `C. observed` (quan sát/tuân thủ); `D. tackled` (giải quyết/xử lý) — không kết hợp tự nhiên với `enough money`.\n- **Mẹo TOEIC:** Ghi nhớ cụm động từ kinh điển trong TOEIC: `raise money / funds` (gây quỹ).",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 102,
+          "qid": "ETS23_T05_Q102",
+          "part": "Part 5",
+          "stem": "_____ ground floor café is popular with building residents.",
+          "options": {
+            "A": "Our",
+            "B": "Ourselves",
+            "C": "Ours",
+            "D": "Us"
+          },
+          "context_md": "",
+          "correct": "A",
+          "answer_text": "Our",
+          "dang_cau": "Đại từ & Tính từ sở hữu",
+          "explanation_md": "- **Dịch nghĩa:** Quán cà phê ở tầng trệt của chúng tôi rất được cư dân trong tòa nhà ưa chuộng.\n- **Giải thích:** Chỗ trống đứng trước cụm danh từ `ground floor café` để bổ nghĩa sở hữu, nên cần tính từ sở hữu `Our`.\n- **Loại trừ:** `B. Ourselves` (đại từ phản thân); `C. Ours` (đại từ sở hữu, không đứng trước danh từ); `D. Us` (đại từ tân ngữ).\n- **Mẹo TOEIC:** Trước danh từ luôn dùng tính từ sở hữu (`my, your, our, their, his, her, its`), không dùng đại từ sở hữu (`ours, theirs...`).",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 103,
+          "qid": "ETS23_T05_Q103",
+          "part": "Part 5",
+          "stem": "The additional training will help you become more _____ with RNV Laboratory’s procedures.",
+          "options": {
+            "A": "primary",
+            "B": "brief",
+            "C": "familiar",
+            "D": "deep"
+          },
+          "context_md": "",
+          "correct": "C",
+          "answer_text": "familiar",
+          "dang_cau": "Từ vựng (Tính từ)",
+          "explanation_md": "- **Dịch nghĩa:** Khóa đào tạo bổ sung sẽ giúp bạn trở nên quen thuộc hơn với các quy trình của Phòng thí nghiệm RNV.\n- **Giải thích:** Tính từ `familiar` đi với giới từ `with` trong cấu trúc `become familiar with something` (trở nên quen thuộc với việc gì).\n- **Loại trừ:** `A. primary` (chủ yếu, ban đầu); `B. brief` (ngắn gọn); `D. deep` (sâu sắc) — không đi theo cụm `... with procedures`.\n- **Mẹo TOEIC:** Gặp `be / become _____ with`, nghĩ ngay tới `familiar with` (quen thuộc với) hoặc `satisfied with` (hài lòng với).",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 104,
+          "qid": "ETS23_T05_Q104",
+          "part": "Part 5",
+          "stem": "Reviews of employee performance are conducted _____ a quarterly basis.",
+          "options": {
+            "A": "to",
+            "B": "against",
+            "C": "on",
+            "D": "with"
+          },
+          "context_md": "",
+          "correct": "C",
+          "answer_text": "on",
+          "dang_cau": "Giới từ",
+          "explanation_md": "- **Dịch nghĩa:** Việc đánh giá hiệu suất của nhân viên được thực hiện định kỳ hàng quý.\n- **Giải thích:** Cụm giới từ cố định `on a ... basis` (trên cơ sở định kỳ ..., ví dụ: `on a daily / weekly / quarterly basis`), nên cần điền giới từ `on`.\n- **Loại trừ:** `A. to`, `B. against`, `D. with` — đều không đi với cụm `a quarterly basis`.\n- **Mẹo TOEIC:** Học thuộc cụm cố định rất hay thi trong Part 5: `on a regular / daily / monthly / quarterly basis`.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 105,
+          "qid": "ETS23_T05_Q105",
+          "part": "Part 5",
+          "stem": "Concert venues routinely record _____ to evaluate the success of their marketing campaigns.",
+          "options": {
+            "A": "attendance",
+            "B": "attendant",
+            "C": "attended",
+            "D": "attending"
+          },
+          "context_md": "",
+          "correct": "A",
+          "answer_text": "attendance",
+          "dang_cau": "Từ loại (Danh từ)",
+          "explanation_md": "- **Dịch nghĩa:** Các địa điểm tổ chức hòa nhạc thường xuyên ghi nhận số lượng người tham dự để đánh giá mức độ thành công của các chiến dịch tiếp thị.\n- **Giải thích:** Sau ngoại động từ `record` cần một danh từ làm tân ngữ; về nghĩa chỉ số lượng người tham dự sự kiện thì phải dùng danh từ không đếm được `attendance`.\n- **Loại trừ:** `B. attendant` (danh từ chỉ người: nhân viên phục vụ/trực — sai nghĩa); `C. attended` (động từ quá khứ/phân từ); `D. attending` (V-ing/hiện tại phân từ).\n- **Mẹo TOEIC:** Phân biệt cặp danh từ dễ bẫy: `attendance` (sự có mặt/số lượng người tham dự) và `attendant` (người phục vụ, ví dụ `flight attendant`).",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 106,
+          "qid": "ETS23_T05_Q106",
+          "part": "Part 5",
+          "stem": "The new contract must be signed and returned _____ any work can begin.",
+          "options": {
+            "A": "before",
+            "B": "provided that",
+            "C": "as far as",
+            "D": "unless"
+          },
+          "context_md": "",
+          "correct": "A",
+          "answer_text": "before",
+          "dang_cau": "Liên từ",
+          "explanation_md": "- **Dịch nghĩa:** Hợp đồng mới phải được ký và gửi lại trước khi bất kỳ công việc nào có thể bắt đầu.\n- **Giải thích:** Về trình tự thời gian hợp lý trong công việc, hợp đồng cần được hoàn tất trước (`before`) khi bắt đầu làm việc.\n- **Loại trừ:** `B. provided that` (miễn là — sai quan hệ điều kiện); `C. as far as` (theo như/cho tới tận); `D. unless` (trừ khi — sai nghĩa logic).\n- **Mẹo TOEIC:** Với các câu chỉ trình tự quy trình/hợp đồng, chú ý các cặp mốc thời gian `before` (trước khi) và `until` (cho đến khi).",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 107,
+          "qid": "ETS23_T05_Q107",
+          "part": "Part 5",
+          "stem": "The park’s maps _____ the difficulty level of each hiking trail.",
+          "options": {
+            "A": "explaining",
+            "B": "explain",
+            "C": "to be explained",
+            "D": "to explain"
+          },
+          "context_md": "",
+          "correct": "B",
+          "answer_text": "explain",
+          "dang_cau": "Chia động từ & Hòa hợp chủ vị",
+          "explanation_md": "- **Dịch nghĩa:** Bản đồ của công viên giải thích mức độ khó của từng tuyến đường mòn đi bộ đường dài.\n- **Giải thích:** Câu chưa có động từ chính; chủ ngữ là danh từ số nhiều `The park’s maps` nên cần động từ chia ở thì hiện tại đơn dạng số nhiều là `explain`.\n- **Loại trừ:** `A. explaining` (V-ing, không làm động từ chính khi thiếu `be`); `C. to be explained` và `D. to explain` (đều là động từ nguyên mẫu có `to`, không chia thì chính).\n- **Mẹo TOEIC:** Khi một câu đơn chỉ có `S + _____ + O`, loại ngay `V-ing` và `to-V` vì chúng không thể làm động từ chính của câu.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 108,
+          "qid": "ETS23_T05_Q108",
+          "part": "Part 5",
+          "stem": "Braley’s Deli prides itself on its fresh ingredients and _____ customer service.",
+          "options": {
+            "A": "rapid",
+            "B": "occasional",
+            "C": "expected",
+            "D": "proposed"
+          },
+          "context_md": "",
+          "correct": "A",
+          "answer_text": "rapid",
+          "dang_cau": "Từ vựng (Tính từ)",
+          "explanation_md": "- **Dịch nghĩa:** Tiệm Braley’s Deli tự hào về các nguyên liệu tươi ngon và dịch vụ khách hàng nhanh chóng của mình.\n- **Giải thích:** Tiệm đồ ăn tự hào (`prides itself on`) về điểm mạnh tích cực song song với `fresh ingredients`, nên tính từ `rapid` (nhanh chóng) miêu tả dịch vụ khách hàng là hợp nghĩa nhất.\n- **Loại trừ:** `B. occasional` (thỉnh thoảng); `C. expected` (được kỳ vọng); `D. proposed` (được đề xuất) — đều không thể hiện ưu điểm nổi bật của dịch vụ khách hàng.\n- **Mẹo TOEIC:** Khi có liên từ `and` nối hai cụm danh từ mang sắc thái khen ngợi (`fresh ingredients and _____ customer service`), chọn tính từ mang nghĩa tích cực tương ứng.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 109,
+          "qid": "ETS23_T05_Q109",
+          "part": "Part 5",
+          "stem": "The next technology coordination team meeting will be held _____ teleconference at 3:00 P.M. tomorrow.",
+          "options": {
+            "A": "by",
+            "B": "of",
+            "C": "in",
+            "D": "for"
+          },
+          "context_md": "",
+          "correct": "A",
+          "answer_text": "by",
+          "dang_cau": "Giới từ",
+          "explanation_md": "- **Dịch nghĩa:** Cuộc họp tiếp theo của nhóm điều phối công nghệ sẽ được tổ chức qua hình thức họp trực tuyến vào 3:00 chiều mai.\n- **Giải thích:** Cụm cố định `by teleconference` dùng giới từ `by` để chỉ phương thức, phương tiện liên lạc hoặc tổ chức cuộc họp.\n- **Loại trừ:** `of` (của), `in` (trong), `for` (cho/trong khoảng) đều không diễn đạt phương thức thực hiện như `by`.\n- **Mẹo TOEIC:** Ghi nhớ cụm giới từ chỉ phương tiện/phương thức không có mạo từ: `by phone`, `by e-mail`, `by teleconference`, `by courier`.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 110,
+          "qid": "ETS23_T05_Q110",
+          "part": "Part 5",
+          "stem": "Weiss Landscaping has a _____ grasp on its client base because of its excellent customer service.",
+          "options": {
+            "A": "firm",
+            "B": "firmest",
+            "C": "firmly",
+            "D": "firming"
+          },
+          "context_md": "",
+          "correct": "A",
+          "answer_text": "firm",
+          "dang_cau": "Từ loại (Tính từ)",
+          "explanation_md": "- **Dịch nghĩa:** Weiss Landscaping nắm bắt rất vững chắc tệp khách hàng của mình nhờ dịch vụ chăm sóc khách hàng xuất sắc.\n- **Giải thích:** Sau mạo từ `a` và trước danh từ `grasp` (sự nắm bắt) cần một tính từ dạng nguyên gốc để bổ nghĩa; `firm` vừa hợp ngữ pháp vừa tạo thành collocation chuẩn `a firm grasp on`.\n- **Loại trừ:** `firmest` là so sánh nhất (cần `the`), `firmly` là trạng từ, `firming` là dạng V-ing không phù hợp.\n- **Mẹo TOEIC:** Cấu trúc `a/an + adj + N` rất hay kiểm tra từ loại; nhớ cụm `have a firm grasp on sth` (nắm vững cái gì).",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 111,
+          "qid": "ETS23_T05_Q111",
+          "part": "Part 5",
+          "stem": "We add funds to our savings account _____ we can to ensure we have money on hand for unexpected expenses.",
+          "options": {
+            "A": "either",
+            "B": "even so",
+            "C": "whenever",
+            "D": "whereas"
+          },
+          "context_md": "",
+          "correct": "C",
+          "answer_text": "whenever",
+          "dang_cau": "Liên từ",
+          "explanation_md": "- **Dịch nghĩa:** Chúng tôi nạp thêm tiền vào tài khoản tiết kiệm bất cứ khi nào có thể để đảm bảo luôn có sẵn tiền mặt cho các chi phí bất ngờ.\n- **Giải thích:** Chỗ trống đứng trước mệnh đề `we can` để nối với mệnh đề chính, mang nghĩa chỉ thời gian/tần suất “bất cứ khi nào”. `whenever` đáp ứng đúng cả ngữ pháp lẫn ngữ nghĩa.\n- **Loại trừ:** `either` thường đi với `or` hoặc đứng cuối câu phủ định; `even so` là trạng từ liên kết (tuy vậy); `whereas` mang nghĩa đối lập (trong khi đó).\n- **Mẹo TOEIC:** Khi nối hai mệnh đề có quan hệ thời điểm lặp lại, ưu tiên xét `whenever` (bất cứ khi nào) thay vì các từ nối tương phản.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 112,
+          "qid": "ETS23_T05_Q112",
+          "part": "Part 5",
+          "stem": "Last year's model of Rulster's electric vehicle _____ at a significant discount.",
+          "options": {
+            "A": "offers",
+            "B": "offered",
+            "C": "was offering",
+            "D": "is being offered"
+          },
+          "context_md": "",
+          "correct": "D",
+          "answer_text": "is being offered",
+          "dang_cau": "Thì & Bị động",
+          "explanation_md": "- **Dịch nghĩa:** Mẫu xe điện năm ngoái của Rulster đang được chào bán với mức chiết khấu đáng kể.\n- **Giải thích:** Chủ ngữ `Last year's model of Rulster's electric vehicle` là danh từ số ít chỉ vật và không tự thực hiện hành động \"chào bán\", đồng thời không có tân ngữ trực tiếp theo sau nên cần động từ ở thể bị động: `is being offered` (thì hiện tại tiếp diễn bị động).\n- **Loại trừ:** `offers`, `offered`, `was offering` đều ở thể chủ động, sai về nghĩa vì chiếc xe phải được chào bán.\n- **Mẹo TOEIC:** Gặp động từ ngoại động (`offer`, `sell`, `provide`) mà phía sau chỗ trống là cụm giới từ (`at a significant discount`) chứ không có tân ngữ, hãy nghĩ ngay đến dạng bị động.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 113,
+          "qid": "ETS23_T05_Q113",
+          "part": "Part 5",
+          "stem": "Freight trains are Choman Transport's _____ method of shipping materials if time is not an important factor.",
+          "options": {
+            "A": "valuable",
+            "B": "taken",
+            "C": "preferred",
+            "D": "plain"
+          },
+          "context_md": "",
+          "correct": "C",
+          "answer_text": "preferred",
+          "dang_cau": "Từ vựng (Tính từ)",
+          "explanation_md": "- **Dịch nghĩa:** Tàu chở hàng là phương thức vận chuyển vật liệu được ưa chuộng của Choman Transport nếu thời gian không phải là yếu tố quan trọng.\n- **Giải thích:** Cần một tính từ bổ nghĩa cho `method` mang nghĩa “được ưu tiên / được ưa chuộng”. `preferred` (được ưa thích hơn, ưu tiên) phù hợp nhất với ngữ cảnh so sánh phương án vận chuyển.\n- **Loại trừ:** `valuable` (có giá trị), `taken` (được lấy/chọn - không tự nhiên trong cụm này), `plain` (đơn giản, rõ ràng) đều lệch nghĩa.\n- **Mẹo TOEIC:** Collocation hay gặp trong chủ đề logistics/vận tải: `preferred method` (phương thức ưu tiên), `preferred supplier` (nhà cung cấp ưu tiên).",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 114,
+          "qid": "ETS23_T05_Q114",
+          "part": "Part 5",
+          "stem": "In order to respond to customer concerns, the sales department has collected all the _____ that has been sent.",
+          "options": {
+            "A": "correspond",
+            "B": "corresponded",
+            "C": "corresponding",
+            "D": "correspondence"
+          },
+          "context_md": "",
+          "correct": "D",
+          "answer_text": "correspondence",
+          "dang_cau": "Từ loại (Danh từ)",
+          "explanation_md": "- **Dịch nghĩa:** Để phản hồi những băn khoăn của khách hàng, bộ phận bán hàng đã thu thập toàn bộ thư từ trao đổi đã được gửi đi.\n- **Giải thích:** Sau cụm hạn định `all the` và trước mệnh đề quan hệ `that has been sent` (động từ số ít `has`), ta cần một danh từ không đếm được. `correspondence` (thư từ trao đổi) là danh từ không đếm được nên chia động từ số ít hoàn toàn chính xác.\n- **Loại trừ:** `correspond` là động từ nguyên mẫu, `corresponded` là động từ quá khứ/V-ed, `corresponding` là tính từ/V-ing (không có danh từ theo sau).\n- **Mẹo TOEIC:** `correspondence` là danh từ không đếm được rất hay bẫy chia động từ số ít trong Part 5, tương tự `equipment`, `merchandise`, `furniture`.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 115,
+          "qid": "ETS23_T05_Q115",
+          "part": "Part 5",
+          "stem": "Festival officials stored items that were left behind after the event until they could determine _____ owned them.",
+          "options": {
+            "A": "who",
+            "B": "theirs",
+            "C": "whose",
+            "D": "that"
+          },
+          "context_md": "",
+          "correct": "A",
+          "answer_text": "who",
+          "dang_cau": "Đại từ nghi vấn / Mệnh đề danh ngữ",
+          "explanation_md": "- **Dịch nghĩa:** Ban tổ chức lễ hội đã cất giữ những món đồ bị bỏ quên sau sự kiện cho đến khi họ có thể xác định được ai là chủ sở hữu của chúng.\n- **Giải thích:** Sau động từ `determine` là một mệnh đề danh ngữ làm tân ngữ; trong mệnh đề đó thiếu chủ ngữ chỉ người đứng trước động từ `owned`, nên dùng `who`.\n- **Loại trừ:** `theirs` là đại từ sở hữu (không làm từ nối mệnh đề); `whose` cần một danh từ ngay sau nó (`whose + N`); `that` làm mệnh đề danh ngữ không mang nghĩa nghi vấn “ai”.\n- **Mẹo TOEIC:** Khi thấy `determine / ask / know + _____ + V`, kiểm tra xem thiếu chủ ngữ chỉ người (`who`) hay vật (`what`).",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 116,
+          "qid": "ETS23_T05_Q116",
+          "part": "Part 5",
+          "stem": "Even though there were problems with traffic last year, officials have again _____ to hold the parade in the city center.",
+          "options": {
+            "A": "updated",
+            "B": "controlled",
+            "C": "decided",
+            "D": "advanced"
+          },
+          "context_md": "",
+          "correct": "C",
+          "answer_text": "decided",
+          "dang_cau": "Từ vựng (Động từ)",
+          "explanation_md": "- **Dịch nghĩa:** Mặc dù năm ngoái có nhiều vấn đề về giao thông, giới chức một lần nữa vẫn quyết định tổ chức cuộc diễu hành ở trung tâm thành phố.\n- **Giải thích:** Cần động từ đi với cấu trúc `to V` (`to hold`) và hợp nghĩa “quyết định làm gì”. `decided` (`have decided to hold`) hoàn toàn phù hợp về cả cấu trúc và ngữ cảnh.\n- **Loại trừ:** `updated` (cập nhật), `controlled` (kiểm soát), `advanced` (thúc đẩy/tiến bộ) không đi với `to hold` và không hợp nghĩa câu.\n- **Mẹo TOEIC:** Luôn kiểm tra cấu trúc động từ phía sau: `decide + to V` là cặp cấu trúc kinh điển trong Part 5.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 117,
+          "qid": "ETS23_T05_Q117",
+          "part": "Part 5",
+          "stem": "We will make arrangements for Ms. Tanaka's _____ once we finalize the schedule for her tour of our corporate headquarters.",
+          "options": {
+            "A": "arrive",
+            "B": "arrives",
+            "C": "arrival",
+            "D": "arrived"
+          },
+          "context_md": "",
+          "correct": "C",
+          "answer_text": "arrival",
+          "dang_cau": "Từ loại (Danh từ)",
+          "explanation_md": "- **Dịch nghĩa:** Chúng tôi sẽ sắp xếp cho chuyến đến nơi của bà Tanaka ngay khi chúng tôi chốt lịch trình chuyến tham quan trụ sở chính của công ty.\n- **Giải thích:** Sau sở hữu cách `Ms. Tanaka's` bắt buộc phải là một danh từ/cụm danh từ. `arrival` (sự đến nơi) là danh từ đúng ngữ pháp và nghĩa.\n- **Loại trừ:** `arrive` (động từ nguyên mẫu), `arrives` (động từ chia ngôi số ít), `arrived` (động từ quá khứ) đều không thể đứng sau sở hữu cách `'s`.\n- **Mẹo TOEIC:** Dấu hiệu sở hữu cách (`'s` hoặc `my/her/their`) + `_____` + giới từ/kết thúc cụm => điền ngay danh từ.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 118,
+          "qid": "ETS23_T05_Q118",
+          "part": "Part 5",
+          "stem": "Given the benefits it will provide, members of the community were _____ excited about the proposal for a new shopping center.",
+          "options": {
+            "A": "responsibly",
+            "B": "popularly",
+            "C": "mistakenly",
+            "D": "understandably"
+          },
+          "context_md": "",
+          "correct": "D",
+          "answer_text": "understandably",
+          "dang_cau": "Từ vựng (Trạng từ)",
+          "explanation_md": "- **Dịch nghĩa:** Xét những lợi ích mà dự án mang lại, các thành viên trong cộng đồng hào hứng với đề xuất xây dựng một trung tâm mua sắm mới là điều dễ hiểu.\n- **Giải thích:** Trạng từ đứng trước tính từ `excited` để bổ nghĩa về mức độ/thái độ hợp lý. Dựa vào vế đầu “vì những lợi ích nó sẽ mang lại”, `understandably` (một cách dễ hiểu) là đáp án logic nhất.\n- **Loại trừ:** `responsibly` (một cách có trách nhiệm), `popularly` (một cách phổ biến), `mistakenly` (một cách nhầm lẫn) không khớp với nguyên nhân tích cực ở đầu câu.\n- **Mẹo TOEIC:** Với câu hỏi từ vựng trạng từ đứng giữa `be + _____ + adj`, hãy đọc cụm nguyên nhân/kết quả (`Given...`) để chọn thái độ phù hợp.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 119,
+          "qid": "ETS23_T05_Q119",
+          "part": "Part 5",
+          "stem": "Ultra Star Construction gained _____ savings by purchasing materials from different suppliers.",
+          "options": {
+            "A": "substance",
+            "B": "substantial",
+            "C": "substantiate",
+            "D": "substantially"
+          },
+          "context_md": "",
+          "correct": "B",
+          "answer_text": "substantial",
+          "dang_cau": "Từ loại (Tính từ)",
+          "explanation_md": "- **Dịch nghĩa:** Ultra Star Construction đã tiết kiệm được một khoản đáng kể bằng cách mua nguyên vật liệu từ nhiều nhà cung cấp khác nhau.\n- **Giải thích:** Trước danh từ `savings` (khoản tiết kiệm) cần một tính từ bổ nghĩa. `substantial` (đáng kể, lớn) là tính từ phù hợp nhất.\n- **Loại trừ:** `substance` (danh từ: chất liệu/bản chất), `substantiate` (động từ: chứng minh), `substantially` (trạng từ: một cách đáng kể).\n- **Mẹo TOEIC:** Cặp từ rất hay xuất hiện cùng nhau trong TOEIC: `substantial savings` / `significant savings` (khoản tiết kiệm đáng kể).",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 120,
+          "qid": "ETS23_T05_Q120",
+          "part": "Part 5",
+          "stem": "Research project managers at Envira Hospital often hire external _____ with extensive experience in their fields.",
+          "options": {
+            "A": "patients",
+            "B": "contenders",
+            "C": "characters",
+            "D": "consultants"
+          },
+          "context_md": "",
+          "correct": "D",
+          "answer_text": "consultants",
+          "dang_cau": "Từ vựng (Danh từ)",
+          "explanation_md": "- **Dịch nghĩa:** Các trưởng dự án nghiên cứu tại Bệnh viện Envira thường thuê các chuyên gia tư vấn bên ngoài có kinh nghiệm sâu rộng trong lĩnh vực của họ.\n- **Giải thích:** Động từ `hire` (thuê) kết hợp với tính từ `external` (bên ngoài) và cụm `with extensive experience in their fields` chỉ đối tượng nhân sự chuyên môn được thuê về hỗ trợ dự án -> `consultants` (chuyên gia tư vấn).\n- **Loại trừ:** `patients` (bệnh nhân), `contenders` (đối thủ/ứng cử viên tranh giải), `characters` (nhân vật/tính cách) đều vô nghĩa khi đi với `hire external...`.\n- **Mẹo TOEIC:** Nhớ collocation phổ biến trong môi trường công sở: `external consultants` (chuyên gia tư vấn bên ngoài) hoặc `hire consultants`.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 121,
+          "qid": "ETS23_T05_Q121",
+          "part": "Part 5",
+          "stem": "Ms. Kwan reported that she is _____ finished with her report pending receipt of final client reviews.",
+          "options": {
+            "A": "too",
+            "B": "more",
+            "C": "almost",
+            "D": "often"
+          },
+          "context_md": "",
+          "correct": "C",
+          "answer_text": "almost",
+          "dang_cau": "Từ vựng (Trạng từ)",
+          "explanation_md": "- **Dịch nghĩa:** Bà Kwan báo cáo rằng bà ấy gần như đã hoàn thành bản báo cáo của mình, chỉ còn chờ nhận đánh giá cuối cùng từ khách hàng.\n- **Giải thích:** Cần một trạng từ bổ nghĩa cho phân từ/tính từ `finished` (hoàn thành) để phù hợp với vế “đang chờ đánh giá cuối cùng” -> `almost` (gần như).\n- **Loại trừ:** `too` (quá - không hợp nghĩa ở đây), `more` (hơn - không dùng để bổ nghĩa kiểu này cho `finished`), `often` (thường xuyên - không hợp với trạng thái hoàn thành một báo cáo cụ thể).\n- **Mẹo TOEIC:** Ghi nhớ cụm cố định hay gặp trong Part 5 & Part 7: `almost finished` / `nearly finished` (gần xong).",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 122,
+          "qid": "ETS23_T05_Q122",
+          "part": "Part 5",
+          "stem": "Based on sales reports from the past three months, the _____ seems to be that our newest products are gaining popularity.",
+          "options": {
+            "A": "aim",
+            "B": "trend",
+            "C": "offer",
+            "D": "style"
+          },
+          "context_md": "",
+          "correct": "B",
+          "answer_text": "trend",
+          "dang_cau": "Từ vựng (Danh từ)",
+          "explanation_md": "- **Dịch nghĩa:** Dựa trên các báo cáo doanh số trong ba tháng qua, xu hướng dường như là các sản phẩm mới nhất của chúng ta đang ngày càng được ưa chuộng.\n- **Giải thích:** Dựa vào dữ liệu bán hàng qua nhiều tháng (`from the past three months`) và sự gia tăng mức độ phổ biến (`gaining popularity`), danh từ phù hợp nhất chỉ chiều hướng phát triển là `trend` (xu hướng).\n- **Loại trừ:** `aim` (mục tiêu), `offer` (lời đề nghị/ưu đãi), `style` (phong cách) không phù hợp với ngữ cảnh phân tích báo cáo doanh số.\n- **Mẹo TOEIC:** Khi câu nhắc tới số liệu theo chuỗi thời gian (`past three months`, `sales reports`, `gaining popularity`), đáp án thường liên quan tới `trend` hoặc `pattern`.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 123,
+          "qid": "ETS23_T05_Q123",
+          "part": "Part 5",
+          "stem": "Newport Hills Property Developers are hiring _____ contractors to build a state-of-the-art water filtration system.",
+          "options": {
+            "A": "qualified",
+            "B": "qualification",
+            "C": "qualify",
+            "D": "qualifies"
+          },
+          "context_md": "",
+          "correct": "A",
+          "answer_text": "qualified",
+          "dang_cau": "Từ loại (Tính từ)",
+          "explanation_md": "- **Dịch nghĩa:** Công ty phát triển bất động sản Newport Hills đang tuyển dụng các nhà thầu đủ trình độ để xây dựng hệ thống lọc nước hiện đại.\n- **Giải thích:** Cần một tính từ đứng trước danh từ `contractors` (nhà thầu) để mô tả phẩm chất chuyên môn -> `qualified` (có trình độ, đủ năng lực).\n- **Loại trừ:** `qualification` (danh từ: bằng cấp/trình độ), `qualify` (động từ nguyên mẫu), `qualifies` (động từ chia ngôi số ít).\n- **Mẹo TOEIC:** Tính từ đuôi `-ed` cực kỳ phổ biến trong tuyển dụng TOEIC: `qualified candidates / contractors / applicants` (ứng viên/nhà thầu đủ tiêu chuẩn).",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 124,
+          "qid": "ETS23_T05_Q124",
+          "part": "Part 5",
+          "stem": "_____ to Alpine Climber magazine include Karl Saenz and Holli Bergits, two of Europe’s best photographers.",
+          "options": {
+            "A": "Buyers",
+            "B": "Novelists",
+            "C": "Passengers",
+            "D": "Contributors"
+          },
+          "context_md": "",
+          "correct": "D",
+          "answer_text": "Contributors",
+          "dang_cau": "Từ vựng (Danh từ)",
+          "explanation_md": "- **Dịch nghĩa:** Những người đóng góp bài/ảnh cho tạp chí Alpine Climber bao gồm Karl Saenz và Holli Bergits, hai trong số những nhiếp ảnh gia xuất sắc nhất châu Âu.\n- **Giải thích:** Chủ ngữ số nhiều đi với giới từ `to` và động từ `include` phải chỉ những người cộng tác đóng góp nội dung (như ảnh) cho tạp chí -> `Contributors` (người đóng góp/cộng tác viên).\n- **Loại trừ:** `Buyers` (người mua), `Novelists` (tiểu thuyết gia - không khớp với việc hai người này là nhiếp ảnh gia), `Passengers` (hành khách) đều sai nghĩa.\n- **Mẹo TOEIC:** Giới từ đi kèm rất đắt giá: `contributor to + [publication/magazine/project]` (người đóng góp cho tạp chí/dự án).",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 125,
+          "qid": "ETS23_T05_Q125",
+          "part": "Part 5",
+          "stem": "Notes on the _____ of the merger of LN Bank and East Way Bank will be included in the meeting minutes.",
+          "options": {
+            "A": "financially",
+            "B": "financing",
+            "C": "financial",
+            "D": "financed"
+          },
+          "context_md": "",
+          "correct": "B",
+          "answer_text": "financing",
+          "dang_cau": "Từ loại (Danh từ)",
+          "explanation_md": "- **Dịch nghĩa:** Các ghi chú về việc tài trợ vốn cho thương vụ sáp nhập giữa Ngân hàng LN và Ngân hàng East Way sẽ được đưa vào biên bản cuộc họp.\n- **Giải thích:** Sau mạo từ `the` và trước giới từ `of` bắt buộc phải là một danh từ. `financing` là danh từ (mang nghĩa việc cấp vốn, huy động tài chính cho một dự án/thương vụ).\n- **Loại trừ:** `financially` (trạng từ), `financial` (tính từ - không thể đứng một mình giữa `the` và `of`), `financed` (động từ/phân từ).\n- **Mẹo TOEIC:** Cấu trúc `the + _____ + of` luôn yêu cầu danh từ; cẩn thận đừng nhầm các danh từ đuôi `-ing` như `financing`, `funding`, `training`, `marketing` với động từ V-ing.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2023_T05"
+        },
+        {
+          "local_num": 126,
+          "qid": "ETS23_T05_Q126",
+          "part": "Part 5",
+          "stem": "Ms. Ahmad asked that we complete our assignments _____ so that she can include them in her monthly budget report today.",
+          "options": {
+            "A": "prompt",
+            "B": "prompted",
+            "C": "promptly",
+            "D": "prompting"
+          },
+          "context_md": "",
+          "correct": "C",
+          "answer_text": "promptly",
+          "dang_cau": "Từ loại (Trạng từ)",
+          "explanation_md": "- **Dịch nghĩa:** Bà Ahmad yêu cầu chúng tôi hoàn thành các nhiệm vụ của mình một cách nhanh chóng để bà có thể đưa chúng vào báo cáo ngân sách hằng tháng ngay hôm nay.\n- **Giải thích:** Mệnh đề đã đủ chủ ngữ (`we`), động từ (`complete`), và tân ngữ (`our assignments`), nên vị trí cuối mệnh đề cần một trạng từ bổ nghĩa cho động từ `complete` -> `promptly` (nhanh chóng, đúng hạn).\n- **Loại trừ:** `prompt` (tính từ/động từ), `prompted` (động từ quá khứ/V-ed), `prompting` (V-ing).\n- **Mẹo TOEIC:** Công thức nhận diện nhanh trạng từ: `S + V + O + _____` (chỗ trống ở cuối cụm động từ đã đủ tân ngữ thường là trạng từ). `promptly` là từ tủ trong TOEIC.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 127,
+          "qid": "ETS23_T05_Q127",
+          "part": "Part 5",
+          "stem": "The new operations manager was surprised that the directors wanted cost estimates even for minor tasks _____ labeling.",
+          "options": {
+            "A": "apart",
+            "B": "at least",
+            "C": "in full",
+            "D": "such as"
+          },
+          "context_md": "",
+          "correct": "D",
+          "answer_text": "such as",
+          "dang_cau": "Giới từ / Cụm từ nối",
+          "explanation_md": "- **Dịch nghĩa:** Người quản lý vận hành mới đã rất ngạc nhiên khi ban giám đốc muốn có bảng dự toán chi phí ngay cả đối với những công việc nhỏ nhặt chẳng hạn như dán nhãn.\n- **Giải thích:** Danh từ `labeling` (việc dán nhãn) là một ví dụ minh họa cho `minor tasks` (những công việc nhỏ), nên dùng cụm giới từ liệt kê ví dụ `such as` (chẳng hạn như).\n- **Loại trừ:** `apart` (tách rời, thường đi với `from`), `at least` (ít nhất), `in full` (đầy đủ/toàn bộ) đều không dùng để liệt kê ví dụ trước danh từ.\n- **Mẹo TOEIC:** Khi thấy `N (số nhiều/nhóm chung) + _____ + N (ví dụ cụ thể)`, đáp án chuẩn luôn là `such as` hoặc `including`.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 128,
+          "qid": "ETS23_T05_Q128",
+          "part": "Part 5",
+          "stem": "After additional research, Mr. Haines has _____ his report on the prevalence of migratory birds in the region.",
+          "options": {
+            "A": "estimated",
+            "B": "revised",
+            "C": "inflicted",
+            "D": "advised"
+          },
+          "context_md": "",
+          "correct": "B",
+          "answer_text": "revised",
+          "dang_cau": "Từ vựng (Động từ)",
+          "explanation_md": "- **Dịch nghĩa:** Sau khi nghiên cứu thêm, ông Haines đã chỉnh sửa lại báo cáo của mình về mức độ phổ biến của các loài chim di cư trong khu vực.\n- **Giải thích:** Sau cụm `After additional research` (sau khi nghiên cứu thêm) và trước tân ngữ `his report` (báo cáo của ông ấy), động từ hợp nghĩa nhất là `revised` (chỉnh sửa, cập nhật lại).\n- **Loại trừ:** `estimated` (ước tính), `inflicted` (gây ra tổn thất/đau đớn), `advised` (khuyên bảo - không đi với tân ngữ trực tiếp là `report`) đều sai nghĩa/ngữ pháp.\n- **Mẹo TOEIC:** Cụm động từ - danh từ quen thuộc: `revise a report / proposal / schedule` (chỉnh sửa/cập nhật báo cáo, đề xuất, lịch trình).",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 129,
+          "qid": "ETS23_T05_Q129",
+          "part": "Part 5",
+          "stem": "According to the publisher, Clark Lee’s book is selling well _____ a few recent negative reviews.",
+          "options": {
+            "A": "except",
+            "B": "despite",
+            "C": "even if",
+            "D": "as soon as"
+          },
+          "context_md": "",
+          "correct": "B",
+          "answer_text": "despite",
+          "dang_cau": "Giới từ / Liên từ",
+          "explanation_md": "- **Dịch nghĩa:** Theo nhà xuất bản, cuốn sách của Clark Lee đang bán rất chạy bất chấp một vài đánh giá tiêu cực gần đây.\n- **Giải thích:** Hai ý “bán chạy” (`selling well`) và “đánh giá tiêu cực” (`negative reviews`) mang nghĩa tương phản; phía sau chỗ trống là một cụm danh từ (`a few recent negative reviews`) chứ không phải mệnh đề, nên phải dùng giới từ chỉ sự nhượng bộ `despite`.\n- **Loại trừ:** `except` (ngoại trừ - không hợp nghĩa nhượng bộ); `even if` (ngay cả nếu) và `as soon as` (ngay khi) là liên từ nên bắt buộc theo sau là một mệnh đề (`S + V`).\n- **Mẹo TOEIC:** Phân biệt kinh điển: `despite / in spite of + cụm danh từ (N/V-ing)` còn `although / even though / even if + mệnh đề (S + V)`.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 130,
+          "qid": "ETS23_T05_Q130",
+          "part": "Part 5",
+          "stem": "Employees in the Kano Insurance personnel department must be able to analyze every application _____.",
+          "options": {
+            "A": "objects",
+            "B": "objectives",
+            "C": "objecting",
+            "D": "objectively"
+          },
+          "context_md": "",
+          "correct": "D",
+          "answer_text": "objectively",
+          "dang_cau": "Từ loại (Trạng từ)",
+          "explanation_md": "- **Dịch nghĩa:** Nhân viên trong phòng nhân sự của Kano Insurance phải có khả năng phân tích mọi hồ sơ ứng tuyển một cách khách quan.\n- **Giải thích:** Cụm `analyze every application` đã có đầy đủ động từ và tân ngữ, nên ở cuối câu cần một trạng từ bổ nghĩa cho cách thức thực hiện hành động `analyze` -> `objectively` (một cách khách quan).\n- **Loại trừ:** `objects` (danh từ số nhiều/động từ chia ngôi số ít), `objectives` (danh từ số nhiều: các mục tiêu), `objecting` (V-ing: phản đối).\n- **Mẹo TOEIC:** Tránh bẫy ngữ nghĩa: `objective` (tính từ: khách quan; danh từ: mục tiêu) khác với động từ `object` (phản đối). Vị trí cuối câu sau `V + O` ưu tiên trạng từ `-ly`.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        }
+      ]
+    },
+    {
+      "title": "Part 6 — Text Completion (Hoàn thành đoạn văn) (Câu 131–146)",
+      "part_hint": "Part 6",
+      "questions": [
+        {
+          "local_num": 131,
+          "qid": "ETS23_T05_Q131",
+          "part": "Part 6",
+          "stem": "Blank [131]",
+          "options": {
+            "A": "announce",
+            "B": "announced",
+            "C": "announcement",
+            "D": "to announce"
+          },
+          "context_md": "### Questions 131–134 refer to the following article.\n\n**Major Expansion for Local Biotech Startup**\n\nMedicamnet, a leading biotechnology company, — [131] — yesterday that it has raised $200 million in venture capital from investors. It plans to use those — [132] — to install cutting-edge technology involving machine learning to develop new medicines. The investment will enable Medicatenet to triple its workforce — [133] — the next twelve months. — [134] —",
+          "correct": "B",
+          "answer_text": "announced",
+          "dang_cau": "Ngữ pháp / Chia thì",
+          "explanation_md": "- **Dịch nghĩa:** Medicatenet, một công ty công nghệ sinh học hàng đầu, đã thông báo ngày hôm qua rằng họ đã huy động được...\n- **Giải thích:** Trạng từ \"yesterday\" chỉ quá khứ đơn, nên động từ cần ở dạng quá khứ.\n- **Loại trừ:** Các phương án khác không phù hợp về thì hoặc dạng từ.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2023_T05"
+        },
+        {
+          "local_num": 132,
+          "qid": "ETS23_T05_Q132",
+          "part": "Part 6",
+          "stem": "Blank [132]",
+          "options": {
+            "A": "funds",
+            "B": "laboratories",
+            "C": "parts",
+            "D": "teams"
+          },
+          "context_md": "### Questions 131–134 refer to the following article.\n\n**Major Expansion for Local Biotech Startup**\n\nMedicamnet, a leading biotechnology company, — [131] — yesterday that it has raised $200 million in venture capital from investors. It plans to use those — [132] — to install cutting-edge technology involving machine learning to develop new medicines. The investment will enable Medicatenet to triple its workforce — [133] — the next twelve months. — [134] —",
+          "correct": "A",
+          "answer_text": "funds",
+          "dang_cau": "Từ vựng",
+          "explanation_md": "- **Dịch nghĩa:** Công ty có kế hoạch sử dụng các khoản tiền đó để lắp đặt công nghệ tiên tiến...\n- **Giải thích:** Cần danh từ chỉ tiền vốn/khoản tiền vừa huy động ở câu trước. \"funds\" (quỹ, tiền vốn) là phù hợp nhất.\n- **Loại trừ:** Các từ laboratories, parts, teams không phù hợp ngữ cảnh tài chính.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2023_T05"
+        },
+        {
+          "local_num": 133,
+          "qid": "ETS23_T05_Q133",
+          "part": "Part 6",
+          "stem": "Blank [133]",
+          "options": {
+            "A": "between",
+            "B": "about",
+            "C": "at",
+            "D": "over"
+          },
+          "context_md": "### Questions 131–134 refer to the following article.\n\n**Major Expansion for Local Biotech Startup**\n\nMedicamnet, a leading biotechnology company, — [131] — yesterday that it has raised $200 million in venture capital from investors. It plans to use those — [132] — to install cutting-edge technology involving machine learning to develop new medicines. The investment will enable Medicatenet to triple its workforce — [133] — the next twelve months. — [134] —",
+          "correct": "D",
+          "answer_text": "over",
+          "dang_cau": "Giới từ",
+          "explanation_md": "- **Dịch nghĩa:** Khoản đầu tư sẽ cho phép Medicatenet tăng gấp ba lần lực lượng lao động trong vòng mười hai tháng tới.\n- **Giải thích:** \"over the next twelve months\" chỉ khoảng thời gian xuyên suốt hoặc trong vòng tới.\n- **Loại trừ:** Các giới từ khác không tạo thành cụm chỉ thời gian chuẩn trong ngữ cảnh này.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2023_T05"
+        },
+        {
+          "local_num": 134,
+          "qid": "ETS23_T05_Q134",
+          "part": "Part 6",
+          "stem": "Blank [134]",
+          "options": {
+            "A": "With great fanfare, Medicatenet has published the results of a five-year study.",
+            "B": "Most therapies are developed in a trial-and-error process.",
+            "C": "Medicatenet is just one of several leading biotechnology companies.",
+            "D": "To accommodate this increase, the company has signed a lease to expand into a new facility in Norwalk."
+          },
+          "context_md": "### Questions 131–134 refer to the following article.\n\n**Major Expansion for Local Biotech Startup**\n\nMedicamnet, a leading biotechnology company, — [131] — yesterday that it has raised $200 million in venture capital from investors. It plans to use those — [132] — to install cutting-edge technology involving machine learning to develop new medicines. The investment will enable Medicatenet to triple its workforce — [133] — the next twelve months. — [134] —",
+          "correct": "D",
+          "answer_text": "To accommodate this increase, the company has signed a lease to expand into a new facility in Norwalk.",
+          "dang_cau": "Điền câu hoàn chỉnh",
+          "explanation_md": "- **Dịch nghĩa:** Để đáp ứng sự gia tăng này, công ty đã ký hợp đồng thuê một cơ sở mới để mở rộng sang Norwalk.\n- **Giải thích:** Câu trước nói về việc tăng gấp ba lần lực lượng lao động, câu này giải thích hệ quả cần không gian/cơ sở mới.\n- **Loại trừ:** Các phương án khác lạc chủ đề hoặc không logic với ngữ cảnh mở rộng nhân sự.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2023_T05"
+        },
+        {
+          "local_num": 135,
+          "qid": "ETS23_T05_Q135",
+          "part": "Part 6",
+          "stem": "Blank [135]",
+          "options": {
+            "A": "notice",
+            "B": "choice",
+            "C": "appearance",
+            "D": "luggage"
+          },
+          "context_md": "### Questions 135–138 refer to the following e-mail.\n\nFrom: Valeria Sanchez <vsanchez@mellowbayresort.com>\nTo: Seo-Jun Hak <seo-junhak2390@amail.com>\nSubject: Arrival at Mellow Bay Resort\nDate: June 4\n\nDear Mr. Hak,\n\nYour stay at Mellow Bay Resort is coming soon! The check-in time is between 3:00 P.M. and 8:00 P.M. Please call us at (305) 555-0125 if you plan to arrive before or after these hours. Your room may be given to another guest if you arrive after 8:00 P.M. without — [135] —.\n\nWhen checking in, you will receive complimentary tickets for the breakfast buffet, — [136] — is located down the hall from the lobby. You may also want to make dinner reservations at Lookout Restaurant on the top floor of the hotel with — [137] — views of the ocean and town.\n\nAlso be sure to stop at our guest services desk for information about local attractions. — [138] —. There is so much in the bay area to explore! We look forward to welcoming you as our guest.\n\nBest regards,\n\nValeria",
+          "correct": "A",
+          "answer_text": "notice",
+          "dang_cau": "Từ vựng",
+          "explanation_md": "- **Dịch nghĩa:** Phòng của bạn có thể được giao cho khách khác nếu bạn đến sau 8:00 tối mà không báo trước.\n- **Giải thích:** \"notice\" ở đây mang nghĩa thông báo trước (without notice).\n- **Loại trừ:** Các từ choice, appearance, luggage không phù hợp nghĩa.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2023_T05"
+        },
+        {
+          "local_num": 136,
+          "qid": "ETS23_T05_Q136",
+          "part": "Part 6",
+          "stem": "Blank [136]",
+          "options": {
+            "A": "how",
+            "B": "why",
+            "C": "when",
+            "D": "which"
+          },
+          "context_md": "### Questions 135–138 refer to the following e-mail.\n\nFrom: Valeria Sanchez <vsanchez@mellowbayresort.com>\nTo: Seo-Jun Hak <seo-junhak2390@amail.com>\nSubject: Arrival at Mellow Bay Resort\nDate: June 4\n\nDear Mr. Hak,\n\nYour stay at Mellow Bay Resort is coming soon! The check-in time is between 3:00 P.M. and 8:00 P.M. Please call us at (305) 555-0125 if you plan to arrive before or after these hours. Your room may be given to another guest if you arrive after 8:00 P.M. without — [135] —.\n\nWhen checking in, you will receive complimentary tickets for the breakfast buffet, — [136] — is located down the hall from the lobby. You may also want to make dinner reservations at Lookout Restaurant on the top floor of the hotel with — [137] — views of the ocean and town.\n\nAlso be sure to stop at our guest services desk for information about local attractions. — [138] —. There is so much in the bay area to explore! We look forward to welcoming you as our guest.\n\nBest regards,\n\nValeria",
+          "correct": "D",
+          "answer_text": "which",
+          "dang_cau": "Đại từ quan hệ",
+          "explanation_md": "- **Dịch nghĩa:** ...vé ăn sáng tự chọn miễn phí, cái mà nằm ở cuối sảnh...\n- **Giải thích:** Cần đại từ quan hệ chỉ vật \"which\" để thay thế cho \"the breakfast buffet\".\n- **Loại trừ:** how, why, when không phù hợp làm đại từ quan hệ chủ ngữ chỉ vật.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2023_T05"
+        },
+        {
+          "local_num": 137,
+          "qid": "ETS23_T05_Q137",
+          "part": "Part 6",
+          "stem": "Blank [137]",
+          "options": {
+            "A": "sturdy",
+            "B": "recent",
+            "C": "spectacular",
+            "D": "faithful"
+          },
+          "context_md": "### Questions 135–138 refer to the following e-mail.\n\nFrom: Valeria Sanchez <vsanchez@mellowbayresort.com>\nTo: Seo-Jun Hak <seo-junhak2390@amail.com>\nSubject: Arrival at Mellow Bay Resort\nDate: June 4\n\nDear Mr. Hak,\n\nYour stay at Mellow Bay Resort is coming soon! The check-in time is between 3:00 P.M. and 8:00 P.M. Please call us at (305) 555-0125 if you plan to arrive before or after these hours. Your room may be given to another guest if you arrive after 8:00 P.M. without — [135] —.\n\nWhen checking in, you will receive complimentary tickets for the breakfast buffet, — [136] — is located down the hall from the lobby. You may also want to make dinner reservations at Lookout Restaurant on the top floor of the hotel with — [137] — views of the ocean and town.\n\nAlso be sure to stop at our guest services desk for information about local attractions. — [138] —. There is so much in the bay area to explore! We look forward to welcoming you as our guest.\n\nBest regards,\n\nValeria",
+          "correct": "C",
+          "answer_text": "spectacular",
+          "dang_cau": "Từ vựng / Tính từ",
+          "explanation_md": "- **Dịch nghĩa:** ...với tầm nhìn tuyệt đẹp ra đại dương và thị trấn.\n- **Giải thích:** \"spectacular views\" là cụm từ cố định chỉ tầm nhìn đẹp, hùng vĩ.\n- **Loại trừ:** sturdy, recent, faithful không đi chung tự nhiên với từ views trong ngữ cảnh này.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2023_T05"
+        },
+        {
+          "local_num": 138,
+          "qid": "ETS23_T05_Q138",
+          "part": "Part 6",
+          "stem": "Blank [138]",
+          "options": {
+            "A": "Guests used to receive a discount on one item at the gift shop on the first floor.",
+            "B": "We can help you with plans to enjoy scuba diving, sailing, or other activities.",
+            "C": "Every room has a cable television connection with access to popular movies.",
+            "D": "Guests can sometimes check in to the hotel early with no additional charge."
+          },
+          "context_md": "### Questions 135–138 refer to the following e-mail.\n\nFrom: Valeria Sanchez <vsanchez@mellowbayresort.com>\nTo: Seo-Jun Hak <seo-junhak2390@amail.com>\nSubject: Arrival at Mellow Bay Resort\nDate: June 4\n\nDear Mr. Hak,\n\nYour stay at Mellow Bay Resort is coming soon! The check-in time is between 3:00 P.M. and 8:00 P.M. Please call us at (305) 555-0125 if you plan to arrive before or after these hours. Your room may be given to another guest if you arrive after 8:00 P.M. without — [135] —.\n\nWhen checking in, you will receive complimentary tickets for the breakfast buffet, — [136] — is located down the hall from the lobby. You may also want to make dinner reservations at Lookout Restaurant on the top floor of the hotel with — [137] — views of the ocean and town.\n\nAlso be sure to stop at our guest services desk for information about local attractions. — [138] —. There is so much in the bay area to explore! We look forward to welcoming you as our guest.\n\nBest regards,\n\nValeria",
+          "correct": "B",
+          "answer_text": "We can help you with plans to enjoy scuba diving, sailing, or other activities.",
+          "dang_cau": "Điền câu hoàn chỉnh",
+          "explanation_md": "- **Dịch nghĩa:** Chúng tôi có thể giúp bạn lên kế hoạch tận hưởng các hoạt động lặn với ống thở, chèo thuyền hoặc các hoạt động khác.\n- **Giải thích:** Câu tiếp theo nói \"There is so much in the bay area to explore!\", câu này làm tiền đề giới thiệu các hoạt động khám phá vịnh.\n- **Loại trừ:** Các phương án khác không liên quan đến hoạt động khám phá vịnh biển.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2023_T05"
+        },
+        {
+          "local_num": 139,
+          "qid": "ETS23_T05_Q139",
+          "part": "Part 6",
+          "stem": "Chọn đáp án thích hợp điền vào chỗ trống [139].",
+          "options": {
+            "A": "impress",
+            "B": "impressed",
+            "C": "was impressed",
+            "D": "was impressing"
+          },
+          "context_md": "### Questions 139–142 refer to the following letter.\n\n> January 17\n>\n> Kenji Davis\n> 26 Peartree Lane\n> Baltimore, MD 21205\n>\n> Dear Mr. Davis,\n>\n> It was a pleasure to talk with you at the Annual Model Train Show in Baltimore earlier this month.\n> I — [139] — by the high quality of the antique trains that you had on display.\n>\n> You mentioned that you might want to sell several sets of antique trains. Faremount Antique Auctions would be an ideal — [140] — for you. Twice a year we hold an online auction of antique toys that attracts bids from model train collectors from around the world. Our most recent auction was in November. — [141] —. I believe you will find that items in our auction sold for higher prices — [142] — similar items did at other sites.\n>\n> Our next auction will be held May 21–22. Let me know if you are interested in participating.\n>\n> Sincerely,\n>\n> Justine Garcia, Faremount Antique Auctions",
+          "correct": "C",
+          "answer_text": "was impressed",
+          "dang_cau": "Thì & Bị động (Part 6)",
+          "explanation_md": "- **Dịch nghĩa:** Tôi đã rất ấn tượng trước chất lượng cao của những đoàn tàu cổ mà ông đã trưng bày.\n- **Giải thích:** Ngữ cảnh lá thư kể về sự kiện đầu tháng (`was`, `had on display`) nên dùng thì quá khứ đơn; phía sau có `by + tác nhân` và chủ ngữ `I` là người chịu tác động cảm xúc nên dùng bị động `was impressed by` (bị/được gây ấn tượng bởi).\n- **Loại trừ:** A (`impress`) sai thì và dạng chủ động; B (`impressed`) dạng chủ động quá khứ thiếu tân ngữ; D (`was impressing`) sai dạng tiếp diễn chủ động.\n- **Mẹo TOEIC:** Cấu trúc cố định `be impressed by/with sth` (ấn tượng với điều gì) xuất hiện rất thường xuyên ở Part 5–6.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2023_T05"
+        },
+        {
+          "local_num": 140,
+          "qid": "ETS23_T05_Q140",
+          "part": "Part 6",
+          "stem": "Chọn đáp án thích hợp điền vào chỗ trống [140].",
+          "options": {
+            "A": "basis",
+            "B": "marketplace",
+            "C": "foundation",
+            "D": "career"
+          },
+          "context_md": "### Questions 139–142 refer to the following letter.\n\n> January 17\n>\n> Kenji Davis\n> 26 Peartree Lane\n> Baltimore, MD 21205\n>\n> Dear Mr. Davis,\n>\n> It was a pleasure to talk with you at the Annual Model Train Show in Baltimore earlier this month.\n> I — [139] — by the high quality of the antique trains that you had on display.\n>\n> You mentioned that you might want to sell several sets of antique trains. Faremount Antique Auctions would be an ideal — [140] — for you. Twice a year we hold an online auction of antique toys that attracts bids from model train collectors from around the world. Our most recent auction was in November. — [141] —. I believe you will find that items in our auction sold for higher prices — [142] — similar items did at other sites.\n>\n> Our next auction will be held May 21–22. Let me know if you are interested in participating.\n>\n> Sincerely,\n>\n> Justine Garcia, Faremount Antique Auctions",
+          "correct": "B",
+          "answer_text": "marketplace",
+          "dang_cau": "Từ vựng (Danh từ - Part 6)",
+          "explanation_md": "- **Dịch nghĩa:** Faremount Antique Auctions sẽ là một nơi giao dịch lý tưởng cho ông.\n- **Giải thích:** Câu trước nhắc đến việc ông Davis muốn bán vài bộ tàu hỏa cổ (`sell several sets of antique trains`), câu sau giới thiệu các phiên đấu giá trực tuyến thu hút người sưu tầm. Danh từ `marketplace` (thị trường, nơi mua bán/giao dịch) phù hợp nhất về nghĩa.\n- **Loại trừ:** A (`basis`: nền tảng, cơ sở); C (`foundation`: quỹ, nền móng); D (`career`: sự nghiệp) đều không phù hợp với ngữ cảnh sàn đấu giá.\n- **Mẹo TOEIC:** Khi gặp câu từ vựng Part 6, luôn đọc câu liền trước và liền sau để nắm đúng ngữ cảnh mua bán/kinh doanh.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2023_T05"
+        },
+        {
+          "local_num": 141,
+          "qid": "ETS23_T05_Q141",
+          "part": "Part 6",
+          "stem": "Chọn đáp án thích hợp điền vào chỗ trống [141].",
+          "options": {
+            "A": "I encourage you to look online at the prices paid for items in that auction.",
+            "B": "Our auctions used to be held at a historic hotel called The Faremount Rose.",
+            "C": "Some of our customers are interested in antique metal banks from the 1800s.",
+            "D": "All participants in the online auction needed credentials to enter the site."
+          },
+          "context_md": "### Questions 139–142 refer to the following letter.\n\n> January 17\n>\n> Kenji Davis\n> 26 Peartree Lane\n> Baltimore, MD 21205\n>\n> Dear Mr. Davis,\n>\n> It was a pleasure to talk with you at the Annual Model Train Show in Baltimore earlier this month.\n> I — [139] — by the high quality of the antique trains that you had on display.\n>\n> You mentioned that you might want to sell several sets of antique trains. Faremount Antique Auctions would be an ideal — [140] — for you. Twice a year we hold an online auction of antique toys that attracts bids from model train collectors from around the world. Our most recent auction was in November. — [141] —. I believe you will find that items in our auction sold for higher prices — [142] — similar items did at other sites.\n>\n> Our next auction will be held May 21–22. Let me know if you are interested in participating.\n>\n> Sincerely,\n>\n> Justine Garcia, Faremount Antique Auctions",
+          "correct": "A",
+          "answer_text": "I encourage you to look online at the prices paid for items in that auction.",
+          "dang_cau": "Điền câu (Part 6)",
+          "explanation_md": "- **Dịch nghĩa:** Tôi khuyến khích ông hãy xem trực tuyến mức giá đã được trả cho các món đồ trong phiên đấu giá đó.\n- **Giải thích:** Câu trước nói về phiên đấu giá gần nhất vào tháng 11 (`Our most recent auction was in November`), câu sau tiếp nối rằng ông sẽ thấy các món đồ bán được giá cao hơn (`I believe you will find that items in our auction sold for higher prices...`). Phương án A tạo cầu nối logic bằng cụm `that auction` và hành động `look online at the prices`.\n- **Loại trừ:** B (nói về địa điểm khách sạn cũ), C (nói về khách hàng quan tâm ống tiết kiệm kim loại) và D (nói về thông tin đăng nhập) đều lạc mạch liên kết với câu trước và câu sau.\n- **Mẹo TOEIC:** Trong dạng điền câu Part 6, chú ý các từ quy chiếu (`that auction`) và từ lặp lại ý với câu liền sau (`prices`).",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2023_T05"
+        },
+        {
+          "local_num": 142,
+          "qid": "ETS23_T05_Q142",
+          "part": "Part 6",
+          "stem": "Chọn đáp án thích hợp điền vào chỗ trống [142].",
+          "options": {
+            "A": "although",
+            "B": "since",
+            "C": "nonetheless",
+            "D": "than"
+          },
+          "context_md": "### Questions 139–142 refer to the following letter.\n\n> January 17\n>\n> Kenji Davis\n> 26 Peartree Lane\n> Baltimore, MD 21205\n>\n> Dear Mr. Davis,\n>\n> It was a pleasure to talk with you at the Annual Model Train Show in Baltimore earlier this month.\n> I — [139] — by the high quality of the antique trains that you had on display.\n>\n> You mentioned that you might want to sell several sets of antique trains. Faremount Antique Auctions would be an ideal — [140] — for you. Twice a year we hold an online auction of antique toys that attracts bids from model train collectors from around the world. Our most recent auction was in November. — [141] —. I believe you will find that items in our auction sold for higher prices — [142] — similar items did at other sites.\n>\n> Our next auction will be held May 21–22. Let me know if you are interested in participating.\n>\n> Sincerely,\n>\n> Justine Garcia, Faremount Antique Auctions",
+          "correct": "D",
+          "answer_text": "than",
+          "dang_cau": "So sánh & Liên từ (Part 6)",
+          "explanation_md": "- **Dịch nghĩa:** Tôi tin ông sẽ nhận thấy các món đồ trong phiên đấu giá của chúng tôi bán được giá cao hơn so với các món tương tự trên những trang khác.\n- **Giải thích:** Phía trước có tính từ so sánh hơn `higher` (`higher prices`), phía sau là mệnh đề đối chiếu `similar items did at other sites`, nên cần `than` để hoàn chỉnh cấu trúc so sánh hơn `higher ... than`.\n- **Loại trừ:** A (`although`: mặc dù) và B (`since`: bởi vì/từ khi) sai quan hệ logic; C (`nonetheless`: tuy nhiên) là trạng từ liên kết, không nối hai vế so sánh.\n- **Mẹo TOEIC:** Thấy từ so sánh hơn (`higher`, `more`, `better`...) ở vế trước thì tìm ngay `than` nếu vế sau đưa ra đối tượng đối chiếu.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2023_T05"
+        },
+        {
+          "local_num": 143,
+          "qid": "ETS23_T05_Q143",
+          "part": "Part 6",
+          "stem": "Chọn đáp án thích hợp điền vào chỗ trống [143].",
+          "options": {
+            "A": "be hired",
+            "B": "be paid",
+            "C": "rest",
+            "D": "start"
+          },
+          "context_md": "### Questions 143–146 refer to the following memo.\n\n> To: All Personnel\n> From: Harkfield Capital\n> Subject: Half day\n> Date: November 10\n>\n> On Friday, November 19, beginning at 2:00 p.m., the parking garage will be power washed and the lines will be repainted. Before the workers can — [143] —, the garage needs to be empty. Therefore, all employees will receive a paid half day off from work. — [144] —. Those who begin at 9:00 a.m. will finish at 1:00 p.m. No lunch hours will be taken. Employees must — [145] — the garage immediately after completing their shifts.\n>\n> The garage will remain — [146] — all weekend. Employees who work on the weekend must park on the street or in a paid lot.\n>\n> We hope you will enjoy this extra time off.",
+          "correct": "D",
+          "answer_text": "start",
+          "dang_cau": "Từ vựng (Động từ - Part 6)",
+          "explanation_md": "- **Dịch nghĩa:** Trước khi công nhân có thể bắt đầu, nhà xe cần phải trống.\n- **Giải thích:** Câu đầu thông báo nhà xe sẽ được xịt rửa áp lực cao và sơn lại vạch kẻ từ 2 giờ chiều; do đó về mặt logic, trước khi công nhân có thể `start` (bắt đầu công việc), nhà xe phải được dọn trống.\n- **Loại trừ:** A (`be hired`: được thuê), B (`be paid`: được trả lương), C (`rest`: nghỉ ngơi) không hợp nghĩa với yêu cầu dọn trống nhà xe để thi công.\n- **Mẹo TOEIC:** Với câu từ vựng động từ theo sau trợ động từ khuyết thiếu (`can`), hãy kiểm tra tính hợp lý của hành động đối với chủ thể được nhắc ở câu đầu đoạn.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2023_T05"
+        },
+        {
+          "local_num": 144,
+          "qid": "ETS23_T05_Q144",
+          "part": "Part 6",
+          "stem": "Chọn đáp án thích hợp điền vào chỗ trống [144].",
+          "options": {
+            "A": "Employees who start work at 8:00 a.m. will leave at noon.",
+            "B": "Confidential material should be disposed of in a secure bin.",
+            "C": "Carpooling has become increasingly popular with employees.",
+            "D": "Managers must approve all overtime requests."
+          },
+          "context_md": "### Questions 143–146 refer to the following memo.\n\n> To: All Personnel\n> From: Harkfield Capital\n> Subject: Half day\n> Date: November 10\n>\n> On Friday, November 19, beginning at 2:00 p.m., the parking garage will be power washed and the lines will be repainted. Before the workers can — [143] —, the garage needs to be empty. Therefore, all employees will receive a paid half day off from work. — [144] —. Those who begin at 9:00 a.m. will finish at 1:00 p.m. No lunch hours will be taken. Employees must — [145] — the garage immediately after completing their shifts.\n>\n> The garage will remain — [146] — all weekend. Employees who work on the weekend must park on the street or in a paid lot.\n>\n> We hope you will enjoy this extra time off.",
+          "correct": "A",
+          "answer_text": "Employees who start work at 8:00 a.m. will leave at noon.",
+          "dang_cau": "Điền câu (Part 6)",
+          "explanation_md": "- **Dịch nghĩa:** Những nhân viên bắt đầu làm việc lúc 8 giờ sáng sẽ ra về vào buổi trưa.\n- **Giải thích:** Câu trước thông báo mọi nhân viên được nghỉ nửa ngày có lương, còn câu sau nêu chi tiết ca 9 giờ sáng (`Those who begin at 9:00 a.m. will finish at 1:00 p.m.`). Phương án A tạo cấu trúc song song hoàn hảo về giờ tan ca tương ứng cho nhóm làm từ 8 giờ sáng.\n- **Loại trừ:** B (hủy tài liệu mật), C (đi chung xe) và D (duyệt làm thêm giờ) đều không liên quan đến lịch nghỉ nửa ngày của nhân viên.\n- **Mẹo TOEIC:** Quan sát cấu trúc song song (`Employees who start...` / `Those who begin...`) ở câu liền kề là dấu hiệu nhận diện rất mạnh ở Part 6.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2023_T05"
+        },
+        {
+          "local_num": 145,
+          "qid": "ETS23_T05_Q145",
+          "part": "Part 6",
+          "stem": "Chọn đáp án thích hợp điền vào chỗ trống [145].",
+          "options": {
+            "A": "vacates",
+            "B": "vacate",
+            "C": "vacated",
+            "D": "be vacated"
+          },
+          "context_md": "### Questions 143–146 refer to the following memo.\n\n> To: All Personnel\n> From: Harkfield Capital\n> Subject: Half day\n> Date: November 10\n>\n> On Friday, November 19, beginning at 2:00 p.m., the parking garage will be power washed and the lines will be repainted. Before the workers can — [143] —, the garage needs to be empty. Therefore, all employees will receive a paid half day off from work. — [144] —. Those who begin at 9:00 a.m. will finish at 1:00 p.m. No lunch hours will be taken. Employees must — [145] — the garage immediately after completing their shifts.\n>\n> The garage will remain — [146] — all weekend. Employees who work on the weekend must park on the street or in a paid lot.\n>\n> We hope you will enjoy this extra time off.",
+          "correct": "B",
+          "answer_text": "vacate",
+          "dang_cau": "Động từ khuyết thiếu & Thể chủ động (Part 6)",
+          "explanation_md": "- **Dịch nghĩa:** Nhân viên phải rời khỏi nhà xe ngay sau khi hoàn thành ca làm việc.\n- **Giải thích:** Sau động từ khuyết thiếu `must` cần một động từ nguyên mẫu không `to`. Chủ ngữ `Employees` thực hiện hành động và phía sau có tân ngữ trực tiếp `the garage`, nên dùng dạng chủ động nguyên mẫu `vacate` (rời khỏi, làm trống).\n- **Loại trừ:** A (`vacates`) chia ngôi số ít sai sau `must`; C (`vacated`) sai dạng quá khứ/phân từ; D (`be vacated`) sai thể bị động vì chủ ngữ là người và có tân ngữ `the garage`.\n- **Mẹo TOEIC:** Sau `must / can / should / will` luôn là `V-inf` (chủ động) hoặc `be + V3/ed` (bị động); thấy tân ngữ ngay sau chỗ trống thì ưu tiên dạng chủ động.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2023_T05"
+        },
+        {
+          "local_num": 146,
+          "qid": "ETS23_T05_Q146",
+          "part": "Part 6",
+          "stem": "Chọn đáp án thích hợp điền vào chỗ trống [146].",
+          "options": {
+            "A": "underground",
+            "B": "exact",
+            "C": "spacious",
+            "D": "closed"
+          },
+          "context_md": "### Questions 143–146 refer to the following memo.\n\n> To: All Personnel\n> From: Harkfield Capital\n> Subject: Half day\n> Date: November 10\n>\n> On Friday, November 19, beginning at 2:00 p.m., the parking garage will be power washed and the lines will be repainted. Before the workers can — [143] —, the garage needs to be empty. Therefore, all employees will receive a paid half day off from work. — [144] —. Those who begin at 9:00 a.m. will finish at 1:00 p.m. No lunch hours will be taken. Employees must — [145] — the garage immediately after completing their shifts.\n>\n> The garage will remain — [146] — all weekend. Employees who work on the weekend must park on the street or in a paid lot.\n>\n> We hope you will enjoy this extra time off.",
+          "correct": "D",
+          "answer_text": "closed",
+          "dang_cau": "Từ vựng (Tính từ - Part 6)",
+          "explanation_md": "- **Dịch nghĩa:** Nhà xe sẽ vẫn đóng cửa suốt cuối tuần.\n- **Giải thích:** Câu ngay sau cho biết nhân viên làm việc cuối tuần phải đỗ xe ngoài đường hoặc ở bãi thu phí (`must park on the street or in a paid lot`), chứng tỏ nhà xe không sử dụng được tức là vẫn `closed` (đóng cửa).\n- **Loại trừ:** A (`underground`: dưới lòng đất), B (`exact`: chính xác), C (`spacious`: rộng rãi) không giải thích cho việc nhân viên phải ra ngoài đỗ xe.\n- **Mẹo TOEIC:** Với dạng `remain + adj`, đọc câu giải thích hệ quả ngay phía sau để suy ra trạng thái chính xác.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2023_T05"
+        }
+      ]
+    },
+    {
+      "title": "Part 7 — Reading Comprehension (Đọc hiểu) (Câu 147–200)",
+      "part_hint": "Part 7",
+      "questions": [
+        {
+          "local_num": 153,
+          "qid": "ETS23_T05_Q153",
+          "part": "Part 7",
+          "stem": "What is the purpose of the e-mail?",
+          "options": {
+            "A": "To advertise a job opening",
+            "B": "To change the time of a virtual meeting",
+            "C": "To offer a job to a candidate",
+            "D": "To schedule an interview"
+          },
+          "context_md": "### Questions 153–154 refer to the following e-mail.\n\n| | |\n| :--- | :--- |\n| **To:** | Demetri Owens |\n| **Cc:** | Theodore Scott, Halina Kibera |\n| **From:** | Janice Kovack |\n| **Date:** | January 10 |\n| **Subject:** | Next interview |\n\nDear Mr. Owens,\n\nIt was great to speak to you about the security systems manager position. I am pleased to report that I would like you to move on to the next level of interviews. You will speak with the director of security, Mr. Scott, and his assistant, Ms. Kibera.\n\nI will send another e-mail before the meeting with instructions on how to join the virtual conference call.\n\nMeeting date/time: January 12 at 2:30 P.M. Eastern Standard Time\n\nPlease confirm that you can make the conference call.\n\nSincerely,\n\nJ. Kovack\nHuman Relations Agent",
+          "correct": "D",
+          "answer_text": "To schedule an interview",
+          "dang_cau": "Câu hỏi mục đích",
+          "explanation_md": "- **Dịch nghĩa:** Mục đích của e-mail là gì? (A) Để quảng cáo một vị trí tuyển dụng (B) Để thay đổi thời gian của một cuộc họp trực tuyến (C) Để mời nhận việc cho một ứng viên (D) Để sắp xếp lịch một buổi phỏng vấn\n- **Giải thích:** Người gửi thông báo ứng viên được bước vào vòng phỏng vấn tiếp theo, nêu rõ ngày giờ họp (`January 12 at 2:30 P.M. Eastern Standard Time`) và đề nghị xác nhận tham gia cuộc gọi hội nghị.\n- **Loại trừ:** (A) không phải tin đăng tuyển vì hai bên đã trao đổi trước đó; (B) không đề cập việc đổi giờ họp; (C) mới chỉ mời phỏng vấn vòng tiếp theo, chưa phải mời nhận việc.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2023_T05"
+        },
+        {
+          "local_num": 154,
+          "qid": "ETS23_T05_Q154",
+          "part": "Part 7",
+          "stem": "Who is Mr. Scott?",
+          "options": {
+            "A": "An agent in the human relations department",
+            "B": "The head of security",
+            "C": "An applicant for a job in the security systems department",
+            "D": "Ms. Kibera's personal assistant"
+          },
+          "context_md": "### Questions 153–154 refer to the following e-mail.\n\n| | |\n| :--- | :--- |\n| **To:** | Demetri Owens |\n| **Cc:** | Theodore Scott, Halina Kibera |\n| **From:** | Janice Kovack |\n| **Date:** | January 10 |\n| **Subject:** | Next interview |\n\nDear Mr. Owens,\n\nIt was great to speak to you about the security systems manager position. I am pleased to report that I would like you to move on to the next level of interviews. You will speak with the director of security, Mr. Scott, and his assistant, Ms. Kibera.\n\nI will send another e-mail before the meeting with instructions on how to join the virtual conference call.\n\nMeeting date/time: January 12 at 2:30 P.M. Eastern Standard Time\n\nPlease confirm that you can make the conference call.\n\nSincerely,\n\nJ. Kovack\nHuman Relations Agent",
+          "correct": "B",
+          "answer_text": "The head of security",
+          "dang_cau": "Câu hỏi chi tiết",
+          "explanation_md": "- **Dịch nghĩa:** Ông Scott là ai? (A) Một nhân viên ở phòng nhân sự (B) Người đứng đầu bộ phận an ninh (C) Một ứng viên cho công việc ở phòng hệ thống an ninh (D) Trợ lý riêng của cô Kibera\n- **Giải thích:** Trong đoạn đầu của e-mail có ghi rõ `the director of security, Mr. Scott` (giám đốc/người đứng đầu bộ phận an ninh), tương ứng với `The head of security`.\n- **Loại trừ:** (A) mô tả người gửi e-mail là J. Kovack (`Human Relations Agent`); (C) mô tả người nhận e-mail là ông Owens; (D) ngược vai trò vì cô Kibera mới là trợ lý của ông Scott (`his assistant, Ms. Kibera`).",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2023_T05"
+        },
+        {
+          "local_num": 155,
+          "qid": "ETS23_T05_Q155",
+          "part": "Part 7",
+          "stem": "What is the purpose of the e-mail?",
+          "options": {
+            "A": "To coordinate speakers",
+            "B": "To collect more statistics",
+            "C": "To get assistance with graphics",
+            "D": "To argue against some evidence"
+          },
+          "context_md": "### Questions 155–157 refer to the following e-mail.\n\n| | |\n| :--- | :--- |\n| **To:** | board@sunnervalleyalliance.org |\n| **From:** | kathleen.huff@sunnervalleyalliance.org |\n| **Date:** | Tuesday, August 17 |\n| **Subject:** | Sunner Planning Commission meeting |\n\nDear Board Members,\n\nI am preparing to speak at the upcoming Sunner Planning Commission meeting and will be creating a slideshow to accompany my presentation. I have some great data to reinforce my points, but I think it will be easier for people to understand if the information is presented visually. Is anybody interested in helping me develop the visual component of my presentation? Some pie charts and diagrams would make a big impact in the slideshow.\n\nThe goal is to present the advantages and disadvantages of the three proposals for using the Holt property in northeast Sunner Valley. I am hoping that the commission accepts Ken Jansen's offer to buy the property, which is next to his land. He would expand his orchard and this would help maintain the rural nature of northern Sunner Valley.\n\nThe speaker sign-up guidelines state that I will need to submit my presentation materials before the agenda gets posted online, but they do not specify when this will happen. I will call today to find out more details.\n\nKathleen Huff",
+          "correct": "C",
+          "answer_text": "To get assistance with graphics",
+          "dang_cau": "Câu hỏi mục đích",
+          "explanation_md": "- **Dịch nghĩa:** Mục đích của e-mail là gì? (A) Để điều phối các diễn giả (B) Để thu thập thêm số liệu thống kê (C) Để tìm sự hỗ trợ về mặt đồ họa/hình ảnh (D) Để phản bác một số bằng chứng\n- **Giải thích:** Ở đoạn 1, cô Huff viết `Is anybody interested in helping me develop the visual component of my presentation? Some pie charts and diagrams would make a big impact in the slideshow.` (nhờ hỗ trợ làm biểu đồ tròn và sơ đồ cho phần trình chiếu).\n- **Loại trừ:** (A) không nhắc tới việc sắp xếp các diễn giả khác; (B) cô ấy đã có sẵn dữ liệu (`I have some great data`); (D) không nhằm phản bác bằng chứng mà trình bày ưu nhược điểm của 3 đề xuất.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2023_T05"
+        },
+        {
+          "local_num": 156,
+          "qid": "ETS23_T05_Q156",
+          "part": "Part 7",
+          "stem": "What does Ms. Huff hope the planning commission will do?",
+          "options": {
+            "A": "Decline a proposal",
+            "B": "Tighten a restriction",
+            "C": "Preserve rural land",
+            "D": "Restore some waterways"
+          },
+          "context_md": "### Questions 155–157 refer to the following e-mail.\n\n| | |\n| :--- | :--- |\n| **To:** | board@sunnervalleyalliance.org |\n| **From:** | kathleen.huff@sunnervalleyalliance.org |\n| **Date:** | Tuesday, August 17 |\n| **Subject:** | Sunner Planning Commission meeting |\n\nDear Board Members,\n\nI am preparing to speak at the upcoming Sunner Planning Commission meeting and will be creating a slideshow to accompany my presentation. I have some great data to reinforce my points, but I think it will be easier for people to understand if the information is presented visually. Is anybody interested in helping me develop the visual component of my presentation? Some pie charts and diagrams would make a big impact in the slideshow.\n\nThe goal is to present the advantages and disadvantages of the three proposals for using the Holt property in northeast Sunner Valley. I am hoping that the commission accepts Ken Jansen's offer to buy the property, which is next to his land. He would expand his orchard and this would help maintain the rural nature of northern Sunner Valley.\n\nThe speaker sign-up guidelines state that I will need to submit my presentation materials before the agenda gets posted online, but they do not specify when this will happen. I will call today to find out more details.\n\nKathleen Huff",
+          "correct": "C",
+          "answer_text": "Preserve rural land",
+          "dang_cau": "Câu hỏi chi tiết",
+          "explanation_md": "- **Dịch nghĩa:** Cô Huff hy vọng ủy ban quy hoạch sẽ làm gì? (A) Từ chối một đề xuất (B) Siết chặt một quy định hạn chế (C) Bảo tồn/giữ gìn vùng đất nông thôn (D) Khôi phục một số tuyến đường thủy\n- **Giải thích:** Ở đoạn 2, cô Huff mong ủy ban chấp nhận đề nghị mua đất của Ken Jansen để mở rộng vườn cây ăn quả, và điều này `would help maintain the rural nature of northern Sunner Valley` (giúp duy trì nét nông thôn của vùng bắc Sunner Valley), đồng nghĩa với `Preserve rural land`.\n- **Loại trừ:** (A) cô ấy mong ủy ban chấp nhận (`accepts`), không phải từ chối đề xuất của Ken Jansen; (B) và (D) không được đề cập trong bài đọc.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2023_T05"
+        },
+        {
+          "local_num": 157,
+          "qid": "ETS23_T05_Q157",
+          "part": "Part 7",
+          "stem": "What will Ms. Huff confirm?",
+          "options": {
+            "A": "The boundaries of a property",
+            "B": "The deadline for submissions",
+            "C": "The allowed length of a presentation",
+            "D": "The regulations for new businesses"
+          },
+          "context_md": "### Questions 155–157 refer to the following e-mail.\n\n| | |\n| :--- | :--- |\n| **To:** | board@sunnervalleyalliance.org |\n| **From:** | kathleen.huff@sunnervalleyalliance.org |\n| **Date:** | Tuesday, August 17 |\n| **Subject:** | Sunner Planning Commission meeting |\n\nDear Board Members,\n\nI am preparing to speak at the upcoming Sunner Planning Commission meeting and will be creating a slideshow to accompany my presentation. I have some great data to reinforce my points, but I think it will be easier for people to understand if the information is presented visually. Is anybody interested in helping me develop the visual component of my presentation? Some pie charts and diagrams would make a big impact in the slideshow.\n\nThe goal is to present the advantages and disadvantages of the three proposals for using the Holt property in northeast Sunner Valley. I am hoping that the commission accepts Ken Jansen's offer to buy the property, which is next to his land. He would expand his orchard and this would help maintain the rural nature of northern Sunner Valley.\n\nThe speaker sign-up guidelines state that I will need to submit my presentation materials before the agenda gets posted online, but they do not specify when this will happen. I will call today to find out more details.\n\nKathleen Huff",
+          "correct": "B",
+          "answer_text": "The deadline for submissions",
+          "dang_cau": "Câu hỏi chi tiết",
+          "explanation_md": "- **Dịch nghĩa:** Cô Huff sẽ xác nhận thông tin gì? (A) Ranh giới của một khu đất (B) Hạn chót nộp tài liệu (C) Thời lượng cho phép của bài thuyết trình (D) Quy định dành cho doanh nghiệp mới\n- **Giải thích:** Ở đoạn 3, cô ấy cho biết cần nộp tài liệu thuyết trình trước khi chương trình nghị sự được đăng trực tuyến nhưng hướng dẫn không nói rõ thời điểm nào (`they do not specify when this will happen`), nên cô ấy sẽ gọi điện hôm nay để hỏi chi tiết về hạn nộp.\n- **Loại trừ:** (A), (C) và (D) đều không được nhắc tới trong đoạn cuối khi cô ấy nói về việc gọi điện xác minh thông tin.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2023_T05"
+        },
+        {
+          "local_num": 158,
+          "qid": "ETS23_T05_Q158",
+          "part": "Part 7",
+          "stem": "For what type of work was the estimate created?",
+          "options": {
+            "A": "Painting a house",
+            "B": "Paving a driveway",
+            "C": "Building a stone fence",
+            "D": "Creating an outdoor patio"
+          },
+          "context_md": "### Questions 158–160 refer to the following estimate.\n\n**Waypave Hardscapes**\nThe Finest in Residential Driveways, Walls, and Patios\n\nESTIMATE: #20987\nDATE: 09/28\nTOTAL AMOUNT: $4,000\n\n**PREPARED FOR**\nLurene Toyo\n23000 S Henry Street\nFairville, GA 30013\n\n**JOB DESCRIPTION**\nRemove grass and old concrete patio behind the house. Lay a cement foundation for the new patio. Install Tropical Sunset tiles per client's approved plan.\n\n| MATERIALS | RATE | QUANTITY | AMOUNT |\n| :--- | :--- | :--- | :--- |\n| Cement | $50 per bag | 5 | $250 |\n| Tropical Sunset tiles | $3 each | 500 | $1,500 |\n| Delivery of materials | | | $350 |\n| Disposal of debris | | | $150 |\n| Labor | | | $1,750 |\n| **TOTAL** | | | **$4,000** |\n\n**TERMS**\n$2,000 due upon signing of contract\n$2,000 due upon completion of project\nPayable by credit card, check, or bank transfer\n\nThis estimate serves as your contract. Please sign and return this document to estimates@waypavehardscapes.com.",
+          "correct": "D",
+          "answer_text": "Creating an outdoor patio",
+          "dang_cau": "Câu hỏi chi tiết",
+          "explanation_md": "- **Dịch nghĩa:** Bản báo giá này được lập cho loại công việc nào? (A) Sơn một ngôi nhà (B) Lát đường lái xe vào nhà (C) Xây tường rào đá (D) Làm một sân hiên ngoài trời\n- **Giải thích:** Mục `JOB DESCRIPTION` nêu rõ công việc là dỡ bỏ cỏ và sân bê tông cũ phía sau nhà, đổ nền xi măng cho sân hiên mới (`new patio`) và lát gạch Tropical Sunset.\n- **Loại trừ:** (A) không nhắc tới sơn nhà; (B) và (C) tuy có trong khẩu hiệu của công ty (`Driveways, Walls, and Patios`) nhưng hạng mục thi công thực tế của báo giá này là làm sân hiên (`patio`).",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2023_T05"
+        },
+        {
+          "local_num": 159,
+          "qid": "ETS23_T05_Q159",
+          "part": "Part 7",
+          "stem": "What most likely happened before Waypave provided the estimate?",
+          "options": {
+            "A": "A design proposal was accepted.",
+            "B": "An old patio was removed.",
+            "C": "A discount was offered.",
+            "D": "Dirt and debris were removed from a yard."
+          },
+          "context_md": "### Questions 158–160 refer to the following estimate.\n\n**Waypave Hardscapes**\nThe Finest in Residential Driveways, Walls, and Patios\n\nESTIMATE: #20987\nDATE: 09/28\nTOTAL AMOUNT: $4,000\n\n**PREPARED FOR**\nLurene Toyo\n23000 S Henry Street\nFairville, GA 30013\n\n**JOB DESCRIPTION**\nRemove grass and old concrete patio behind the house. Lay a cement foundation for the new patio. Install Tropical Sunset tiles per client's approved plan.\n\n| MATERIALS | RATE | QUANTITY | AMOUNT |\n| :--- | :--- | :--- | :--- |\n| Cement | $50 per bag | 5 | $250 |\n| Tropical Sunset tiles | $3 each | 500 | $1,500 |\n| Delivery of materials | | | $350 |\n| Disposal of debris | | | $150 |\n| Labor | | | $1,750 |\n| **TOTAL** | | | **$4,000** |\n\n**TERMS**\n$2,000 due upon signing of contract\n$2,000 due upon completion of project\nPayable by credit card, check, or bank transfer\n\nThis estimate serves as your contract. Please sign and return this document to estimates@waypavehardscapes.com.",
+          "correct": "A",
+          "answer_text": "A design proposal was accepted.",
+          "dang_cau": "Câu hỏi suy luận",
+          "explanation_md": "- **Dịch nghĩa:** Điều gì nhiều khả năng đã xảy ra trước khi Waypave cung cấp bản báo giá này? (A) Một phương án thiết kế đã được chấp thuận. (B) Một sân hiên cũ đã được dỡ bỏ. (C) Một khoản giảm giá đã được đề xuất. (D) Đất và mảnh vụn đã được dọn khỏi sân.\n- **Giải thích:** Trong mục `JOB DESCRIPTION` có cụm `per client's approved plan` (theo bản kế hoạch/thiết kế đã được khách hàng phê duyệt), cho thấy phương án thiết kế đã được thống nhất trước khi lập báo giá.\n- **Loại trừ:** (B) và (D) là những công việc sắp làm nằm trong nội dung báo giá (`Remove grass and old concrete patio`, `Disposal of debris`), chưa diễn ra trước đó; (C) không đề cập đến giảm giá.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2023_T05"
+        },
+        {
+          "local_num": 160,
+          "qid": "ETS23_T05_Q160",
+          "part": "Part 7",
+          "stem": "How much will Ms. Toyo owe when she signs the contract?",
+          "options": {
+            "A": "$1,500",
+            "B": "$1,750",
+            "C": "$2,000",
+            "D": "$4,000"
+          },
+          "context_md": "### Questions 158–160 refer to the following estimate.\n\n**Waypave Hardscapes**\nThe Finest in Residential Driveways, Walls, and Patios\n\nESTIMATE: #20987\nDATE: 09/28\nTOTAL AMOUNT: $4,000\n\n**PREPARED FOR**\nLurene Toyo\n23000 S Henry Street\nFairville, GA 30013\n\n**JOB DESCRIPTION**\nRemove grass and old concrete patio behind the house. Lay a cement foundation for the new patio. Install Tropical Sunset tiles per client's approved plan.\n\n| MATERIALS | RATE | QUANTITY | AMOUNT |\n| :--- | :--- | :--- | :--- |\n| Cement | $50 per bag | 5 | $250 |\n| Tropical Sunset tiles | $3 each | 500 | $1,500 |\n| Delivery of materials | | | $350 |\n| Disposal of debris | | | $150 |\n| Labor | | | $1,750 |\n| **TOTAL** | | | **$4,000** |\n\n**TERMS**\n$2,000 due upon signing of contract\n$2,000 due upon completion of project\nPayable by credit card, check, or bank transfer\n\nThis estimate serves as your contract. Please sign and return this document to estimates@waypavehardscapes.com.",
+          "correct": "C",
+          "answer_text": "$2,000",
+          "dang_cau": "Câu hỏi chi tiết",
+          "explanation_md": "- **Dịch nghĩa:** Bà Toyo sẽ phải trả bao nhiêu tiền khi ký hợp đồng? (A) 1.500 đô-la (B) 1.750 đô-la (C) 2.000 đô-la (D) 4.000 đô-la\n- **Giải thích:** Mục `TERMS` ghi rõ `$2,000 due upon signing of contract` (thanh toán 2.000 đô-la ngay khi ký hợp đồng).\n- **Loại trừ:** (A) là tiền gạch Tropical Sunset tiles (`$1,500`); (B) là chi phí nhân công (`$1,750`); (D) là tổng giá trị toàn bộ hợp đồng (`$4,000`).",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2023_T05"
+        },
+        {
+          "local_num": 161,
+          "qid": "ETS23_T05_Q161",
+          "part": "Part 7",
+          "stem": "Why did Ms. Tran contact Shoppe des Jeans Customer Care?",
+          "options": {
+            "A": "She received jeans that were the wrong color.",
+            "B": "Her jeans ruined her light-colored clothing.",
+            "C": "She was unhappy with the style of her jeans.",
+            "D": "Her jeans stained an item of furniture."
+          },
+          "context_md": "### Questions 161–163 refer to the following e-mail.\n\n| | |\n|---|---|\n| **To:** | Quynh La Tran `<tqla@tevanto.vn>` |\n| **From:** | Customercare@shoppedesjeans.fr |\n| **Date:** | September 22 |\n| **Re:** | Order #93887 |\n\nDear Ms. Tran:\n\nThank you for contacting Shoppe des Jeans Customer Care about order #93887. I am sorry you are not happy with your purchase. — [1] —. The product you ordered, Women's Stretch Jeans size 36 in midnight blue, is one of our best-selling women's styles. In order to get the dark blue color that makes these jeans such a standout, the fabric is dyed twice to deepen the color of the denim. — [2] —. The item's label clearly states that some dye may rub off on light-colored fabric or upholstery until the product has been washed several times. — [3] —. It also suggests washing the jeans with dark colors only, as the dye may run in the wash.\n\nIt is unfortunate that you did not see these warnings and that your sofa has become discolored as a result. — [4] —. Our goal at Shoppe des Jeans is 100% customer satisfaction with every purchase. This kind of situation, however, is not covered under our customer service guarantee, since the issue with the dye is addressed on the product's label. I suggest you try treating the sofa with baking soda, followed by upholstery cleaner.\n\nRegards,\n\nBertine Olivier\nCustomer Care Representative, Shoppe des Jeans",
+          "correct": "D",
+          "answer_text": "Her jeans stained an item of furniture.",
+          "dang_cau": "Câu hỏi chi tiết (Lý do)",
+          "explanation_md": "- **Dịch nghĩa:** Tại sao bà Tran lại liên hệ với Bộ phận Chăm sóc Khách hàng của Shoppe des Jeans? (A) Bà ấy nhận được quần jeans sai màu. / (B) Quần jeans của bà ấy làm hỏng quần áo sáng màu. / (C) Bà ấy không hài lòng với kiểu dáng quần jeans. / (D) Quần jeans của bà ấy làm ố màu một món đồ nội thất.\n- **Giải thích:** Đoạn 2 nêu rõ chiếc ghế sofa của bà Tran bị đổi màu (discolored) do thuốc nhuộm từ quần jeans phai ra; sofa chính là một món đồ nội thất (an item of furniture).\n- **Loại trừ:** (A) không hề nhắc đến giao nhầm màu; (B) đồ bị ảnh hưởng là ghế sofa chứ không phải quần áo; (C) không nhắc việc chê kiểu dáng.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2023_T05"
+        },
+        {
+          "local_num": 162,
+          "qid": "ETS23_T05_Q162",
+          "part": "Part 7",
+          "stem": "How does Ms. Olivier help Ms. Tran?",
+          "options": {
+            "A": "By sending a new pair of jeans",
+            "B": "By offering a full refund",
+            "C": "By offering a discount on future orders",
+            "D": "By suggesting a way to fix a problem"
+          },
+          "context_md": "### Questions 161–163 refer to the following e-mail.\n\n| | |\n|---|---|\n| **To:** | Quynh La Tran `<tqla@tevanto.vn>` |\n| **From:** | Customercare@shoppedesjeans.fr |\n| **Date:** | September 22 |\n| **Re:** | Order #93887 |\n\nDear Ms. Tran:\n\nThank you for contacting Shoppe des Jeans Customer Care about order #93887. I am sorry you are not happy with your purchase. — [1] —. The product you ordered, Women's Stretch Jeans size 36 in midnight blue, is one of our best-selling women's styles. In order to get the dark blue color that makes these jeans such a standout, the fabric is dyed twice to deepen the color of the denim. — [2] —. The item's label clearly states that some dye may rub off on light-colored fabric or upholstery until the product has been washed several times. — [3] —. It also suggests washing the jeans with dark colors only, as the dye may run in the wash.\n\nIt is unfortunate that you did not see these warnings and that your sofa has become discolored as a result. — [4] —. Our goal at Shoppe des Jeans is 100% customer satisfaction with every purchase. This kind of situation, however, is not covered under our customer service guarantee, since the issue with the dye is addressed on the product's label. I suggest you try treating the sofa with baking soda, followed by upholstery cleaner.\n\nRegards,\n\nBertine Olivier\nCustomer Care Representative, Shoppe des Jeans",
+          "correct": "D",
+          "answer_text": "By suggesting a way to fix a problem",
+          "dang_cau": "Câu hỏi chi tiết (Phương thức)",
+          "explanation_md": "- **Dịch nghĩa:** Bà Olivier giúp bà Tran bằng cách nào? (A) Gửi một chiếc quần jeans mới / (B) Hoàn tiền toàn bộ / (C) Tặng mã giảm giá cho các đơn hàng sau / (D) Gợi ý một cách để khắc phục vấn đề\n- **Giải thích:** Cuối đoạn 2, bà Olivier từ chối bảo hành nhưng gợi ý bà Tran xử lý vết ố trên ghế sofa bằng baking soda rồi dùng dung dịch vệ sinh bọc nệm.\n- **Loại trừ:** (A), (B) và (C) đều sai vì thư khẳng định trường hợp này không nằm trong chính sách bảo đảm dịch vụ khách hàng và không đề cập đến đổi hàng, hoàn tiền hay giảm giá.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2023_T05"
+        },
+        {
+          "local_num": 163,
+          "qid": "ETS23_T05_Q163",
+          "part": "Part 7",
+          "stem": "In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong?\n\n\"Each pair of jeans comes with a large label displaying the care instructions.\"",
+          "options": {
+            "A": "[1]",
+            "B": "[2]",
+            "C": "[3]",
+            "D": "[4]"
+          },
+          "context_md": "### Questions 161–163 refer to the following e-mail.\n\n| | |\n|---|---|\n| **To:** | Quynh La Tran `<tqla@tevanto.vn>` |\n| **From:** | Customercare@shoppedesjeans.fr |\n| **Date:** | September 22 |\n| **Re:** | Order #93887 |\n\nDear Ms. Tran:\n\nThank you for contacting Shoppe des Jeans Customer Care about order #93887. I am sorry you are not happy with your purchase. — [1] —. The product you ordered, Women's Stretch Jeans size 36 in midnight blue, is one of our best-selling women's styles. In order to get the dark blue color that makes these jeans such a standout, the fabric is dyed twice to deepen the color of the denim. — [2] —. The item's label clearly states that some dye may rub off on light-colored fabric or upholstery until the product has been washed several times. — [3] —. It also suggests washing the jeans with dark colors only, as the dye may run in the wash.\n\nIt is unfortunate that you did not see these warnings and that your sofa has become discolored as a result. — [4] —. Our goal at Shoppe des Jeans is 100% customer satisfaction with every purchase. This kind of situation, however, is not covered under our customer service guarantee, since the issue with the dye is addressed on the product's label. I suggest you try treating the sofa with baking soda, followed by upholstery cleaner.\n\nRegards,\n\nBertine Olivier\nCustomer Care Representative, Shoppe des Jeans",
+          "correct": "B",
+          "answer_text": "[2]",
+          "dang_cau": "Điền câu vào vị trí thích hợp",
+          "explanation_md": "- **Dịch nghĩa:** Câu sau phù hợp nhất ở vị trí nào trong [1], [2], [3], [4]? \"Mỗi chiếc quần jeans đều đi kèm một nhãn lớn hiển thị hướng dẫn bảo quản.\"\n- **Giải thích:** Vị trí [2] đứng ngay sau phần giải thích vải được nhuộm hai lần và ngay trước câu nói rằng nhãn sản phẩm (The item's label) ghi rõ thuốc nhuộm có thể phai ra vải sáng màu. Cụm \"a large label\" tạo mạch dẫn trực tiếp sang \"The item's label\".\n- **Loại trừ:** [1] quá sớm vì chưa giới thiệu sản phẩm và thuốc nhuộm; [3] tách rời hai ý nói về nội dung ghi trên nhãn; [4] thuộc đoạn nói về hậu quả trên ghế sofa và chính sách bảo hành nên không hợp mạch.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2023_T05"
+        },
+        {
+          "local_num": 164,
+          "qid": "ETS23_T05_Q164",
+          "part": "Part 7",
+          "stem": "What is indicated about the new property?",
+          "options": {
+            "A": "It will contain movie theaters.",
+            "B": "It will offer private residences.",
+            "C": "Ground-floor units cost more than upper-level units.",
+            "D": "Parking is included for free with all spaces."
+          },
+          "context_md": "### Questions 164–167 refer to the following brochure.\n\n#### Lado Shopping Center\n\nRebbly Development is pleased to announce the approval of a new project, the Lado Shopping Center in Springfield. This rapidly expanding city is conveniently located near the capital, and Lado Shopping Center is set to deliver an excellent shopping experience for all. We expect to finish construction next year.\n\n**Property Highlights**\n- 150,000 square feet of retail and office space\n- $25 per square foot (ground floor)\n- $20 per square foot (upper floors)\n- Space available for lease or rent\n- Space can be custom-built in consultation with Rebbly Development\n\n**Area Attractions**\n- Located near the aquarium, several parks, and the river\n- Two major access roads: Hemley Boulevard and Route 82, with additional connection to Highway 35 to be completed in five years\n- 4,000 new homes to be built in Springfield within three years\n- Nearby parking structure with ports for electric vehicles to be completed within two years\n- Movie theaters, amusement park, and other attractions nearby",
+          "correct": "C",
+          "answer_text": "Ground-floor units cost more than upper-level units.",
+          "dang_cau": "Câu hỏi thông tin chi tiết",
+          "explanation_md": "- **Dịch nghĩa:** Điều gì được nêu ra về bất động sản mới? (A) Nó sẽ có rạp chiếu phim bên trong. / (B) Nó sẽ cung cấp nhà ở tư nhân. / (C) Các mặt bằng tầng trệt có giá cao hơn các mặt bằng tầng trên. / (D) Đỗ xe miễn phí kèm theo tất cả các mặt bằng.\n- **Giải thích:** Mục Property Highlights ghi rõ giá thuê tầng trệt là 25 đô-la/foot vuông, cao hơn giá tầng trên là 20 đô-la/foot vuông.\n- **Loại trừ:** (A) rạp chiếu phim ở gần đó (nearby) chứ không nằm bên trong; (B) bất động sản này chỉ có mặt bằng bán lẻ và văn phòng, còn 4.000 căn nhà là ở thành phố Springfield; (D) không đề cập đỗ xe miễn phí.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2023_T05"
+        },
+        {
+          "local_num": 165,
+          "qid": "ETS23_T05_Q165",
+          "part": "Part 7",
+          "stem": "The word \"deliver\" in paragraph 1, line 3, is closest in meaning to",
+          "options": {
+            "A": "carry",
+            "B": "provide",
+            "C": "send",
+            "D": "purchase"
+          },
+          "context_md": "### Questions 164–167 refer to the following brochure.\n\n#### Lado Shopping Center\n\nRebbly Development is pleased to announce the approval of a new project, the Lado Shopping Center in Springfield. This rapidly expanding city is conveniently located near the capital, and Lado Shopping Center is set to deliver an excellent shopping experience for all. We expect to finish construction next year.\n\n**Property Highlights**\n- 150,000 square feet of retail and office space\n- $25 per square foot (ground floor)\n- $20 per square foot (upper floors)\n- Space available for lease or rent\n- Space can be custom-built in consultation with Rebbly Development\n\n**Area Attractions**\n- Located near the aquarium, several parks, and the river\n- Two major access roads: Hemley Boulevard and Route 82, with additional connection to Highway 35 to be completed in five years\n- 4,000 new homes to be built in Springfield within three years\n- Nearby parking structure with ports for electric vehicles to be completed within two years\n- Movie theaters, amusement park, and other attractions nearby",
+          "correct": "B",
+          "answer_text": "provide",
+          "dang_cau": "Từ đồng nghĩa trong ngữ cảnh",
+          "explanation_md": "- **Dịch nghĩa:** Từ \"deliver\" ở đoạn 1, dòng 3 có nghĩa gần nhất với: (A) mang vác / (B) cung cấp, mang lại / (C) gửi đi / (D) mua\n- **Giải thích:** Trong ngữ cảnh \"deliver an excellent shopping experience\", động từ \"deliver\" mang nghĩa cung cấp/mang lại một trải nghiệm mua sắm tuyệt vời, đồng nghĩa với \"provide\".\n- **Loại trừ:** (A) carry (mang vác vật lý), (C) send (gửi thư/hàng) và (D) purchase (mua) đều không hợp với danh từ trừu tượng \"experience\".",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2023_T05"
+        },
+        {
+          "local_num": 166,
+          "qid": "ETS23_T05_Q166",
+          "part": "Part 7",
+          "stem": "What is indicated about Springfield?",
+          "options": {
+            "A": "It is owned by Rebbly Development.",
+            "B": "Its population is expected to increase.",
+            "C": "It does not have river access.",
+            "D": "Its economy is based on manufacturing."
+          },
+          "context_md": "### Questions 164–167 refer to the following brochure.\n\n#### Lado Shopping Center\n\nRebbly Development is pleased to announce the approval of a new project, the Lado Shopping Center in Springfield. This rapidly expanding city is conveniently located near the capital, and Lado Shopping Center is set to deliver an excellent shopping experience for all. We expect to finish construction next year.\n\n**Property Highlights**\n- 150,000 square feet of retail and office space\n- $25 per square foot (ground floor)\n- $20 per square foot (upper floors)\n- Space available for lease or rent\n- Space can be custom-built in consultation with Rebbly Development\n\n**Area Attractions**\n- Located near the aquarium, several parks, and the river\n- Two major access roads: Hemley Boulevard and Route 82, with additional connection to Highway 35 to be completed in five years\n- 4,000 new homes to be built in Springfield within three years\n- Nearby parking structure with ports for electric vehicles to be completed within two years\n- Movie theaters, amusement park, and other attractions nearby",
+          "correct": "B",
+          "answer_text": "Its population is expected to increase.",
+          "dang_cau": "Câu hỏi suy luận / chi tiết",
+          "explanation_md": "- **Dịch nghĩa:** Điều gì được chỉ ra về Springfield? (A) Nó thuộc sở hữu của Rebbly Development. / (B) Dân số của nó được kỳ vọng sẽ tăng. / (C) Nó không có lối tiếp cận sông. / (D) Nền kinh tế của nó dựa vào sản xuất công nghiệp.\n- **Giải thích:** Đoạn mở đầu mô tả Springfield là thành phố đang mở rộng nhanh chóng (rapidly expanding city), đồng thời mục Area Attractions cho biết 4.000 ngôi nhà mới sẽ được xây dựng tại đây trong vòng ba năm tới, cho thấy dân số sẽ tăng lên.\n- **Loại trừ:** (A) Rebbly Development chỉ là đơn vị phát triển dự án trung tâm thương mại; (C) sai vì tờ rơi ghi nằm gần con sông (the river); (D) không đề cập ngành sản xuất.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2023_T05"
+        },
+        {
+          "local_num": 167,
+          "qid": "ETS23_T05_Q167",
+          "part": "Part 7",
+          "stem": "When will the connection to Highway 35 be completed?",
+          "options": {
+            "A": "In one year",
+            "B": "In two years",
+            "C": "In three years",
+            "D": "In five years"
+          },
+          "context_md": "### Questions 164–167 refer to the following brochure.\n\n#### Lado Shopping Center\n\nRebbly Development is pleased to announce the approval of a new project, the Lado Shopping Center in Springfield. This rapidly expanding city is conveniently located near the capital, and Lado Shopping Center is set to deliver an excellent shopping experience for all. We expect to finish construction next year.\n\n**Property Highlights**\n- 150,000 square feet of retail and office space\n- $25 per square foot (ground floor)\n- $20 per square foot (upper floors)\n- Space available for lease or rent\n- Space can be custom-built in consultation with Rebbly Development\n\n**Area Attractions**\n- Located near the aquarium, several parks, and the river\n- Two major access roads: Hemley Boulevard and Route 82, with additional connection to Highway 35 to be completed in five years\n- 4,000 new homes to be built in Springfield within three years\n- Nearby parking structure with ports for electric vehicles to be completed within two years\n- Movie theaters, amusement park, and other attractions nearby",
+          "correct": "D",
+          "answer_text": "In five years",
+          "dang_cau": "Câu hỏi chi tiết (Thời gian)",
+          "explanation_md": "- **Dịch nghĩa:** Khi nào tuyến kết nối với Xa lộ 35 sẽ hoàn thành? (A) Trong một năm / (B) Trong hai năm / (C) Trong ba năm / (D) Trong năm năm\n- **Giải thích:** Gạch đầu dòng thứ hai của mục Area Attractions ghi rõ tuyến kết nối bổ sung tới Highway 35 sẽ được hoàn thành trong năm năm (in five years).\n- **Loại trừ:** (A) một năm (next year) là thời điểm hoàn thành xây dựng trung tâm; (B) hai năm là thời điểm hoàn thành bãi đỗ xe; (C) ba năm là thời điểm hoàn thành 4.000 ngôi nhà mới.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2023_T05"
+        },
+        {
+          "local_num": 168,
+          "qid": "ETS23_T05_Q168",
+          "part": "Part 7",
+          "stem": "Why does Mr. Elling start the text-message chain?",
+          "options": {
+            "A": "To tell Ms. Chin that she missed a work shift",
+            "B": "To ask someone to cover a work shift",
+            "C": "To extend an invitation to a special event",
+            "D": "To ask for a ride to work"
+          },
+          "context_md": "### Questions 168–171 refer to the following text-message chain.\n\n**Jack Elling (10:35 A.M.)**\nHi, everyone. Would anyone be able to come into the shop to work tonight? Kelly is having car problems and can't work her shift.\n\n**Emily Chin (10:37 A.M.)**\nI can't, sorry. But aren't Maria and Koji also working? Don't we usually have two people in the evenings?\n\n**Jack Elling (10:39 A.M.)**\nYes, we usually have two people, and those two are working tonight. But we are having our special promotion, giving away samples of our new ice cream flavors. I need a third person to help with that.\n\n**Emily Chin (10:40 A.M.)**\nI'm attending a birthday party this afternoon, so I can't do it.\n\n**Cameron Stein (10:42 A.M.)**\nI could stay on after my day shift is over.\n\n**Emily Chin (10:43 A.M.)**\nActually, I could work 6–9 P.M. if you don't want to stay. My party is only a few hours. What do you think?\n\n**Cameron Stein (10:44 A.M.)**\nWell, I could really use the overtime hours.\n\n**Emily Chin (10:45 A.M.)**\nOK.\n\n**Jack Elling (10:46 A.M.)**\nThanks, Cameron!",
+          "correct": "B",
+          "answer_text": "To ask someone to cover a work shift",
+          "dang_cau": "Câu hỏi mục đích",
+          "explanation_md": "- **Dịch nghĩa:** Tại sao ông Elling bắt đầu chuỗi tin nhắn này? (A) Để báo cho cô Chin rằng cô ấy đã bỏ lỡ ca làm / (B) Để nhờ ai đó làm thay một ca làm việc / (C) Để gửi lời mời tới một sự kiện đặc biệt / (D) Để xin đi nhờ xe đến chỗ làm\n- **Giải thích:** Trong tin nhắn lúc 10:35 sáng, Jack hỏi mọi người xem có ai có thể đến cửa hàng làm tối nay không vì Kelly gặp sự cố xe và không thể đi làm ca của mình.\n- **Loại trừ:** (A) không ai bị nhắc bỏ lỡ ca; (C) sự kiện khuyến mãi là việc bán hàng tại quán chứ không phải lời mời tham dự tiệc; (D) người gặp sự cố xe là Kelly và không ai xin đi nhờ.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2023_T05"
+        },
+        {
+          "local_num": 169,
+          "qid": "ETS23_T05_Q169",
+          "part": "Part 7",
+          "stem": "What is happening at the shop tonight?",
+          "options": {
+            "A": "Staff will work on new recipes.",
+            "B": "Staff will offer free ice cream tastings.",
+            "C": "Staff will participate in a training session.",
+            "D": "Staff will hold a going-away party for a colleague."
+          },
+          "context_md": "### Questions 168–171 refer to the following text-message chain.\n\n**Jack Elling (10:35 A.M.)**\nHi, everyone. Would anyone be able to come into the shop to work tonight? Kelly is having car problems and can't work her shift.\n\n**Emily Chin (10:37 A.M.)**\nI can't, sorry. But aren't Maria and Koji also working? Don't we usually have two people in the evenings?\n\n**Jack Elling (10:39 A.M.)**\nYes, we usually have two people, and those two are working tonight. But we are having our special promotion, giving away samples of our new ice cream flavors. I need a third person to help with that.\n\n**Emily Chin (10:40 A.M.)**\nI'm attending a birthday party this afternoon, so I can't do it.\n\n**Cameron Stein (10:42 A.M.)**\nI could stay on after my day shift is over.\n\n**Emily Chin (10:43 A.M.)**\nActually, I could work 6–9 P.M. if you don't want to stay. My party is only a few hours. What do you think?\n\n**Cameron Stein (10:44 A.M.)**\nWell, I could really use the overtime hours.\n\n**Emily Chin (10:45 A.M.)**\nOK.\n\n**Jack Elling (10:46 A.M.)**\nThanks, Cameron!",
+          "correct": "B",
+          "answer_text": "Staff will offer free ice cream tastings.",
+          "dang_cau": "Câu hỏi chi tiết (Sự kiện)",
+          "explanation_md": "- **Dịch nghĩa:** Điều gì sẽ diễn ra tại cửa hàng vào tối nay? (A) Nhân viên sẽ nghiên cứu công thức mới. / (B) Nhân viên sẽ mời nếm thử kem miễn phí. / (C) Nhân viên sẽ tham gia buổi đào tạo. / (D) Nhân viên sẽ tổ chức tiệc chia tay đồng nghiệp.\n- **Giải thích:** Lúc 10:39 sáng, Jack giải thích cửa hàng có chương trình khuyến mãi đặc biệt, phát mẫu thử các hương vị kem mới (giving away samples = offer free tastings).\n- **Loại trừ:** (A) các vị kem mới đã có sẵn để phát mẫu thử, không phải làm công thức mới; (C) không nhắc đến đào tạo; (D) bữa tiệc trong đoạn hội thoại là tiệc sinh nhật mà Emily tham dự bên ngoài, không phải tiệc chia tay ở quán.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2023_T05"
+        },
+        {
+          "local_num": 170,
+          "qid": "ETS23_T05_Q170",
+          "part": "Part 7",
+          "stem": "Where is Ms. Chin going today?",
+          "options": {
+            "A": "To Mr. Stein's house",
+            "B": "To a car repair shop",
+            "C": "To a party",
+            "D": "To a movie"
+          },
+          "context_md": "### Questions 168–171 refer to the following text-message chain.\n\n**Jack Elling (10:35 A.M.)**\nHi, everyone. Would anyone be able to come into the shop to work tonight? Kelly is having car problems and can't work her shift.\n\n**Emily Chin (10:37 A.M.)**\nI can't, sorry. But aren't Maria and Koji also working? Don't we usually have two people in the evenings?\n\n**Jack Elling (10:39 A.M.)**\nYes, we usually have two people, and those two are working tonight. But we are having our special promotion, giving away samples of our new ice cream flavors. I need a third person to help with that.\n\n**Emily Chin (10:40 A.M.)**\nI'm attending a birthday party this afternoon, so I can't do it.\n\n**Cameron Stein (10:42 A.M.)**\nI could stay on after my day shift is over.\n\n**Emily Chin (10:43 A.M.)**\nActually, I could work 6–9 P.M. if you don't want to stay. My party is only a few hours. What do you think?\n\n**Cameron Stein (10:44 A.M.)**\nWell, I could really use the overtime hours.\n\n**Emily Chin (10:45 A.M.)**\nOK.\n\n**Jack Elling (10:46 A.M.)**\nThanks, Cameron!",
+          "correct": "C",
+          "answer_text": "To a party",
+          "dang_cau": "Câu hỏi chi tiết (Địa điểm)",
+          "explanation_md": "- **Dịch nghĩa:** Hôm nay cô Chin sẽ đi đâu? (A) Đến nhà ông Stein / (B) Đến tiệm sửa xe / (C) Đến một bữa tiệc / (D) Đi xem phim\n- **Giải thích:** Lúc 10:40 sáng, Emily nhắn rằng cô ấy sẽ đi dự một bữa tiệc sinh nhật (birthday party) vào chiều nay.\n- **Loại trừ:** (A) và (D) không được đề cập; (B) người bị hỏng xe là Kelly chứ không phải Emily.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2023_T05"
+        },
+        {
+          "local_num": 171,
+          "qid": "ETS23_T05_Q171",
+          "part": "Part 7",
+          "stem": "At 10:44 A.M., what does Mr. Stein most likely mean when he writes, \"Well, I could really use the overtime hours\"?",
+          "options": {
+            "A": "He is accepting Ms. Chin's apology.",
+            "B": "He is declining Ms. Chin's offer.",
+            "C": "He enjoys working at the shop.",
+            "D": "He prefers to work in the evening."
+          },
+          "context_md": "### Questions 168–171 refer to the following text-message chain.\n\n**Jack Elling (10:35 A.M.)**\nHi, everyone. Would anyone be able to come into the shop to work tonight? Kelly is having car problems and can't work her shift.\n\n**Emily Chin (10:37 A.M.)**\nI can't, sorry. But aren't Maria and Koji also working? Don't we usually have two people in the evenings?\n\n**Jack Elling (10:39 A.M.)**\nYes, we usually have two people, and those two are working tonight. But we are having our special promotion, giving away samples of our new ice cream flavors. I need a third person to help with that.\n\n**Emily Chin (10:40 A.M.)**\nI'm attending a birthday party this afternoon, so I can't do it.\n\n**Cameron Stein (10:42 A.M.)**\nI could stay on after my day shift is over.\n\n**Emily Chin (10:43 A.M.)**\nActually, I could work 6–9 P.M. if you don't want to stay. My party is only a few hours. What do you think?\n\n**Cameron Stein (10:44 A.M.)**\nWell, I could really use the overtime hours.\n\n**Emily Chin (10:45 A.M.)**\nOK.\n\n**Jack Elling (10:46 A.M.)**\nThanks, Cameron!",
+          "correct": "B",
+          "answer_text": "He is declining Ms. Chin's offer.",
+          "dang_cau": "Câu hỏi hàm ý (Ý định người viết)",
+          "explanation_md": "- **Dịch nghĩa:** Lúc 10:44 sáng, ông Stein có khả năng muốn nói gì nhất khi viết: \"Chà, tôi thực sự đang rất cần thêm giờ làm thêm\"? (A) Ông ấy chấp nhận lời xin lỗi của cô Chin. / (B) Ông ấy đang từ chối lời đề nghị của cô Chin. / (C) Ông ấy thích làm việc ở cửa hàng. / (D) Ông ấy thích làm ca tối hơn.\n- **Giải thích:** Trước đó lúc 10:43 sáng, Emily đề nghị sẽ làm từ 6 đến 9 giờ tối nếu Cameron không muốn ở lại. Cameron đáp rằng anh ấy đang cần giờ làm thêm (overtime hours) để ngụ ý mình muốn nhận ca đó và khéo léo từ chối đề nghị làm thay của Emily — điều này được xác nhận khi Emily nhắn \"OK.\" và Jack cảm ơn Cameron.\n- **Loại trừ:** (A) tin nhắn trước đó của Emily là lời đề nghị chứ không phải lời xin lỗi; (C) và (D) suy diễn quá mức, lý do thực sự của Cameron là cần thu nhập từ giờ làm thêm.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2023_T05"
+        },
+        {
+          "local_num": 172,
+          "qid": "ETS23_T05_Q172",
+          "part": "Part 7",
+          "stem": "Why did Ms. Najjar most likely prepare the report?",
+          "options": {
+            "A": "To explain why the mixing equipment is not working properly",
+            "B": "To document findings of a factory inspection",
+            "C": "To explain why productivity has recently decreased",
+            "D": "To justify the purchase of new rotating drums"
+          },
+          "context_md": "### Questions 172–175 refer to the following summary of a report.\n\n#### Kiame Tire Factory Productivity Report\n\n**Preparer:** Wilma Najjar, Systems Engineer\n**Date of review:** April 10\n**Reason for review:** Quarterly inspection\n\n**Summary:** I have completed my inspection of all equipment and machinery at the plant. — [1] —. The main components of the production line are running as expected. These components include mixers, rollers, and the textile production system. — [2] —. The rotating drums for assembling the tires that were added last quarter have also been functioning as expected. Finally, the molds for the tire treads are beginning to show some signs of wear. Employees have flagged these molds, and the molds will be removed from the production line.\n\n**Recommendations:** Purchasing new replacement molds is the top priority. See the report in the section dedicated to tire molds for details. — [3] —. Finally, as the Kiame plant increases its production, adding more mixers will be crucial to making more tires. The company must decide at that point whether to purchase newer mixer models or to upgrade those that we are currently using. — [4] —. However, replacing the older mixers will speed up production, which will likely outweigh any additional cost.",
+          "correct": "B",
+          "answer_text": "To document findings of a factory inspection",
+          "dang_cau": "Câu hỏi mục đích",
+          "explanation_md": "- **Dịch nghĩa:** Tại sao bà Najjar có khả năng cao nhất đã chuẩn bị bản báo cáo này? (A) Để giải thích tại sao thiết bị trộn không hoạt động bình thường / (B) Để ghi nhận kết quả của một đợt kiểm tra nhà máy / (C) Để giải thích lý do năng suất gần đây giảm / (D) Để biện minh cho việc mua trống quay mới\n- **Giải thích:** Phần thông tin đầu báo cáo ghi lý do rà soát là kiểm tra định kỳ hằng quý (Quarterly inspection), và câu đầu phần Summary cho biết bà đã hoàn thành kiểm tra toàn bộ thiết bị và máy móc tại nhà máy.\n- **Loại trừ:** (A) máy trộn đang chạy đúng kỳ vọng; (C) không nhắc đến việc sụt giảm năng suất; (D) trống quay đã được bổ sung từ quý trước và đang hoạt động tốt.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2023_T05"
+        },
+        {
+          "local_num": 173,
+          "qid": "ETS23_T05_Q173",
+          "part": "Part 7",
+          "stem": "What is true about the tire molds?",
+          "options": {
+            "A": "There is a separate section about them in the report.",
+            "B": "They have all been replaced recently.",
+            "C": "They are not produced within the factory.",
+            "D": "More tires can now be produced with fewer molds."
+          },
+          "context_md": "### Questions 172–175 refer to the following summary of a report.\n\n#### Kiame Tire Factory Productivity Report\n\n**Preparer:** Wilma Najjar, Systems Engineer\n**Date of review:** April 10\n**Reason for review:** Quarterly inspection\n\n**Summary:** I have completed my inspection of all equipment and machinery at the plant. — [1] —. The main components of the production line are running as expected. These components include mixers, rollers, and the textile production system. — [2] —. The rotating drums for assembling the tires that were added last quarter have also been functioning as expected. Finally, the molds for the tire treads are beginning to show some signs of wear. Employees have flagged these molds, and the molds will be removed from the production line.\n\n**Recommendations:** Purchasing new replacement molds is the top priority. See the report in the section dedicated to tire molds for details. — [3] —. Finally, as the Kiame plant increases its production, adding more mixers will be crucial to making more tires. The company must decide at that point whether to purchase newer mixer models or to upgrade those that we are currently using. — [4] —. However, replacing the older mixers will speed up production, which will likely outweigh any additional cost.",
+          "correct": "A",
+          "answer_text": "There is a separate section about them in the report.",
+          "dang_cau": "Câu hỏi thông tin đúng / chi tiết",
+          "explanation_md": "- **Dịch nghĩa:** Điều nào đúng về các khuôn đúc lốp xe? (A) Có một mục riêng nói về chúng trong bản báo cáo. / (B) Tất cả chúng đều mới được thay gần đây. / (C) Chúng không được sản xuất bên trong nhà máy. / (D) Giờ có thể sản xuất nhiều lốp hơn với ít khuôn hơn.\n- **Giải thích:** Đoạn Recommendations hướng dẫn người đọc xem chi tiết trong phần báo cáo dành riêng cho khuôn lốp xe (the section dedicated to tire molds).\n- **Loại trừ:** (B) sai vì việc mua khuôn thay thế mới đang là ưu tiên hàng đầu chưa thực hiện xong; (C) và (D) không có thông tin hỗ trợ trong bài.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2023_T05"
+        },
+        {
+          "local_num": 174,
+          "qid": "ETS23_T05_Q174",
+          "part": "Part 7",
+          "stem": "What is indicated about the Kiame Tire Factory?",
+          "options": {
+            "A": "Most of its equipment is old.",
+            "B": "It is less expensive to maintain than anticipated.",
+            "C": "It is likely to grow in the future.",
+            "D": "It has recently lost several employees."
+          },
+          "context_md": "### Questions 172–175 refer to the following summary of a report.\n\n#### Kiame Tire Factory Productivity Report\n\n**Preparer:** Wilma Najjar, Systems Engineer\n**Date of review:** April 10\n**Reason for review:** Quarterly inspection\n\n**Summary:** I have completed my inspection of all equipment and machinery at the plant. — [1] —. The main components of the production line are running as expected. These components include mixers, rollers, and the textile production system. — [2] —. The rotating drums for assembling the tires that were added last quarter have also been functioning as expected. Finally, the molds for the tire treads are beginning to show some signs of wear. Employees have flagged these molds, and the molds will be removed from the production line.\n\n**Recommendations:** Purchasing new replacement molds is the top priority. See the report in the section dedicated to tire molds for details. — [3] —. Finally, as the Kiame plant increases its production, adding more mixers will be crucial to making more tires. The company must decide at that point whether to purchase newer mixer models or to upgrade those that we are currently using. — [4] —. However, replacing the older mixers will speed up production, which will likely outweigh any additional cost.",
+          "correct": "C",
+          "answer_text": "It is likely to grow in the future.",
+          "dang_cau": "Câu hỏi suy luận / chi tiết",
+          "explanation_md": "- **Dịch nghĩa:** Điều gì được chỉ ra về Nhà máy Lốp xe Kiame? (A) Phần lớn thiết bị của nhà máy đã cũ. / (B) Chi phí bảo trì nhà máy thấp hơn dự kiến. / (C) Nhà máy có khả năng sẽ mở rộng quy mô trong tương lai. / (D) Nhà máy gần đây bị mất nhiều nhân viên.\n- **Giải thích:** Đoạn Recommendations đề cập khi nhà máy Kiame tăng sản lượng (increases its production), việc bổ sung thêm máy trộn sẽ rất quan trọng để sản xuất nhiều lốp hơn — cho thấy nhà máy dự kiến sẽ phát triển/mở rộng.\n- **Loại trừ:** (A) không nêu phần lớn thiết bị đã cũ (chỉ nói khuôn bắt đầu mòn và đề cập máy trộn đời cũ); (B) và (D) đều không được nhắc tới trong bài.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2023_T05"
+        },
+        {
+          "local_num": 175,
+          "qid": "ETS23_T05_Q175",
+          "part": "Part 7",
+          "stem": "In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong?\n\n\"Of course, replacing existing models would be more costly.\"",
+          "options": {
+            "A": "[1]",
+            "B": "[2]",
+            "C": "[3]",
+            "D": "[4]"
+          },
+          "context_md": "### Questions 172–175 refer to the following summary of a report.\n\n#### Kiame Tire Factory Productivity Report\n\n**Preparer:** Wilma Najjar, Systems Engineer\n**Date of review:** April 10\n**Reason for review:** Quarterly inspection\n\n**Summary:** I have completed my inspection of all equipment and machinery at the plant. — [1] —. The main components of the production line are running as expected. These components include mixers, rollers, and the textile production system. — [2] —. The rotating drums for assembling the tires that were added last quarter have also been functioning as expected. Finally, the molds for the tire treads are beginning to show some signs of wear. Employees have flagged these molds, and the molds will be removed from the production line.\n\n**Recommendations:** Purchasing new replacement molds is the top priority. See the report in the section dedicated to tire molds for details. — [3] —. Finally, as the Kiame plant increases its production, adding more mixers will be crucial to making more tires. The company must decide at that point whether to purchase newer mixer models or to upgrade those that we are currently using. — [4] —. However, replacing the older mixers will speed up production, which will likely outweigh any additional cost.",
+          "correct": "D",
+          "answer_text": "[4]",
+          "dang_cau": "Điền câu vào vị trí thích hợp",
+          "explanation_md": "- **Dịch nghĩa:** Câu sau phù hợp nhất ở vị trí nào trong [1], [2], [3], [4]? \"Tất nhiên, việc thay thế các mẫu máy hiện có sẽ tốn kém hơn.\"\n- **Giải thích:** Trước [4] là câu nêu bài toán lựa chọn giữa mua mẫu máy trộn mới hơn hay nâng cấp máy hiện có; câu chèn chỉ ra nhược điểm chi phí cao hơn (more costly) khi thay thế mẫu hiện tại, kết nối chặt chẽ với câu chuyển ý \"However\" phía sau nói rằng tốc độ sản xuất nhanh hơn sẽ bù đắp cho chi phí phát sinh (outweigh any additional cost).\n- **Loại trừ:** [1] và [2] thuộc phần tổng kết tình trạng vận hành bình thường của thiết bị; [3] đang nói về khuôn lốp xe nên không liên quan đến việc thay thế hay nâng cấp các mẫu máy trộn.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2023_T05"
+        },
+        {
+          "local_num": 176,
+          "qid": "ETS23_T05_Q176",
+          "part": "Part 7",
+          "stem": "What does the announcement indicate about the award?",
+          "options": {
+            "A": "Its winner is chosen by Mr. Young.",
+            "B": "Its focus is on making cities smaller.",
+            "C": "It is given out every year.",
+            "D": "It includes a cash prize."
+          },
+          "context_md": "### Text 1: Announcement\n\n**Call for Entries: Annual Sustainability Competition**\n\nSponsored by the League of New Zealand Builders\n\nPURPOSE: The League of New Zealand Builders (LNZB) wants to recognize an individual whose contribution to a new construction features design innovations that are environmentally friendly. The winner will be featured at an on-site celebration and show guests and journalists around the finished building, explaining its environmental highlights.\n\nENTRANTS: Priority consideration will be given to members of the LNZB, but any professional builder who completes a project in New Zealand before 15 December of this year may apply. Go to the LNZB Web site for the submission form.\n\nDUE DATE: All submissions are due by 15 December.\n\nJUDGING PROCESS: The application and vetting process includes several steps. After screening the candidates, judges will choose semifinalists. Then a special panel will choose this year's recipient.\n\nFOR MORE INFORMATION: Visit www.leagueofnewzealandbuilders.org.nz to learn more about the LNZB and past winners.\n\n### Text 2: Article\n\n**Rahotu Wins LNZB Prize**\n\n(17 March)—The League of New Zealand Builders (LNZB) yesterday announced that Maia Rahotu won this year's Sustainability Competition. Ms. Rahotu, whose work on building designs throughout New Zealand goes back many years, won the award for her design of the Rowan Community Centre. The centre utilized renewable and recycled materials throughout its construction. In April, Ms. Rahotu will be formally presented with the award during the ceremony at the centre; details will be announced soon. \"It was a tough decision this year,\" said LNZB's director, Thomas Young. \"All applicants chose materials that minimize environmental impact. But we were able to narrow the candidates to three top choices, each of whom was interviewed by our panel of experts.\"\n\nBuilding components in the Rowan project were thoughtfully selected by Ms. Rahotu to minimize environmental impact, Young added. \"However, what is exceptional about Ms. Rahotu's design is how well it harvests solar energy.\" According to experts at LNZB, her solar design generates a high surplus of electricity beyond the building's requirements. This surplus is transmitted to the region's power grid—in effect reducing strain on local energy production.",
+          "correct": "C",
+          "answer_text": "It is given out every year.",
+          "dang_cau": "Chi tiết thông báo",
+          "explanation_md": "- **Dịch nghĩa:** Thông báo chỉ ra điều gì về giải thưởng? Nó được trao hàng năm (\"Annual Sustainability Competition\").\n- **Giải thích:** Dựa vào tiêu đề \"Annual Sustainability Competition\" của thông báo.\n- **Loại trừ:** Các đáp án khác không được đề cập hoặc sai lệch.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2023_T05"
+        },
+        {
+          "local_num": 177,
+          "qid": "ETS23_T05_Q177",
+          "part": "Part 7",
+          "stem": "According to the announcement, what is required of candidates for the competition?",
+          "options": {
+            "A": "Sponsorship from an LNZB mentor",
+            "B": "New Zealand citizenship",
+            "C": "Membership in the LNZB",
+            "D": "Completion of a building project"
+          },
+          "context_md": "### Text 1: Announcement\n\n**Call for Entries: Annual Sustainability Competition**\n\nSponsored by the League of New Zealand Builders\n\nPURPOSE: The League of New Zealand Builders (LNZB) wants to recognize an individual whose contribution to a new construction features design innovations that are environmentally friendly. The winner will be featured at an on-site celebration and show guests and journalists around the finished building, explaining its environmental highlights.\n\nENTRANTS: Priority consideration will be given to members of the LNZB, but any professional builder who completes a project in New Zealand before 15 December of this year may apply. Go to the LNZB Web site for the submission form.\n\nDUE DATE: All submissions are due by 15 December.\n\nJUDGING PROCESS: The application and vetting process includes several steps. After screening the candidates, judges will choose semifinalists. Then a special panel will choose this year's recipient.\n\nFOR MORE INFORMATION: Visit www.leagueofnewzealandbuilders.org.nz to learn more about the LNZB and past winners.\n\n### Text 2: Article\n\n**Rahotu Wins LNZB Prize**\n\n(17 March)—The League of New Zealand Builders (LNZB) yesterday announced that Maia Rahotu won this year's Sustainability Competition. Ms. Rahotu, whose work on building designs throughout New Zealand goes back many years, won the award for her design of the Rowan Community Centre. The centre utilized renewable and recycled materials throughout its construction. In April, Ms. Rahotu will be formally presented with the award during the ceremony at the centre; details will be announced soon. \"It was a tough decision this year,\" said LNZB's director, Thomas Young. \"All applicants chose materials that minimize environmental impact. But we were able to narrow the candidates to three top choices, each of whom was interviewed by our panel of experts.\"\n\nBuilding components in the Rowan project were thoughtfully selected by Ms. Rahotu to minimize environmental impact, Young added. \"However, what is exceptional about Ms. Rahotu's design is how well it harvests solar energy.\" According to experts at LNZB, her solar design generates a high surplus of electricity beyond the building's requirements. This surplus is transmitted to the region's power grid—in effect reducing strain on local energy production.",
+          "correct": "D",
+          "answer_text": "Completion of a building project",
+          "dang_cau": "Chi tiết thông báo",
+          "explanation_md": "- **Dịch nghĩa:** Theo thông báo, ứng viên tham gia cuộc thi bắt buộc phải làm gì? Hoàn thành một công trình xây dựng (\"completes a project... may apply\").\n- **Giải thích:** Mục ENTRANTS quy định builder hoàn thành một dự án ở New Zealand có thể nộp hồ sơ.\n- **Loại trừ:** Các điều kiện khác không chính xác theo thông báo.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2023_T05"
+        },
+        {
+          "local_num": 178,
+          "qid": "ETS23_T05_Q178",
+          "part": "Part 7",
+          "stem": "According to the article, what is true about Ms. Rahotu?",
+          "options": {
+            "A": "She has significant design experience.",
+            "B": "She served on the LNZB selection panel.",
+            "C": "She recently moved to the region.",
+            "D": "She specializes in designing apartment buildings."
+          },
+          "context_md": "### Text 1: Announcement\n\n**Call for Entries: Annual Sustainability Competition**\n\nSponsored by the League of New Zealand Builders\n\nPURPOSE: The League of New Zealand Builders (LNZB) wants to recognize an individual whose contribution to a new construction features design innovations that are environmentally friendly. The winner will be featured at an on-site celebration and show guests and journalists around the finished building, explaining its environmental highlights.\n\nENTRANTS: Priority consideration will be given to members of the LNZB, but any professional builder who completes a project in New Zealand before 15 December of this year may apply. Go to the LNZB Web site for the submission form.\n\nDUE DATE: All submissions are due by 15 December.\n\nJUDGING PROCESS: The application and vetting process includes several steps. After screening the candidates, judges will choose semifinalists. Then a special panel will choose this year's recipient.\n\nFOR MORE INFORMATION: Visit www.leagueofnewzealandbuilders.org.nz to learn more about the LNZB and past winners.\n\n### Text 2: Article\n\n**Rahotu Wins LNZB Prize**\n\n(17 March)—The League of New Zealand Builders (LNZB) yesterday announced that Maia Rahotu won this year's Sustainability Competition. Ms. Rahotu, whose work on building designs throughout New Zealand goes back many years, won the award for her design of the Rowan Community Centre. The centre utilized renewable and recycled materials throughout its construction. In April, Ms. Rahotu will be formally presented with the award during the ceremony at the centre; details will be announced soon. \"It was a tough decision this year,\" said LNZB's director, Thomas Young. \"All applicants chose materials that minimize environmental impact. But we were able to narrow the candidates to three top choices, each of whom was interviewed by our panel of experts.\"\n\nBuilding components in the Rowan project were thoughtfully selected by Ms. Rahotu to minimize environmental impact, Young added. \"However, what is exceptional about Ms. Rahotu's design is how well it harvests solar energy.\" According to experts at LNZB, her solar design generates a high surplus of electricity beyond the building's requirements. This surplus is transmitted to the region's power grid—in effect reducing strain on local energy production.",
+          "correct": "A",
+          "answer_text": "She has significant design experience.",
+          "dang_cau": "Chi tiết bài báo",
+          "explanation_md": "- **Dịch nghĩa:** Theo bài báo, điều gì đúng về Ms. Rahotu? Cô ấy có nhiều kinh nghiệm thiết kế (\"goes back many years\").\n- **Giải thích:** Bài báo viết \"whose work on building designs throughout New Zealand goes back many years\".\n- **Loại trừ:** Các thông tin khác không đúng với nội dung bài báo.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2023_T05"
+        },
+        {
+          "local_num": 179,
+          "qid": "ETS23_T05_Q179",
+          "part": "Part 7",
+          "stem": "What will Ms. Rahotu do in April?",
+          "options": {
+            "A": "Join a special LNZB panel",
+            "B": "Become the head of the LNZB",
+            "C": "Lead a tour of a building",
+            "D": "Submit an entry in a competition"
+          },
+          "context_md": "### Text 1: Announcement\n\n**Call for Entries: Annual Sustainability Competition**\n\nSponsored by the League of New Zealand Builders\n\nPURPOSE: The League of New Zealand Builders (LNZB) wants to recognize an individual whose contribution to a new construction features design innovations that are environmentally friendly. The winner will be featured at an on-site celebration and show guests and journalists around the finished building, explaining its environmental highlights.\n\nENTRANTS: Priority consideration will be given to members of the LNZB, but any professional builder who completes a project in New Zealand before 15 December of this year may apply. Go to the LNZB Web site for the submission form.\n\nDUE DATE: All submissions are due by 15 December.\n\nJUDGING PROCESS: The application and vetting process includes several steps. After screening the candidates, judges will choose semifinalists. Then a special panel will choose this year's recipient.\n\nFOR MORE INFORMATION: Visit www.leagueofnewzealandbuilders.org.nz to learn more about the LNZB and past winners.\n\n### Text 2: Article\n\n**Rahotu Wins LNZB Prize**\n\n(17 March)—The League of New Zealand Builders (LNZB) yesterday announced that Maia Rahotu won this year's Sustainability Competition. Ms. Rahotu, whose work on building designs throughout New Zealand goes back many years, won the award for her design of the Rowan Community Centre. The centre utilized renewable and recycled materials throughout its construction. In April, Ms. Rahotu will be formally presented with the award during the ceremony at the centre; details will be announced soon. \"It was a tough decision this year,\" said LNZB's director, Thomas Young. \"All applicants chose materials that minimize environmental impact. But we were able to narrow the candidates to three top choices, each of whom was interviewed by our panel of experts.\"\n\nBuilding components in the Rowan project were thoughtfully selected by Ms. Rahotu to minimize environmental impact, Young added. \"However, what is exceptional about Ms. Rahotu's design is how well it harvests solar energy.\" According to experts at LNZB, her solar design generates a high surplus of electricity beyond the building's requirements. This surplus is transmitted to the region's power grid—in effect reducing strain on local energy production.",
+          "correct": "C",
+          "answer_text": "Lead a tour of a building",
+          "dang_cau": "Chi tiết bài báo",
+          "explanation_md": "- **Dịch nghĩa:** Ms. Rahotu sẽ làm gì vào tháng Tư? Dẫn một tour tham quan tòa nhà (\"show guests and journalists around... explaining its environmental highlights\").\n- **Giải thích:** Thông báo nêu người chiến thắng sẽ được vinh danh và dẫn khách/nhà báo tham quan tòa nhà hoàn thành.\n- **Loại trừ:** Các hành động khác không khớp với kế hoạch tháng Tư.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2023_T05"
+        },
+        {
+          "local_num": 180,
+          "qid": "ETS23_T05_Q180",
+          "part": "Part 7",
+          "stem": "According to the article, why is Ms. Rahotu's design exceptional?",
+          "options": {
+            "A": "It uses a high percentage of recycled materials.",
+            "B": "It produces a large amount of electricity.",
+            "C": "Its roof and walls have curved shapes.",
+            "D": "It has a garden that covers most of the roof."
+          },
+          "context_md": "### Text 1: Announcement\n\n**Call for Entries: Annual Sustainability Competition**\n\nSponsored by the League of New Zealand Builders\n\nPURPOSE: The League of New Zealand Builders (LNZB) wants to recognize an individual whose contribution to a new construction features design innovations that are environmentally friendly. The winner will be featured at an on-site celebration and show guests and journalists around the finished building, explaining its environmental highlights.\n\nENTRANTS: Priority consideration will be given to members of the LNZB, but any professional builder who completes a project in New Zealand before 15 December of this year may apply. Go to the LNZB Web site for the submission form.\n\nDUE DATE: All submissions are due by 15 December.\n\nJUDGING PROCESS: The application and vetting process includes several steps. After screening the candidates, judges will choose semifinalists. Then a special panel will choose this year's recipient.\n\nFOR MORE INFORMATION: Visit www.leagueofnewzealandbuilders.org.nz to learn more about the LNZB and past winners.\n\n### Text 2: Article\n\n**Rahotu Wins LNZB Prize**\n\n(17 March)—The League of New Zealand Builders (LNZB) yesterday announced that Maia Rahotu won this year's Sustainability Competition. Ms. Rahotu, whose work on building designs throughout New Zealand goes back many years, won the award for her design of the Rowan Community Centre. The centre utilized renewable and recycled materials throughout its construction. In April, Ms. Rahotu will be formally presented with the award during the ceremony at the centre; details will be announced soon. \"It was a tough decision this year,\" said LNZB's director, Thomas Young. \"All applicants chose materials that minimize environmental impact. But we were able to narrow the candidates to three top choices, each of whom was interviewed by our panel of experts.\"\n\nBuilding components in the Rowan project were thoughtfully selected by Ms. Rahotu to minimize environmental impact, Young added. \"However, what is exceptional about Ms. Rahotu's design is how well it harvests solar energy.\" According to experts at LNZB, her solar design generates a high surplus of electricity beyond the building's requirements. This surplus is transmitted to the region's power grid—in effect reducing strain on local energy production.",
+          "correct": "B",
+          "answer_text": "It produces a large amount of electricity.",
+          "dang_cau": "Chi tiết bài báo",
+          "explanation_md": "- **Dịch nghĩa:** Theo bài báo, tại sao thiết kế của Ms. Rahotu lại đặc biệt? Nó tạo ra lượng lớn điện năng (\"generates a high surplus of electricity\").\n- **Giải thích:** Bài báo nhấn mạnh khả năng thu năng lượng mặt trời tạo ra lượng điện dư thừa lớn.\n- **Loại trừ:** Các đặc điểm khác không phải là điểm nổi bật chính được nêu.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2023_T05"
+        },
+        {
+          "local_num": 186,
+          "qid": "ETS23_T05_Q186",
+          "part": "Part 7",
+          "stem": "What can guests do at Fluttering Wings Resort?",
+          "options": {
+            "A": "Learn to scuba dive",
+            "B": "Take a cooking class",
+            "C": "Observe birds",
+            "D": "Rent scooters"
+          },
+          "context_md": "### Text 1: Web page\n\nhttps://www.flutteringwings.com.mx\nAbout Us | Reservations | FAQ | Contact Us\n\n# Fluttering Wings Resort\n\nLocated just minutes from the entrance to the Tall Trees Monarch Butterfly Sanctuary, Fluttering Wings Resort is Mexico's finest eco-friendly destination. Open year-round, our facilities include a full-service restaurant, a relaxing swimming pool, and a rooftop deck with an amazing view.\n\nButterfly season is from mid-November to early March, and millions of monarch butterflies pass the winter at the Tall Trees sanctuary. Visitors can hike up the mountain on foot, but most prefer to participate in our guided horseback tours. Our expert guides, who escort visitors up the mountain, are all local villagers. They continuously scout the sanctuary for the best viewing locations.\n\nAt all times of the year, we offer hiking trails, bird-watching, and horseback riding. Electric vehicle tours of the villages and farms outside the sanctuary are also available.\n\n***\n\n### Text 2: E-mail\n\n**To:** Carmen Sanchez <c.sanchez@flutteringwings.com.mx>\n**From:** James Norville <jnorville@itiaworld.org>\n**Date:** June 12\n**Subject:** International Travel Industry Association Guardian Award\n\nCongratulations, Carmen Sanchez!\n\nFluttering Wings Resort has been named a recipient of an International Travel Industry Association Guardian Award. The ITIA Guardian Award includes a $5,000 cash award and one year of free support from our advisory team. ITIA experts can advise Fluttering Wings on ways to operate your business more efficiently and to use the Web to promote your services to potential visitors. A member of our advisory team, Rosa Del Vio, would like to present the award to you and visit your resort in July or August. She will be in touch with you before the end of the month.\n\nSincerely,\n\nJames Norville\n\nExecutive Director, International Travel Industry Association\n\n***\n\n### Text 3: Invoice\n\n**Fluttering Wings Resort** — INVOICE\n\nName: Julio and Lisa Bardom\nPrepayment received on: February 1\nDates of stay: February 25–27\n\n| Description | Amount |\n| --- | --- |\n| King-size room: two nights at $95/night | $190.00 |\n| Guided butterfly sanctuary tour: $40 x 2 | $80.00 |\n| Total | $270.00 |\n\n**Amount Paid:** $270.00\n**Balance Due:** $0.00\n\nNote: Regarding your question, don't worry—the butterflies don't depart the reserve until early March.",
+          "correct": "C",
+          "answer_text": "Observe birds",
+          "dang_cau": "Chi tiết (Detail)",
+          "explanation_md": "- **Dịch nghĩa:** Khách có thể làm gì tại Khu nghỉ dưỡng Fluttering Wings?\n- **Giải thích:** Đoạn 1 đề cập đến các hoạt động tại khu nghỉ dưỡng: \"At all times of the year, we offer hiking trails, bird-watching, and horseback riding.\" (Vào mọi thời điểm trong năm, chúng tôi cung cấp các tuyến đường đi bộ đường dài, ngắm chim và cưỡi ngựa). Do đó, ngắm chim (Observe birds) là đáp án đúng.\n- **Loại trừ:** Các phương án khác không được đề cập là hoạt động có sẵn tại khu nghỉ dưỡng.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2023_T05"
+        },
+        {
+          "local_num": 187,
+          "qid": "ETS23_T05_Q187",
+          "part": "Part 7",
+          "stem": "According to the e-mail, in what way can ITIA help Fluttering Wings Resort?",
+          "options": {
+            "A": "By teaching employees how to raise butterflies",
+            "B": "By helping the resort improve its online advertising effort",
+            "C": "By providing the resort with new laptop computers",
+            "D": "By constructing additional guest rooms"
+          },
+          "context_md": "### Text 1: Web page\n\nhttps://www.flutteringwings.com.mx\nAbout Us | Reservations | FAQ | Contact Us\n\n# Fluttering Wings Resort\n\nLocated just minutes from the entrance to the Tall Trees Monarch Butterfly Sanctuary, Fluttering Wings Resort is Mexico's finest eco-friendly destination. Open year-round, our facilities include a full-service restaurant, a relaxing swimming pool, and a rooftop deck with an amazing view.\n\nButterfly season is from mid-November to early March, and millions of monarch butterflies pass the winter at the Tall Trees sanctuary. Visitors can hike up the mountain on foot, but most prefer to participate in our guided horseback tours. Our expert guides, who escort visitors up the mountain, are all local villagers. They continuously scout the sanctuary for the best viewing locations.\n\nAt all times of the year, we offer hiking trails, bird-watching, and horseback riding. Electric vehicle tours of the villages and farms outside the sanctuary are also available.\n\n***\n\n### Text 2: E-mail\n\n**To:** Carmen Sanchez <c.sanchez@flutteringwings.com.mx>\n**From:** James Norville <jnorville@itiaworld.org>\n**Date:** June 12\n**Subject:** International Travel Industry Association Guardian Award\n\nCongratulations, Carmen Sanchez!\n\nFluttering Wings Resort has been named a recipient of an International Travel Industry Association Guardian Award. The ITIA Guardian Award includes a $5,000 cash award and one year of free support from our advisory team. ITIA experts can advise Fluttering Wings on ways to operate your business more efficiently and to use the Web to promote your services to potential visitors. A member of our advisory team, Rosa Del Vio, would like to present the award to you and visit your resort in July or August. She will be in touch with you before the end of the month.\n\nSincerely,\n\nJames Norville\n\nExecutive Director, International Travel Industry Association\n\n***\n\n### Text 3: Invoice\n\n**Fluttering Wings Resort** — INVOICE\n\nName: Julio and Lisa Bardom\nPrepayment received on: February 1\nDates of stay: February 25–27\n\n| Description | Amount |\n| --- | --- |\n| King-size room: two nights at $95/night | $190.00 |\n| Guided butterfly sanctuary tour: $40 x 2 | $80.00 |\n| Total | $270.00 |\n\n**Amount Paid:** $270.00\n**Balance Due:** $0.00\n\nNote: Regarding your question, don't worry—the butterflies don't depart the reserve until early March.",
+          "correct": "B",
+          "answer_text": "By helping the resort improve its online advertising effort",
+          "dang_cau": "Chi tiết (Detail)",
+          "explanation_md": "- **Dịch nghĩa:** Theo email, ITIA có thể giúp Khu nghỉ dưỡng Fluttering Wings bằng cách nào?\n- **Giải thích:** Email nêu rõ: \"ITIA experts can advise Fluttering Wings on ways to operate your business more efficiently and to use the Web to promote your services to potential visitors.\" (Các chuyên gia của ITIA có thể tư vấn cho Fluttering Wings về cách vận hành doanh nghiệp hiệu quả hơn và sử dụng Web để quảng bá dịch vụ đến khách du lịch tiềm năng). Điều này tương ứng với việc cải thiện nỗ lực quảng cáo trực tuyến.\n- **Loại trừ:** Các phương án khác không phản ánh đúng nội dung hỗ trợ từ ITIA.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2023_T05"
+        },
+        {
+          "local_num": 188,
+          "qid": "ETS23_T05_Q188",
+          "part": "Part 7",
+          "stem": "What resort activity will Ms. Del Vio be unable to do during her visit?",
+          "options": {
+            "A": "Tour the local villages in an electric vehicle",
+            "B": "Take a guided horseback tour",
+            "C": "Visit a sanctuary while millions of butterflies are there",
+            "D": "Use the resort swimming pool"
+          },
+          "context_md": "### Text 1: Web page\n\nhttps://www.flutteringwings.com.mx\nAbout Us | Reservations | FAQ | Contact Us\n\n# Fluttering Wings Resort\n\nLocated just minutes from the entrance to the Tall Trees Monarch Butterfly Sanctuary, Fluttering Wings Resort is Mexico's finest eco-friendly destination. Open year-round, our facilities include a full-service restaurant, a relaxing swimming pool, and a rooftop deck with an amazing view.\n\nButterfly season is from mid-November to early March, and millions of monarch butterflies pass the winter at the Tall Trees sanctuary. Visitors can hike up the mountain on foot, but most prefer to participate in our guided horseback tours. Our expert guides, who escort visitors up the mountain, are all local villagers. They continuously scout the sanctuary for the best viewing locations.\n\nAt all times of the year, we offer hiking trails, bird-watching, and horseback riding. Electric vehicle tours of the villages and farms outside the sanctuary are also available.\n\n***\n\n### Text 2: E-mail\n\n**To:** Carmen Sanchez <c.sanchez@flutteringwings.com.mx>\n**From:** James Norville <jnorville@itiaworld.org>\n**Date:** June 12\n**Subject:** International Travel Industry Association Guardian Award\n\nCongratulations, Carmen Sanchez!\n\nFluttering Wings Resort has been named a recipient of an International Travel Industry Association Guardian Award. The ITIA Guardian Award includes a $5,000 cash award and one year of free support from our advisory team. ITIA experts can advise Fluttering Wings on ways to operate your business more efficiently and to use the Web to promote your services to potential visitors. A member of our advisory team, Rosa Del Vio, would like to present the award to you and visit your resort in July or August. She will be in touch with you before the end of the month.\n\nSincerely,\n\nJames Norville\n\nExecutive Director, International Travel Industry Association\n\n***\n\n### Text 3: Invoice\n\n**Fluttering Wings Resort** — INVOICE\n\nName: Julio and Lisa Bardom\nPrepayment received on: February 1\nDates of stay: February 25–27\n\n| Description | Amount |\n| --- | --- |\n| King-size room: two nights at $95/night | $190.00 |\n| Guided butterfly sanctuary tour: $40 x 2 | $80.00 |\n| Total | $270.00 |\n\n**Amount Paid:** $270.00\n**Balance Due:** $0.00\n\nNote: Regarding your question, don't worry—the butterflies don't depart the reserve until early March.",
+          "correct": "C",
+          "answer_text": "Visit a sanctuary while millions of butterflies are there",
+          "dang_cau": "Suy luận (Inference)",
+          "explanation_md": "- **Dịch nghĩa:** Hoạt động nghỉ dưỡng nào cô Del Vio sẽ không thể tham gia trong chuyến thăm của mình?\n- **Giải thích:** Email cho biết cô Rosa Del Vio sẽ đến thăm resort vào tháng 7 hoặc tháng 8. Trong khi đó, bài giới thiệu resort nêu rõ: \"Butterfly season is from mid-November to early March, and millions of monarch butterflies pass the winter at the Tall Trees sanctuary.\" (Mùa bướm là từ giữa tháng 1 đến đầu tháng 3...). Do đó, vào tháng 7 hoặc tháng 8, cô ấy sẽ không thể thăm khu bảo tồn khi có hàng triệu con bướm ở đó.\n- **Loại trừ:** Các hoạt động khác diễn ra quanh năm hoặc không phụ thuộc mùa bướm.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2023_T05"
+        },
+        {
+          "local_num": 189,
+          "qid": "ETS23_T05_Q189",
+          "part": "Part 7",
+          "stem": "What is the purpose of the note on the receipt?",
+          "options": {
+            "A": "To reassure the Bardoms about the timing of their trip",
+            "B": "To explain why the bill included an extra charge",
+            "C": "To thank the Bardoms for visiting a resort",
+            "D": "To warn the Bardoms of a possible disappointment"
+          },
+          "context_md": "### Text 1: Web page\n\nhttps://www.flutteringwings.com.mx\nAbout Us | Reservations | FAQ | Contact Us\n\n# Fluttering Wings Resort\n\nLocated just minutes from the entrance to the Tall Trees Monarch Butterfly Sanctuary, Fluttering Wings Resort is Mexico's finest eco-friendly destination. Open year-round, our facilities include a full-service restaurant, a relaxing swimming pool, and a rooftop deck with an amazing view.\n\nButterfly season is from mid-November to early March, and millions of monarch butterflies pass the winter at the Tall Trees sanctuary. Visitors can hike up the mountain on foot, but most prefer to participate in our guided horseback tours. Our expert guides, who escort visitors up the mountain, are all local villagers. They continuously scout the sanctuary for the best viewing locations.\n\nAt all times of the year, we offer hiking trails, bird-watching, and horseback riding. Electric vehicle tours of the villages and farms outside the sanctuary are also available.\n\n***\n\n### Text 2: E-mail\n\n**To:** Carmen Sanchez <c.sanchez@flutteringwings.com.mx>\n**From:** James Norville <jnorville@itiaworld.org>\n**Date:** June 12\n**Subject:** International Travel Industry Association Guardian Award\n\nCongratulations, Carmen Sanchez!\n\nFluttering Wings Resort has been named a recipient of an International Travel Industry Association Guardian Award. The ITIA Guardian Award includes a $5,000 cash award and one year of free support from our advisory team. ITIA experts can advise Fluttering Wings on ways to operate your business more efficiently and to use the Web to promote your services to potential visitors. A member of our advisory team, Rosa Del Vio, would like to present the award to you and visit your resort in July or August. She will be in touch with you before the end of the month.\n\nSincerely,\n\nJames Norville\n\nExecutive Director, International Travel Industry Association\n\n***\n\n### Text 3: Invoice\n\n**Fluttering Wings Resort** — INVOICE\n\nName: Julio and Lisa Bardom\nPrepayment received on: February 1\nDates of stay: February 25–27\n\n| Description | Amount |\n| --- | --- |\n| King-size room: two nights at $95/night | $190.00 |\n| Guided butterfly sanctuary tour: $40 x 2 | $80.00 |\n| Total | $270.00 |\n\n**Amount Paid:** $270.00\n**Balance Due:** $0.00\n\nNote: Regarding your question, don't worry—the butterflies don't depart the reserve until early March.",
+          "correct": "A",
+          "answer_text": "To reassure the Bardoms about the timing of their trip",
+          "dang_cau": "Ý nghĩa/Mục đích (Purpose)",
+          "explanation_md": "- **Dịch nghĩa:** Mục đích của ghi chú trên hóa đơn là gì?\n- **Giải thích:** Hóa đơn ghi nhận kỳ nghỉ từ ngày 25-27 tháng 2. Phần chú thích cuối hóa đơn viết: \"Regarding your question, don't worry—the butterflies don't depart the reserve until early March.\" (Về câu hỏi của bạn, đừng lo — loài bướm không rời khỏi khu bảo tồn cho đến đầu tháng 3). Mục đích là để trấn an khách hàng về thời điểm chuyến đi của họ khi họ lo lắng bướm có thể đã bay đi.\n- **Loại trừ:** Các phương án khác không phù hợp với nội dung ghi chú.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2023_T05"
+        },
+        {
+          "local_num": 190,
+          "qid": "ETS23_T05_Q190",
+          "part": "Part 7",
+          "stem": "How will the Bardoms most likely tour the butterfly sanctuary?",
+          "options": {
+            "A": "On foot",
+            "B": "On bicycles",
+            "C": "On horseback",
+            "D": "In all-terrain vehicles"
+          },
+          "context_md": "### Text 1: Web page\n\nhttps://www.flutteringwings.com.mx\nAbout Us | Reservations | FAQ | Contact Us\n\n# Fluttering Wings Resort\n\nLocated just minutes from the entrance to the Tall Trees Monarch Butterfly Sanctuary, Fluttering Wings Resort is Mexico's finest eco-friendly destination. Open year-round, our facilities include a full-service restaurant, a relaxing swimming pool, and a rooftop deck with an amazing view.\n\nButterfly season is from mid-November to early March, and millions of monarch butterflies pass the winter at the Tall Trees sanctuary. Visitors can hike up the mountain on foot, but most prefer to participate in our guided horseback tours. Our expert guides, who escort visitors up the mountain, are all local villagers. They continuously scout the sanctuary for the best viewing locations.\n\nAt all times of the year, we offer hiking trails, bird-watching, and horseback riding. Electric vehicle tours of the villages and farms outside the sanctuary are also available.\n\n***\n\n### Text 2: E-mail\n\n**To:** Carmen Sanchez <c.sanchez@flutteringwings.com.mx>\n**From:** James Norville <jnorville@itiaworld.org>\n**Date:** June 12\n**Subject:** International Travel Industry Association Guardian Award\n\nCongratulations, Carmen Sanchez!\n\nFluttering Wings Resort has been named a recipient of an International Travel Industry Association Guardian Award. The ITIA Guardian Award includes a $5,000 cash award and one year of free support from our advisory team. ITIA experts can advise Fluttering Wings on ways to operate your business more efficiently and to use the Web to promote your services to potential visitors. A member of our advisory team, Rosa Del Vio, would like to present the award to you and visit your resort in July or August. She will be in touch with you before the end of the month.\n\nSincerely,\n\nJames Norville\n\nExecutive Director, International Travel Industry Association\n\n***\n\n### Text 3: Invoice\n\n**Fluttering Wings Resort** — INVOICE\n\nName: Julio and Lisa Bardom\nPrepayment received on: February 1\nDates of stay: February 25–27\n\n| Description | Amount |\n| --- | --- |\n| King-size room: two nights at $95/night | $190.00 |\n| Guided butterfly sanctuary tour: $40 x 2 | $80.00 |\n| Total | $270.00 |\n\n**Amount Paid:** $270.00\n**Balance Due:** $0.00\n\nNote: Regarding your question, don't worry—the butterflies don't depart the reserve until early March.",
+          "correct": "C",
+          "answer_text": "On horseback",
+          "dang_cau": "Suy luận (Inference)",
+          "explanation_md": "- **Dịch nghĩa:** Nhà Bardom rất có khả năng sẽ tham quan khu bảo tồn bướm bằng phương tiện gì?\n- **Giải स्वच्छता:** Hóa đơn cho thấy họ đã đặt \"Guided butterfly sanctuary tour\" (Tour hướng dẫn tham quan khu bảo tồn bướm). Bài đọc giới thiệu về tour này: \"Visitors can hike up the mountain on foot, but most prefer to participate in our guided horseback tours.\" và \"At all times of the year, we offer hiking trails, bird-watching, and horseback riding.\" (Hầu hết thích tham gia các tour cưỡi ngựa có hướng dẫn). Do đó, họ đi bằng ngựa.\n- **Loại trừ:** Các phương án khác không phải là phương thức chính của tour hướng dẫn tham quan khu bảo tồn bướm được đề cập trong bài.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2023_T05"
+        },
+        {
+          "local_num": 191,
+          "qid": "ETS23_T05_Q191",
+          "part": "Part 7",
+          "stem": "What does the advertisement indicate?",
+          "options": {
+            "A": "The number of student discounts is limited.",
+            "B": "The conference will last for fifteen days.",
+            "C": "Free busing from hotels is available.",
+            "D": "The conference center is being renovated."
+          },
+          "context_md": "### Text 1: Advertisement\n15th Annual Innovations in Horticulture and Agriculture Conference\nAt the renovated Blane Hotel and Conference Centre, London, UK\n10–12 November\ninnovationsinhorticulture.org.uk\n\n**Featured Speakers:**\n- Chen Wan, China\n- Hope O'Brian, United Kingdom\n- Piet Bax, Netherlands\n- Emil Savov, Bulgaria\n\nFor more information and to register, visit the Innovations in Horticulture and Agriculture Web site. Student discounts available with ID. A limited number of hotel rooms are available at the conference site. There is a complimentary bus service for attendees staying at nearby hotels.\n\n---\n\n### Text 2: E-Mail Message\n**To:** Piet Bax <pbax@mailcrate.com>\n**From:** Jacob Brewster <jbrewster@sootenfarms.co.uk>\n**Subject:** Lighting Information\n**Date:** 18 December\n\nDear Mr. Bax:\n\nIt was wonderful meeting you in London last month. Thank you for taking the time to talk to me after your speech and for agreeing to the video meeting on 5 January. I'm going to ask my project manager, Ms. Woo-Jin Ko, to join us. Among other things, Ms. Ko has some questions about lighting for my greenhouses. I think she has some questions about the products offered by the Brillante Luxlight company. I understand you helped design some of their products, so perhaps you can offer some advice. I know we'll both have many other questions, so I do appreciate this opportunity. I also hope I will be able to visit sometime in the spring and get an in-person look at your greenhouses.\n\nSincerely,\n\nJacob Brewster\n\n---\n\n### Text 3: E-Mail Message\n**To:** Jacob Brewster <jbrewster@sootenfarms.co.uk>\n**From:** Juana Galvez <jgalvez@brillanteluxlight.com.mx>\n**Subject:** Agreement\n**Date:** 30 January\n\nDear Mr. Brewster:\n\nWe received the request and the design specifications from you. Unfortunately, the recent inclement weather has delayed the shipments of some materials we need to begin production. However, once these materials arrive, we will fast-track your order and begin production immediately.\n\nSincerely,\n\nJuana Galvez",
+          "correct": "C",
+          "answer_text": "Free busing from hotels is available.",
+          "dang_cau": "Chi tiết quảng cáo",
+          "explanation_md": "- **Dịch nghĩa:** Quảng cáo cho biết điều gì? (C) Có dịch vụ xe buýt miễn phí từ các khách sạn.\n- **Giải thích:** Dựa vào đoạn quảng cáo: \"There is a complimentary bus service for attendees staying at nearby hotels.\" (Có dịch vụ xe buýt miễn phí cho những người tham dự ở các khách sạn gần đó).\n- **Loại trừ:** (A) giảm giá sinh viên có hạn (sai vì chỉ nói sinh viên có sẵn khi có ID); (B) hội nghị kéo dài 15 ngày (sai vì diễn ra từ 10–12 tháng 11, tức 3 ngày); (D) trung tâm hội nghị đang được tân trang (sai vì đây là \"renovated Blane Hotel\", tức đã được tân trang xong).",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2023_T05"
+        },
+        {
+          "local_num": 192,
+          "qid": "ETS23_T05_Q192",
+          "part": "Part 7",
+          "stem": "Where did Mr. Brewster and Mr. Bax most likely meet?",
+          "options": {
+            "A": "At a conference",
+            "B": "On a plane flight",
+            "C": "At a charity fund-raiser",
+            "D": "At the Brillante Luxlight office"
+          },
+          "context_md": "### Text 1: Advertisement\n15th Annual Innovations in Horticulture and Agriculture Conference\nAt the renovated Blane Hotel and Conference Centre, London, UK\n10–12 November\ninnovationsinhorticulture.org.uk\n\n**Featured Speakers:**\n- Chen Wan, China\n- Hope O'Brian, United Kingdom\n- Piet Bax, Netherlands\n- Emil Savov, Bulgaria\n\nFor more information and to register, visit the Innovations in Horticulture and Agriculture Web site. Student discounts available with ID. A limited number of hotel rooms are available at the conference site. There is a complimentary bus service for attendees staying at nearby hotels.\n\n---\n\n### Text 2: E-Mail Message\n**To:** Piet Bax <pbax@mailcrate.com>\n**From:** Jacob Brewster <jbrewster@sootenfarms.co.uk>\n**Subject:** Lighting Information\n**Date:** 18 December\n\nDear Mr. Bax:\n\nIt was wonderful meeting you in London last month. Thank you for taking the time to talk to me after your speech and for agreeing to the video meeting on 5 January. I'm going to ask my project manager, Ms. Woo-Jin Ko, to join us. Among other things, Ms. Ko has some questions about lighting for my greenhouses. I think she has some questions about the products offered by the Brillante Luxlight company. I understand you helped design some of their products, so perhaps you can offer some advice. I know we'll both have many other questions, so I do appreciate this opportunity. I also hope I will be able to visit sometime in the spring and get an in-person look at your greenhouses.\n\nSincerely,\n\nJacob Brewster\n\n---\n\n### Text 3: E-Mail Message\n**To:** Jacob Brewster <jbrewster@sootenfarms.co.uk>\n**From:** Juana Galvez <jgalvez@brillanteluxlight.com.mx>\n**Subject:** Agreement\n**Date:** 30 January\n\nDear Mr. Brewster:\n\nWe received the request and the design specifications from you. Unfortunately, the recent inclement weather has delayed the shipments of some materials we need to begin production. However, once these materials arrive, we will fast-track your order and begin production immediately.\n\nSincerely,\n\nJuana Galvez",
+          "correct": "A",
+          "answer_text": "At a conference",
+          "dang_cau": "Suy luận địa điểm gặp",
+          "explanation_md": "- **Dịch nghĩa:** Ông Brewster và ông Bax rất có thể đã gặp nhau ở đâu? (A) Tại một hội nghị.\n- **Giải thích:** Trong email thứ nhất, ông Brewster viết: \"It was wonderful meeting you in London last month. Thank you for taking the time to talk to me after your speech...\" (Thật tuyệt vời khi được gặp ông ở Luân Đôn tháng trước. Cảm ơn ông đã dành thời gian trò chuyện với tôi sau bài phát biểu của ông...). Do đó họ gặp nhau tại một hội nghị.\n- **Loại trừ:** (B) trên chuyến bay; (C) tại sự kiện gây quỹ từ thiện; (D) tại văn phòng Brillante Luxlight.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2023_T05"
+        },
+        {
+          "local_num": 193,
+          "qid": "ETS23_T05_Q193",
+          "part": "Part 7",
+          "stem": "In the first e-mail, what does Mr. Brewster say he will do?",
+          "options": {
+            "A": "Reschedule a video meeting",
+            "B": "Hire a new project manager",
+            "C": "Change an order he made",
+            "D": "Include someone else in a meeting"
+          },
+          "context_md": "### Text 1: Advertisement\n15th Annual Innovations in Horticulture and Agriculture Conference\nAt the renovated Blane Hotel and Conference Centre, London, UK\n10–12 November\ninnovationsinhorticulture.org.uk\n\n**Featured Speakers:**\n- Chen Wan, China\n- Hope O'Brian, United Kingdom\n- Piet Bax, Netherlands\n- Emil Savov, Bulgaria\n\nFor more information and to register, visit the Innovations in Horticulture and Agriculture Web site. Student discounts available with ID. A limited number of hotel rooms are available at the conference site. There is a complimentary bus service for attendees staying at nearby hotels.\n\n---\n\n### Text 2: E-Mail Message\n**To:** Piet Bax <pbax@mailcrate.com>\n**From:** Jacob Brewster <jbrewster@sootenfarms.co.uk>\n**Subject:** Lighting Information\n**Date:** 18 December\n\nDear Mr. Bax:\n\nIt was wonderful meeting you in London last month. Thank you for taking the time to talk to me after your speech and for agreeing to the video meeting on 5 January. I'm going to ask my project manager, Ms. Woo-Jin Ko, to join us. Among other things, Ms. Ko has some questions about lighting for my greenhouses. I think she has some questions about the products offered by the Brillante Luxlight company. I understand you helped design some of their products, so perhaps you can offer some advice. I know we'll both have many other questions, so I do appreciate this opportunity. I also hope I will be able to visit sometime in the spring and get an in-person look at your greenhouses.\n\nSincerely,\n\nJacob Brewster\n\n---\n\n### Text 3: E-Mail Message\n**To:** Jacob Brewster <jbrewster@sootenfarms.co.uk>\n**From:** Juana Galvez <jgalvez@brillanteluxlight.com.mx>\n**Subject:** Agreement\n**Date:** 30 January\n\nDear Mr. Brewster:\n\nWe received the request and the design specifications from you. Unfortunately, the recent inclement weather has delayed the shipments of some materials we need to begin production. However, once these materials arrive, we will fast-track your order and begin production immediately.\n\nSincerely,\n\nJuana Galvez",
+          "correct": "D",
+          "answer_text": "Include someone else in a meeting",
+          "dang_cau": "Chi tiết email thứ nhất",
+          "explanation_md": "- **Dịch nghĩa:** Trong email đầu tiên, ông Brewster nói ông ấy sẽ làm gì? (D) Cho phép người khác tham gia cuộc họp.\n- **Giải thích:** Ông Brewster viết: \"I'm going to ask my project manager, Ms. Woo-Jin Ko, to join us.\" (Tôi sẽ mời người quản lý dự án của mình, cô Woo-Jin Ko, tham gia cùng chúng ta). Điều này tương đương với việc bao gồm thêm người khác vào cuộc họp.\n- **Loại trừ:** (A) sắp xếp lại lịch họp video; (B) thuê quản lý dự án mới; (C) thay đổi đơn đặt hàng đã thực hiện.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2023_T05"
+        },
+        {
+          "local_num": 194,
+          "qid": "ETS23_T05_Q194",
+          "part": "Part 7",
+          "stem": "What is the purpose of the second e-mail?",
+          "options": {
+            "A": "To ask Mr. Brewster to send a shipment",
+            "B": "To discuss the status of an order",
+            "C": "To explain some specifications",
+            "D": "To complain about the quality of a product"
+          },
+          "context_md": "### Text 1: Advertisement\n15th Annual Innovations in Horticulture and Agriculture Conference\nAt the renovated Blane Hotel and Conference Centre, London, UK\n10–12 November\ninnovationsinhorticulture.org.uk\n\n**Featured Speakers:**\n- Chen Wan, China\n- Hope O'Brian, United Kingdom\n- Piet Bax, Netherlands\n- Emil Savov, Bulgaria\n\nFor more information and to register, visit the Innovations in Horticulture and Agriculture Web site. Student discounts available with ID. A limited number of hotel rooms are available at the conference site. There is a complimentary bus service for attendees staying at nearby hotels.\n\n---\n\n### Text 2: E-Mail Message\n**To:** Piet Bax <pbax@mailcrate.com>\n**From:** Jacob Brewster <jbrewster@sootenfarms.co.uk>\n**Subject:** Lighting Information\n**Date:** 18 December\n\nDear Mr. Bax:\n\nIt was wonderful meeting you in London last month. Thank you for taking the time to talk to me after your speech and for agreeing to the video meeting on 5 January. I'm going to ask my project manager, Ms. Woo-Jin Ko, to join us. Among other things, Ms. Ko has some questions about lighting for my greenhouses. I think she has some questions about the products offered by the Brillante Luxlight company. I understand you helped design some of their products, so perhaps you can offer some advice. I know we'll both have many other questions, so I do appreciate this opportunity. I also hope I will be able to visit sometime in the spring and get an in-person look at your greenhouses.\n\nSincerely,\n\nJacob Brewster\n\n---\n\n### Text 3: E-Mail Message\n**To:** Jacob Brewster <jbrewster@sootenfarms.co.uk>\n**From:** Juana Galvez <jgalvez@brillanteluxlight.com.mx>\n**Subject:** Agreement\n**Date:** 30 January\n\nDear Mr. Brewster:\n\nWe received the request and the design specifications from you. Unfortunately, the recent inclement weather has delayed the shipments of some materials we need to begin production. However, once these materials arrive, we will fast-track your order and begin production immediately.\n\nSincerely,\n\nJuana Galvez",
+          "correct": "B",
+          "answer_text": "To discuss the status of an order",
+          "dang_cau": "Mục đích email thứ hai",
+          "explanation_md": "- **Dịch nghĩa:** Mục đích của email thứ hai là gì? (B) Thảo luận về trạng thái của một đơn hàng.\n- **Giải thích:** Email thứ hai từ Juana Galvez thông báo về việc đơn hàng và thông số kỹ thuật đã được nhận, nhưng do thời tiết xấu nên việc vận chuyển nguyên liệu bị hoãn, và khi nguyên liệu đến sẽ đẩy nhanh tiến độ sản xuất. Điều này thảo luận về tình trạng đơn hàng.\n- **Loại trừ:** (A) yêu cầu ông Brewster gửi lô hàng; (C) giải thích một số thông số kỹ thuật; (D) phàn nàn về chất lượng sản phẩm.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2023_T05"
+        },
+        {
+          "local_num": 195,
+          "qid": "ETS23_T05_Q195",
+          "part": "Part 7",
+          "stem": "What is suggested about Mr. Brewster?",
+          "options": {
+            "A": "He owns farmland in both the United Kingdom and Bulgaria.",
+            "B": "He wants to start a new business with Mr. Bax.",
+            "C": "He developed a new agricultural product.",
+            "D": "He ordered lights for some indoor plants."
+          },
+          "context_md": "### Text 1: Advertisement\n15th Annual Innovations in Horticulture and Agriculture Conference\nAt the renovated Blane Hotel and Conference Centre, London, UK\n10–12 November\ninnovationsinhorticulture.org.uk\n\n**Featured Speakers:**\n- Chen Wan, China\n- Hope O'Brian, United Kingdom\n- Piet Bax, Netherlands\n- Emil Savov, Bulgaria\n\nFor more information and to register, visit the Innovations in Horticulture and Agriculture Web site. Student discounts available with ID. A limited number of hotel rooms are available at the conference site. There is a complimentary bus service for attendees staying at nearby hotels.\n\n---\n\n### Text 2: E-Mail Message\n**To:** Piet Bax <pbax@mailcrate.com>\n**From:** Jacob Brewster <jbrewster@sootenfarms.co.uk>\n**Subject:** Lighting Information\n**Date:** 18 December\n\nDear Mr. Bax:\n\nIt was wonderful meeting you in London last month. Thank you for taking the time to talk to me after your speech and for agreeing to the video meeting on 5 January. I'm going to ask my project manager, Ms. Woo-Jin Ko, to join us. Among other things, Ms. Ko has some questions about lighting for my greenhouses. I think she has some questions about the products offered by the Brillante Luxlight company. I understand you helped design some of their products, so perhaps you can offer some advice. I know we'll both have many other questions, so I do appreciate this opportunity. I also hope I will be able to visit sometime in the spring and get an in-person look at your greenhouses.\n\nSincerely,\n\nJacob Brewster\n\n---\n\n### Text 3: E-Mail Message\n**To:** Jacob Brewster <jbrewster@sootenfarms.co.uk>\n**From:** Juana Galvez <jgalvez@brillanteluxlight.com.mx>\n**Subject:** Agreement\n**Date:** 30 January\n\nDear Mr. Brewster:\n\nWe received the request and the design specifications from you. Unfortunately, the recent inclement weather has delayed the shipments of some materials we need to begin production. However, once these materials arrive, we will fast-track your order and begin production immediately.\n\nSincerely,\n\nJuana Galvez",
+          "correct": "D",
+          "answer_text": "He ordered lights for some indoor plants.",
+          "dang_cau": "Suy luận thông tin nhân vật",
+          "explanation_md": "- **Dịch nghĩa:** Điều gì được gợi ý về ông Brewster? (D) Ông ấy đã đặt mua đèn cho một số nhà kính trong nhà.\n- **Giải thước:** Trong email đầu tiên, ông Brewster nhắc đến việc cô Woo-Jin Ko có thắc mắc về hệ thống chiếu sáng cho nhà kính của ông (\"lighting for my greenhouses\") và các sản phẩm của Brillante Luxlight, sau đó email thứ hai xác nhận việc tiếp nhận yêu cầu và thiết kế từ ông Brewster để tiến hành sản xuất đơn hàng.\n- **Loại trừ:** (A) sở hữu đất nông nghiệp ở cả Vương quốc Anh và Bulgaria; (B) muốn bắt đầu kinh doanh mới với ông Bax; (C) phát triển sản phẩm nông nghiệp mới.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2023_T05"
+        },
+        {
+          "local_num": 196,
+          "qid": "ETS23_T05_Q196",
+          "part": "Part 7",
+          "stem": "According to the advertisement, what is indicated about Orange Light Gym's Orchard Road location?",
+          "options": {
+            "A": "It is Orange Light Gym's only location with a pool.",
+            "B": "It is the first Orange Light Gym in Singapore.",
+            "C": "It is owned by a famous bodybuilder.",
+            "D": "It offers classes led by a popular trainer."
+          },
+          "context_md": "### Questions 196–200 refer to the following advertisement, review, and e-mail.\n\n### Text 1: Advertisement\n\n**ORANGE LIGHT GYM**\n**GRAND OPENING WEEK**\n\nOrange Light Gym is coming to Singapore! Join us as we open our newest and best gym in April. This will be our first location in Singapore, and we will add two other locations later this year.\n\n- 10 percent off for new Orange Light Gym members who sign up during our Orchard Road grand opening event from 4 April until 8 April\n- Singapore bodybuilding legend Ronny Cho appearing on 5 April\n- World-famous trainer Lina Sitaman appearing on 6 April\n\nORANGE LIGHT GYM • 1140 Orchard Road • Singapore\n\n---\n\n### Text 2: Review\n\nOrange Light Gym Marina South | 183 Reviews\n2 October\nMax Halle\n★★★\n\nI have been a regular Orange Light Gym member for ten years and generally like their service. I live in Dubai but travel to Singapore for work regularly, so it's great to belong to a gym with locations in both countries! The Marina South gym in Singapore is very clean and well designed, but there are two areas that need improvement. There are not enough machines, especially compared to the much larger Orchard Road location. Also, I have visited the gym about ten times and on nearly half of those occasions, the pool was not available for use. I will still use this gym because of the global membership, but I hope they address the cause of the pool closures.\n\n---\n\n### Text 3: E-mail\n\n**To:** Sam Adawi\n**From:** Ani Wayanti\n**Date:** 14 October\n**Subject:** Stokner Service\n\nMr. Adawi,\n\nI know we have a one-year contract with Stokner Service, but I am very concerned. The problems that we have had at the Orange Light Gyms in Singapore are due to improper maintenance. Quite simply, I don't think the workers that Stokner employs are trained well enough to do their jobs. Can we meet to discuss this? The sooner we resolve this issue, the better.\n\nMs. Wayanti\nRegional Manager\nOrange Light Gym",
+          "correct": "B",
+          "answer_text": "It is the first Orange Light Gym in Singapore.",
+          "dang_cau": "Câu hỏi chi tiết (Detail)",
+          "explanation_md": "- **Dịch nghĩa:** Theo quảng cáo, điều gì được chỉ ra về chi nhánh Orchard Road của Orange Light Gym? (A) Đây là chi nhánh duy nhất của Orange Light Gym có hồ bơi. (B) Đây là phòng tập Orange Light Gym đầu tiên tại Singapore. (C) Nó thuộc sở hữu của một vận động viên thể hình nổi tiếng. (D) Nó cung cấp các lớp học do một huấn luyện viên nổi tiếng hướng dẫn.\n- **Giải thích:** Quảng cáo giới thiệu sự kiện khai trương ở địa chỉ `1140 Orchard Road, Singapore` và khẳng định: *\"This will be our first location in Singapore...\"* (Đây sẽ là chi nhánh đầu tiên của chúng tôi tại Singapore).\n- **Loại trừ:** (A) Không nhắc đến việc đây là nơi duy nhất có hồ bơi. (C) Ronny Cho chỉ xuất hiện giao lưu ngày 5/4 chứ không phải chủ sở hữu. (D) Lina Sitaman chỉ xuất hiện ngày 6/4, không nói chi nhánh tổ chức các lớp học thường xuyên của bà.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2023_T05"
+        },
+        {
+          "local_num": 197,
+          "qid": "ETS23_T05_Q197",
+          "part": "Part 7",
+          "stem": "What does Mr. Halle indicate about the Orange Light Gym Marina South location?",
+          "options": {
+            "A": "It is not conveniently located.",
+            "B": "It is not very clean.",
+            "C": "It has more machines than the Orchard Road location.",
+            "D": "It is smaller than the Orchard Road location."
+          },
+          "context_md": "### Questions 196–200 refer to the following advertisement, review, and e-mail.\n\n### Text 1: Advertisement\n\n**ORANGE LIGHT GYM**\n**GRAND OPENING WEEK**\n\nOrange Light Gym is coming to Singapore! Join us as we open our newest and best gym in April. This will be our first location in Singapore, and we will add two other locations later this year.\n\n- 10 percent off for new Orange Light Gym members who sign up during our Orchard Road grand opening event from 4 April until 8 April\n- Singapore bodybuilding legend Ronny Cho appearing on 5 April\n- World-famous trainer Lina Sitaman appearing on 6 April\n\nORANGE LIGHT GYM • 1140 Orchard Road • Singapore\n\n---\n\n### Text 2: Review\n\nOrange Light Gym Marina South | 183 Reviews\n2 October\nMax Halle\n★★★\n\nI have been a regular Orange Light Gym member for ten years and generally like their service. I live in Dubai but travel to Singapore for work regularly, so it's great to belong to a gym with locations in both countries! The Marina South gym in Singapore is very clean and well designed, but there are two areas that need improvement. There are not enough machines, especially compared to the much larger Orchard Road location. Also, I have visited the gym about ten times and on nearly half of those occasions, the pool was not available for use. I will still use this gym because of the global membership, but I hope they address the cause of the pool closures.\n\n---\n\n### Text 3: E-mail\n\n**To:** Sam Adawi\n**From:** Ani Wayanti\n**Date:** 14 October\n**Subject:** Stokner Service\n\nMr. Adawi,\n\nI know we have a one-year contract with Stokner Service, but I am very concerned. The problems that we have had at the Orange Light Gyms in Singapore are due to improper maintenance. Quite simply, I don't think the workers that Stokner employs are trained well enough to do their jobs. Can we meet to discuss this? The sooner we resolve this issue, the better.\n\nMs. Wayanti\nRegional Manager\nOrange Light Gym",
+          "correct": "D",
+          "answer_text": "It is smaller than the Orchard Road location.",
+          "dang_cau": "Câu hỏi chi tiết (Detail)",
+          "explanation_md": "- **Dịch nghĩa:** Ông Halle cho biết điều gì về chi nhánh Orange Light Gym Marina South? (A) Nó nằm ở vị trí không thuận tiện. (B) Nó không sạch sẽ lắm. (C) Nó có nhiều máy tập hơn chi nhánh Orchard Road. (D) Nó nhỏ hơn chi nhánh Orchard Road.\n- **Giải thích:** Trong bài đánh giá về chi nhánh Marina South, ông Halle viết: *\"There are not enough machines, especially compared to the much larger Orchard Road location.\"* (Không có đủ máy tập, đặc biệt khi so với chi nhánh Orchard Road lớn hơn nhiều) → chi nhánh Marina South nhỏ hơn chi nhánh Orchard Road.\n- **Loại trừ:** (A) Không đề cập vị trí bất tiện. (B) Trái với bài đọc (*\"very clean and well designed\"*). (C) Trái với bài đọc (ít máy tập hơn chứ không phải nhiều hơn).",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2023_T05"
+        },
+        {
+          "local_num": 198,
+          "qid": "ETS23_T05_Q198",
+          "part": "Part 7",
+          "stem": "What is true about Mr. Halle's membership in the Orange Light Gym?",
+          "options": {
+            "A": "He plans to cancel it.",
+            "B": "He received a 10 percent discount.",
+            "C": "He never used it to enter the Dubai location.",
+            "D": "He started it before locations opened in Singapore."
+          },
+          "context_md": "### Questions 196–200 refer to the following advertisement, review, and e-mail.\n\n### Text 1: Advertisement\n\n**ORANGE LIGHT GYM**\n**GRAND OPENING WEEK**\n\nOrange Light Gym is coming to Singapore! Join us as we open our newest and best gym in April. This will be our first location in Singapore, and we will add two other locations later this year.\n\n- 10 percent off for new Orange Light Gym members who sign up during our Orchard Road grand opening event from 4 April until 8 April\n- Singapore bodybuilding legend Ronny Cho appearing on 5 April\n- World-famous trainer Lina Sitaman appearing on 6 April\n\nORANGE LIGHT GYM • 1140 Orchard Road • Singapore\n\n---\n\n### Text 2: Review\n\nOrange Light Gym Marina South | 183 Reviews\n2 October\nMax Halle\n★★★\n\nI have been a regular Orange Light Gym member for ten years and generally like their service. I live in Dubai but travel to Singapore for work regularly, so it's great to belong to a gym with locations in both countries! The Marina South gym in Singapore is very clean and well designed, but there are two areas that need improvement. There are not enough machines, especially compared to the much larger Orchard Road location. Also, I have visited the gym about ten times and on nearly half of those occasions, the pool was not available for use. I will still use this gym because of the global membership, but I hope they address the cause of the pool closures.\n\n---\n\n### Text 3: E-mail\n\n**To:** Sam Adawi\n**From:** Ani Wayanti\n**Date:** 14 October\n**Subject:** Stokner Service\n\nMr. Adawi,\n\nI know we have a one-year contract with Stokner Service, but I am very concerned. The problems that we have had at the Orange Light Gyms in Singapore are due to improper maintenance. Quite simply, I don't think the workers that Stokner employs are trained well enough to do their jobs. Can we meet to discuss this? The sooner we resolve this issue, the better.\n\nMs. Wayanti\nRegional Manager\nOrange Light Gym",
+          "correct": "D",
+          "answer_text": "He started it before locations opened in Singapore.",
+          "dang_cau": "Câu hỏi suy luận / đối chiếu thông tin (Inference / Cross-text)",
+          "explanation_md": "- **Dịch nghĩa:** Điều gì đúng về tư cách hội viên của ông Halle tại Orange Light Gym? (A) Ông dự định hủy tư cách hội viên. (B) Ông đã nhận được mức giảm giá 10%. (C) Ông chưa bao giờ dùng nó để vào chi nhánh ở Dubai. (D) Ông bắt đầu đăng ký trước khi các chi nhánh mở cửa tại Singapore.\n- **Giải thích:** Trong bài đánh giá viết ngày 2 tháng 10, ông Halle nói: *\"I have been a regular Orange Light Gym member for ten years\"* (Tôi đã là hội viên thường xuyên trong 10 năm). Trong khi đó, quảng cáo cho biết phòng tập đầu tiên tại Singapore mới khai trương vào tháng 4 năm nay (*\"This will be our first location in Singapore...\"*). Do đó, ông đã trở thành hội viên từ rất lâu trước khi các chi nhánh mở tại Singapore.\n- **Loại trừ:** (A) Sai vì ông nói *\"I will still use this gym\"*. (B) Giảm giá 10% chỉ áp dụng cho *new Orange Light Gym members* đăng ký từ 4–8/4. (C) Ông sống ở Dubai và mừng vì phòng tập có chi nhánh ở cả hai nước nên không đúng là chưa từng dùng ở Dubai.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2023_T05"
+        },
+        {
+          "local_num": 199,
+          "qid": "ETS23_T05_Q199",
+          "part": "Part 7",
+          "stem": "Why did Ms. Wayanti send the e-mail?",
+          "options": {
+            "A": "To express concern about a hired company's poor work",
+            "B": "To ask about becoming a gym member",
+            "C": "To discuss an overpayment",
+            "D": "To recommend hiring better trainers"
+          },
+          "context_md": "### Questions 196–200 refer to the following advertisement, review, and e-mail.\n\n### Text 1: Advertisement\n\n**ORANGE LIGHT GYM**\n**GRAND OPENING WEEK**\n\nOrange Light Gym is coming to Singapore! Join us as we open our newest and best gym in April. This will be our first location in Singapore, and we will add two other locations later this year.\n\n- 10 percent off for new Orange Light Gym members who sign up during our Orchard Road grand opening event from 4 April until 8 April\n- Singapore bodybuilding legend Ronny Cho appearing on 5 April\n- World-famous trainer Lina Sitaman appearing on 6 April\n\nORANGE LIGHT GYM • 1140 Orchard Road • Singapore\n\n---\n\n### Text 2: Review\n\nOrange Light Gym Marina South | 183 Reviews\n2 October\nMax Halle\n★★★\n\nI have been a regular Orange Light Gym member for ten years and generally like their service. I live in Dubai but travel to Singapore for work regularly, so it's great to belong to a gym with locations in both countries! The Marina South gym in Singapore is very clean and well designed, but there are two areas that need improvement. There are not enough machines, especially compared to the much larger Orchard Road location. Also, I have visited the gym about ten times and on nearly half of those occasions, the pool was not available for use. I will still use this gym because of the global membership, but I hope they address the cause of the pool closures.\n\n---\n\n### Text 3: E-mail\n\n**To:** Sam Adawi\n**From:** Ani Wayanti\n**Date:** 14 October\n**Subject:** Stokner Service\n\nMr. Adawi,\n\nI know we have a one-year contract with Stokner Service, but I am very concerned. The problems that we have had at the Orange Light Gyms in Singapore are due to improper maintenance. Quite simply, I don't think the workers that Stokner employs are trained well enough to do their jobs. Can we meet to discuss this? The sooner we resolve this issue, the better.\n\nMs. Wayanti\nRegional Manager\nOrange Light Gym",
+          "correct": "A",
+          "answer_text": "To express concern about a hired company's poor work",
+          "dang_cau": "Câu hỏi mục đích (Purpose)",
+          "explanation_md": "- **Dịch nghĩa:** Tại sao bà Wayanti gửi e-mail này? (A) Để bày tỏ lo ngại về chất lượng công việc kém của một công ty được thuê (B) Để hỏi về việc trở thành hội viên phòng tập (C) Để thảo luận về một khoản thanh toán thừa (D) Để đề xuất tuyển dụng huấn luyện viên giỏi hơn\n- **Giải thích:** Bà Wayanti (Quản lý khu vực của Orange Light Gym) viết cho ông Adawi: *\"I know we have a one-year contract with Stokner Service, but I am very concerned. The problems that we have had at the Orange Light Gyms in Singapore are due to improper maintenance.\"* (Tôi biết chúng ta có hợp đồng một năm với Stokner Service, nhưng tôi rất lo ngại. Các vấn đề chúng ta gặp phải tại các phòng tập ở Singapore là do bảo trì không đúng cách).\n- **Loại trừ:** (B), (C), (D) đều không được đề cập trong nội dung e-mail.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2023_T05"
+        },
+        {
+          "local_num": 200,
+          "qid": "ETS23_T05_Q200",
+          "part": "Part 7",
+          "stem": "What is suggested about Stokner Service?",
+          "options": {
+            "A": "It services Orange Light Gym locations in Dubai.",
+            "B": "It fixes the exercise machines at Orange Light Gyms in Singapore.",
+            "C": "It is not maintaining the pools at Orange Light Gyms well.",
+            "D": "It was recently bought by another company."
+          },
+          "context_md": "### Questions 196–200 refer to the following advertisement, review, and e-mail.\n\n### Text 1: Advertisement\n\n**ORANGE LIGHT GYM**\n**GRAND OPENING WEEK**\n\nOrange Light Gym is coming to Singapore! Join us as we open our newest and best gym in April. This will be our first location in Singapore, and we will add two other locations later this year.\n\n- 10 percent off for new Orange Light Gym members who sign up during our Orchard Road grand opening event from 4 April until 8 April\n- Singapore bodybuilding legend Ronny Cho appearing on 5 April\n- World-famous trainer Lina Sitaman appearing on 6 April\n\nORANGE LIGHT GYM • 1140 Orchard Road • Singapore\n\n---\n\n### Text 2: Review\n\nOrange Light Gym Marina South | 183 Reviews\n2 October\nMax Halle\n★★★\n\nI have been a regular Orange Light Gym member for ten years and generally like their service. I live in Dubai but travel to Singapore for work regularly, so it's great to belong to a gym with locations in both countries! The Marina South gym in Singapore is very clean and well designed, but there are two areas that need improvement. There are not enough machines, especially compared to the much larger Orchard Road location. Also, I have visited the gym about ten times and on nearly half of those occasions, the pool was not available for use. I will still use this gym because of the global membership, but I hope they address the cause of the pool closures.\n\n---\n\n### Text 3: E-mail\n\n**To:** Sam Adawi\n**From:** Ani Wayanti\n**Date:** 14 October\n**Subject:** Stokner Service\n\nMr. Adawi,\n\nI know we have a one-year contract with Stokner Service, but I am very concerned. The problems that we have had at the Orange Light Gyms in Singapore are due to improper maintenance. Quite simply, I don't think the workers that Stokner employs are trained well enough to do their jobs. Can we meet to discuss this? The sooner we resolve this issue, the better.\n\nMs. Wayanti\nRegional Manager\nOrange Light Gym",
+          "correct": "C",
+          "answer_text": "It is not maintaining the pools at Orange Light Gyms well.",
+          "dang_cau": "Câu hỏi suy luận / đối chiếu thông tin (Inference / Cross-text)",
+          "explanation_md": "- **Dịch nghĩa:** Điều gì được ngụ ý về Stokner Service? (A) Công ty này phục vụ các chi nhánh Orange Light Gym ở Dubai. (B) Công ty này sửa chữa máy tập tại các phòng tập Orange Light Gym ở Singapore. (C) Công ty này không bảo trì tốt các hồ bơi tại các phòng tập Orange Light Gym. (D) Công ty này gần đây đã bị một công ty khác mua lại.\n- **Giải thích:** Kết hợp Văn bản 2 và Văn bản 3: trong bài đánh giá, ông Halle phàn nàn rằng trong gần một nửa số lần ông đến chi nhánh Marina South (Singapore), hồ bơi bị đóng cửa không sử dụng được (*\"the pool was not available for use... address the cause of the pool closures\"*). Trong e-mail gửi sau đó (14/10), bà Wayanti viết các vấn đề gặp phải tại các phòng tập Orange Light Gym ở Singapore là do bảo trì kém của Stokner Service (*\"due to improper maintenance\"*). Vì vậy, có thể suy ra Stokner Service không bảo trì tốt các hồ bơi.\n- **Loại trừ:** (A) E-mail chỉ nhắc đến *Orange Light Gyms in Singapore*. (B) Bài đánh giá chỉ nói không đủ máy tập (*not enough machines*), không nói máy hỏng hay do Stokner sửa máy. (D) Không có thông tin về việc mua lại công ty.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2023_T05"
+        }
+      ]
+    }
+  ]
+}

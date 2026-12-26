@@ -1,0 +1,789 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 768 512" width="768" height="512">
+  <defs>
+    <!-- Wall, ceiling & floor gradients -->
+    <linearGradient id="wallGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f2ece1"/>
+      <stop offset="65%" stop-color="#e4dbc9"/>
+      <stop offset="100%" stop-color="#d2c6b0"/>
+    </linearGradient>
+    <linearGradient id="ceilingGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#dfd6c5"/>
+      <stop offset="100%" stop-color="#ede6d9"/>
+    </linearGradient>
+    <linearGradient id="windowSky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#dbe9f4"/>
+      <stop offset="60%" stop-color="#eef4f8"/>
+      <stop offset="100%" stop-color="#f7f1e3"/>
+    </linearGradient>
+    <linearGradient id="windowGlow" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#fff8e8" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="floorGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#b59d82"/>
+      <stop offset="45%" stop-color="#a58c70"/>
+      <stop offset="100%" stop-color="#8b7258"/>
+    </linearGradient>
+    <radialGradient id="floorAmbient" cx="50%" cy="25%" r="65%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#2c1d11" stop-opacity="0.22"/>
+    </radialGradient>
+
+    <!-- Bookcase wood gradients -->
+    <linearGradient id="caseWoodFront" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#6e482b"/>
+      <stop offset="50%" stop-color="#7c5333"/>
+      <stop offset="100%" stop-color="#634025"/>
+    </linearGradient>
+    <linearGradient id="caseBack" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#3d2616"/>
+      <stop offset="100%" stop-color="#4e321e"/>
+    </linearGradient>
+    <linearGradient id="caseShelfTop" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#865b39"/>
+      <stop offset="100%" stop-color="#6b4528"/>
+    </linearGradient>
+
+    <!-- Study table warm wood gradients -->
+    <linearGradient id="tableTopGrad" x1="0.15" y1="0" x2="0.85" y2="1">
+      <stop offset="0%" stop-color="#c99156"/>
+      <stop offset="38%" stop-color="#d49c60"/>
+      <stop offset="72%" stop-color="#bc8248"/>
+      <stop offset="100%" stop-color="#a56e39"/>
+    </linearGradient>
+    <linearGradient id="tableEdgeFront" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#a76f3b"/>
+      <stop offset="28%" stop-color="#965f2e"/>
+      <stop offset="100%" stop-color="#74461e"/>
+    </linearGradient>
+    <linearGradient id="tableApronGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#5d3616"/>
+      <stop offset="100%" stop-color="#764721"/>
+    </linearGradient>
+    <linearGradient id="tableLegGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#8d572a"/>
+      <stop offset="45%" stop-color="#a16836"/>
+      <stop offset="100%" stop-color="#693e1b"/>
+    </linearGradient>
+    <radialGradient id="tableLampPool" cx="56%" cy="54%" r="48%">
+      <stop offset="0%" stop-color="#fff4cc" stop-opacity="0.34"/>
+      <stop offset="55%" stop-color="#ffe7a3" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#ffe7a3" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Laptop silver/gray metallic gradients -->
+    <linearGradient id="laptopLidGrad" x1="0.1" y1="0" x2="0.9" y2="1">
+      <stop offset="0%" stop-color="#eef2f6"/>
+      <stop offset="45%" stop-color="#cfd6de"/>
+      <stop offset="85%" stop-color="#b4bcc6"/>
+      <stop offset="100%" stop-color="#a2abb6"/>
+    </linearGradient>
+    <linearGradient id="laptopFrontRim" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#a6afb9"/>
+      <stop offset="50%" stop-color="#cfd6de"/>
+      <stop offset="100%" stop-color="#8d96a1"/>
+    </linearGradient>
+    <linearGradient id="laptopBaseSide" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#7a828d"/>
+      <stop offset="60%" stop-color="#9099a4"/>
+      <stop offset="100%" stop-color="#68707a"/>
+    </linearGradient>
+
+    <!-- Book stack gradients -->
+    <linearGradient id="pageBlockGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#efe8d5"/>
+      <stop offset="70%" stop-color="#e3d9c1"/>
+      <stop offset="100%" stop-color="#cfc3a7"/>
+    </linearGradient>
+    <linearGradient id="book1Spine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#192f4d"/>
+      <stop offset="55%" stop-color="#274773"/>
+      <stop offset="100%" stop-color="#1d385c"/>
+    </linearGradient>
+    <linearGradient id="book2Spine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#782321"/>
+      <stop offset="55%" stop-color="#a63632"/>
+      <stop offset="100%" stop-color="#872926"/>
+    </linearGradient>
+    <linearGradient id="book3Spine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#234735"/>
+      <stop offset="55%" stop-color="#356b50"/>
+      <stop offset="100%" stop-color="#2a5540"/>
+    </linearGradient>
+    <linearGradient id="book4Cover" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#e6b04b"/>
+      <stop offset="60%" stop-color="#d29632"/>
+      <stop offset="100%" stop-color="#b77d21"/>
+    </linearGradient>
+    <linearGradient id="book4Spine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#9e6a17"/>
+      <stop offset="55%" stop-color="#c88c29"/>
+      <stop offset="100%" stop-color="#aa731c"/>
+    </linearGradient>
+
+    <!-- Classic metal desk lamp gradients -->
+    <linearGradient id="lampMetalBase" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#3b4047"/>
+      <stop offset="30%" stop-color="#68707a"/>
+      <stop offset="55%" stop-color="#8f98a3"/>
+      <stop offset="85%" stop-color="#454b53"/>
+      <stop offset="100%" stop-color="#2c3036"/>
+    </linearGradient>
+    <linearGradient id="lampBrass" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#8e6c2b"/>
+      <stop offset="35%" stop-color="#dfc076"/>
+      <stop offset="65%" stop-color="#b58d3e"/>
+      <stop offset="100%" stop-color="#755720"/>
+    </linearGradient>
+    <linearGradient id="lampShadeGrad" x1="0.1" y1="0" x2="0.9" y2="1">
+      <stop offset="0%" stop-color="#5c636d"/>
+      <stop offset="35%" stop-color="#40464e"/>
+      <stop offset="75%" stop-color="#2a2f36"/>
+      <stop offset="100%" stop-color="#1e2228"/>
+    </linearGradient>
+    <radialGradient id="lampInnerGlow" cx="50%" cy="45%" r="55%">
+      <stop offset="0%" stop-color="#fffbe6"/>
+      <stop offset="55%" stop-color="#ffe08a"/>
+      <stop offset="100%" stop-color="#c7953c"/>
+    </radialGradient>
+    <linearGradient id="lampBeam" x1="0.65" y1="0" x2="0.2" y2="1">
+      <stop offset="0%" stop-color="#fff4c4" stop-opacity="0.26"/>
+      <stop offset="60%" stop-color="#ffeaa1" stop-opacity="0.09"/>
+      <stop offset="100%" stop-color="#ffeaa1" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Soft shadow filter -->
+    <filter id="softShadow" x="-15%" y="-15%" width="130%" height="140%">
+      <feGaussianBlur stdDeviation="4.5"/>
+    </filter>
+    <filter id="floorBlur" x="-15%" y="-15%" width="130%" height="140%">
+      <feGaussianBlur stdDeviation="7"/>
+    </filter>
+  </defs>
+
+  <!-- ==================== 1. BACKGROUND: QUIET LIBRARY ROOM ==================== -->
+  <!-- Back wall -->
+  <rect x="0" y="0" width="768" height="374" fill="url(#wallGrad)"/>
+
+  <!-- Ceiling strip & crown molding -->
+  <rect x="0" y="0" width="768" height="14" fill="url(#ceilingGrad)"/>
+  <rect x="0" y="14" width="768" height="6" fill="#d3c8b4"/>
+  <rect x="0" y="20" width="768" height="2" fill="#b7aa94"/>
+
+  <!-- Center architectural daylight window bay between the two bookcases -->
+  <g id="center-window">
+    <rect x="342" y="28" width="84" height="278" fill="#c8bca6" rx="1"/>
+    <rect x="348" y="34" width="72" height="266" fill="#ffffff"/>
+    <rect x="351" y="37" width="66" height="260" fill="url(#windowSky)"/>
+    <!-- Subtle frosted foliage/courtyard hint through glass -->
+    <path d="M351 235 Q368 212 385 224 Q404 206 417 228 L417 297 L351 297 Z" fill="#c7d6c6" opacity="0.5"/>
+    <!-- Window mullions -->
+    <rect x="382" y="37" width="4" height="260" fill="#e8e1d3"/>
+    <rect x="351" y="118" width="66" height="4" fill="#e8e1d3"/>
+    <rect x="351" y="206" width="66" height="4" fill="#e8e1d3"/>
+    <!-- Window sill -->
+    <rect x="339" y="299" width="90" height="7" fill="#d8cebc"/>
+    <rect x="342" y="306" width="84" height="4" fill="#b7aa94" opacity="0.6"/>
+    <!-- Subtle wood wainscoting below window -->
+    <rect x="342" y="310" width="84" height="58" fill="#dcd1be"/>
+    <rect x="350" y="318" width="68" height="42" fill="#d3c6b1" stroke="#c0b29b" stroke-width="1"/>
+    <!-- Soft daylight wash -->
+    <polygon points="350,37 418,37 458,368 310,368" fill="url(#windowGlow)"/>
+  </g>
+
+  <!-- Floor -->
+  <rect x="0" y="368" width="768" height="144" fill="url(#floorGrad)"/>
+  <rect x="0" y="368" width="768" height="144" fill="url(#floorAmbient)"/>
+  <!-- Subtle perspective hardwood floorboards -->
+  <g stroke="#6c563f" stroke-width="1" opacity="0.28">
+    <line x1="0" y1="396" x2="768" y2="396"/>
+    <line x1="0" y1="432" x2="768" y2="432"/>
+    <line x1="0" y1="476" x2="768" y2="476"/>
+    <line x1="120" y1="368" x2="10" y2="512"/>
+    <line x1="210" y1="368" x2="135" y2="512"/>
+    <line x1="300" y1="368" x2="265" y2="512"/>
+    <line x1="384" y1="368" x2="384" y2="512"/>
+    <line x1="468" y1="368" x2="503" y2="512"/>
+    <line x1="558" y1="368" x2="633" y2="512"/>
+    <line x1="648" y1="368" x2="758" y2="512"/>
+  </g>
+  <!-- Wall baseboard -->
+  <rect x="0" y="358" width="768" height="12" fill="#634025"/>
+  <rect x="0" y="356" width="768" height="3" fill="#7c5333"/>
+
+  <!-- ==================== 2. TWO TALL FLOOR-TO-CEILING WOODEN BOOKCASES ==================== -->
+  <!-- LEFT BOOKCASE (x: 24..326, y: 12..370) -->
+  <g id="bookcase-left">
+    <!-- Outer shadow against wall -->
+    <rect x="326" y="16" width="7" height="354" fill="#3a2818" opacity="0.18"/>
+    <!-- Main wood cabinet -->
+    <rect x="24" y="12" width="302" height="358" fill="url(#caseWoodFront)"/>
+    <!-- Crown & base plinth -->
+    <rect x="20" y="12" width="310" height="12" fill="#5b3920"/>
+    <rect x="20" y="354" width="310" height="16" fill="#54341c"/>
+    <!-- Dark interior backing -->
+    <rect x="36" y="26" width="278" height="326" fill="url(#caseBack)"/>
+    <!-- Center vertical divider -->
+    <rect x="171" y="26" width="8" height="326" fill="#6f482a"/>
+
+    <!-- 5 Horizontal Shelves (y = 88, 152, 216, 280, 344) -->
+    <!-- Shelf 1 (Top: y 26..88) COMPLETELY FILLED -->
+    <g id="lb-shelf-1">
+      <!-- Left bay (x: 38..170) -->
+      <rect x="39" y="38" width="12" height="50" fill="#2d4f6e"/>
+      <rect x="51" y="42" width="10" height="46" fill="#9c3f34"/>
+      <rect x="61" y="36" width="14" height="52" fill="#4f6d52"/>
+      <rect x="75" y="44" width="9" height="44" fill="#c79543"/>
+      <rect x="84" y="39" width="13" height="49" fill="#6d4c3d"/>
+      <rect x="97" y="41" width="11" height="47" fill="#345c63"/>
+      <rect x="108" y="35" width="15" height="53" fill="#85303b"/>
+      <rect x="123" y="43" width="10" height="45" fill="#d3c29d"/>
+      <rect x="133" y="38" width="12" height="50" fill="#3e4c6b"/>
+      <rect x="145" y="40" width="13" height="48" fill="#5c7548"/>
+      <rect x="158" y="37" width="12" height="51" fill="#a85a32"/>
+      <!-- Right bay (x: 180..313) -->
+      <rect x="180" y="39" width="13" height="49" fill="#485d78"/>
+      <rect x="193" y="43" width="10" height="45" fill="#b88435"/>
+      <rect x="203" y="36" width="14" height="52" fill="#7a332d"/>
+      <rect x="217" y="41" width="11" height="47" fill="#2f5948"/>
+      <rect x="228" y="38" width="12" height="50" fill="#564566"/>
+      <rect x="240" y="44" width="10" height="44" fill="#cfc0a2"/>
+      <rect x="250" y="37" width="14" height="51" fill="#25425e"/>
+      <rect x="264" y="40" width="11" height="48" fill="#9c4838"/>
+      <rect x="275" y="35" width="13" height="53" fill="#546e4b"/>
+      <rect x="288" y="42" width="12" height="46" fill="#8b6239"/>
+      <rect x="300" y="38" width="13" height="50" fill="#3a6069"/>
+    </g>
+    <rect x="36" y="88" width="278" height="8" fill="#7a5131"/>
+    <rect x="36" y="96" width="278" height="5" fill="#2b190d" opacity="0.45"/>
+
+    <!-- Shelf 2 (y 96..152) COMPLETELY FILLED -->
+    <g id="lb-shelf-2">
+      <!-- Left bay -->
+      <rect x="39" y="102" width="13" height="50" fill="#82342e"/>
+      <rect x="52" y="106" width="10" height="46" fill="#d4b98a"/>
+      <rect x="62" y="100" width="14" height="52" fill="#2b4b63"/>
+      <rect x="76" y="105" width="11" height="47" fill="#4f6b47"/>
+      <rect x="87" y="101" width="12" height="51" fill="#b36e36"/>
+      <rect x="99" y="107" width="10" height="45" fill="#594769"/>
+      <rect x="109" y="99" width="15" height="53" fill="#26473d"/>
+      <rect x="124" y="104" width="11" height="48" fill="#9e4338"/>
+      <rect x="135" y="102" width="13" height="50" fill="#496075"/>
+      <rect x="148" y="106" width="10" height="46" fill="#c29346"/>
+      <rect x="158" y="100" width="12" height="52" fill="#6e4432"/>
+      <!-- Right bay -->
+      <rect x="180" y="103" width="12" height="49" fill="#325954"/>
+      <rect x="192" y="99" width="14" height="53" fill="#7c2e38"/>
+      <rect x="206" y="105" width="10" height="47" fill="#c8b794"/>
+      <rect x="216" y="101" width="13" height="51" fill="#334c6e"/>
+      <rect x="229" y="106" width="11" height="46" fill="#a86232"/>
+      <rect x="240" y="100" width="14" height="52" fill="#446346"/>
+      <rect x="254" y="104" width="11" height="48" fill="#6b4b3b"/>
+      <rect x="265" y="102" width="13" height="50" fill="#294863"/>
+      <rect x="278" y="107" width="10" height="45" fill="#b8843b"/>
+      <rect x="288" y="99" width="13" height="53" fill="#8c3932"/>
+      <rect x="301" y="103" width="12" height="49" fill="#4b6470"/>
+    </g>
+    <rect x="36" y="152" width="278" height="8" fill="#7a5131"/>
+    <rect x="36" y="160" width="278" height="5" fill="#2b190d" opacity="0.45"/>
+
+    <!-- Shelf 3 (y 160..216) COMPLETELY FILLED -->
+    <g id="lb-shelf-3">
+      <!-- Left bay -->
+      <rect x="39" y="166" width="14" height="50" fill="#395770"/>
+      <rect x="53" y="170" width="11" height="46" fill="#ad5534"/>
+      <rect x="64" y="164" width="13" height="52" fill="#3d614a"/>
+      <rect x="77" y="169" width="10" height="47" fill="#d4c39e"/>
+      <rect x="87" y="165" width="14" height="51" fill="#782c34"/>
+      <rect x="101" y="171" width="10" height="45" fill="#bf8b3b"/>
+      <rect x="111" y="163" width="13" height="53" fill="#2a455e"/>
+      <rect x="124" y="168" width="12" height="48" fill="#694d3c"/>
+      <rect x="136" y="166" width="11" height="50" fill="#4e6e58"/>
+      <rect x="147" y="170" width="12" height="46" fill="#913c32"/>
+      <rect x="159" y="165" width="11" height="51" fill="#385b69"/>
+      <!-- Right bay -->
+      <rect x="180" y="165" width="13" height="51" fill="#994238"/>
+      <rect x="193" y="170" width="11" height="46" fill="#4c6b50"/>
+      <rect x="204" y="164" width="14" height="52" fill="#2a4463"/>
+      <rect x="218" y="169" width="10" height="47" fill="#c79540"/>
+      <rect x="228" y="166" width="12" height="50" fill="#634559"/>
+      <rect x="240" y="171" width="11" height="45" fill="#d1c09c"/>
+      <rect x="251" y="163" width="14" height="53" fill="#2f574b"/>
+      <rect x="265" y="168" width="12" height="48" fill="#a85e34"/>
+      <rect x="277" y="165" width="13" height="51" fill="#3b5873"/>
+      <rect x="290" y="169" width="11" height="47" fill="#7d3138"/>
+      <rect x="301" y="164" width="12" height="52" fill="#5c734e"/>
+    </g>
+    <rect x="36" y="216" width="278" height="8" fill="#7a5131"/>
+    <rect x="36" y="224" width="278" height="5" fill="#2b190d" opacity="0.45"/>
+
+    <!-- Shelf 4 (y 224..280) COMPLETELY FILLED -->
+    <g id="lb-shelf-4">
+      <rect x="39" y="229" width="12" height="51" fill="#694635"/>
+      <rect x="51" y="233" width="13" height="47" fill="#345a63"/>
+      <rect x="64" y="228" width="14" height="52" fill="#8f3632"/>
+      <rect x="78" y="234" width="10" height="46" fill="#c79540"/>
+      <rect x="88" y="230" width="13" height="50" fill="#2c4a6b"/>
+      <rect x="101" y="235" width="11" height="45" fill="#4f6e4c"/>
+      <rect x="112" y="228" width="14" height="52" fill="#d4c39e"/>
+      <rect x="126" y="232" width="12" height="48" fill="#732e3c"/>
+      <rect x="138" y="230" width="11" height="50" fill="#3a6357"/>
+      <rect x="149" y="234" width="10" height="46" fill="#a85f36"/>
+      <rect x="159" y="229" width="11" height="51" fill="#3b5370"/>
+      <!-- Right bay -->
+      <rect x="180" y="230" width="14" height="50" fill="#41634c"/>
+      <rect x="194" y="234" width="11" height="46" fill="#b88437"/>
+      <rect x="205" y="228" width="13" height="52" fill="#2a4563"/>
+      <rect x="218" y="233" width="12" height="47" fill="#993e36"/>
+      <rect x="230" y="229" width="13" height="51" fill="#5b4966"/>
+      <rect x="243" y="235" width="10" height="45" fill="#cfc0a0"/>
+      <rect x="253" y="228" width="14" height="52" fill="#2f5954"/>
+      <rect x="267" y="232" width="11" height="48" fill="#a85b32"/>
+      <rect x="278" y="230" width="12" height="50" fill="#415b75"/>
+      <rect x="290" y="234" width="11" height="46" fill="#7d3238"/>
+      <rect x="301" y="229" width="12" height="51" fill="#5f754a"/>
+    </g>
+    <rect x="36" y="280" width="278" height="8" fill="#7a5131"/>
+    <rect x="36" y="288" width="278" height="5" fill="#2b190d" opacity="0.45"/>
+
+    <!-- Shelf 5 (Bottom visible behind table: y 288..344) COMPLETELY FILLED -->
+    <g id="lb-shelf-5">
+      <rect x="39" y="294" width="14" height="50" fill="#284661"/>
+      <rect x="53" y="298" width="11" height="46" fill="#9e4134"/>
+      <rect x="64" y="292" width="13" height="52" fill="#496b4d"/>
+      <rect x="77" y="297" width="11" height="47" fill="#c79540"/>
+      <rect x="88" y="294" width="13" height="50" fill="#6b4b3c"/>
+      <rect x="101" y="298" width="12" height="46" fill="#325963"/>
+      <rect x="113" y="293" width="14" height="51" fill="#82323a"/>
+      <rect x="127" y="297" width="10" height="47" fill="#d1c19e"/>
+      <rect x="137" y="294" width="12" height="50" fill="#3b5370"/>
+      <rect x="149" y="296" width="11" height="48" fill="#57734c"/>
+      <rect x="160" y="293" width="10" height="51" fill="#a85a32"/>
+      <!-- Right bay -->
+      <rect x="180" y="294" width="13" height="50" fill="#782e36"/>
+      <rect x="193" y="298" width="11" height="46" fill="#45664e"/>
+      <rect x="204" y="292" width="14" height="52" fill="#2a4663"/>
+      <rect x="218" y="297" width="11" height="47" fill="#c79540"/>
+      <rect x="229" y="294" width="12" height="50" fill="#5e4966"/>
+      <rect x="241" y="298" width="11" height="46" fill="#cfc09c"/>
+      <rect x="252" y="293" width="14" height="51" fill="#2f574b"/>
+      <rect x="266" y="296" width="12" height="48" fill="#a85b34"/>
+      <rect x="278" y="293" width="12" height="51" fill="#3b5873"/>
+      <rect x="290" y="297" width="11" height="47" fill="#8f3832"/>
+      <rect x="301" y="294" width="12" height="50" fill="#556e4d"/>
+    </g>
+    <rect x="36" y="344" width="278" height="10" fill="#7a5131"/>
+
+    <!-- Subtle shelf book spine bands (purely decorative lines, ZERO text) -->
+    <g stroke="#ffffff" stroke-width="1" opacity="0.22">
+      <line x1="42" y1="48" x2="48" y2="48"/><line x1="64" y1="46" x2="72" y2="46"/>
+      <line x1="111" y1="44" x2="120" y2="44"/><line x1="183" y1="49" x2="190" y2="49"/>
+      <line x1="253" y1="47" x2="261" y2="47"/><line x1="42" y1="112" x2="49" y2="112"/>
+      <line x1="112" y1="109" x2="121" y2="109"/><line x1="195" y1="108" x2="203" y2="108"/>
+      <line x1="268" y1="112" x2="275" y2="112"/><line x1="42" y1="176" x2="50" y2="176"/>
+      <line x1="90" y1="175" x2="98" y2="175"/><line x1="207" y1="174" x2="215" y2="174"/>
+      <line x1="254" y1="173" x2="262" y2="173"/><line x1="67" y1="238" x2="75" y2="238"/>
+      <line x1="130" y1="242" x2="136" y2="242"/><line x1="208" y1="238" x2="215" y2="238"/>
+    </g>
+  </g>
+
+  <!-- RIGHT BOOKCASE (x: 442..744, y: 12..370) -->
+  <g id="bookcase-right">
+    <!-- Outer shadow against wall -->
+    <rect x="435" y="16" width="7" height="354" fill="#3a2818" opacity="0.18"/>
+    <!-- Main wood cabinet -->
+    <rect x="442" y="12" width="302" height="358" fill="url(#caseWoodFront)"/>
+    <!-- Crown & base plinth -->
+    <rect x="438" y="12" width="310" height="12" fill="#5b3920"/>
+    <rect x="438" y="354" width="310" height="16" fill="#54341c"/>
+    <!-- Dark interior backing -->
+    <rect x="454" y="26" width="278" height="326" fill="url(#caseBack)"/>
+    <!-- Center vertical divider -->
+    <rect x="589" y="26" width="8" height="326" fill="#6f482a"/>
+
+    <!-- Shelf 1 (y 26..88) COMPLETELY FILLED -->
+    <g id="rb-shelf-1">
+      <rect x="457" y="39" width="13" height="49" fill="#385b69"/>
+      <rect x="470" y="42" width="10" height="46" fill="#b36e36"/>
+      <rect x="480" y="36" width="14" height="52" fill="#7d3138"/>
+      <rect x="494" y="41" width="11" height="47" fill="#4f6d52"/>
+      <rect x="505" y="38" width="12" height="50" fill="#2a4563"/>
+      <rect x="517" y="44" width="10" height="44" fill="#d3c29d"/>
+      <rect x="527" y="37" width="14" height="51" fill="#9c4838"/>
+      <rect x="541" y="40" width="12" height="48" fill="#594769"/>
+      <rect x="553" y="35" width="13" height="53" fill="#2f574b"/>
+      <rect x="566" y="42" width="11" height="46" fill="#c79543"/>
+      <rect x="577" y="38" width="11" height="50" fill="#485d78"/>
+      <!-- Right bay -->
+      <rect x="598" y="38" width="12" height="50" fill="#85303b"/>
+      <rect x="610" y="43" width="11" height="45" fill="#4f6b47"/>
+      <rect x="621" y="36" width="14" height="52" fill="#2d4f6e"/>
+      <rect x="635" y="41" width="10" height="47" fill="#c79540"/>
+      <rect x="645" y="39" width="13" height="49" fill="#6e4432"/>
+      <rect x="658" y="42" width="11" height="46" fill="#345c63"/>
+      <rect x="669" y="35" width="15" height="53" fill="#9c3f34"/>
+      <rect x="684" y="43" width="10" height="45" fill="#cfc0a2"/>
+      <rect x="694" y="38" width="13" height="50" fill="#3e4c6b"/>
+      <rect x="707" y="40" width="12" height="48" fill="#5c7548"/>
+      <rect x="719" y="37" width="12" height="51" fill="#a85a32"/>
+    </g>
+    <rect x="454" y="88" width="278" height="8" fill="#7a5131"/>
+    <rect x="454" y="96" width="278" height="5" fill="#2b190d" opacity="0.45"/>
+
+    <!-- Shelf 2 (y 96..152) COMPLETELY FILLED -->
+    <g id="rb-shelf-2">
+      <rect x="457" y="102" width="14" height="50" fill="#446346"/>
+      <rect x="471" y="106" width="10" height="46" fill="#c8b794"/>
+      <rect x="481" y="100" width="13" height="52" fill="#7c2e38"/>
+      <rect x="494" y="105" width="12" height="47" fill="#294863"/>
+      <rect x="506" y="101" width="12" height="51" fill="#b8843b"/>
+      <rect x="518" y="107" width="10" height="45" fill="#6b4b3b"/>
+      <rect x="528" y="99" width="14" height="53" fill="#325954"/>
+      <rect x="542" y="104" width="11" height="48" fill="#a86232"/>
+      <rect x="553" y="102" width="13" height="50" fill="#334c6e"/>
+      <rect x="566" y="106" width="11" height="46" fill="#8c3932"/>
+      <rect x="577" y="100" width="11" height="52" fill="#4b6470"/>
+      <!-- Right bay -->
+      <rect x="598" y="103" width="12" height="49" fill="#82342e"/>
+      <rect x="610" y="99" width="14" height="53" fill="#26473d"/>
+      <rect x="624" y="105" width="10" height="47" fill="#d4b98a"/>
+      <rect x="634" y="101" width="13" height="51" fill="#2b4b63"/>
+      <rect x="647" y="106" width="11" height="46" fill="#b36e36"/>
+      <rect x="658" y="100" width="14" height="52" fill="#4f6b47"/>
+      <rect x="672" y="104" width="11" height="48" fill="#594769"/>
+      <rect x="683" y="102" width="13" height="50" fill="#9e4338"/>
+      <rect x="696" y="107" width="10" height="45" fill="#c29346"/>
+      <rect x="706" y="99" width="13" height="53" fill="#496075"/>
+      <rect x="719" y="103" width="12" height="49" fill="#6e4432"/>
+    </g>
+    <rect x="454" y="152" width="278" height="8" fill="#7a5131"/>
+    <rect x="454" y="160" width="278" height="5" fill="#2b190d" opacity="0.45"/>
+
+    <!-- Shelf 3 (y 160..216) COMPLETELY FILLED -->
+    <g id="rb-shelf-3">
+      <rect x="457" y="165" width="13" height="51" fill="#2a4463"/>
+      <rect x="470" y="170" width="11" height="46" fill="#a85e34"/>
+      <rect x="481" y="164" width="14" height="52" fill="#4c6b50"/>
+      <rect x="495" y="169" width="10" height="47" fill="#d1c09c"/>
+      <rect x="505" y="166" width="12" height="50" fill="#994238"/>
+      <rect x="517" y="171" width="11" height="45" fill="#634559"/>
+      <rect x="528" y="163" width="14" height="53" fill="#2f574b"/>
+      <rect x="542" y="168" width="12" height="48" fill="#c79540"/>
+      <rect x="554" y="165" width="13" height="51" fill="#3b5873"/>
+      <rect x="567" y="169" width="11" height="47" fill="#7d3138"/>
+      <rect x="578" y="164" width="10" height="52" fill="#5c734e"/>
+      <!-- Right bay -->
+      <rect x="598" y="166" width="13" height="50" fill="#395770"/>
+      <rect x="611" y="170" width="11" height="46" fill="#ad5534"/>
+      <rect x="622" y="164" width="13" height="52" fill="#3d614a"/>
+      <rect x="635" y="169" width="10" height="47" fill="#d4c39e"/>
+      <rect x="645" y="165" width="14" height="51" fill="#782c34"/>
+      <rect x="659" y="171" width="10" height="45" fill="#bf8b3b"/>
+      <rect x="669" y="163" width="13" height="53" fill="#2a455e"/>
+      <rect x="682" y="168" width="12" height="48" fill="#694d3c"/>
+      <rect x="694" y="166" width="11" height="50" fill="#4e6e58"/>
+      <rect x="705" y="170" width="13" height="46" fill="#913c32"/>
+      <rect x="718" y="165" width="13" height="51" fill="#385b69"/>
+    </g>
+    <rect x="454" y="216" width="278" height="8" fill="#7a5131"/>
+    <rect x="454" y="224" width="278" height="5" fill="#2b190d" opacity="0.45"/>
+
+    <!-- Shelf 4 (y 224..280) COMPLETELY FILLED -->
+    <g id="rb-shelf-4">
+      <rect x="457" y="230" width="13" height="50" fill="#8f3632"/>
+      <rect x="470" y="234" width="11" height="46" fill="#c79540"/>
+      <rect x="481" y="228" width="14" height="52" fill="#2c4a6b"/>
+      <rect x="495" y="233" width="11" height="47" fill="#4f6e4c"/>
+      <rect x="506" y="229" width="13" height="51" fill="#694635"/>
+      <rect x="519" y="235" width="10" height="45" fill="#d4c39e"/>
+      <rect x="529" y="228" width="14" height="52" fill="#345a63"/>
+      <rect x="543" y="232" width="12" height="48" fill="#732e3c"/>
+      <rect x="555" y="230" width="11" height="50" fill="#3a6357"/>
+      <rect x="566" y="234" width="11" height="46" fill="#a85f36"/>
+      <rect x="577" y="229" width="11" height="51" fill="#3b5370"/>
+      <!-- Right bay -->
+      <rect x="598" y="230" width="14" height="50" fill="#41634c"/>
+      <rect x="612" y="234" width="11" height="46" fill="#b88437"/>
+      <rect x="623" y="228" width="13" height="52" fill="#2a4563"/>
+      <rect x="636" y="233" width="12" height="47" fill="#993e36"/>
+      <rect x="648" y="229" width="13" height="51" fill="#5b4966"/>
+      <rect x="661" y="235" width="10" height="45" fill="#cfc0a0"/>
+      <rect x="671" y="228" width="14" height="52" fill="#2f5954"/>
+      <rect x="685" y="232" width="11" height="48" fill="#a85b32"/>
+      <rect x="696" y="230" width="12" height="50" fill="#415b75"/>
+      <rect x="708" y="234" width="11" height="46" fill="#7d3238"/>
+      <rect x="719" y="229" width="12" height="51" fill="#5f754a"/>
+    </g>
+    <rect x="454" y="280" width="278" height="8" fill="#7a5131"/>
+    <rect x="454" y="288" width="278" height="5" fill="#2b190d" opacity="0.45"/>
+
+    <!-- Shelf 5 (y 288..344) COMPLETELY FILLED -->
+    <g id="rb-shelf-5">
+      <rect x="457" y="294" width="13" height="50" fill="#3b5370"/>
+      <rect x="470" y="298" width="11" height="46" fill="#d1c19e"/>
+      <rect x="481" y="292" width="14" height="52" fill="#82323a"/>
+      <rect x="495" y="297" width="11" height="47" fill="#496b4d"/>
+      <rect x="506" y="294" width="13" height="50" fill="#284661"/>
+      <rect x="519" y="298" width="11" height="46" fill="#c79540"/>
+      <rect x="530" y="293" width="14" height="51" fill="#6b4b3c"/>
+      <rect x="544" y="297" width="10" height="47" fill="#325963"/>
+      <rect x="554" y="294" width="12" height="50" fill="#9e4134"/>
+      <rect x="566" y="296" width="11" height="48" fill="#57734c"/>
+      <rect x="577" y="293" width="11" height="51" fill="#a85a32"/>
+      <!-- Right bay -->
+      <rect x="598" y="294" width="13" height="50" fill="#782e36"/>
+      <rect x="611" y="298" width="11" height="46" fill="#45664e"/>
+      <rect x="622" y="292" width="14" height="52" fill="#2a4663"/>
+      <rect x="636" y="297" width="11" height="47" fill="#c79540"/>
+      <rect x="647" y="294" width="12" height="50" fill="#5e4966"/>
+      <rect x="659" y="298" width="11" height="46" fill="#cfc09c"/>
+      <rect x="670" y="293" width="14" height="51" fill="#2f574b"/>
+      <rect x="684" y="296" width="12" height="48" fill="#a85b34"/>
+      <rect x="696" y="293" width="12" height="51" fill="#3b5873"/>
+      <rect x="708" y="297" width="11" height="47" fill="#8f3832"/>
+      <rect x="719" y="294" width="12" height="50" fill="#556e4d"/>
+    </g>
+    <rect x="454" y="344" width="278" height="10" fill="#7a5131"/>
+
+    <!-- Subtle shelf book spine bands (purely decorative lines, ZERO text) -->
+    <g stroke="#ffffff" stroke-width="1" opacity="0.22">
+      <line x1="460" y1="48" x2="467" y2="48"/><line x1="483" y1="46" x2="491" y2="46"/>
+      <line x1="530" y1="47" x2="538" y2="47"/><line x1="624" y1="46" x2="632" y2="46"/>
+      <line x1="672" y1="45" x2="681" y2="45"/><line x1="460" y1="112" x2="468" y2="112"/>
+      <line x1="531" y1="109" x2="539" y2="109"/><line x1="613" y1="108" x2="621" y2="108"/>
+      <line x1="686" y1="112" x2="693" y2="112"/><line x1="460" y1="176" x2="467" y2="176"/>
+      <line x1="531" y1="173" x2="539" y2="173"/><line x1="625" y1="174" x2="632" y2="174"/>
+      <line x1="672" y1="173" x2="680" y2="173"/><line x1="484" y1="238" x2="492" y2="238"/>
+      <line x1="546" y1="242" x2="552" y2="242"/><line x1="626" y1="238" x2="633" y2="238"/>
+    </g>
+  </g>
+
+  <!-- ==================== 3. MIDGROUND / FOREGROUND: WIDE WARM-WOOD STUDY TABLE ==================== -->
+  <!-- Broad ambient shadow under the table on the empty floor -->
+  <polygon points="105,455 663,455 692,506 76,506" fill="#2a190c" opacity="0.28" filter="url(#floorBlur)"/>
+
+  <!-- Table legs (behind front edge) -->
+  <g id="table-structure">
+    <!-- Back-left leg -->
+    <polygon points="154,410 174,410 172,468 156,468" fill="#5e3717"/>
+    <ellipse cx="164" cy="469" rx="14" ry="4" fill="#241408" opacity="0.35"/>
+    <!-- Back-right leg -->
+    <polygon points="594,410 614,410 612,468 596,468" fill="#5e3717"/>
+    <ellipse cx="604" cy="469" rx="14" ry="4" fill="#241408" opacity="0.35"/>
+
+    <!-- Under-table recessed apron -->
+    <polygon points="116,408 652,408 646,432 122,432" fill="url(#tableApronGrad)"/>
+
+    <!-- Front-left leg -->
+    <polygon points="94,408 122,408 119,502 97,502" fill="url(#tableLegGrad)"/>
+    <rect x="97" y="408" width="4" height="94" fill="#b87d48" opacity="0.35"/>
+    <ellipse cx="108" cy="503" rx="18" ry="5" fill="#241408" opacity="0.42"/>
+    <!-- Front-right leg -->
+    <polygon points="646,408 674,408 671,502 649,502" fill="url(#tableLegGrad)"/>
+    <rect x="649" y="408" width="4" height="94" fill="#b87d48" opacity="0.35"/>
+    <ellipse cx="660" cy="503" rx="18" ry="5" fill="#241408" opacity="0.42"/>
+
+    <!-- Wide warm-wood tabletop surface -->
+    <polygon points="130,302 638,302 708,392 60,392" fill="url(#tableTopGrad)"/>
+    <!-- Subtle wood plank grain lines -->
+    <g stroke="#7b4920" stroke-width="1" fill="none" opacity="0.22">
+      <line x1="112" y1="324" x2="656" y2="324"/>
+      <line x1="94" y1="348" x2="674" y2="348"/>
+      <line x1="76" y1="372" x2="692" y2="372"/>
+      <path d="M160,312 Q245,315 340,311 T560,314"/>
+      <path d="M120,336 Q260,339 405,335 T630,338"/>
+      <path d="M100,360 Q280,363 455,358 T665,362"/>
+      <path d="M88,382 Q300,385 510,381 T680,383"/>
+    </g>
+    <!-- Soft warm light pool from desk lamp onto tabletop -->
+    <ellipse cx="475" cy="346" rx="205" ry="44" fill="url(#tableLampPool)"/>
+
+    <!-- Front beveled solid wood edge -->
+    <polygon points="60,392 708,392 708,408 60,408" fill="url(#tableEdgeFront)"/>
+    <!-- Top edge highlight bevel -->
+    <line x1="60" y1="392" x2="708" y2="392" stroke="#e5b37c" stroke-width="2" opacity="0.75"/>
+    <line x1="60" y1="408" x2="708" y2="408" stroke="#4f2c11" stroke-width="1.5"/>
+  </g>
+
+  <!-- ==================== 4. HERO OBJECTS ON TABLETOP ==================== -->
+
+  <!-- OBJECT A: CLOSED SILVER/GRAY LAPTOP (lid completely shut flat, center-left) -->
+  <g id="closed-laptop">
+    <!-- Cast shadow on warm wood -->
+    <polygon points="164,344 358,334 382,366 174,380" fill="#3b200b" opacity="0.34" filter="url(#softShadow)"/>
+    <polygon points="168,348 354,338 375,364 178,376" fill="#2d1706" opacity="0.38"/>
+
+    <!-- Bottom base chassis (completely flat on table) -->
+    <!-- Right side thickness of base -->
+    <polygon points="348,332 372,358 372,363 348,337" fill="#6b737e"/>
+    <!-- Front edge of base -->
+    <polygon points="175,369 372,358 372,363 175,374" fill="url(#laptopBaseSide)"/>
+    <!-- Tiny front rubber feet -->
+    <ellipse cx="192" cy="374" rx="5" ry="1.8" fill="#30343a"/>
+    <ellipse cx="356" cy="364" rx="5" ry="1.8" fill="#30343a"/>
+
+    <!-- Dark hairline seam showing closed clamshell lid meeting base -->
+    <polyline points="175,369 372,358 348,332" fill="none" stroke="#2c3138" stroke-width="1.6"/>
+
+    <!-- Top lid — COMPLETELY SHUT FLAT (parallel to base) -->
+    <!-- Front rim of closed lid -->
+    <polygon points="174,365 373,354 372,358 175,369" fill="url(#laptopFrontRim)"/>
+    <!-- Right side rim of closed lid -->
+    <polygon points="348,328 373,354 372,358 348,332" fill="#89929d"/>
+    <!-- Thumb-opening indentation notch centered on front rim -->
+    <path d="M261,361 L289,359.5 L287,363.2 L263,364.5 Z" fill="#5e6670"/>
+    <!-- Main brushed silver-gray flat top surface of closed lid -->
+    <polygon points="163,337 348,328 373,354 174,365" fill="url(#laptopLidGrad)"/>
+    <!-- Back hinge bar (subtle dark metallic cylinder strip along back edge) -->
+    <polygon points="178,336 334,328.5 337,331.5 181,339" fill="#636b75" opacity="0.75"/>
+    <!-- Crisp bevel edge highlights on closed lid -->
+    <polyline points="163,337 348,328 373,354" fill="none" stroke="#f5f8fb" stroke-width="1.2" opacity="0.85"/>
+    <line x1="174" y1="365" x2="373" y2="354" stroke="#f2f5f8" stroke-width="0.9" opacity="0.75"/>
+    <!-- Subtle geometric sheen reflection on flat lid (NO logo/text) -->
+    <polygon points="196,338 258,335 282,356 212,360" fill="#ffffff" opacity="0.22"/>
+  </g>
+
+  <!-- OBJECT B: NEAT VERTICAL STACK OF 4 COLORFUL HARDCOVER BOOKS (right beside the laptop) -->
+  <g id="book-stack-4">
+    <!-- Cast shadow of stack onto wood tabletop -->
+    <polygon points="392,342 524,334 542,364 402,374" fill="#3b200b" opacity="0.34" filter="url(#softShadow)"/>
+    <polygon points="398,354 522,346 534,362 406,370" fill="#2b1506" opacity="0.4"/>
+
+    <!-- BOOK 1 (Bottom): Deep Navy Blue Hardcover -->
+    <g id="stack-book-1">
+      <!-- Bottom cover edge resting on table -->
+      <polygon points="402,361 482,369 528,353 528,356 482,372 402,364" fill="#142640"/>
+      <!-- Page block (front-right visible pages) -->
+      <polygon points="482,352 526,337 526,353 482,369" fill="url(#pageBlockGrad)"/>
+      <!-- Fine horizontal page lines -->
+      <g stroke="#b8ab8e" stroke-width="0.7" opacity="0.65">
+        <line x1="484" y1="356" x2="524" y2="341"/>
+        <line x1="484" y1="360" x2="524" y2="345"/>
+        <line x1="484" y1="364" x2="524" y2="349"/>
+      </g>
+      <!-- Top cover overhanging lip -->
+      <polygon points="402,343 448,329 528,337 482,352" fill="#274773"/>
+      <!-- Spine (left-front) -->
+      <polygon points="402,343 482,352 482,372 402,364" fill="url(#book1Spine)"/>
+      <!-- Decorative spine bands (zero text) -->
+      <line x1="414" y1="344" x2="414" y2="365" stroke="#d4af5a" stroke-width="1.4" opacity="0.7"/>
+      <line x1="470" y1="351" x2="470" y2="371" stroke="#d4af5a" stroke-width="1.4" opacity="0.7"/>
+    </g>
+
+    <!-- Shadow between Book 1 and Book 2 -->
+    <polygon points="406,343 450,331 524,338 481,351" fill="#111a28" opacity="0.32"/>
+
+    <!-- BOOK 2 (Second from bottom): Terracotta / Burgundy Red Hardcover -->
+    <g id="stack-book-2">
+      <!-- Bottom cover edge -->
+      <polygon points="407,338 483,346 524,331 524,334 483,349 407,341" fill="#631b1a"/>
+      <!-- Page block -->
+      <polygon points="483,330 522,316 522,331 483,346" fill="url(#pageBlockGrad)"/>
+      <g stroke="#b8ab8e" stroke-width="0.7" opacity="0.65">
+        <line x1="485" y1="334" x2="520" y2="320"/>
+        <line x1="485" y1="338" x2="520" y2="324"/>
+        <line x1="485" y1="342" x2="520" y2="328"/>
+      </g>
+      <!-- Top cover plane -->
+      <polygon points="407,321 451,308 524,316 483,330" fill="#b33d38"/>
+      <!-- Spine -->
+      <polygon points="407,321 483,330 483,349 407,341" fill="url(#book2Spine)"/>
+      <!-- Decorative spine ridges -->
+      <line x1="418" y1="322" x2="418" y2="342" stroke="#f0c97d" stroke-width="1.2" opacity="0.6"/>
+      <line x1="472" y1="329" x2="472" y2="348" stroke="#f0c97d" stroke-width="1.2" opacity="0.6"/>
+    </g>
+
+    <!-- Shadow between Book 2 and Book 3 -->
+    <polygon points="409,321 451,309 520,317 482,329" fill="#3a0d0c" opacity="0.3"/>
+
+    <!-- BOOK 3 (Third from bottom): Forest / Sage Green Hardcover -->
+    <g id="stack-book-3">
+      <!-- Bottom cover edge -->
+      <polygon points="405,317 480,325 521,311 521,314 480,328 405,320" fill="#1b3829"/>
+      <!-- Page block -->
+      <polygon points="480,309 519,295 519,311 480,325" fill="url(#pageBlockGrad)"/>
+      <g stroke="#b8ab8e" stroke-width="0.7" opacity="0.65">
+        <line x1="482" y1="313" x2="517" y2="299"/>
+        <line x1="482" y1="317" x2="517" y2="303"/>
+        <line x1="482" y1="321" x2="517" y2="307"/>
+      </g>
+      <!-- Top cover plane -->
+      <polygon points="405,300 449,287 521,295 480,309" fill="#3c7356"/>
+      <!-- Spine -->
+      <polygon points="405,300 480,309 480,328 405,320" fill="url(#book3Spine)"/>
+      <line x1="417" y1="301" x2="417" y2="321" stroke="#e8e0c8" stroke-width="1.2" opacity="0.55"/>
+      <line x1="468" y1="308" x2="468" y2="327" stroke="#e8e0c8" stroke-width="1.2" opacity="0.55"/>
+    </g>
+
+    <!-- Shadow between Book 3 and Book 4 -->
+    <polygon points="410,300 450,289 516,296 479,308" fill="#102419" opacity="0.32"/>
+
+    <!-- BOOK 4 (Top — 4th book): Warm Mustard / Ochre Gold Hardcover -->
+    <g id="stack-book-4">
+      <!-- Bottom cover edge -->
+      <polygon points="410,295 478,303 517,289 517,292 478,306 410,298" fill="#8c5c12"/>
+      <!-- Page block -->
+      <polygon points="478,289 515,276 515,289 478,303" fill="url(#pageBlockGrad)"/>
+      <g stroke="#b8ab8e" stroke-width="0.7" opacity="0.65">
+        <line x1="480" y1="293" x2="513" y2="280"/>
+        <line x1="480" y1="296" x2="513" y2="283"/>
+        <line x1="480" y1="299" x2="513" y2="286"/>
+      </g>
+      <!-- Full visible top cover of top book -->
+      <polygon points="410,280 452,267 517,275 478,289" fill="url(#book4Cover)"/>
+      <!-- Subtle debossed border frame on top cover (NO text) -->
+      <polygon points="421,279 453,269 506,275.5 476,286.5" fill="none" stroke="#996414" stroke-width="1.1" opacity="0.55"/>
+      <!-- Spine -->
+      <polygon points="410,280 478,289 478,306 410,298" fill="url(#book4Spine)"/>
+      <!-- Highlight along spine ridge -->
+      <line x1="410" y1="280" x2="478" y2="289" stroke="#f7d588" stroke-width="1.2" opacity="0.75"/>
+      <!-- Small cloth bookmark ribbon peeking slightly from page block -->
+      <path d="M498,295 L502,306 L499,304 L495,307 Z" fill="#9e2a2b"/>
+    </g>
+  </g>
+
+  <!-- OBJECT C: CLASSIC UPRIGHT METAL DESK LAMP STANDING STRAIGHT ON THE TABLE -->
+  <g id="desk-lamp">
+    <!-- Cast shadow of upright lamp base onto wood tabletop -->
+    <ellipse cx="592" cy="354" rx="44" ry="13" fill="#2e1706" opacity="0.34" filter="url(#softShadow)"/>
+    <ellipse cx="596" cy="352" rx="34" ry="10" fill="#241103" opacity="0.42"/>
+
+    <!-- Warm light cone directed onto book stack and laptop -->
+    <polygon points="538,224 584,234 554,366 376,358" fill="url(#lampBeam)"/>
+
+    <!-- Weighted circular stepped metal base sitting squarely on tabletop -->
+    <ellipse cx="596" cy="350" rx="33" ry="10" fill="#262a30"/>
+    <path d="M563,345 L563,350 A33,10 0 0,0 629,350 L629,345 Z" fill="url(#lampMetalBase)"/>
+    <ellipse cx="596" cy="345" rx="33" ry="10" fill="#525861"/>
+    <!-- Upper stepped collar of base -->
+    <path d="M577,337 L577,344 A19,6 0 0,0 615,344 L615,337 Z" fill="url(#lampMetalBase)"/>
+    <ellipse cx="596" cy="337" rx="19" ry="6" fill="#68707a"/>
+    <!-- Brass accent ring & classic toggle switch on base -->
+    <ellipse cx="596" cy="335" rx="10" ry="3.5" fill="url(#lampBrass)"/>
+    <rect x="572" y="340" width="5" height="3" rx="1" fill="#d4b05c"/>
+
+    <!-- Straight upright metal stem rising cleanly from base -->
+    <rect x="592.5" y="216" width="7" height="119" fill="url(#lampMetalBase)"/>
+    <!-- Subtle specular highlight down the vertical stem -->
+    <rect x="594.5" y="218" width="1.6" height="115" fill="#c6cdd6" opacity="0.65"/>
+
+    <!-- Brass swivel knuckle joint at top of upright stem -->
+    <circle cx="596" cy="213" r="6.5" fill="url(#lampBrass)"/>
+    <circle cx="596" cy="213" r="2.8" fill="#664b19"/>
+    <!-- Short angled brass neck connecting joint to shade -->
+    <path d="M594,210 L574,199 L571,204 L591,215 Z" fill="url(#lampBrass)"/>
+
+    <!-- Classic flared dome metal lamp shade -->
+    <!-- Inner glowing underside of shade -->
+    <ellipse cx="561" cy="229" rx="27" ry="9" transform="rotate(14 561 229)" fill="url(#lampInnerGlow)" stroke="#23272d" stroke-width="1.5"/>
+    <!-- Glowing bulb tip inside shade -->
+    <ellipse cx="563" cy="225" rx="7" ry="4.5" transform="rotate(14 563 225)" fill="#fffef2"/>
+
+    <!-- Outer metal dome shell -->
+    <path d="M535,222 C540,192 566,184 584,198 C592,205 591,222 587,235 C572,226 551,222 535,222 Z" fill="url(#lampShadeGrad)"/>
+    <!-- Top brass finial cap on shade -->
+    <ellipse cx="572" cy="197" rx="8.5" ry="4.5" transform="rotate(14 572 197)" fill="url(#lampBrass)"/>
+    <!-- Specular rim highlight on metal shade -->
+    <path d="M542,216 C546,198 561,191 571,194" fill="none" stroke="#9aa3ad" stroke-width="1.8" stroke-linecap="round" opacity="0.65"/>
+  </g>
+</svg>

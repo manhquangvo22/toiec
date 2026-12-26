@@ -1,0 +1,602 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0f172a" media="(prefers-color-scheme: dark)">
+  <title>TOEIC Study — Luyện đề &amp; Ôn tập</title>
+  <link rel="icon" type="image/svg+xml" href="/static/icon.svg">
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-left">
+      <button
+        id="btn-toggle-sidebar"
+        class="icon-btn"
+        type="button"
+        aria-label="Ẩn hoặc hiện danh sách"
+        aria-controls="sidebar"
+        aria-expanded="false"
+        title="Ẩn/hiện danh sách"
+      >
+        <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+          <path d="M3 5h14M3 10h14M3 15h14" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+        </svg>
+      </button>
+      <span class="brand-title">TOEIC Study</span>
+    </div>
+
+    <nav class="top-nav" aria-label="Mục chính">
+      <button id="tab-packs" class="nav-tab active" data-tab="packs" type="button" aria-controls="view-packs">Luyện đề</button>
+      <button id="tab-vocab" class="nav-tab" data-tab="vocab" type="button" aria-controls="view-vocab">Học từ vựng</button>
+      <button id="tab-analytics" class="nav-tab" data-tab="analytics" type="button" aria-controls="view-analytics">Tiến độ &amp; Đề xuất</button>
+      <button id="tab-sr" class="nav-tab" data-tab="sr" type="button" aria-controls="view-sr">Ôn tập SR</button>
+      <button id="tab-docs" class="nav-tab" data-tab="docs" type="button" aria-controls="view-docs">Tài liệu &amp; Sổ tay</button>
+      <button id="tab-audio" class="nav-tab" data-tab="audio" type="button" aria-controls="view-audio">Audio Listening</button>
+      <button id="tab-sources" class="nav-tab" data-tab="sources" type="button" aria-controls="view-sources">Nguồn đề</button>
+    </nav>
+
+    <div class="topbar-right">
+      <button
+        id="btn-theme"
+        class="btn btn-secondary btn-sm theme-btn"
+        type="button"
+        aria-label="Chuyển giao diện sáng tối"
+      >Giao diện tối</button>
+    </div>
+  </header>
+
+  <div class="app-shell">
+    <div id="sidebar-backdrop" class="sidebar-backdrop" hidden aria-hidden="true"></div>
+    <aside id="sidebar" class="sidebar collapsed" aria-label="Danh sách bộ đề và tài liệu">
+      <div class="sidebar-drawer-head">
+        <span class="sidebar-drawer-title">Danh sách nhanh</span>
+        <button id="btn-close-sidebar" class="icon-btn sidebar-close-btn" type="button" aria-label="Thu gọn danh sách" title="Thu gọn danh sách (Esc)">✕</button>
+      </div>
+      <div class="sidebar-search-wrap">
+        <input
+          id="sidebar-search"
+          class="sidebar-search"
+          type="search"
+          placeholder="Tìm nhanh bộ đề / tài liệu..."
+          aria-label="Tìm nhanh bộ đề hoặc tài liệu"
+          autocomplete="off"
+        >
+      </div>
+      <div id="sidebar-list" class="sidebar-list"></div>
+    </aside>
+
+    <main class="main-content">
+      <!-- View 1: Practice Packs -->
+      <section id="view-packs" class="view-panel view-packs" aria-label="Luyện đề">
+        <div id="pack-empty" class="practice-home">
+          <section class="practice-hero" aria-labelledby="practice-home-title">
+            <div class="practice-hero-copy">
+              <p class="practice-eyebrow">TOEIC STUDY <span aria-hidden="true">/</span> LUYỆN TẬP</p>
+              <h1 id="practice-home-title">Bắt đầu luyện TOEIC hôm nay</h1>
+              <p class="practice-hero-lead">Chọn một bộ đề để làm bài, theo dõi tiến độ và tiếp tục đúng chỗ bạn đã dừng.</p>
+              <div class="practice-hero-actions">
+                <button id="btn-home-quick-drill" class="btn btn-primary" type="button">Luyện nhanh 10 phút</button>
+                <button id="btn-empty-open-analytics" class="btn btn-secondary" type="button">Xem tiến độ</button>
+              </div>
+              <p id="home-quick-status" class="home-quick-status" aria-live="polite"></p>
+            </div>
+            <div class="practice-hero-aside">
+              <div class="practice-hero-mark" aria-hidden="true">TOEIC<span>7 PARTS</span></div>
+              <p>Chia nhỏ mục tiêu.<br><strong>Luyện đều mỗi ngày.</strong></p>
+            </div>
+          </section>
+
+          <section class="panel-card part-drill-card" aria-labelledby="home-part-drill-title">
+            <div class="part-drill-header">
+              <div>
+                <h2 id="home-part-drill-title" class="part-drill-title">Luyện nhanh theo từng Part</h2>
+                <p class="part-drill-subtitle">Chia nhỏ bài tập cho lúc rảnh — chọn riêng Part 1–7, số câu/bài vừa sức, có audio trực tiếp cho Part 1–4.</p>
+              </div>
+              <span class="badge badge-primary">Chia nhỏ · Không lặp câu</span>
+            </div>
+            <div id="home-part-drill-parts" class="qd-part-grid" role="radiogroup" aria-label="Chọn Part TOEIC muốn luyện nhanh"></div>
+            <div class="part-drill-controls">
+              <div class="qd-field">
+                <span class="qd-label">Số lượng:</span>
+                <div id="home-part-drill-sizes" class="qd-dur-group" role="group" aria-label="Chọn số câu hoặc số bài"></div>
+              </div>
+              <div id="home-part-drill-ptype-wrap" class="qd-field" hidden>
+                <span class="qd-label">Loại bài Part 7:</span>
+                <div id="home-part-drill-ptype" class="qd-dur-group" role="group" aria-label="Lọc loại bài đọc Part 7"></div>
+              </div>
+              <button id="btn-home-start-part-drill" class="btn btn-primary part-drill-cta" type="button">Bắt đầu Part 5 · 10 câu</button>
+            </div>
+            <div id="home-part-drill-note" class="part-drill-note" aria-live="polite"></div>
+            <div id="home-part-drill-status" class="qd-launcher-status" aria-live="polite"></div>
+          </section>
+
+          <section class="pack-catalog" aria-labelledby="pack-catalog-title">
+            <div class="pack-catalog-heading">
+              <div>
+                <h2 id="pack-catalog-title">Thư viện đề luyện</h2>
+                <p id="pack-catalog-summary" class="pack-catalog-summary" aria-live="polite">Đang tải danh sách bộ đề...</p>
+              </div>
+              <label class="catalog-search-wrap">
+                <span class="sr-only">Tìm bộ đề</span>
+                <svg viewBox="0 0 20 20" width="18" height="18" fill="none" aria-hidden="true">
+                  <circle cx="8.7" cy="8.7" r="5.8" stroke="currentColor" stroke-width="1.6"/>
+                  <path d="m13 13 4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+                </svg>
+                <input id="pack-catalog-search" type="search" placeholder="Tìm tên hoặc chủ đề..." autocomplete="off">
+              </label>
+            </div>
+            <div id="pack-status-filters" class="pack-status-filters" role="group" aria-label="Lọc bộ đề theo trạng thái làm bài"></div>
+            <div id="pack-category-filters" class="pack-category-filters" role="group" aria-label="Lọc bộ đề theo nhóm"></div>
+            <div id="pack-catalog" class="pack-grid"></div>
+          </section>
+        </div>
+
+        <div id="pack-workspace" class="pack-workspace" hidden>
+          <div class="workspace-header">
+            <button id="btn-back-pack-catalog" class="back-to-catalog" type="button" aria-label="Quay lại danh sách đề">
+              <span aria-hidden="true">←</span> Danh sách đề
+            </button>
+            <h2 id="pack-title" class="pack-title"></h2>
+            <div id="pack-meta" class="pack-meta"></div>
+          </div>
+
+          <div id="quick-drill-banner" class="quick-drill-banner" hidden></div>
+
+          <div id="section-tabs" class="section-tabs" role="tablist" aria-label="Chọn phần bài tập"></div>
+
+          <div class="quiz-toolbar" aria-label="Thanh công cụ làm bài">
+            <div class="toolbar-timer">
+              <span id="quiz-timer-label" class="toolbar-label">Thời gian:</span>
+              <span id="quiz-timer" class="quiz-timer">00:00</span>
+              <button id="btn-timer-toggle" class="btn btn-secondary btn-sm" type="button">Bắt đầu</button>
+              <button id="btn-timer-reset" class="btn btn-secondary btn-sm" type="button">Đặt lại</button>
+            </div>
+            <div class="toolbar-progress">
+              <label class="vocab-auto-toggle" title="Khi nộp bài, tự động trích xuất từ vựng/collocation mới từ các câu sai vào bộ Từ mới khi làm bài">
+                <input id="chk-auto-add-vocab" type="checkbox" checked>
+                <span>Tự thêm từ mới khi nộp bài</span>
+              </label>
+              <span id="answered-count" class="answered-count">0/0 câu</span>
+            </div>
+          </div>
+
+          <div id="result-banner" class="result-banner" hidden aria-live="polite"></div>
+
+          <div id="quiz-vocab-banner" class="quiz-vocab-banner" hidden aria-live="polite"></div>
+
+          <div id="result-recommendations" class="result-recommendations" hidden aria-label="Đề xuất bước tiếp theo"></div>
+
+          <div id="result-filters" class="result-filters" hidden role="group" aria-label="Lọc câu hỏi sau khi chấm">
+            <button class="filter-btn active" data-filter="all" type="button">Tất cả</button>
+            <button class="filter-btn" data-filter="wrong" type="button">Chỉ câu sai</button>
+          </div>
+
+          <div class="workspace-exam-grid">
+            <div class="workspace-exam-main">
+              <div id="quiz-body" class="quiz-body"></div>
+
+              <div class="quiz-actions">
+                <button id="btn-submit-quiz" class="btn btn-primary" type="button">Nộp bài &amp; Chấm điểm</button>
+                <button id="btn-reset-quiz" class="btn btn-secondary" type="button">Làm lại</button>
+                <button id="btn-log-sr" class="btn btn-success" type="button" hidden>Lưu kết quả vào SR</button>
+                <span id="sr-log-status" class="sr-log-status" aria-live="polite"></span>
+              </div>
+            </div>
+
+            <aside id="quiz-navigator" class="quiz-navigator" hidden aria-label="Bảng điều hướng câu hỏi"></aside>
+          </div>
+        </div>
+      </section>
+
+      <!-- View 2: Adaptive Progress & Quick Drill -->
+      <section id="view-analytics" class="view-panel view-analytics" hidden aria-label="Tiến độ và Đề xuất">
+        <div class="panel-header analytics-header">
+          <div>
+            <h2 class="panel-title">Tiến độ &amp; Đề xuất học tập</h2>
+            <p class="panel-subtitle">Theo dõi độ chính xác, tốc độ so với chuẩn ETS, và khởi tạo bài luyện nhanh 5/10/15 phút.</p>
+          </div>
+          <button id="btn-analytics-refresh" class="btn btn-secondary btn-sm" type="button">Tải lại</button>
+        </div>
+
+        <div id="analytics-overview" class="sr-summary-cards"></div>
+
+        <div class="panel-card quick-drill-launcher">
+          <div class="qd-launcher-head">
+            <h3 class="panel-card-title">Luyện nhanh TOEIC</h3>
+            <div class="qd-mode-tabs" role="tablist" aria-label="Kiểu luyện nhanh">
+              <button id="qd-tab-by-part" class="filter-btn active" type="button" role="tab" aria-selected="true" aria-controls="qd-panel-by-part">Theo từng Part</button>
+              <button id="qd-tab-by-time" class="filter-btn" type="button" role="tab" aria-selected="false" aria-controls="qd-panel-by-time">Trộn theo khung giờ</button>
+            </div>
+          </div>
+
+          <div id="qd-panel-by-part" class="qd-tab-panel" role="tabpanel" aria-labelledby="qd-tab-by-part">
+            <div id="analytics-part-drill-parts" class="qd-part-grid" role="radiogroup" aria-label="Chọn Part TOEIC muốn luyện nhanh"></div>
+            <div class="part-drill-controls">
+              <div class="qd-field">
+                <span class="qd-label">Số lượng:</span>
+                <div id="analytics-part-drill-sizes" class="qd-dur-group" role="group" aria-label="Chọn số câu hoặc số bài"></div>
+              </div>
+              <div id="analytics-part-drill-ptype-wrap" class="qd-field" hidden>
+                <span class="qd-label">Loại bài Part 7:</span>
+                <div id="analytics-part-drill-ptype" class="qd-dur-group" role="group" aria-label="Lọc loại bài đọc Part 7"></div>
+              </div>
+              <button id="btn-analytics-start-part-drill" class="btn btn-primary part-drill-cta" type="button">Bắt đầu Part 5 · 10 câu</button>
+            </div>
+            <div id="analytics-part-drill-note" class="part-drill-note" aria-live="polite"></div>
+          </div>
+
+          <div id="qd-panel-by-time" class="qd-tab-panel" role="tabpanel" aria-labelledby="qd-tab-by-time" hidden>
+            <div class="qd-controls">
+              <div class="qd-field">
+                <span class="qd-label">Thời lượng:</span>
+                <div id="qd-duration-group" class="qd-dur-group" role="group" aria-label="Chọn thời lượng luyện nhanh">
+                  <button class="filter-btn" data-duration="5" type="button" aria-pressed="false">5 phút</button>
+                  <button class="filter-btn active" data-duration="10" type="button" aria-pressed="true">10 phút</button>
+                  <button class="filter-btn" data-duration="15" type="button" aria-pressed="false">15 phút</button>
+                </div>
+              </div>
+              <div class="qd-field">
+                <label class="qd-label" for="qd-mode-select">Chế độ:</label>
+                <select id="qd-mode-select" class="select-input">
+                  <option value="balanced">Đủ 7 Part (Trộn chuẩn)</option>
+                  <option value="weakness">Củng cố điểm yếu</option>
+                  <option value="reading">Đọc nhanh (Part 5–7)</option>
+                  <option value="listening">Nghe nhanh (Part 1–4)</option>
+                </select>
+              </div>
+              <button id="btn-start-quick-drill" class="btn btn-primary" type="button">Bắt đầu luyện nhanh</button>
+            </div>
+          </div>
+          <div id="qd-launcher-status" class="qd-launcher-status" aria-live="polite"></div>
+        </div>
+
+        <div class="panel-card">
+          <h3 class="panel-card-title">Đề xuất bước tiếp theo</h3>
+          <div id="analytics-recommendations" class="rec-grid"></div>
+        </div>
+
+        <div class="panel-card">
+          <h3 class="panel-card-title">Chẩn đoán 7 Part TOEIC</h3>
+          <div id="analytics-part-table" class="table-wrap"></div>
+        </div>
+
+        <div class="analytics-two-col">
+          <div class="panel-card">
+            <h3 class="panel-card-title">Chủ điểm cần củng cố</h3>
+            <div id="analytics-weak-topics" class="topic-list"></div>
+          </div>
+          <div class="panel-card">
+            <h3 class="panel-card-title">Chủ điểm đang vững</h3>
+            <div id="analytics-strong-topics" class="topic-list"></div>
+          </div>
+        </div>
+
+        <div class="panel-card">
+          <h3 class="panel-card-title">Lịch sử làm bài gần đây</h3>
+          <div id="analytics-recent-sessions" class="table-wrap"></div>
+        </div>
+
+        <div id="analytics-backup-card" class="panel-card backup-sync-card">
+          <div class="backup-sync-head">
+            <div>
+              <h3 class="panel-card-title">Sao lưu &amp; Đồng bộ tiến độ (Linux ↔ Windows ↔ Android)</h3>
+              <p class="backup-sync-lead">Xuất toàn bộ lịch sử làm đề, bộ đề đã đánh dấu xong, sổ lỗi SR và kho từ vựng thành 1 file JSON duy nhất để gộp tiến độ giữa điện thoại và máy tính.</p>
+            </div>
+            <div class="backup-sync-actions">
+              <button id="btn-backup-export" class="btn btn-primary btn-sm" type="button">⬇ Tải bản sao lưu (.json)</button>
+              <button id="btn-backup-choose" class="btn btn-secondary btn-sm" type="button">⬆ Chọn file khôi phục</button>
+              <input id="input-backup-file" type="file" accept=".json,application/json" hidden>
+            </div>
+          </div>
+          <div id="backup-preview-box" class="backup-preview-box" hidden></div>
+          <div id="backup-status" class="backup-status" aria-live="polite"></div>
+
+          <div class="cloud-sync-box">
+            <div class="cloud-sync-head">
+              <div>
+                <div class="cloud-sync-title-row">
+                  <strong class="cloud-sync-title">☁ Đồng bộ Cloud 1 chạm (GitHub Gist riêng tư)</strong>
+                  <span id="sync-badge" class="badge badge-muted">Chưa kết nối</span>
+                </div>
+                <p id="sync-meta-line" class="cloud-sync-meta">3 máy chạy độc lập offline — có mạng chỉ cần bấm 1 nút để tự gộp 2 chiều lịch sử, lỗi SR &amp; từ vựng.</p>
+              </div>
+              <div class="cloud-sync-actions">
+                <button id="btn-sync-now" class="btn btn-primary btn-sm" type="button" disabled>🔄 Đồng bộ ngay</button>
+                <button id="btn-sync-toggle-config" class="btn btn-secondary btn-sm" type="button">⚙ Cấu hình</button>
+              </div>
+            </div>
+
+            <div id="sync-config-panel" class="cloud-sync-form" hidden>
+              <p class="cloud-sync-help">Tạo GitHub Personal Access Token (chỉ tick duy nhất quyền <code>gist</code>), dán cùng 1 token trên Linux, Windows và Android — app tự tìm đúng Gist riêng tư của bạn. Token chỉ lưu cục bộ, không xuất ra file backup.</p>
+              <div class="cloud-sync-fields">
+                <label class="cloud-sync-field">
+                  <span>GitHub Token (quyền <code>gist</code>)</span>
+                  <input id="input-sync-token" class="sync-input" type="password" autocomplete="off" placeholder="ghp_... hoặc github_pat_... (để trống nếu giữ token cũ)">
+                </label>
+                <label class="cloud-sync-field">
+                  <span>Tên thiết bị này</span>
+                  <input id="input-sync-device" class="sync-input" type="text" maxlength="60" placeholder="VD: Android, Windows, Linux">
+                </label>
+                <label class="cloud-sync-field">
+                  <span>Gist ID (tùy chọn — để trống để tự tìm/tạo)</span>
+                  <input id="input-sync-gist-id" class="sync-input" type="text" maxlength="64" autocomplete="off" placeholder="Tự động điền sau lần đồng bộ đầu tiên">
+                </label>
+              </div>
+              <div class="cloud-sync-form-actions">
+                <button id="btn-sync-save" class="btn btn-primary btn-sm" type="button">Lưu cấu hình</button>
+                <button id="btn-sync-disconnect" class="btn btn-secondary btn-sm" type="button">Ngắt kết nối</button>
+              </div>
+            </div>
+            <div id="sync-status" class="backup-status" aria-live="polite"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- View 3: Spaced Repetition Review -->
+      <section id="view-sr" class="view-panel" hidden aria-label="Ôn tập Spaced Repetition">
+        <div class="panel-header">
+          <h2 class="panel-title">Ôn tập Spaced Repetition (SR)</h2>
+          <p class="panel-subtitle">Ôn lại các câu sai đến hạn và theo dõi tỷ trọng ưu tiên trên cả 7 Part TOEIC.</p>
+        </div>
+
+        <div id="sr-summary-cards" class="sr-summary-cards"></div>
+
+        <div class="panel-card">
+          <h3 class="panel-card-title">Trọng số ưu tiên theo 7 Part</h3>
+          <div id="sr-weights" class="sr-weights"></div>
+        </div>
+
+        <div class="sr-controls">
+          <label class="sr-filter-label" for="sr-part-filter">Lọc theo Part:</label>
+          <select id="sr-part-filter" class="select-input">
+            <option value="">Tất cả các Part</option>
+            <option value="Part 1">Part 1</option>
+            <option value="Part 2">Part 2</option>
+            <option value="Part 3">Part 3</option>
+            <option value="Part 4">Part 4</option>
+            <option value="Part 5">Part 5</option>
+            <option value="Part 6">Part 6</option>
+            <option value="Part 7">Part 7</option>
+          </select>
+          <button id="btn-sr-refresh" class="btn btn-secondary" type="button">Tải lại</button>
+        </div>
+
+        <div id="sr-due-list" class="sr-due-list"></div>
+      </section>
+
+      <!-- View 3: Reference Documents & Cheat Sheet -->
+      <section id="view-docs" class="view-panel" hidden aria-label="Tài liệu và Sổ tay">
+        <div class="doc-header">
+          <h2 id="doc-title" class="doc-title">Tài liệu &amp; Sổ tay</h2>
+        </div>
+        <nav id="doc-toc" class="doc-toc" aria-label="Mục lục tài liệu"></nav>
+        <article id="doc-content" class="doc-content prose"></article>
+      </section>
+
+      <!-- View 4: Offline Audio Listening Players -->
+      <section id="view-audio" class="view-panel view-audio" hidden aria-label="Audio Listening">
+        <div class="panel-header">
+          <h2 class="panel-title">Audio Listening</h2>
+          <p class="panel-subtitle">Chọn một trình phát âm thanh offline bên dưới để luyện nghe trực tiếp.</p>
+        </div>
+
+        <div id="audio-list" class="audio-list"></div>
+
+        <div id="audio-frame-wrap" class="audio-frame-wrap" hidden>
+          <div class="audio-frame-header">
+            <h3 id="audio-frame-title" class="audio-frame-title"></h3>
+            <a id="audio-open-new" class="btn btn-secondary btn-sm" href="#" target="_blank" rel="noopener noreferrer">Mở tab mới</a>
+          </div>
+          <iframe id="audio-frame" class="audio-frame" title="TOEIC Audio Player"></iframe>
+        </div>
+      </section>
+
+      <!-- Reference TOEIC source PDFs and Markdown -->
+      <section id="view-sources" class="view-panel view-sources" hidden aria-label="Nguồn đề TOEIC">
+        <div class="panel-header">
+          <h2 class="panel-title">Nguồn đề TOEIC</h2>
+          <p class="panel-subtitle">Bộ đề và tài liệu đáp án Zenlish 2020 lưu sẵn trong thư mục nguồn của ứng dụng.</p>
+        </div>
+
+        <div class="source-note">
+          PDF đề gốc được giữ nguyên để bảo toàn hình minh họa và định dạng. Các bản Markdown bên dưới là OCR có thể tìm kiếm, sao chép và tải về chỉnh sửa; hãy đối chiếu PDF gốc vì OCR có thể sai. Đáp án Part 5–6 hiện có cho Test 01, 02 và 04.
+        </div>
+
+        <div id="sources-list" class="sources-list"></div>
+
+        <div id="source-frame-wrap" class="audio-frame-wrap" hidden>
+          <div class="audio-frame-header">
+            <h3 id="source-frame-title" class="audio-frame-title">Tài liệu TOEIC</h3>
+            <a id="source-open-new" class="btn btn-secondary btn-sm" href="#" target="_blank" rel="noopener noreferrer">Mở tab mới</a>
+          </div>
+          <iframe id="source-frame" class="audio-frame" title="Tài liệu nguồn TOEIC"></iframe>
+        </div>
+
+        <div id="source-md-wrap" class="source-md-wrap" hidden>
+          <div class="audio-frame-header">
+            <h3 id="source-md-title" class="audio-frame-title">Tài liệu Markdown</h3>
+            <div class="source-viewer-actions">
+              <a id="source-md-raw" class="btn btn-secondary btn-sm" href="#" target="_blank" rel="noopener noreferrer">Mở bản gốc</a>
+              <a id="source-md-download" class="btn btn-secondary btn-sm" href="#" download>Tải Markdown</a>
+            </div>
+          </div>
+          <nav id="source-md-toc" class="doc-toc source-md-toc" aria-label="Mục lục tài liệu nguồn"></nav>
+          <article id="source-md-content" class="source-md-content prose"></article>
+        </div>
+      </section>
+
+      <!-- View: Vocabulary Learning Hub (Reverse-engineered from luyentu.com, zero coins) -->
+      <section id="view-vocab" class="view-panel view-vocab" hidden aria-label="Học từ vựng">
+        <div class="vocab-top-bar">
+          <div class="vocab-subtabs" role="tablist" aria-label="Mục học từ vựng">
+            <button id="vtab-practice" class="vocab-subtab active" data-vtab="practice" type="button" role="tab" aria-selected="true">Học từ của tôi</button>
+            <button id="vtab-mine" class="vocab-subtab" data-vtab="mine" type="button" role="tab" aria-selected="false">Bộ từ của tôi</button>
+            <button id="vtab-roadmap" class="vocab-subtab" data-vtab="roadmap" type="button" role="tab" aria-selected="false">Lộ trình TOEIC</button>
+            <button id="vtab-srs" class="vocab-subtab" data-vtab="srs" type="button" role="tab" aria-selected="false">Tổng quan SRS</button>
+          </div>
+          <div id="vocab-kpi-strip" class="vocab-kpi-strip" aria-live="polite"></div>
+        </div>
+
+        <!-- Inline Distraction-Free Practice Arena -->
+        <div id="vocab-arena" class="vocab-arena" hidden></div>
+
+        <!-- Sub-panel 1: Practice Hub -->
+        <div id="vpanel-practice" class="vocab-subpanel">
+          <div class="vocab-filters-bar" aria-label="Bộ lọc luyện từ vựng">
+            <label class="vocab-filter-card">
+              <span class="vocab-filter-label">Bộ từ vựng</span>
+              <select id="vocab-filter-set" class="vocab-select"></select>
+            </label>
+            <label class="vocab-filter-card">
+              <span class="vocab-filter-label">Bộ lọc</span>
+              <select id="vocab-filter-status" class="vocab-select">
+                <option value="unmastered">Chưa thuộc</option>
+                <option value="all">Tất cả</option>
+                <option value="due">Cần ôn SRS</option>
+                <option value="mastered">Đã thuộc</option>
+              </select>
+            </label>
+            <label class="vocab-filter-card">
+              <span class="vocab-filter-label">Thứ tự</span>
+              <select id="vocab-filter-order" class="vocab-select">
+                <option value="random">Ngẫu nhiên</option>
+                <option value="original">Theo thứ tự</option>
+                <option value="hardest">Khó nhất trước</option>
+                <option value="due_first">Sắp quên trước</option>
+              </select>
+            </label>
+            <label class="vocab-filter-card">
+              <span class="vocab-filter-label">Số lượng</span>
+              <select id="vocab-filter-count" class="vocab-select">
+                <option value="10">10 từ</option>
+                <option value="20" selected>20 từ</option>
+                <option value="50">50 từ</option>
+                <option value="100">100 từ</option>
+                <option value="200">200 từ</option>
+                <option value="0">Tất cả</option>
+              </select>
+            </label>
+          </div>
+
+          <div class="vocab-mode-toolbar">
+            <div class="vocab-mode-heading">
+              <h3>Chọn dạng bài</h3>
+              <button id="btn-vocab-settings" class="btn btn-secondary btn-sm" type="button" title="Cài đặt game & phát âm">Cài đặt game</button>
+            </div>
+            <div class="vocab-mode-badges">
+              <button id="btn-vocab-sound-toggle" class="vocab-pill-btn" type="button" title="Bật hoặc tắt âm thanh hiệu ứng">Âm lượng 70%</button>
+              <span id="vocab-ready-pill" class="vocab-ready-pill">0 từ sẵn sàng</span>
+            </div>
+          </div>
+
+          <div id="vocab-mode-grid" class="vocab-mode-grid" role="group" aria-label="6 chế độ luyện từ vựng">
+            <button class="vocab-mode-card vmode-flashcard" data-vmode="flashcard" type="button">
+              <span class="vmode-icon" aria-hidden="true">🗂️</span>
+              <strong class="vmode-title">Flashcard</strong>
+              <span class="vmode-desc">Lật thẻ học từ vựng</span>
+              <span class="vmode-tag">Ghi nhớ nhanh</span>
+            </button>
+            <button class="vocab-mode-card vmode-quiz" data-vmode="quiz" type="button">
+              <span class="vmode-icon" aria-hidden="true">☑️</span>
+              <strong class="vmode-title">Trắc nghiệm</strong>
+              <span class="vmode-desc">Từ → Nghĩa · Ngữ cảnh · Nghĩa → Từ</span>
+              <span class="vmode-tag">4 lựa chọn</span>
+            </button>
+            <button class="vocab-mode-card vmode-matching" data-vmode="matching" type="button">
+              <span class="vmode-icon" aria-hidden="true">🧩</span>
+              <strong class="vmode-title">Nối từ với nghĩa</strong>
+              <span class="vmode-desc">Ghép đôi từ vựng và nghĩa</span>
+              <span class="vmode-tag">Phản xạ cặp</span>
+            </button>
+            <button class="vocab-mode-card vmode-typing" data-vmode="typing" type="button">
+              <span class="vmode-icon" aria-hidden="true">⌨️</span>
+              <strong class="vmode-title">Gõ từ vựng</strong>
+              <span class="vmode-desc">Nhìn nghĩa và gõ từ tiếng Anh</span>
+              <span class="vmode-tag">Chính tả</span>
+            </button>
+            <button class="vocab-mode-card vmode-dictation" data-vmode="dictation" type="button">
+              <span class="vmode-icon" aria-hidden="true">🎧</span>
+              <strong class="vmode-title">Nghe viết</strong>
+              <span class="vmode-desc">Nghe phát âm và viết từ</span>
+              <span class="vmode-tag">Luyện nghe</span>
+            </button>
+            <button class="vocab-mode-card vmode-special" data-vmode="special" type="button">
+              <span class="vmode-hot-badge">HOT</span>
+              <span class="vmode-icon" aria-hidden="true">⚡</span>
+              <strong class="vmode-title">Đặc biệt</strong>
+              <span class="vmode-desc">Hỗn hợp &amp; Bắn thiên thạch</span>
+              <span class="vmode-tag">Tổng hợp</span>
+            </button>
+          </div>
+
+          <div class="vocab-srs-banner">
+            <div class="vocab-srs-banner-copy">
+              <h3>Ôn tập ngắt quãng (SRS)</h3>
+              <p id="vocab-srs-due-summary">Hệ thống tự động nhắc lại các từ vựng bạn sắp quên theo 6 cấp độ. Học ít, nhớ lâu!</p>
+            </div>
+            <div class="vocab-srs-banner-actions">
+              <button id="btn-vocab-open-srs" class="btn btn-secondary" type="button">Tổng quan SRS</button>
+              <button id="btn-vocab-start-srs" class="vocab-srs-cta" type="button">▶ Bắt đầu ôn tập</button>
+            </div>
+          </div>
+
+          <div class="panel-card vocab-history-card">
+            <h3 class="panel-card-title">Lịch sử luyện gần đây</h3>
+            <div id="vocab-history-list" class="vocab-history-list"></div>
+          </div>
+        </div>
+
+        <!-- Sub-panel 2: My Word Sets -->
+        <div id="vpanel-mine" class="vocab-subpanel" hidden>
+          <div class="vocab-mine-header">
+            <div>
+              <h2 class="panel-title">Bộ từ của tôi</h2>
+              <p class="panel-subtitle">Quản lý bộ từ từ luyentu.com, từ mới tự lưu khi làm đề TOEIC và nhập/xuất CSV nhanh.</p>
+            </div>
+            <div class="vocab-mine-actions">
+              <button id="btn-vocab-new-set" class="btn btn-primary btn-sm" type="button">+ Tạo bộ từ</button>
+              <button id="btn-vocab-new-word" class="btn btn-secondary btn-sm" type="button">+ Thêm từ</button>
+              <button id="btn-vocab-open-import" class="btn btn-secondary btn-sm" type="button">Nhập CSV / Nhanh</button>
+              <button id="btn-vocab-export-all" class="btn btn-secondary btn-sm" type="button">Xuất CSV</button>
+            </div>
+          </div>
+          <div id="vocab-sets-grid" class="vocab-sets-grid"></div>
+          <div id="vocab-set-detail" class="vocab-set-detail" hidden></div>
+        </div>
+
+        <!-- Sub-panel 3: Built-in TOEIC Roadmap -->
+        <div id="vpanel-roadmap" class="vocab-subpanel" hidden>
+          <div class="panel-header">
+            <h2 class="panel-title">Lộ trình từ vựng TOEIC có sẵn</h2>
+            <p class="panel-subtitle">Trích trực tiếp từ sổ tay Collocation, bộ luyện Part 5 và các bẫy hay gặp — thêm miễn phí 1 chạm vào Bộ từ của tôi.</p>
+          </div>
+          <div id="vocab-roadmap-list" class="vocab-roadmap-list"></div>
+        </div>
+
+        <!-- Sub-panel 4: SRS Overview -->
+        <div id="vpanel-srs" class="vocab-subpanel" hidden>
+          <div id="vocab-srs-overview-root"></div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <!-- Shared Modal for Vocab Settings / Sub-modes / CRUD / Import -->
+  <div id="vocab-modal-backdrop" class="vocab-modal-backdrop" hidden>
+    <div id="vocab-modal-dialog" class="vocab-modal-dialog" role="dialog" aria-modal="true" aria-label="Hộp thoại từ vựng"></div>
+  </div>
+
+  <!-- Floating Quick-Add Pill & Popover when highlighting words during TOEIC practice -->
+  <button id="vocab-selection-pill" class="vocab-selection-pill" type="button" hidden>+ Lưu từ mới</button>
+  <div id="vocab-quick-add-popover" class="vocab-quick-add-popover" hidden role="dialog" aria-label="Lưu nhanh từ mới"></div>
+  <div id="vocab-toast" class="vocab-toast" hidden role="status" aria-live="polite"></div>
+
+  <script src="/static/platform_bridge.js"></script>
+  <script src="/static/app.js"></script>
+  <script src="/static/vocab.js"></script>
+</body>
+</html>

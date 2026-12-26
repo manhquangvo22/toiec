@@ -1,0 +1,548 @@
+{
+  "schema_version": 1,
+  "id": "ets2024_t09_reading",
+  "title": "ETS 2024 — Test 09 (Reading Part 5)",
+  "category": "Kho đề ETS 2024",
+  "source": "READING/2024/PART5/T9/DE_PART5.docx",
+  "intro_md": "Bộ câu hỏi chuẩn ETS (28 câu · Part 5: 28 câu). Đáp án đã được đối chiếu 100% với khóa gốc và kiểm định độc lập 2 tầng kèm giải thích chi tiết tiếng Việt.",
+  "sections": [
+    {
+      "title": "Part 5 — Incomplete Sentences (Hoàn thành câu) (Câu 102–130)",
+      "part_hint": "Part 5",
+      "questions": [
+        {
+          "local_num": 102,
+          "qid": "ETS24_T09_Q102",
+          "part": "Part 5",
+          "stem": "The city is accepting proposals for the redesign of Oshida Public Park _____ January 25.",
+          "options": {
+            "A": "when",
+            "B": "until",
+            "C": "a few",
+            "D": "whether"
+          },
+          "context_md": "",
+          "correct": "B",
+          "answer_text": "until",
+          "dang_cau": "Giới từ chỉ thời gian (Part 5)",
+          "explanation_md": "- **Dịch nghĩa:** Thành phố đang nhận đề xuất cho việc thiết kế lại Công viên Công cộng Oshida cho đến ngày 25 tháng 1.\n- **Giải thích:** Trước mốc thời gian `January 25`, cần một giới từ chỉ khoảng thời gian kéo dài tới thời điểm đó là `until` (cho đến).\n- **Loại trừ:** `when` và `whether` là liên từ nên cần mệnh đề theo sau; `a few` là lượng từ đi với danh từ đếm được số nhiều, không đứng trước ngày tháng.\n- **Mẹo TOEIC:** Phân biệt `until` + mốc thời gian (hành động diễn ra liên tục đến lúc đó, như `is accepting... until January 25`) với `by` + mốc thời gian (hạn chót hoàn thành).",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 103,
+          "qid": "ETS24_T09_Q103",
+          "part": "Part 5",
+          "stem": "Sales _____ maintain client files and provide logistical support.",
+          "options": {
+            "A": "assists",
+            "B": "assisted",
+            "C": "assisting",
+            "D": "assistants"
+          },
+          "context_md": "",
+          "correct": "D",
+          "answer_text": "assistants",
+          "dang_cau": "Từ loại - Danh từ (Part 5)",
+          "explanation_md": "- **Dịch nghĩa:** Các trợ lý kinh doanh lưu giữ hồ sơ khách hàng và cung cấp hỗ trợ hậu cần.\n- **Giải thích:** Động từ chính của câu chia ở dạng số nhiều (`maintain`, `provide`), nên chủ ngữ cần là danh từ chỉ người số nhiều ghép với `Sales`: `Sales assistants` (nhân viên/trợ lý kinh doanh).\n- **Loại trừ:** `assists` (động từ số ít), `assisted` (động từ quá khứ/tính từ) và `assisting` (V-ing) không tạo thành danh từ chức danh số nhiều phù hợp với động từ `maintain`.\n- **Mẹo TOEIC:** Luôn kiểm tra chia động từ phía sau chỗ trống (`maintain` không thêm `-s`) để xác định ngay chủ ngữ là danh từ số nhiều.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 104,
+          "qid": "ETS24_T09_Q104",
+          "part": "Part 5",
+          "stem": "Tonight at Harbor Falls Library, writer Delroy Greene will be _____ stories from his childhood in Jamaica.",
+          "options": {
+            "A": "dividing",
+            "B": "sharing",
+            "C": "using",
+            "D": "awarding"
+          },
+          "context_md": "",
+          "correct": "B",
+          "answer_text": "sharing",
+          "dang_cau": "Từ vựng - Động từ (Part 5)",
+          "explanation_md": "- **Dịch nghĩa:** Tối nay tại Thư viện Harbor Falls, nhà văn Delroy Greene sẽ chia sẻ những câu chuyện từ thời thơ ấu của ông ở Jamaica.\n- **Giải thích:** Động từ `sharing` (chia sẻ, kể lại) kết hợp chuẩn xác với tân ngữ `stories` (`share stories`: chia sẻ những câu chuyện).\n- **Loại trừ:** `dividing` (chia tách), `using` (sử dụng) và `awarding` (trao thưởng) không hợp nghĩa với `stories` trong sự kiện giao lưu của nhà văn.\n- **Mẹo TOEIC:** Ghi nhớ cụm động từ – danh từ phổ biến: `share stories/experiences/thoughts` (chia sẻ câu chuyện/kinh nghiệm/suy nghĩ).",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 105,
+          "qid": "ETS24_T09_Q105",
+          "part": "Part 5",
+          "stem": "Mr. Kam has invited all staff members to attend _____ retirement party.",
+          "options": {
+            "A": "he",
+            "B": "his",
+            "C": "him",
+            "D": "himself"
+          },
+          "context_md": "",
+          "correct": "B",
+          "answer_text": "his",
+          "dang_cau": "Đại từ / Tính từ sở hữu (Part 5)",
+          "explanation_md": "- **Dịch nghĩa:** Ông Kam đã mời tất cả nhân viên tham dự bữa tiệc nghỉ hưu của ông ấy.\n- **Giải thích:** Đứng trước cụm danh từ `retirement party` cần một tính từ sở hữu chỉ mối quan hệ sở hữu với `Mr. Kam`, nên chọn `his`.\n- **Loại trừ:** `he` (đại từ chủ ngữ), `him` (đại từ tân ngữ) và `himself` (đại từ phản thân) đều không đứng trực tiếp trước danh từ để chỉ sở hữu.\n- **Mẹo TOEIC:** Quy tắc nhanh trong Part 5: đứng ngay trước cụm danh từ (`_____ + N/NP`) để chỉ \"của ai\" luôn chọn tính từ sở hữu (`my`, `his`, `her`, `their`, `our`, `its`).",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 106,
+          "qid": "ETS24_T09_Q106",
+          "part": "Part 5",
+          "stem": "Stanley Point Theater in downtown Detroit will produce four plays and three _____ next season.",
+          "options": {
+            "A": "actors",
+            "B": "audiences",
+            "C": "tickets",
+            "D": "musicals"
+          },
+          "context_md": "",
+          "correct": "D",
+          "answer_text": "musicals",
+          "dang_cau": "Từ vựng - Danh từ (Part 5)",
+          "explanation_md": "- **Dịch nghĩa:** Nhà hát Stanley Point ở trung tâm Detroit sẽ sản xuất bốn vở kịch và ba vở nhạc kịch vào mùa tới.\n- **Giải thích:** Động từ `produce` (dàn dựng) nối song song `four plays` và đối tượng cùng loại hình sân khấu là `musicals` (nhạc kịch).\n- **Loại trừ:** `actors` (diễn viên), `audiences` (khán giả) và `tickets` (vé) không phải tác phẩm nghệ thuật để đi với động từ `produce` và liên kết song song với `plays`.\n- **Mẹo TOEIC:** Trong cấu trúc liệt kê song song `A and B` sau một động từ (`produce four plays and three _____`), B phải cùng trường nghĩa với A.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 107,
+          "qid": "ETS24_T09_Q107",
+          "part": "Part 5",
+          "stem": "There is enough money _____ in the budget to cover travel expenses.",
+          "options": {
+            "A": "remains",
+            "B": "remainder",
+            "C": "remained",
+            "D": "remaining"
+          },
+          "context_md": "",
+          "correct": "D",
+          "answer_text": "remaining",
+          "dang_cau": "Phân từ / Rút gọn mệnh đề quan hệ (Part 5)",
+          "explanation_md": "- **Dịch nghĩa:** Có đủ số tiền còn lại trong ngân sách để chi trả cho chi phí đi lại.\n- **Giải thích:** Câu đã có động từ chính là `is`, nên sau danh từ `money` cần hiện tại phân từ `remaining` (rút gọn của `which remains`, nghĩa là \"còn lại\") để bổ nghĩa cho `money`.\n- **Loại trừ:** `remains` là động từ chia thì (gây dư động từ chính); `remainder` là danh từ (\"phần còn lại\", không ghép trực tiếp sau `money`); `remained` sai vì `remain` là nội động từ nên không dùng dạng V3/ed mang nghĩa bị động.\n- **Mẹo TOEIC:** Các nội động từ như `remain` (còn lại), `exist` (tồn tại) khi rút gọn mệnh đề quan hệ bổ nghĩa cho danh từ luôn dùng dạng `V-ing` (`money remaining`).",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 108,
+          "qid": "ETS24_T09_Q108",
+          "part": "Part 5",
+          "stem": "Romm Industries staff trained nine new associates who were hired _____ the same day.",
+          "options": {
+            "A": "as",
+            "B": "into",
+            "C": "on",
+            "D": "once"
+          },
+          "context_md": "",
+          "correct": "C",
+          "answer_text": "on",
+          "dang_cau": "Giới từ chỉ thời gian (Part 5)",
+          "explanation_md": "- **Dịch nghĩa:** Nhân viên của Romm Industries đã đào tạo chín nhân viên mới được thuê vào cùng một ngày.\n- **Giải thích:** Trước cụm danh từ chỉ một ngày cụ thể (`the same day`), giới từ thời gian đúng ngữ pháp là `on`.\n- **Loại trừ:** `as` (như là), `into` (vào trong) và `once` (một khi/một lần) không dùng trước cụm danh từ chỉ ngày để diễn đạt \"vào ngày đó\".\n- **Mẹo TOEIC:** Luôn dùng `on` trước ngày trong tuần, ngày tháng hoặc các cụm chứa `day`/`date` (`on the same day`, `on Monday`, `on that date`).",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 109,
+          "qid": "ETS24_T09_Q109",
+          "part": "Part 5",
+          "stem": "Taylor Kanagawa wrote several books on effective team management _____ his 40-year career at Sapp Publishers Ltd.",
+          "options": {
+            "A": "between",
+            "B": "while",
+            "C": "beside",
+            "D": "during"
+          },
+          "context_md": "",
+          "correct": "D",
+          "answer_text": "during",
+          "dang_cau": "Giới từ / Liên từ (Part 5)",
+          "explanation_md": "- **Dịch nghĩa:** Taylor Kanagawa đã viết một số cuốn sách về quản lý nhóm hiệu quả trong suốt sự nghiệp 40 năm của mình tại Sapp Publishers Ltd.\n- **Giải thích:** Theo sau chỗ trống là một cụm danh từ chỉ giai đoạn thời gian (`his 40-year career`), nên cần giới từ `during` (trong suốt).\n- **Loại trừ:** `while` là liên từ nên cần mệnh đề (S + V) hoặc cụm rút gọn; `between` (giữa hai mốc) và `beside` (bên cạnh) không phù hợp về nghĩa.\n- **Mẹo TOEIC:** Bẫy kinh điển của ETS: `during + cụm danh từ` đối lập với `while + mệnh đề (S + V)`.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 110,
+          "qid": "ETS24_T09_Q110",
+          "part": "Part 5",
+          "stem": "The community clinic project is designed to improve health _____ in isolated areas.",
+          "options": {
+            "A": "outcomes",
+            "B": "reasons",
+            "C": "corrections",
+            "D": "grades"
+          },
+          "context_md": "",
+          "correct": "A",
+          "answer_text": "outcomes",
+          "dang_cau": "Từ vựng - Danh từ (Part 5)",
+          "explanation_md": "- **Dịch nghĩa:** Dự án phòng khám cộng đồng được thiết kế để cải thiện kết quả sức khỏe ở các khu vực biệt lập.\n- **Giải thích:** Cụm danh từ `health outcomes` (kết quả/hiệu quả sức khỏe) đi với `improve` là cách diễn đạt chuẩn trong lĩnh vực y tế cộng đồng.\n- **Loại trừ:** `reasons` (lý do), `corrections` (sự chỉnh sửa) và `grades` (điểm số/xếp hạng) không kết hợp tự nhiên sau `improve health...`.\n- **Mẹo TOEIC:** Ghi nhớ collocation chuyên ngành y tế/dự án hay gặp: `improve health outcomes` (cải thiện kết quả sức khỏe).",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 111,
+          "qid": "ETS24_T09_Q111",
+          "part": "Part 5",
+          "stem": "Jingshen Airlines announced that it will be hiring 200 _____ employees next year.",
+          "options": {
+            "A": "add",
+            "B": "adding",
+            "C": "additional",
+            "D": "additionally"
+          },
+          "context_md": "",
+          "correct": "C",
+          "answer_text": "additional",
+          "dang_cau": "Từ loại - Tính từ (Part 5)",
+          "explanation_md": "- **Dịch nghĩa:** Hãng hàng không Jingshen thông báo rằng họ sẽ thuê thêm 200 nhân viên bổ sung vào năm tới.\n- **Giải thích:** Chỗ trống đứng giữa số từ `200` và danh từ `employees`, nên cần một tính từ bổ nghĩa cho danh từ là `additional` (thêm, bổ sung).\n- **Loại trừ:** `add` (động từ nguyên thể), `adding` (V-ing, không hợp nghĩa) và `additionally` (trạng từ, không đứng trực tiếp bổ nghĩa cho danh từ `employees`) đều sai từ loại.\n- **Mẹo TOEIC:** Cấu trúc `số đếm + _____ + danh từ số nhiều` cần một tính từ; riêng từ `additional` xuất hiện rất thường xuyên ở dạng này.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 112,
+          "qid": "ETS24_T09_Q112",
+          "part": "Part 5",
+          "stem": "The customer was impressed by how _____ Mr. Schmid operated the complicated machinery.",
+          "options": {
+            "A": "skillfully",
+            "B": "primarily",
+            "C": "obviously",
+            "D": "richly"
+          },
+          "context_md": "",
+          "correct": "A",
+          "answer_text": "skillfully",
+          "dang_cau": "Từ vựng - Trạng từ (Part 5)",
+          "explanation_md": "- **Dịch nghĩa:** Khách hàng rất ấn tượng bởi cách ông Schmid vận hành máy móc phức tạp một cách khéo léo.\n- **Giải thích:** Đứng sau `how` để bổ nghĩa cho động từ `operated` và giải thích nguyên nhân khiến khách hàng `impressed` (ấn tượng), trạng từ `skillfully` (một cách thành thạo, khéo léo) là đáp án chính xác.\n- **Loại trừ:** `primarily` (chủ yếu), `obviously` (rõ ràng là) và `richly` (phong phú/giàu có) không hợp nghĩa khi miêu tả cách vận hành thiết bị phức tạp.\n- **Mẹo TOEIC:** Trong mệnh đề `how + trạng từ + S + V`, hãy ghép thử trạng từ ra sau động từ (`operated ... skillfully`) để kiểm tra độ tự nhiên.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 113,
+          "qid": "ETS24_T09_Q113",
+          "part": "Part 5",
+          "stem": "Staff are invited to participate in a _____ of social events during the first week of May.",
+          "options": {
+            "A": "series",
+            "B": "status",
+            "C": "theory",
+            "D": "guest"
+          },
+          "context_md": "",
+          "correct": "A",
+          "answer_text": "series",
+          "dang_cau": "Từ vựng - Danh từ (Part 5)",
+          "explanation_md": "- **Dịch nghĩa:** Nhân viên được mời tham gia một chuỗi các sự kiện xã hội trong tuần đầu tiên của tháng Năm.\n- **Giải thích:** Cụm cố định `a series of + danh từ số nhiều` mang nghĩa \"một chuỗi/một loạt (các sự kiện)\".\n- **Loại trừ:** `status` (tình trạng/vị thế), `theory` (lý thuyết) và `guest` (khách mời) không kết hợp được trong cấu trúc `a _____ of social events`.\n- **Mẹo TOEIC:** Học thuộc cụm lượng từ `a series of + N (số nhiều)` (một loạt...); lưu ý `series` giữ nguyên hình thức `-s` ở cả số ít lẫn số nhiều.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 114,
+          "qid": "ETS24_T09_Q114",
+          "part": "Part 5",
+          "stem": "The contract states that Solcus Corporation will be _____ for any costs resulting from work delays.",
+          "options": {
+            "A": "accountable",
+            "B": "manageable",
+            "C": "knowledgeable",
+            "D": "flexible"
+          },
+          "context_md": "",
+          "correct": "A",
+          "answer_text": "accountable",
+          "dang_cau": "Từ vựng - Tính từ (Part 5)",
+          "explanation_md": "- **Dịch nghĩa:** Hợp đồng nêu rõ rằng Tập đoàn Solcus sẽ chịu trách nhiệm cho bất kỳ chi phí nào phát sinh từ sự chậm trễ công việc.\n- **Giải thích:** Tính từ `accountable` đi với giới từ `for` (`be accountable for`: chịu trách nhiệm về), khớp với ngữ cảnh pháp lý của hợp đồng và cụm `any costs`.\n- **Loại trừ:** `manageable` (có thể kiểm soát/quản lý), `knowledgeable` (am hiểu, thường đi với `about`) và `flexible` (linh hoạt, thường đi với `with/about`) sai nghĩa và giới từ.\n- **Mẹo TOEIC:** Ghi nhớ bộ 3 tính từ đồng nghĩa đi với giới từ `for`: `be responsible / accountable / liable for` (chịu trách nhiệm về).",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 115,
+          "qid": "ETS24_T09_Q115",
+          "part": "Part 5",
+          "stem": "Author Minh Phan's latest novel was _____ influenced by Vietnamese folk stories.",
+          "options": {
+            "A": "heavy",
+            "B": "heavily",
+            "C": "heaviest",
+            "D": "heavier"
+          },
+          "context_md": "",
+          "correct": "B",
+          "answer_text": "heavily",
+          "dang_cau": "Từ loại - Trạng từ (Part 5)",
+          "explanation_md": "- **Dịch nghĩa:** Cuốn tiểu thuyết mới nhất của tác giả Minh Phan chịu ảnh hưởng nặng nề từ các câu chuyện dân gian Việt Nam.\n- **Giải thích:** Chỗ trống nằm giữa `was` và quá khứ phân từ `influenced` trong câu bị động, nên cần một trạng từ bổ nghĩa cho động từ là `heavily` (mạnh mẽ, sâu sắc).\n- **Loại trừ:** `heavy` (tính từ gốc), `heaviest` (so sánh nhất) và `heavier` (so sánh hơn) đều là tính từ, không thể bổ nghĩa cho động từ `influenced`.\n- **Mẹo TOEIC:** Gặp khung `be + _____ + V3/ed` thì chọn trạng từ; đồng thời nhớ cụm quen thuộc `heavily influenced by` (chịu ảnh hưởng lớn từ).",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 116,
+          "qid": "ETS24_T09_Q116",
+          "part": "Part 5",
+          "stem": "Tourists are expected to flock to the Sorachi Discovery Museum when it opens _____ in Mikasa, Hokkaido.",
+          "options": {
+            "A": "soon",
+            "B": "as",
+            "C": "almost",
+            "D": "initial"
+          },
+          "context_md": "",
+          "correct": "A",
+          "answer_text": "soon",
+          "dang_cau": "Từ vựng / Từ loại (Trạng từ)",
+          "explanation_md": "- **Dịch nghĩa:** Du khách dự kiến sẽ đổ về Bảo tàng Khám phá Sorachi khi bảo tàng này sắp mở cửa tại Mikasa, Hokkaido.\n- **Giải thích:** Cần một trạng từ chỉ thời gian bổ nghĩa cho động từ `opens` (mở cửa) để diễn tả sự việc sắp diễn ra; `soon` (sớm, chẳng bao lâu nữa) phù hợp cả ngữ pháp lẫn ngữ nghĩa.\n- **Loại trừ:** `as` (liên từ/giới từ: như, khi), `almost` (trạng từ mức độ: hầu như, cần đi với từ hạn định/tính từ/động từ phù hợp ngữ cảnh như *almost finished*), `initial` (tính từ: ban đầu, không bổ nghĩa trực tiếp cho động từ `opens`).\n- **Mẹo TOEIC:** Sau động từ chia thì ở mệnh đề trạng ngữ chỉ thời gian (`when it opens ___`), ưu tiên trạng từ chỉ thời gian như `soon`, `shortly`.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 117,
+          "qid": "ETS24_T09_Q117",
+          "part": "Part 5",
+          "stem": "The factory floor is divided into four _____ sections: one for each stage of product assembly.",
+          "options": {
+            "A": "previous",
+            "B": "eligible",
+            "C": "distinct",
+            "D": "installed"
+          },
+          "context_md": "",
+          "correct": "C",
+          "answer_text": "distinct",
+          "dang_cau": "Từ vựng (Tính từ)",
+          "explanation_md": "- **Dịch nghĩa:** Khu vực sàn nhà máy được chia thành bốn phần riêng biệt: mỗi phần dành cho một công đoạn lắp ráp sản phẩm.\n- **Giải thích:** Cần tính từ bổ nghĩa cho danh từ `sections` (các phần/khu vực). Dựa vào vế sau giải thích mỗi phần ứng với một công đoạn riêng, `distinct` (riêng biệt, khác nhau rõ rệt) là chính xác nhất.\n- **Loại trừ:** `previous` (trước đó), `eligible` (đủ điều kiện), `installed` (được lắp đặt) đều không hợp nghĩa với việc phân chia khu vực theo công đoạn.\n- **Mẹo TOEIC:** Cụm `be divided into + số đếm + distinct + N (số nhiều)` rất hay gặp khi mô tả cơ cấu, phòng ban hoặc quy trình.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 118,
+          "qid": "ETS24_T09_Q118",
+          "part": "Part 5",
+          "stem": "Handouts for the afternoon seminar must be prepared _____ the lunch break.",
+          "options": {
+            "A": "down",
+            "B": "beside",
+            "C": "before",
+            "D": "off"
+          },
+          "context_md": "",
+          "correct": "C",
+          "answer_text": "before",
+          "dang_cau": "Giới từ chỉ thời gian",
+          "explanation_md": "- **Dịch nghĩa:** Tài liệu phát cho buổi hội thảo chiều phải được chuẩn bị trước giờ nghỉ trưa.\n- **Giải thích:** Sau chỗ trống là cụm danh từ chỉ mốc thời gian `the lunch break` (giờ nghỉ trưa), nên cần giới từ chỉ thời gian `before` (trước khi) để diễn tả hạn chót hoàn thành.\n- **Loại trừ:** `down` (xuống), `beside` (bên cạnh - vị trí), `off` (rời khỏi/tắt) không phù hợp về nghĩa thời gian.\n- **Mẹo TOEIC:** Với các từ chỉ thời hạn hoặc lịch trình (`must be prepared`, `seminar`, `lunch break`), kiểm tra ngay các giới từ thời gian như `before`, `by`, `until`, `during`.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 119,
+          "qid": "ETS24_T09_Q119",
+          "part": "Part 5",
+          "stem": "Chat Mobile will determine, based on end-of-the-year sales numbers, _____ the company will open any additional stores.",
+          "options": {
+            "A": "whether",
+            "B": "who",
+            "C": "since",
+            "D": "that"
+          },
+          "context_md": "",
+          "correct": "A",
+          "answer_text": "whether",
+          "dang_cau": "Liên từ (Mệnh đề danh ngữ)",
+          "explanation_md": "- **Dịch nghĩa:** Chat Mobile sẽ xác định, dựa trên số liệu bán hàng cuối năm, liệu công ty có mở thêm cửa hàng nào nữa hay không.\n- **Giải thích:** Động từ `determine` (xác định/quyết định) cần một tân ngữ là mệnh đề danh ngữ. Căn cứ vào từ `any` trong `open any additional stores` (mang sắc thái nghi vấn/lựa chọn có hay không), `whether` (liệu rằng) là đáp án chuẩn xác.\n- **Loại trừ:** `who` (ai - sai cấu trúc vì mệnh đề sau đã đủ chủ ngữ `the company` và tân ngữ), `since` (bởi vì/từ khi - mệnh đề trạng ngữ, không làm tân ngữ cho `determine`), `that` (rằng - diễn tả sự việc khẳng định chắc chắn, không tự nhiên với `determine` + `any`).\n- **Mẹo TOEIC:** Các động từ `determine`, `decide`, `check`, `verify`, `see` rất hay đi kèm `whether (... or not)`, đặc biệt khi trong mệnh đề sau có `any`.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 120,
+          "qid": "ETS24_T09_Q120",
+          "part": "Part 5",
+          "stem": "The red line will _____ only express stops from Finn Street to Boone Street on weekends.",
+          "options": {
+            "A": "made",
+            "B": "makes",
+            "C": "make",
+            "D": "making"
+          },
+          "context_md": "",
+          "correct": "C",
+          "answer_text": "make",
+          "dang_cau": "Chia động từ (Động từ khuyết thiếu)",
+          "explanation_md": "- **Dịch nghĩa:** Tuyến tàu đỏ sẽ chỉ dừng ở các trạm nhanh từ phố Finn đến phố Boone vào cuối tuần.\n- **Giải thích:** Sau động từ khuyết thiếu `will` bắt buộc dùng động từ nguyên mẫu không `to` (`V-bare`). Do đó chọn `make` (cụm `make stops`: dừng trạm).\n- **Loại trừ:** `made` (quá khứ/quá khứ phân từ), `makes` (chia ngôi thứ ba số ít), `making` (V-ing) đều sai sau `will`.\n- **Mẹo TOEIC:** Nhìn thấy `will / can / must / should + ___`, chọn ngay động từ nguyên mẫu `V-bare`; chú ý collocation `make a stop / make stops` (dừng đón trả khách).",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 121,
+          "qid": "ETS24_T09_Q121",
+          "part": "Part 5",
+          "stem": "The company's latest video game, Hunting for Treasure, has been praised _____ by reviewers.",
+          "options": {
+            "A": "enthusiastically",
+            "B": "enthusiastic",
+            "C": "enthusiasm",
+            "D": "enthusiast"
+          },
+          "context_md": "",
+          "correct": "A",
+          "answer_text": "enthusiastically",
+          "dang_cau": "Từ loại (Trạng từ)",
+          "explanation_md": "- **Dịch nghĩa:** Trò chơi điện tử mới nhất của công ty, Hunting for Treasure, đã được các nhà phê bình khen ngợi nhiệt tình.\n- **Giải thích:** Cụm bị động `has been praised` đã hoàn chỉnh về cấu trúc động từ, nên vị trí sau `praised` cần một trạng từ bổ nghĩa cho hành động khen ngợi: `enthusiastically` (một cách nhiệt tình).\n- **Loại trừ:** `enthusiastic` (tính từ), `enthusiasm` (danh từ chỉ sự nhiệt tình), `enthusiast` (danh từ chỉ người hâm mộ/đam mê).\n- **Mẹo TOEIC:** Trong câu bị động `be + V3/ed + ___ (+ by O)`, vị trí ngay sau phân từ hai thường là trạng từ (`Adv`) bổ nghĩa cho động từ.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 122,
+          "qid": "ETS24_T09_Q122",
+          "part": "Part 5",
+          "stem": "During the off-season, the Great Mountain Amusement Park operates on _____ hours.",
+          "options": {
+            "A": "reduced",
+            "B": "employed",
+            "C": "slow",
+            "D": "busy"
+          },
+          "context_md": "",
+          "correct": "A",
+          "answer_text": "reduced",
+          "dang_cau": "Từ vựng (Tính từ)",
+          "explanation_md": "- **Dịch nghĩa:** Trong mùa thấp điểm, Công viên Giải trí Great Mountain hoạt động với khung giờ rút ngắn.\n- **Giải thích:** Bối cảnh `During the off-season` (vào mùa thấp điểm/vắng khách) kéo theo việc cắt giảm giờ mở cửa; `reduced` (được giảm bớt/rút ngắn) tạo thành cụm tự nhiên `reduced hours`.\n- **Loại trừ:** `employed` (được thuê), `slow` (chậm), `busy` (bận rộn - trái nghĩa với `off-season`).\n- **Mẹo TOEIC:** Ghi nhớ cụm cố định trong thông báo dịch vụ TOEIC: `operate on reduced/extended hours` (hoạt động theo giờ rút ngắn/kéo dài).",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 123,
+          "qid": "ETS24_T09_Q123",
+          "part": "Part 5",
+          "stem": "The construction project will _____ 30 residential units and 10 commercial spaces.",
+          "options": {
+            "A": "overall",
+            "B": "first",
+            "C": "about",
+            "D": "include"
+          },
+          "context_md": "",
+          "correct": "D",
+          "answer_text": "include",
+          "dang_cau": "Từ loại (Động từ)",
+          "explanation_md": "- **Dịch nghĩa:** Dự án xây dựng sẽ bao gồm 30 căn hộ dân cư và 10 mặt bằng thương mại.\n- **Giải thích:** Sau động từ khuyết thiếu `will` cần một động từ nguyên mẫu làm động từ chính của câu. Trong bốn lựa chọn chỉ có `include` (bao gồm) là động từ.\n- **Loại trừ:** `overall` (tính từ/trạng từ: tổng thể), `first` (tính từ/trạng từ: đầu tiên), `about` (giới từ/trạng từ: khoảng/về).\n- **Mẹo TOEIC:** Câu có `S + will + ___ + O`, hãy quét nhanh 4 đáp án để tìm động từ nguyên mẫu trước khi xét nghĩa.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 125,
+          "qid": "ETS24_T09_Q125",
+          "part": "Part 5",
+          "stem": "Office supplies are available in our resources cabinet for _____ who needs them.",
+          "options": {
+            "A": "anyone",
+            "B": "whichever",
+            "C": "such",
+            "D": "more"
+          },
+          "context_md": "",
+          "correct": "A",
+          "answer_text": "anyone",
+          "dang_cau": "Đại từ bất định",
+          "explanation_md": "- **Dịch nghĩa:** Văn phòng phẩm luôn có sẵn trong tủ vật tư của chúng tôi cho bất kỳ ai cần đến chúng.\n- **Giải thích:** Sau giới từ `for` cần một đại từ làm tiền ngữ cho mệnh đề quan hệ `who needs them` (chỉ người, chia động từ số ít `needs`). `anyone` (bất kỳ ai) đáp ứng cả nghĩa và sự hòa hợp chủ-vị số ít.\n- **Loại trừ:** `whichever` (bất cứ cái nào - dùng cho vật hoặc cần danh từ/giới hạn lựa chọn), `such` (như vậy - không đứng một mình làm tiền ngữ cho `who`), `more` (nhiều hơn - nếu chỉ người số nhiều phải dùng `need` chứ không phải `needs`).\n- **Mẹo TOEIC:** Cấu trúc `for anyone who + V(số ít)` (dành cho bất kỳ ai...) là mẫu câu quen thuộc trong thông báo nội bộ.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 126,
+          "qid": "ETS24_T09_Q126",
+          "part": "Part 5",
+          "stem": "Through its network of local agents, new housing start-up Philocenia intends to _____ the rental sector.",
+          "options": {
+            "A": "exercise",
+            "B": "indicate",
+            "C": "participate",
+            "D": "revolutionize"
+          },
+          "context_md": "",
+          "correct": "D",
+          "answer_text": "revolutionize",
+          "dang_cau": "Từ vựng (Động từ)",
+          "explanation_md": "- **Dịch nghĩa:** Thông qua mạng lưới đại lý địa phương, công ty khởi nghiệp nhà ở mới Philocenia dự định cách mạng hóa lĩnh vực cho thuê.\n- **Giải thích:** Sau `intends to` cần ngoại động từ tác động trực tiếp lên tân ngữ `the rental sector` (lĩnh vực cho thuê). `revolutionize` (cách mạng hóa, đổi mới toàn diện) hợp ngữ cảnh công ty start-up.\n- **Loại trừ:** `exercise` (tập thể dục/thực thi quyền), `indicate` (chỉ ra), `participate` (tham gia - là nội động từ, phải đi với giới từ `in`).\n- **Mẹo TOEIC:** Phân biệt nội động từ và ngoại động từ: `participate` luôn cần `in + N`, còn `revolutionize + N` đi thẳng với tân ngữ.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 127,
+          "qid": "ETS24_T09_Q127",
+          "part": "Part 5",
+          "stem": "Rapid Books has the payroll solutions every company needs, allowing users _____ invoices in three easy steps.",
+          "options": {
+            "A": "sent",
+            "B": "have sent",
+            "C": "sending",
+            "D": "to send"
+          },
+          "context_md": "",
+          "correct": "D",
+          "answer_text": "to send",
+          "dang_cau": "Cấu trúc động từ (allow + O + to V)",
+          "explanation_md": "- **Dịch nghĩa:** Rapid Books sở hữu các giải pháp tính lương mà mọi công ty đều cần, cho phép người dùng gửi hóa đơn chỉ trong ba bước đơn giản.\n- **Giải thích:** Áp dụng cấu trúc `allow + tân ngữ + to V` (`allowing users to send invoices` - cho phép người dùng làm gì).\n- **Loại trừ:** `sent` (V2/V3), `have sent` (động từ chia thì), `sending` (V-ing - chỉ dùng dạng `allow + V-ing` khi KHÔNG có tân ngữ ở giữa).\n- **Mẹo TOEIC:** Phân biệt `allow + V-ing` (không có tân ngữ) và `allow + O + to V` (có tân ngữ ở giữa). Tương tự với `enable`, `encourage`, `permit`.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 128,
+          "qid": "ETS24_T09_Q128",
+          "part": "Part 5",
+          "stem": "Epky Electronics will open eight additional retail stores _____ the next two years.",
+          "options": {
+            "A": "above",
+            "B": "behind",
+            "C": "about",
+            "D": "within"
+          },
+          "context_md": "",
+          "correct": "D",
+          "answer_text": "within",
+          "dang_cau": "Giới từ chỉ thời gian",
+          "explanation_md": "- **Dịch nghĩa:** Epky Electronics sẽ mở thêm tám cửa hàng bán lẻ trong vòng hai năm tới.\n- **Giải thích:** Cụm `the next two years` (hai năm tới) cần một giới từ diễn tả khoảng thời gian giới hạn để hoàn thành hành động tương lai (`will open`). `within` (trong vòng) là lựa chọn đúng.\n- **Loại trừ:** `above` (ở trên), `behind` (phía sau), `about` (khoảng - là phó từ ước lượng, khi đứng trước `the next two years` trong câu này không chuẩn bằng giới từ thời hạn `within`; *about* chỉ khoảng số lượng như *about two years*).\n- **Mẹo TOEIC:** `within + the next + khoảng thời gian` (trong vòng ... tới) thường đi với thì tương lai đơn `will + V`.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 129,
+          "qid": "ETS24_T09_Q129",
+          "part": "Part 5",
+          "stem": "The three-day workshop focuses on the public speaking _____ that are central to delivering memorable presentations.",
+          "options": {
+            "A": "strategies",
+            "B": "strategized",
+            "C": "strategically",
+            "D": "strategic"
+          },
+          "context_md": "",
+          "correct": "A",
+          "answer_text": "strategies",
+          "dang_cau": "Từ loại (Danh từ)",
+          "explanation_md": "- **Dịch nghĩa:** Hội thảo kéo dài ba ngày tập trung vào các chiến lược diễn thuyết trước công chúng vốn đóng vai trò then chốt để có những bài thuyết trình đáng nhớ.\n- **Giải thích:** Sau mạo từ `the` và cụm danh từ bổ nghĩa `public speaking` cần một danh từ chính làm tiền ngữ cho mệnh đề quan hệ `that are central...`. Vì động từ là số nhiều `are`, chọn danh từ số nhiều `strategies` (các chiến lược).\n- **Loại trừ:** `strategized` (động từ quá khứ/phân từ), `strategically` (trạng từ), `strategic` (tính từ).\n- **Mẹo TOEIC:** Kiểm tra động từ trong mệnh đề quan hệ ngay sau chỗ trống (`that are...`) để chốt nhanh danh từ số nhiều.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 130,
+          "qid": "ETS24_T09_Q130",
+          "part": "Part 5",
+          "stem": "Critics agree that the movie An Unusual Introduction _____ combines computer-generated images and live action.",
+          "options": {
+            "A": "seamlessly",
+            "B": "collectively",
+            "C": "factually",
+            "D": "distantly"
+          },
+          "context_md": "",
+          "correct": "A",
+          "answer_text": "seamlessly",
+          "dang_cau": "Từ vựng (Trạng từ)",
+          "explanation_md": "- **Dịch nghĩa:** Giới phê bình đồng ý rằng bộ phim An Unusual Introduction kết hợp một cách liền mạch giữa hình ảnh do máy tính tạo ra và cảnh quay thực.\n- **Giải thích:** Cần trạng từ mô tả cách thức kết hợp (`combines`) hai yếu tố khác nhau trong phim sao cho mượt mà, ăn khớp: `seamlessly` (một cách liền mạch, không tì vết).\n- **Loại trừ:** `collectively` (tập thể/chung lại), `factually` (dựa trên sự thật), `distantly` (xa cách) đều không hợp với hành động phối hợp kỹ xảo và cảnh quay thật.\n- **Mẹo TOEIC:** Collocation hay gặp trong bài đọc/review công nghệ & giải trí: `seamlessly combine / integrate A and B` (kết hợp/tích hợp mượt mà A và B).",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        }
+      ]
+    }
+  ]
+}

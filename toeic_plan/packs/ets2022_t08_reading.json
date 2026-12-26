@@ -1,0 +1,630 @@
+{
+  "schema_version": 1,
+  "id": "ets2022_t08_reading",
+  "title": "ETS 2022 — Test 08 (Reading Part 5–6)",
+  "category": "Kho đề ETS 2022",
+  "source": "READING/2022/T8/de.docx",
+  "intro_md": "Bộ câu hỏi chuẩn ETS (32 câu · Part 5: 28 câu, Part 6: 4 câu). Đáp án đã được đối chiếu 100% với khóa gốc và kiểm định độc lập 2 tầng kèm giải thích chi tiết tiếng Việt.",
+  "sections": [
+    {
+      "title": "Part 5 — Incomplete Sentences (Hoàn thành câu) (Câu 101–129)",
+      "part_hint": "Part 5",
+      "questions": [
+        {
+          "local_num": 101,
+          "qid": "ETS22_T08_Q101",
+          "part": "Part 5",
+          "stem": "Mr. Pierce requested that all employees meet in _____ office at noon.",
+          "options": {
+            "A": "himself",
+            "B": "his",
+            "C": "him",
+            "D": "he"
+          },
+          "context_md": "",
+          "correct": "B",
+          "answer_text": "his",
+          "dang_cau": "Đại từ / Tính từ sở hữu",
+          "explanation_md": "- **Dịch nghĩa:** Ông Pierce yêu cầu tất cả nhân viên gặp nhau tại văn phòng của ông ấy vào buổi trưa.\n- **Giải thích:** Trước danh từ `office` (văn phòng) cần một tính từ sở hữu để bổ nghĩa, chỉ văn phòng của `Mr. Pierce`, nên chọn `his`.\n- **Loại trừ:** (A) `himself` là đại từ phản thân; (C) `him` là đại từ tân ngữ; (D) `he` là đại từ chủ ngữ — đều không đứng trực tiếp trước danh từ để chỉ sở hữu.\n- **Mẹo TOEIC:** Thấy cấu trúc `giới từ + _____ + danh từ`, ưu tiên kiểm tra tính từ sở hữu (`his`, `her`, `their`...) trước danh từ đó.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 102,
+          "qid": "ETS22_T08_Q102",
+          "part": "Part 5",
+          "stem": "We greatly appreciate your _____ in preparing your office for the upcoming move.",
+          "options": {
+            "A": "cooperates",
+            "B": "cooperated",
+            "C": "cooperation",
+            "D": "cooperate"
+          },
+          "context_md": "",
+          "correct": "C",
+          "answer_text": "cooperation",
+          "dang_cau": "Từ loại (Danh từ)",
+          "explanation_md": "- **Dịch nghĩa:** Chúng tôi đánh giá cao sự hợp tác của bạn trong việc chuẩn bị văn phòng cho đợt di dời sắp tới.\n- **Giải thích:** Sau tính từ sở hữu `your` và trước giới từ `in` cần một danh từ làm tân ngữ cho động từ `appreciate`. Danh từ `cooperation` (sự hợp tác) phù hợp cả ngữ pháp và ngữ nghĩa.\n- **Loại trừ:** (A) `cooperates` (động từ chia ngôi 3 số ít); (B) `cooperated` (động từ quá khứ/phân từ); (D) `cooperate` (động từ nguyên mẫu).\n- **Mẹo TOEIC:** Sau tính từ sở hữu (`my`, `your`, `our`, `their`...) luôn là một danh từ hoặc cụm danh từ.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 103,
+          "qid": "ETS22_T08_Q103",
+          "part": "Part 5",
+          "stem": "Employees who _____ to contribute to the company picnic should contact Mr. Liu.",
+          "options": {
+            "A": "require",
+            "B": "supply",
+            "C": "wish",
+            "D": "express"
+          },
+          "context_md": "",
+          "correct": "C",
+          "answer_text": "wish",
+          "dang_cau": "Từ vựng (Động từ)",
+          "explanation_md": "- **Dịch nghĩa:** Những nhân viên muốn đóng góp cho buổi dã ngoại của công ty nên liên hệ với ông Liu.\n- **Giải thích:** Động từ `wish` đi với `to + V` (`wish to contribute` = muốn đóng góp) phù hợp tự nhiên về ngữ nghĩa và cấu trúc mệnh đề quan hệ `who wish to contribute`.\n- **Loại trừ:** (A) `require` (đòi hỏi/yêu cầu ai làm gì: `require sb to V`, không dùng nghĩa \"muốn tự làm\"); (B) `supply` (cung cấp, đi với tân ngữ danh từ); (D) `express` (bày tỏ, đi với tân ngữ danh từ).\n- **Mẹo TOEIC:** Nhớ cặp động từ hay đi thẳng với `to V` chỉ mong muốn trong Part 5: `wish to V`, `hope to V`, `plan to V`, `expect to V`.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 104,
+          "qid": "ETS22_T08_Q104",
+          "part": "Part 5",
+          "stem": "Ms. Ngo will make the awards announcement _____ the luncheon next week.",
+          "options": {
+            "A": "up",
+            "B": "onto",
+            "C": "off",
+            "D": "at"
+          },
+          "context_md": "",
+          "correct": "D",
+          "answer_text": "at",
+          "dang_cau": "Giới từ",
+          "explanation_md": "- **Dịch nghĩa:** Bà Ngo sẽ công bố giải thưởng tại bữa trưa vào tuần tới.\n- **Giải thích:** Giới từ `at` dùng để chỉ địa điểm hoặc một sự kiện cụ thể (`at the luncheon` = tại buổi tiệc trưa).\n- **Loại trừ:** (A) `up` (lên trên); (B) `onto` (lên bề mặt); (C) `off` (rời khỏi) — đều không phù hợp để chỉ nơi diễn ra sự kiện.\n- **Mẹo TOEIC:** Dùng giới từ `at` trước các sự kiện, buổi họp, bữa tiệc (`at the meeting`, `at the conference`, `at the luncheon`).",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 105,
+          "qid": "ETS22_T08_Q105",
+          "part": "Part 5",
+          "stem": "As of October 1, Ms. Givens will be planning our department’s travel _____.",
+          "options": {
+            "A": "budgeted",
+            "B": "budget",
+            "C": "budgetary",
+            "D": "budgeter"
+          },
+          "context_md": "",
+          "correct": "B",
+          "answer_text": "budget",
+          "dang_cau": "Từ loại (Danh từ)",
+          "explanation_md": "- **Dịch nghĩa:** Kể từ ngày 1 tháng 10, bà Givens sẽ lập kế hoạch ngân sách công tác cho bộ phận của chúng tôi.\n- **Giải thích:** Sau sở hữu cách `our department's` và danh từ bổ nghĩa `travel` cần một danh từ chính để tạo thành cụm danh từ ghép `travel budget` (ngân sách đi lại/công tác) làm tân ngữ cho `planning`.\n- **Loại trừ:** (A) `budgeted` (tính từ/quá khứ phân từ: đã được dự toán); (C) `budgetary` (tính từ: thuộc về ngân sách); (D) `budgeter` (danh từ chỉ người lập ngân sách, sai nghĩa sau `travel`).\n- **Mẹo TOEIC:** Đề TOEIC rất hay ghép hai danh từ thông dụng như `travel budget`, `marketing strategy`, `sales report` — cần phân biệt danh từ chỉ vật (`budget`) với danh từ chỉ người (`budgeter`).",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 106,
+          "qid": "ETS22_T08_Q106",
+          "part": "Part 5",
+          "stem": "Job applicants are _____ encouraged to submit a work portfolio and a résumé.",
+          "options": {
+            "A": "rapidly",
+            "B": "strongly",
+            "C": "nearly",
+            "D": "tightly"
+          },
+          "context_md": "",
+          "correct": "B",
+          "answer_text": "strongly",
+          "dang_cau": "Từ vựng (Trạng từ / Collocation)",
+          "explanation_md": "- **Dịch nghĩa:** Các ứng viên xin việc được đặc biệt khuyến khích nộp hồ sơ năng lực và sơ yếu lý lịch.\n- **Giải thích:** Cụm kết hợp tự nhiên (collocation) trong tiếng Anh thương mại là `strongly encourage` (nhiệt liệt/đặc biệt khuyến khích), bổ nghĩa cho phân từ `encouraged` ở câu bị động.\n- **Loại trừ:** (A) `rapidly` (nhanh chóng); (C) `nearly` (gần như); (D) `tightly` (chặt chẽ) — không kết hợp tự nhiên với `encouraged`.\n- **Mẹo TOEIC:** Ghi nhớ các cụm collocation trạng từ + động từ kinh điển trong TOEIC: `strongly encourage/recommend`, `strictly prohibit`, `closely monitor`, `highly value`.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 107,
+          "qid": "ETS22_T08_Q107",
+          "part": "Part 5",
+          "stem": "Join us for dinner on Friday _____ Mr. Yi’s promotion to Vice President of Marketing.",
+          "options": {
+            "A": "to celebrate",
+            "B": "celebrates",
+            "C": "will celebrate",
+            "D": "celebrated"
+          },
+          "context_md": "",
+          "correct": "A",
+          "answer_text": "to celebrate",
+          "dang_cau": "Dạng động từ (To-V chỉ mục đích)",
+          "explanation_md": "- **Dịch nghĩa:** Hãy tham gia bữa tối cùng chúng tôi vào thứ Sáu để chúc mừng việc ông Yi được thăng chức lên Phó Chủ tịch Tiếp thị.\n- **Giải thích:** Câu đã có động từ chính ở dạng mệnh lệnh (`Join us for dinner on Friday`), nên chỗ trống cần động từ nguyên mẫu có `to` (`to celebrate`) để diễn đạt mục đích (\"để chúc mừng\").\n- **Loại trừ:** (B) `celebrates` (động từ chia thì hiện tại đơn); (C) `will celebrate` (thì tương lai đơn); (D) `celebrated` (thì quá khứ đơn) — không thể đặt thêm động từ chia thì trực tiếp mà không có liên từ/đại từ quan hệ.\n- **Mẹo TOEIC:** Khi câu đã có mệnh đề hoàn chỉnh (kể cả câu mệnh lệnh bắt đầu bằng `Join`, `Please`, `Call`...), động từ theo sau chỉ mục đích thường ở dạng `to + V`.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 108,
+          "qid": "ETS22_T08_Q108",
+          "part": "Part 5",
+          "stem": "The _____ of 21 tools ordered will be delivered to the Abby Street warehouse this afternoon.",
+          "options": {
+            "A": "set",
+            "B": "room",
+            "C": "fit",
+            "D": "power"
+          },
+          "context_md": "",
+          "correct": "A",
+          "answer_text": "set",
+          "dang_cau": "Từ vựng (Danh từ)",
+          "explanation_md": "- **Dịch nghĩa:** Bộ gồm 21 dụng cụ đã đặt hàng sẽ được giao đến kho trên phố Abby vào chiều nay.\n- **Giải thích:** Danh từ `set` đi với giới từ `of` (`a/the set of 21 tools` = bộ 21 dụng cụ) diễn tả một nhóm đồ vật đi cùng nhau, phù hợp với ngữ cảnh giao hàng dụng cụ.\n- **Loại trừ:** (B) `room` (phòng/không gian); (C) `fit` (sự vừa vặn); (D) `power` (quyền lực/năng lượng) — đều sai nghĩa khi đi với `of 21 tools`.\n- **Mẹo TOEIC:** Chú ý cụm `a set of + danh từ số nhiều` (một bộ gồm nhiều món đồ) rất hay gặp trong chủ đề đặt hàng và giao nhận.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 109,
+          "qid": "ETS22_T08_Q109",
+          "part": "Part 5",
+          "stem": "Galaxy Health Club offers a 20 percent discount for all classes _____ November.",
+          "options": {
+            "A": "entire",
+            "B": "during",
+            "C": "while",
+            "D": "ever"
+          },
+          "context_md": "",
+          "correct": "B",
+          "answer_text": "during",
+          "dang_cau": "Giới từ / Liên từ",
+          "explanation_md": "- **Dịch nghĩa:** Câu lạc bộ Sức khỏe Galaxy giảm giá 20% cho tất cả các lớp học trong tháng Mười Một.\n- **Giải thích:** Sau chỗ trống chỉ là một danh từ chỉ thời gian (`November`), nên cần giới từ `during` (trong suốt/trong khoảng thời gian).\n- **Loại trừ:** (A) `entire` là tính từ (toàn bộ), cần mạo từ `the` đứng trước (`the entire month`), không đứng trực tiếp trước tên tháng như `entire November`; (C) `while` là liên từ phải đi kèm mệnh đề hoặc V-ing; (D) `ever` là trạng từ, sai ngữ pháp và nghĩa.\n- **Mẹo TOEIC:** Phân biệt nhanh `during + Danh từ` với `while + Mệnh đề / V-ing` — đây là bẫy TOEIC Part 5 xuất hiện cực kỳ thường xuyên.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 110,
+          "qid": "ETS22_T08_Q110",
+          "part": "Part 5",
+          "stem": "_____ the printer cartridge was installed correctly, it leaked some ink.",
+          "options": {
+            "A": "Although",
+            "B": "So",
+            "C": "If",
+            "D": "However"
+          },
+          "context_md": "",
+          "correct": "A",
+          "answer_text": "Although",
+          "dang_cau": "Liên từ nhượng bộ",
+          "explanation_md": "- **Dịch nghĩa:** Mặc dù hộp mực máy in đã được lắp đúng cách, nó vẫn bị rò rỉ một ít mực.\n- **Giải thích:** Câu gồm hai mệnh đề hoàn chỉnh nối nhau bằng dấu phẩy và mang ý tương phản (lắp đúng cách >< bị rò rỉ mực), nên cần liên từ phụ thuộc chỉ sự nhượng bộ `Although` (Mặc dù).\n- **Loại trừ:** (B) `So` (Vì vậy) chỉ kết quả và không đứng đầu câu để nối hai mệnh đề kiểu này; (C) `If` (Nếu) chỉ điều kiện, sai nghĩa; (D) `However` (Tuy nhiên) là trạng từ liên kết, không thể nối trực tiếp hai mệnh đề chỉ bằng một dấu phẩy giữa câu.\n- **Mẹo TOEIC:** Thấy hai mệnh đề tách nhau bằng dấu phẩy (không có dấu chấm phẩy), chọn liên từ phụ thuộc (`Although`, `Because`, `If`...), tuyệt đối loại trạng từ liên kết (`However`, `Therefore`).",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 111,
+          "qid": "ETS22_T08_Q111",
+          "part": "Part 5",
+          "stem": "Ms. Chu will explain how the factory workers can protect _____ equipment from damage.",
+          "options": {
+            "A": "theirs",
+            "B": "them",
+            "C": "themselves",
+            "D": "their"
+          },
+          "context_md": "",
+          "correct": "D",
+          "answer_text": "their",
+          "dang_cau": "Đại từ / Tính từ sở hữu",
+          "explanation_md": "- **Dịch nghĩa:** Bà Chu sẽ giải thích cách các công nhân nhà máy có thể bảo vệ thiết bị của họ khỏi hư hại.\n- **Giải thích:** Trước danh từ `equipment` cần tính từ sở hữu quy chiếu về danh từ số nhiều `the factory workers`, do đó chọn `their` (của họ).\n- **Loại trừ:** (A) `theirs` là đại từ sở hữu (không đứng trước danh từ); (B) `them` là đại từ tân ngữ; (C) `themselves` là đại từ phản thân.\n- **Mẹo TOEIC:** Kiểm tra danh từ ngay sau chỗ trống (`equipment`): nếu đã có danh từ, chọn tính từ sở hữu (`their`), không chọn đại từ sở hữu (`theirs`).",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 112,
+          "qid": "ETS22_T08_Q112",
+          "part": "Part 5",
+          "stem": "Promotional ideas for violinist Zolina Ortiz will be _____ by the publicity team next month.",
+          "options": {
+            "A": "escorted",
+            "B": "tutored",
+            "C": "discussed",
+            "D": "subscribed"
+          },
+          "context_md": "",
+          "correct": "C",
+          "answer_text": "discussed",
+          "dang_cau": "Từ vựng (Động từ)",
+          "explanation_md": "- **Dịch nghĩa:** Các ý tưởng quảng bá cho nghệ sĩ vĩ cầm Zolina Ortiz sẽ được nhóm truyền thông thảo luận vào tháng tới.\n- **Giải thích:** Chủ ngữ là `Promotional ideas` (Các ý tưởng quảng bá) và tác nhân thực hiện là `by the publicity team`, nên động từ phù hợp nhất về nghĩa là `discussed` (được thảo luận).\n- **Loại trừ:** (A) `escorted` (được hộ tống); (B) `tutored` (được dạy kèm); (D) `subscribed` (được đăng ký theo dõi) — không hợp nghĩa với chủ ngữ là \"ý tưởng\".\n- **Mẹo TOEIC:** Đọc kỹ chủ ngữ của câu bị động (`Promotional ideas`) để chọn động từ có thể tác động hợp lý lên đối tượng đó.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 113,
+          "qid": "ETS22_T08_Q113",
+          "part": "Part 5",
+          "stem": "Giffords Global Investors Magazine experienced its highest numbers in _____ sales in the last quarter.",
+          "options": {
+            "A": "digits",
+            "B": "digital",
+            "C": "digit",
+            "D": "digitize"
+          },
+          "context_md": "",
+          "correct": "B",
+          "answer_text": "digital",
+          "dang_cau": "Từ loại (Tính từ)",
+          "explanation_md": "- **Dịch nghĩa:** Tạp chí Giffords Global Investors đã đạt doanh số bán hàng kỹ thuật số cao nhất trong quý vừa qua.\n- **Giải thích:** Trước danh từ `sales` (doanh số) cần một tính từ bổ nghĩa, tạo thành cụm `digital sales` (doanh số kỹ thuật số / bản điện tử).\n- **Loại trừ:** (A) `digits` (danh từ số nhiều: các chữ số); (C) `digit` (danh từ số ít: chữ số); (D) `digitize` (động từ: số hóa).\n- **Mẹo TOEIC:** Với các tạp chí/xuất bản phẩm, cụm `digital sales` hoặc `digital subscription` là collocation rất phổ biến trong TOEIC.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 114,
+          "qid": "ETS22_T08_Q114",
+          "part": "Part 5",
+          "stem": "A new barbershop is opening _____ the neighborhood already has three others.",
+          "options": {
+            "A": "among",
+            "B": "that",
+            "C": "prior to",
+            "D": "even though"
+          },
+          "context_md": "",
+          "correct": "D",
+          "answer_text": "even though",
+          "dang_cau": "Liên từ nhượng bộ",
+          "explanation_md": "- **Dịch nghĩa:** Một tiệm cắt tóc mới sắp khai trương mặc dù khu phố đã có ba tiệm khác rồi.\n- **Giải thích:** Sau chỗ trống là một mệnh đề hoàn chỉnh (`the neighborhood already has three others`) mang nghĩa đối lập với vế trước (vẫn mở thêm dù đã có 3 tiệm), nên cần liên từ `even though` (mặc dù).\n- **Loại trừ:** (A) `among` (giữa) và (C) `prior to` (trước khi) đều là giới từ, không đi với mệnh đề; (B) `that` không mang nghĩa nhượng bộ và không phù hợp cấu trúc câu này.\n- **Mẹo TOEIC:** Luôn kiểm tra phần sau chỗ trống là cụm danh từ hay mệnh đề (có Chủ ngữ + Động từ chia thì) để loại nhanh các giới từ (`among`, `prior to`, `despite`).",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 115,
+          "qid": "ETS22_T08_Q115",
+          "part": "Part 5",
+          "stem": "Now that Rocker Guitar School is a _____ enterprise, it can afford to hire additional teachers.",
+          "options": {
+            "A": "musical",
+            "B": "profitable",
+            "C": "compact",
+            "D": "long"
+          },
+          "context_md": "",
+          "correct": "B",
+          "answer_text": "profitable",
+          "dang_cau": "Từ vựng (Tính từ)",
+          "explanation_md": "- **Dịch nghĩa:** Giờ đây khi Trường dạy Guitar Rocker đã là một doanh nghiệp có lãi, trường có thể đủ khả năng thuê thêm giáo viên.\n- **Giải thích:** Vế sau nhấn mạnh `can afford to hire additional teachers` (đủ khả năng tài chính để thuê thêm giáo viên), nên tính từ bổ nghĩa cho `enterprise` (doanh nghiệp) phải là `profitable` (sinh lời/có lãi).\n- **Loại trừ:** (A) `musical` (thuộc về âm nhạc); (C) `compact` (nhỏ gọn); (D) `long` (dài) — không giải thích được lý do \"đủ khả năng tài chính\".\n- **Mẹo TOEIC:** Cụm `can afford to + V` ở vế sau là manh mối rõ ràng hướng về các từ vựng liên quan đến tài chính như `profitable`, `budget`, `revenue`.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 116,
+          "qid": "ETS22_T08_Q116",
+          "part": "Part 5",
+          "stem": "The renovated office building did not look the way Ms. Garcia _____ it would.",
+          "options": {
+            "A": "imagine",
+            "B": "imagining",
+            "C": "imagined",
+            "D": "imagination"
+          },
+          "context_md": "",
+          "correct": "C",
+          "answer_text": "imagined",
+          "dang_cau": "Thì động từ & Từ loại",
+          "explanation_md": "- **Dịch nghĩa:** Tòa nhà văn phòng được cải tạo trông không giống như cách bà Garcia đã hình dung.\n- **Giải thích:** Trong mệnh đề `Ms. Garcia _____ it would`, sau chủ ngữ `Ms. Garcia` cần một động từ chia thì quá khứ đơn (`imagined`) để hòa hợp thì với `did not look` và `would` trong câu.\n- **Loại trừ:** (A) `imagine` là động từ nguyên mẫu/hiện tại số nhiều, sai cả thì và sự hòa hợp với chủ ngữ số ít; (B) `imagining` là phân từ, thiếu trợ động từ; (D) `imagination` là danh từ.\n- **Mẹo TOEIC:** Chú ý các động từ chia thì quá khứ (`did not look`, `would`) trong câu để chọn đúng thì quá khứ đơn (`imagined`) cho mệnh đề đi kèm.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 117,
+          "qid": "ETS22_T08_Q117",
+          "part": "Part 5",
+          "stem": "Arsov Consulting advised us to wait until the _____ to ship the new line of sweaters.",
+          "options": {
+            "A": "summer",
+            "B": "year",
+            "C": "hours",
+            "D": "weather"
+          },
+          "context_md": "",
+          "correct": "A",
+          "answer_text": "summer",
+          "dang_cau": "Từ vựng (Danh từ)",
+          "explanation_md": "- **Dịch nghĩa:** Công ty tư vấn Arsov khuyên chúng tôi nên đợi đến mùa hè để vận chuyển dòng áo len mới.\n- **Giải thích:** Sau `until the` cần danh từ chỉ mốc thời gian phù hợp với việc lên lịch xuất hàng (chuẩn bị cho mùa thu/đông kế tiếp). `until the summer` (đến mùa hè) là tự nhiên và chuẩn xác nhất.\n- **Loại trừ:** (B) `year` (cần xác định năm nào hoặc `next year`); (C) `hours` (số nhiều, sai nghĩa); (D) `weather` (thời tiết, không dùng `until the weather` mà thiếu tính từ/bổ ngữ).\n- **Mẹo TOEIC:** Tên các mùa trong năm có thể đi với `the` (`in the summer`, `until the summer`) khi chỉ một mùa cụ thể trong chu kỳ kinh doanh.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 118,
+          "qid": "ETS22_T08_Q118",
+          "part": "Part 5",
+          "stem": "The heads of _____ department in the company must attend the training session in Kolkata.",
+          "options": {
+            "A": "its",
+            "B": "each",
+            "C": "most",
+            "D": "several"
+          },
+          "context_md": "",
+          "correct": "B",
+          "answer_text": "each",
+          "dang_cau": "Lượng từ / Từ hạn định",
+          "explanation_md": "- **Dịch nghĩa:** Trưởng của mỗi bộ phận trong công ty phải tham dự buổi đào tạo tại Kolkata.\n- **Giải thích:** Danh từ `department` phía sau ở dạng số ít đếm được và không có mạo từ, nên cần từ hạn định đi với danh từ số ít là `each` (mỗi).\n- **Loại trừ:** (A) `its` (của nó — không hợp logic vì chủ ngữ là `The heads` số nhiều, hàm ý công ty có nhiều bộ phận chứ không chỉ một); (C) `most` và (D) `several` đều phải đi với danh từ đếm được số nhiều (`departments`).\n- **Mẹo TOEIC:** Thấy danh từ đếm được số ít đứng trần ngay sau chỗ trống (như `department`), loại ngay `most`, `several`, `many`, `all` và nghĩ ngay tới `each` / `every`.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 119,
+          "qid": "ETS22_T08_Q119",
+          "part": "Part 5",
+          "stem": "Vurk Ltd., manufacturer of industrial sewing machines, is _____ to introduce a line of home products soon.",
+          "options": {
+            "A": "applied",
+            "B": "expected",
+            "C": "inquired",
+            "D": "objected"
+          },
+          "context_md": "",
+          "correct": "B",
+          "answer_text": "expected",
+          "dang_cau": "Từ vựng (Động từ / Cụm cố định)",
+          "explanation_md": "- **Dịch nghĩa:** Vurk Ltd., nhà sản xuất máy may công nghiệp, được kỳ vọng sẽ sớm giới thiệu một dòng sản phẩm gia đình.\n- **Giải thích:** Cấu trúc bị động `be expected to V` mang nghĩa \"được kỳ vọng / dự kiến sẽ làm gì\", phù hợp với ngữ cảnh công ty sắp ra mắt dòng sản phẩm mới.\n- **Loại trừ:** A (`applied`: nộp đơn, áp dụng — không đi với nghĩa công ty sắp ra mắt sản phẩm), C (`inquired`: hỏi thăm — nội động từ, không dùng dạng bị động `be inquired to V`), D (`objected`: phản đối — đi với giới từ `to + N/V-ing`, không đi với `is objected to introduce`).\n- **Mẹo TOEIC:** Ghi nhớ cụm hay gặp trong thông báo kinh doanh: `be expected to + V_nguyên mẫu` (dự kiến sẽ...).",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 120,
+          "qid": "ETS22_T08_Q120",
+          "part": "Part 5",
+          "stem": "Reception desk personnel are thoroughly trained to answer any _____ that hotel guests may have.",
+          "options": {
+            "A": "questioner",
+            "B": "questioned",
+            "C": "questions",
+            "D": "questionable"
+          },
+          "context_md": "",
+          "correct": "C",
+          "answer_text": "questions",
+          "dang_cau": "Từ loại (Danh từ)",
+          "explanation_md": "- **Dịch nghĩa:** Nhân viên quầy lễ tân được đào tạo kỹ lưỡng để trả lời bất kỳ câu hỏi nào mà khách lưu trú có thể có.\n- **Giải thích:** Sau từ hạn định `any` và làm tân ngữ cho động từ `answer` cần một danh từ chỉ vật; `questions` (các câu hỏi) hợp ngữ pháp và ngữ nghĩa.\n- **Loại trừ:** A (`questioner`: người đặt câu hỏi — danh từ chỉ người, không hợp nghĩa với `answer`), B (`questioned`: động từ quá khứ/phân từ), D (`questionable`: tính từ mang nghĩa \"đáng nghi ngờ\").\n- **Mẹo TOEIC:** Khi gặp `answer + any + ___`, ưu tiên chọn danh từ số nhiều đếm được hoặc danh từ không đếm được phù hợp ngữ cảnh (`questions`, `inquiries`).",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 121,
+          "qid": "ETS22_T08_Q121",
+          "part": "Part 5",
+          "stem": "Wyckshire Mobile’s unlimited talk, text, and data plan is priced _____ at £50.00 per month.",
+          "options": {
+            "A": "promptly",
+            "B": "reasonably",
+            "C": "partially",
+            "D": "loyally"
+          },
+          "context_md": "",
+          "correct": "B",
+          "answer_text": "reasonably",
+          "dang_cau": "Từ vựng (Trạng từ)",
+          "explanation_md": "- **Dịch nghĩa:** Gói cước gọi, nhắn tin và dữ liệu không giới hạn của Wyckshire Mobile được định giá hợp lý ở mức £50,00 mỗi tháng.\n- **Giải thích:** Chỗ trống đứng sau động từ `is priced` cần trạng từ bổ nghĩa chỉ cách thức/mức độ; `reasonably` (một cách hợp lý, phải chăng) tạo thành collocation chuẩn `be priced reasonably`.\n- **Loại trừ:** A (`promptly`: nhanh chóng, đúng giờ), C (`partially`: một phần), D (`loyally`: một cách trung thành) — đều không kết hợp tự nhiên với `priced` và mức giá cụ thể.\n- **Mẹo TOEIC:** Học thuộc cặp từ hay ra thi trong quảng cáo/báo giá: `reasonably priced` hoặc `priced reasonably` (giá cả phải chăng).",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 122,
+          "qid": "ETS22_T08_Q122",
+          "part": "Part 5",
+          "stem": "Khaab Staffers announced its acquisition of an international database of _____ 5,000 companies sorted by location or industry.",
+          "options": {
+            "A": "many",
+            "B": "beside",
+            "C": "wide",
+            "D": "over"
+          },
+          "context_md": "",
+          "correct": "D",
+          "answer_text": "over",
+          "dang_cau": "Giới từ / Từ chỉ số lượng",
+          "explanation_md": "- **Dịch nghĩa:** Khaab Staffers đã công bố việc mua lại một cơ sở dữ liệu quốc tế gồm hơn 5.000 công ty được phân loại theo địa điểm hoặc ngành nghề.\n- **Giải thích:** Trước con số `5,000 companies` cần một giới từ/từ chỉ ước lượng đứng độc lập; `over` mang nghĩa \"hơn / trên\" (`over 5,000`).\n- **Loại trừ:** A (`many`: dùng trực tiếp với danh từ số nhiều `many companies`, không đứng trước số đếm `5,000`), B (`beside`: bên cạnh), C (`wide`: rộng — tính từ).\n- **Mẹo TOEIC:** Trước các mốc số liệu cụ thể, TOEIC thường kiểm tra `over`, `more than`, `nearly`, `approximately` hoặc `at least`.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 123,
+          "qid": "ETS22_T08_Q123",
+          "part": "Part 5",
+          "stem": "The presence of several eagle nests makes Hilltop Grove a favorite site for _____ bird watchers.",
+          "options": {
+            "A": "enthusiastic",
+            "B": "affordable",
+            "C": "elaborate",
+            "D": "comparable"
+          },
+          "context_md": "",
+          "correct": "A",
+          "answer_text": "enthusiastic",
+          "dang_cau": "Từ vựng (Tính từ)",
+          "explanation_md": "- **Dịch nghĩa:** Sự hiện diện của nhiều tổ đại bàng khiến Hilltop Grove trở thành địa điểm yêu thích của những người đam mê ngắm chim.\n- **Giải thích:** Trước cụm danh từ chỉ người `bird watchers` cần tính từ miêu tả tính chất/thái độ; `enthusiastic` (nhiệt tình, đam mê) phù hợp nhất về nghĩa.\n- **Loại trừ:** B (`affordable`: giá cả phải chăng — thường dùng cho sản phẩm/dịch vụ), C (`elaborate`: tỉ mỉ, công phu — thường dùng cho kế hoạch/chi tiết), D (`comparable`: có thể so sánh/tương đương).\n- **Mẹo TOEIC:** Với chỗ trống tính từ đứng trước danh từ chỉ người (như `watchers`, `fans`, `supporters`), hãy kiểm tra nghĩa xem tính từ đó có mô tả được con người hay không.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 125,
+          "qid": "ETS22_T08_Q125",
+          "part": "Part 5",
+          "stem": "Quillet Motors has been working _____ the goal of reducing its factory emissions by 25 percent since last year.",
+          "options": {
+            "A": "after",
+            "B": "across",
+            "C": "opposite",
+            "D": "toward"
+          },
+          "context_md": "",
+          "correct": "D",
+          "answer_text": "toward",
+          "dang_cau": "Giới từ",
+          "explanation_md": "- **Dịch nghĩa:** Quillet Motors đã và đang nỗ lực hướng tới mục tiêu giảm 25% lượng khí thải nhà máy kể từ năm ngoái.\n- **Giải thích:** Cụm `work toward + the goal of...` mang nghĩa \"nỗ lực/làm việc hướng tới mục tiêu gì\", khớp hoàn toàn với ngữ cảnh câu.\n- **Loại trừ:** A (`after`: sau), B (`across`: băng qua, khắp), C (`opposite`: đối diện) — đều sai nghĩa khi đi với `the goal`.\n- **Mẹo TOEIC:** Nhớ ngay cụm cố định `work toward a goal / objective` (hướng tới mục tiêu).",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 126,
+          "qid": "ETS22_T08_Q126",
+          "part": "Part 5",
+          "stem": "Gribson & Kim’s _____ brand identity accurately conveys the company’s image and values.",
+          "options": {
+            "A": "powers",
+            "B": "powered",
+            "C": "powerful",
+            "D": "powerfully"
+          },
+          "context_md": "",
+          "correct": "C",
+          "answer_text": "powerful",
+          "dang_cau": "Từ loại (Tính từ)",
+          "explanation_md": "- **Dịch nghĩa:** Bản sắc thương hiệu mạnh mẽ của Gribson & Kim truyền tải chính xác hình ảnh và các giá trị của công ty.\n- **Giải thích:** Sau sở hữu cách `Gribson & Kim's` và trước cụm danh từ `brand identity` cần một tính từ bổ nghĩa; `powerful` (mạnh mẽ, có sức ảnh hưởng) là tính từ phù hợp.\n- **Loại trừ:** A (`powers`: danh từ số nhiều / động từ chia ngôi thứ 3 số ít), B (`powered`: động từ quá khứ hoặc phân từ mang nghĩa \"được cấp năng lượng/vận hành bởi\"), D (`powerfully`: trạng từ, không trực tiếp bổ nghĩa cho danh từ `brand identity`).\n- **Mẹo TOEIC:** Cấu trúc `Sở hữu cách / Tính từ sở hữu + ___ + Cụm danh từ` gần như luôn cần một tính từ (hoặc danh từ ghép nếu có nghĩa chuyên biệt).",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 127,
+          "qid": "ETS22_T08_Q127",
+          "part": "Part 5",
+          "stem": "The city council approved Remco’s application to build a shopping center _____ opposition from local residents.",
+          "options": {
+            "A": "in spite of",
+            "B": "in order that",
+            "C": "even so",
+            "D": "on the contrary"
+          },
+          "context_md": "",
+          "correct": "A",
+          "answer_text": "in spite of",
+          "dang_cau": "Giới từ / Liên từ nhượng bộ",
+          "explanation_md": "- **Dịch nghĩa:** Hội đồng thành phố đã phê duyệt đơn xin xây dựng trung tâm mua sắm của Remco bất chấp sự phản đối từ cư dân địa phương.\n- **Giải thích:** Phía sau chỗ trống là một cụm danh từ (`opposition from local residents`), đồng thời hai vế mang nghĩa tương phản (đã phê duyệt >< sự phản đối), nên dùng cụm giới từ `in spite of` (mặc dù, bất chấp).\n- **Loại trừ:** B (`in order that`: để mà — là liên từ, phải theo sau bởi mệnh đề và mang nghĩa mục đích), C (`even so`: dù vậy — trạng từ liên kết, thường đứng đầu câu có dấu phẩy), D (`on the contrary`: trái lại — trạng từ liên kết, không dùng nối cụm danh từ).\n- **Mẹo TOEIC:** Phân biệt nhanh: `in spite of / despite + Cụm danh từ/V-ing`, còn `although / even though + Mệnh đề (S + V)`.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 128,
+          "qid": "ETS22_T08_Q128",
+          "part": "Part 5",
+          "stem": "Marliet Marketing can help any business _____ its products through multimedia advertising packages.",
+          "options": {
+            "A": "promote",
+            "B": "promoted",
+            "C": "promotable",
+            "D": "promoter"
+          },
+          "context_md": "",
+          "correct": "A",
+          "answer_text": "promote",
+          "dang_cau": "Cấu trúc động từ (help + O + V)",
+          "explanation_md": "- **Dịch nghĩa:** Marliet Marketing có thể giúp bất kỳ doanh nghiệp nào quảng bá sản phẩm của mình thông qua các gói quảng cáo đa phương tiện.\n- **Giải thích:** Áp dụng cấu trúc `help + tân ngữ (any business) + (to) V_nguyên mẫu`, do đó chọn động từ nguyên mẫu `promote` (quảng bá) đi với tân ngữ `its products`.\n- **Loại trừ:** B (`promoted`: động từ quá khứ/phân từ, sai cấu trúc sau `help + O`), C (`promotable`: tính từ), D (`promoter`: danh từ chỉ người/đơn vị quảng bá).\n- **Mẹo TOEIC:** Động từ `help` có thể theo sau bởi `O + V_nguyên mẫu` hoặc `O + to V_nguyên mẫu`; trong Part 5 thường ra dạng nguyên mẫu không `to`.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 129,
+          "qid": "ETS22_T08_Q129",
+          "part": "Part 5",
+          "stem": "Local reporters sought _____ with the department manager who found old property records in the city hall basement.",
+          "options": {
+            "A": "permits",
+            "B": "materials",
+            "C": "conditions",
+            "D": "interviews"
+          },
+          "context_md": "",
+          "correct": "D",
+          "answer_text": "interviews",
+          "dang_cau": "Từ vựng (Danh từ)",
+          "explanation_md": "- **Dịch nghĩa:** Các phóng viên địa phương đã tìm kiếm các cuộc phỏng vấn với trưởng bộ phận, người đã tìm thấy hồ sơ tài sản cũ dưới tầng hầm tòa thị chính.\n- **Giải thích:** Chủ ngữ là `Local reporters` (các phóng viên địa phương) và đi với `sought ... with the department manager`, nên danh từ `interviews` (các cuộc phỏng vấn) là hợp lý nhất.\n- **Loại trừ:** A (`permits`: giấy phép), B (`materials`: tài liệu, vật liệu), C (`conditions`: điều kiện) — không phù hợp với hành động của phóng viên và giới từ `with`.\n- **Mẹo TOEIC:** Chú ý chủ ngữ chỉ nghề nghiệp (`reporters`) và giới từ đi sau chỗ trống (`with + người`) để suy ra collocation `interview with someone`.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        }
+      ]
+    },
+    {
+      "title": "Part 6 — Text Completion (Hoàn thành đoạn văn) (Câu 139–142)",
+      "part_hint": "Part 6",
+      "questions": [
+        {
+          "local_num": 139,
+          "qid": "ETS22_T08_Q139",
+          "part": "Part 6",
+          "stem": "Chọn đáp án thích hợp điền vào chỗ trống [139].",
+          "options": {
+            "A": "Similarly",
+            "B": "In that case",
+            "C": "Nevertheless",
+            "D": "Even if"
+          },
+          "context_md": "### Questions 139–142 refer to the following memo.\n\n> To: Red Division Sales Team Members\n> From: Matias Gama, Director\n> Subject: Information\n> Date: 22 November\n> Attachment: Third-quarter results\n>\n> Let me commend all of you on your outstanding work this past quarter! See for yourselves in the attached report, which provides all the details. — [139] —, there’s always room for growth. That’s why we’re launching a new — [140] — program. It will be provided by an outside agency that has carefully — [141] — our needs. Although the learning modules will be offered across the organization, they are scheduled to begin in our division. — [142] —. In the meantime, please carry on with your good work.",
+          "correct": "C",
+          "answer_text": "Nevertheless",
+          "dang_cau": "Trạng từ liên kết (Part 6)",
+          "explanation_md": "- **Dịch nghĩa:** Hãy để tôi khen ngợi tất cả các bạn vì thành tích xuất sắc trong quý vừa qua! ... Tuy nhiên, luôn có chỗ để phát triển thêm.\n- **Giải thích:** Câu trước khen ngợi kết quả tuyệt vời (`outstanding work`), còn câu chứa chỗ trống [139] nêu thực tế vẫn cần cải thiện (`always room for growth`). Cần trạng từ liên kết chỉ sự tương phản đứng đầu câu trước dấu phẩy: `Nevertheless` (Tuy nhiên).\n- **Loại trừ:** A (`Similarly`: Tương tự như vậy — chỉ sự giống nhau), B (`In that case`: Trong trường hợp đó — chỉ hệ quả giả định), D (`Even if`: Ngay cả khi — là liên từ phụ thuộc nối 2 mệnh đề, không đứng một mình trước dấu phẩy).\n- **Mẹo TOEIC:** Trong Part 6, khi thấy chỗ trống ở đầu câu và ngay sau đó có dấu phẩy (`,`), hãy loại ngay các liên từ như `Even if`, `Although`, `Because`.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 140,
+          "qid": "ETS22_T08_Q140",
+          "part": "Part 6",
+          "stem": "Chọn đáp án thích hợp điền vào chỗ trống [140].",
+          "options": {
+            "A": "radio",
+            "B": "exercise",
+            "C": "training",
+            "D": "benefits"
+          },
+          "context_md": "### Questions 139–142 refer to the following memo.\n\n> To: Red Division Sales Team Members\n> From: Matias Gama, Director\n> Subject: Information\n> Date: 22 November\n> Attachment: Third-quarter results\n>\n> Let me commend all of you on your outstanding work this past quarter! See for yourselves in the attached report, which provides all the details. — [139] —, there’s always room for growth. That’s why we’re launching a new — [140] — program. It will be provided by an outside agency that has carefully — [141] — our needs. Although the learning modules will be offered across the organization, they are scheduled to begin in our division. — [142] —. In the meantime, please carry on with your good work.",
+          "correct": "C",
+          "answer_text": "training",
+          "dang_cau": "Từ vựng theo ngữ cảnh (Part 6)",
+          "explanation_md": "- **Dịch nghĩa:** Đó là lý do chúng ta sẽ triển khai một chương trình đào tạo mới.\n- **Giải thích:** Câu liền sau nhắc đến `the learning modules` (các học phần/mô-đun học tập) được tổ chức trên toàn công ty, và câu trước nói về `room for growth` (cơ hội phát triển), nên `training` (đào tạo) tạo thành cụm `training program` chuẩn xác nhất.\n- **Loại trừ:** A (`radio`: phát thanh), B (`exercise`: tập thể dục), D (`benefits`: phúc lợi) — không liên quan đến `learning modules`.\n- **Mẹo TOEIC:** Đọc câu ngay trước và ngay sau chỗ trống trong Part 6 để bắt từ khóa liên kết chủ đề (ở đây là `learning modules` ↔ `training program`).",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 141,
+          "qid": "ETS22_T08_Q141",
+          "part": "Part 6",
+          "stem": "Chọn đáp án thích hợp điền vào chỗ trống [141].",
+          "options": {
+            "A": "analyzed",
+            "B": "analyzing",
+            "C": "to analyze",
+            "D": "been analyzed"
+          },
+          "context_md": "### Questions 139–142 refer to the following memo.\n\n> To: Red Division Sales Team Members\n> From: Matias Gama, Director\n> Subject: Information\n> Date: 22 November\n> Attachment: Third-quarter results\n>\n> Let me commend all of you on your outstanding work this past quarter! See for yourselves in the attached report, which provides all the details. — [139] —, there’s always room for growth. That’s why we’re launching a new — [140] — program. It will be provided by an outside agency that has carefully — [141] — our needs. Although the learning modules will be offered across the organization, they are scheduled to begin in our division. — [142] —. In the meantime, please carry on with your good work.",
+          "correct": "A",
+          "answer_text": "analyzed",
+          "dang_cau": "Thì & Thể động từ (Part 6)",
+          "explanation_md": "- **Dịch nghĩa:** Chương trình này sẽ được cung cấp bởi một đơn vị bên ngoài đã phân tích kỹ lưỡng nhu cầu của chúng ta.\n- **Giải thích:** Trong mệnh đề quan hệ `that has carefully ___ our needs`, đã có trợ động từ `has` và tân ngữ `our needs` phía sau, nên cần phân từ hai dạng chủ động `analyzed` để hoàn thành thì hiện tại hoàn thành (`has analyzed`).\n- **Loại trừ:** B (`analyzing`: V-ing, không đi sau `has` để tạo thành thì hiện tại hoàn thành), C (`to analyze`: to-V, sai cấu trúc sau `has`), D (`been analyzed`: bị động, sai vì phía sau có tân ngữ `our needs` và chủ ngữ `agency` là chủ thể thực hiện hành động).\n- **Mẹo TOEIC:** Khi thấy `has/have + (trạng từ) + ___ + Tân ngữ`, 99% đáp án là `V3/ed` ở thể chủ động.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 142,
+          "qid": "ETS22_T08_Q142",
+          "part": "Part 6",
+          "stem": "Chọn đáp án thích hợp điền vào chỗ trống [142].",
+          "options": {
+            "A": "This was our best quarter ever!",
+            "B": "I will let you know the dates soon.",
+            "C": "Our clients are very pleased as well.",
+            "D": "Registration is now full."
+          },
+          "context_md": "### Questions 139–142 refer to the following memo.\n\n> To: Red Division Sales Team Members\n> From: Matias Gama, Director\n> Subject: Information\n> Date: 22 November\n> Attachment: Third-quarter results\n>\n> Let me commend all of you on your outstanding work this past quarter! See for yourselves in the attached report, which provides all the details. — [139] —, there’s always room for growth. That’s why we’re launching a new — [140] — program. It will be provided by an outside agency that has carefully — [141] — our needs. Although the learning modules will be offered across the organization, they are scheduled to begin in our division. — [142] —. In the meantime, please carry on with your good work.",
+          "correct": "B",
+          "answer_text": "I will let you know the dates soon.",
+          "dang_cau": "Điền câu (Part 6)",
+          "explanation_md": "- **Dịch nghĩa:** Mặc dù các học phần sẽ được triển khai trên toàn tổ chức, chúng dự kiến sẽ bắt đầu tại bộ phận của chúng ta. Tôi sẽ sớm thông báo cho các bạn các ngày cụ thể. Trong thời gian chờ đợi, hãy tiếp tục phát huy công việc tốt của mình nhé.\n- **Giải thích:** Câu trước nói về lịch trình dự kiến (`scheduled to begin in our division`), và câu sau bắt đầu bằng `In the meantime` (Trong lúc chờ đợi). Câu B (`I will let you know the dates soon.`) nối mạch ý tự nhiên nhất giữa thông báo sắp bắt đầu và việc chờ thông tin ngày chính thức.\n- **Loại trừ:** A (`Đây là quý tốt nhất từ trước tới nay của chúng ta!`: lặp ý đoạn đầu và không khớp với `In the meantime`), C (`Khách hàng của chúng ta cũng rất hài lòng.`: lạc đề sang khách hàng), D (`Việc đăng ký hiện đã đầy.`: mâu thuẫn với việc chương trình mới chuẩn bị triển khai).\n- **Mẹo TOEIC:** Với câu hỏi điền cả câu trong Part 6, luôn kiểm tra cụm chuyển tiếp ở câu ngay sau (như `In the meantime`) để xác định câu thiếu phải nói về một hành động hoặc thông tin sắp diễn ra.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+name: Build Windows App
+
+on:
+  workflow_dispatch:
+    inputs:
+      version:
+        description: "Release version label"
+        required: false
+        default: "1.0.0"
+  push:
+    tags:
+      - "v*"
+
+permissions:
+  contents: read
+
+jobs:
+  build-windows:
+    runs-on: windows-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Run Python test suite on Windows
+        env:
+          PYTHONUTF8: "1"
+        run: |
+          python -m py_compile web_app.py desktop_app.py packaging/windows/generate_ico.py toeic_web/analytics.py toeic_web/audio_bank.py toeic_web/backup.py toeic_web/bundle_manifest.py toeic_web/cloud_sync.py toeic_web/markdown_render.py toeic_web/parser.py toeic_web/runtime_paths.py toeic_web/server.py toeic_web/sr_bridge.py toeic_web/sr_engine.py toeic_web/vocab.py
+          python -m unittest discover -s tests -v
+
+      - name: Install Windows packaging dependencies
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install pyinstaller pywebview pillow
+
+      - name: Generate multi-size icon.ico
+        run: python packaging/windows/generate_ico.py
+
+      - name: Build Full Windows bundle (PyInstaller --onedir)
+        env:
+          TOEIC_BUILD_VARIANT: full
+        run: python -m PyInstaller --clean --noconfirm packaging/windows/toeic_study.spec
+
+      - name: Smoke-test Full frozen Windows EXE
+        shell: pwsh
+        run: |
+          $report = "dist\smoke-report-full.json"
+          $proc = Start-Process -FilePath "dist\TOEICStudy\TOEICStudy.exe" -ArgumentList "--smoke-test", "--smoke-report", $report -Wait -PassThru
+          if (Test-Path $report) { Get-Content $report }
+          if ($proc.ExitCode -ne 0) { throw "Full EXE smoke test failed (exit=$($proc.ExitCode))" }
+          $json = Get-Content $report -Raw | ConvertFrom-Json
+          if (-not $json.ok -or $json.checks.json_packs -lt 63 -or $json.checks.source_pdf -lt 1) {
+            throw "Full EXE smoke report assertions failed"
+          }
+
+      - name: Package Full Portable ZIP
+        shell: pwsh
+        run: |
+          New-Item -ItemType File -Path "dist\TOEICStudy\portable.flag" -Force | Out-Null
+          Compress-Archive -Path "dist\TOEICStudy" -DestinationPath "dist\TOEICStudy-Portable-win64.zip" -CompressionLevel Optimal
+          Remove-Item "dist\TOEICStudy\portable.flag" -Force
+
+      - name: Build Inno Setup installer (.exe)
+        shell: pwsh
+        env:
+          APP_VER: ${{ github.event.inputs.version || '1.0.0' }}
+        run: |
+          iscc "/DMyAppVersion=$env:APP_VER" packaging\windows\toeic_study.iss
+
+      - name: Build Lite Portable ZIP (no source PDFs)
+        shell: pwsh
+        env:
+          TOEIC_BUILD_VARIANT: lite
+        run: |
+          python -m PyInstaller --clean --noconfirm packaging/windows/toeic_study.spec
+          $report = "dist\smoke-report-lite.json"
+          $proc = Start-Process -FilePath "dist\TOEICStudy\TOEICStudy.exe" -ArgumentList "--smoke-test", "--smoke-report", $report -Wait -PassThru
+          if (Test-Path $report) { Get-Content $report }
+          if ($proc.ExitCode -ne 0) { throw "Lite EXE smoke test failed (exit=$($proc.ExitCode))" }
+          $json = Get-Content $report -Raw | ConvertFrom-Json
+          if (-not $json.ok -or $json.checks.json_packs -lt 63 -or $json.checks.source_pdf -ne 0) {
+            throw "Lite EXE smoke report assertions failed"
+          }
+          New-Item -ItemType File -Path "dist\TOEICStudy\portable.flag" -Force | Out-Null
+          Compress-Archive -Path "dist\TOEICStudy" -DestinationPath "dist\TOEICStudy-Lite-Portable-win64.zip" -CompressionLevel Optimal
+
+      - name: Upload Windows app artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: toeic-study-windows
+          path: |
+            dist/TOEICStudy-Portable-win64.zip
+            dist/TOEICStudy-Lite-Portable-win64.zip
+            dist/installer/TOEICStudy-Setup-win64.exe
+          if-no-files-found: error

@@ -1,0 +1,778 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 768 512" width="768" height="512">
+  <defs>
+    <!-- Room Wall & Ceiling Gradients -->
+    <linearGradient id="creamWallGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f7efe0"/>
+      <stop offset="55%" stop-color="#f3e6d0"/>
+      <stop offset="100%" stop-color="#e5d3b7"/>
+    </linearGradient>
+    <linearGradient id="leftWallGrad" x1="0" y1="0" x2="1" y2="0.4">
+      <stop offset="0%" stop-color="#fbf4e6"/>
+      <stop offset="65%" stop-color="#eedec4"/>
+      <stop offset="100%" stop-color="#dec8a6"/>
+    </linearGradient>
+    <linearGradient id="rightWallGrad" x1="1" y1="0" x2="0" y2="0.4">
+      <stop offset="0%" stop-color="#ebd8ba"/>
+      <stop offset="65%" stop-color="#e3cca9"/>
+      <stop offset="100%" stop-color="#d7bc96"/>
+    </linearGradient>
+    <linearGradient id="ceilingGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#dfd0ba"/>
+      <stop offset="100%" stop-color="#efe3cf"/>
+    </linearGradient>
+
+    <!-- Wood Wainscoting & Floor Gradients -->
+    <linearGradient id="wainscotGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#7c4e2e"/>
+      <stop offset="40%" stop-color="#683e22"/>
+      <stop offset="100%" stop-color="#4e2d17"/>
+    </linearGradient>
+    <linearGradient id="floorGrad" x1="0.2" y1="0" x2="0.8" y2="1">
+      <stop offset="0%" stop-color="#b98759"/>
+      <stop offset="45%" stop-color="#a16f43"/>
+      <stop offset="100%" stop-color="#7b502b"/>
+    </linearGradient>
+    <radialGradient id="floorSunlight" cx="0.32" cy="0.62" r="0.55">
+      <stop offset="0%" stop-color="#ffe7b8" stop-opacity="0.38"/>
+      <stop offset="55%" stop-color="#f7c882" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#a16f43" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Window Daylight & Warm Lamp Glows -->
+    <linearGradient id="windowSkyGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fff9eb"/>
+      <stop offset="50%" stop-color="#fcecc9"/>
+      <stop offset="100%" stop-color="#f6dba2"/>
+    </linearGradient>
+    <radialGradient id="lampGlow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#fff7d6" stop-opacity="0.72"/>
+      <stop offset="45%" stop-color="#ffd98e" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#ffd98e" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="brassGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f5d98e"/>
+      <stop offset="45%" stop-color="#c99b3b"/>
+      <stop offset="100%" stop-color="#87611c"/>
+    </linearGradient>
+    <linearGradient id="shadeGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fff2d1"/>
+      <stop offset="65%" stop-color="#f3cf8a"/>
+      <stop offset="100%" stop-color="#d8a254"/>
+    </linearGradient>
+
+    <!-- Furniture Wood & Upholstery -->
+    <linearGradient id="tableWoodGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#5d361d"/>
+      <stop offset="45%" stop-color="#7a492a"/>
+      <stop offset="100%" stop-color="#482713"/>
+    </linearGradient>
+    <linearGradient id="chairWoodGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#4d2c17"/>
+      <stop offset="50%" stop-color="#6b3f23"/>
+      <stop offset="100%" stop-color="#3c200e"/>
+    </linearGradient>
+    <linearGradient id="upholsteryFront" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#9e3932"/>
+      <stop offset="50%" stop-color="#872b25"/>
+      <stop offset="100%" stop-color="#671d18"/>
+    </linearGradient>
+    <linearGradient id="upholsterySide" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#8f312b"/>
+      <stop offset="100%" stop-color="#5e1915"/>
+    </linearGradient>
+    <linearGradient id="upholsteryBack" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#7d2520"/>
+      <stop offset="100%" stop-color="#571713"/>
+    </linearGradient>
+
+    <!-- Crisp White Tablecloth Gradients -->
+    <linearGradient id="clothTopGrad" x1="0.15" y1="0" x2="0.85" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="60%" stop-color="#f8f6f2"/>
+      <stop offset="100%" stop-color="#ede9e1"/>
+    </linearGradient>
+    <linearGradient id="clothDropFront" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#efebe4"/>
+      <stop offset="35%" stop-color="#e4dfd5"/>
+      <stop offset="100%" stop-color="#d2cbc0"/>
+    </linearGradient>
+    <linearGradient id="clothDropSide" x1="0" y1="0" x2="1" y2="0.3">
+      <stop offset="0%" stop-color="#ded8cd"/>
+      <stop offset="100%" stop-color="#c9c1b4"/>
+    </linearGradient>
+
+    <!-- Ceramic Plate, Silverware & Clear Wine Glass -->
+    <linearGradient id="plateRimGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="65%" stop-color="#f1eee8"/>
+      <stop offset="100%" stop-color="#d9d4cb"/>
+    </linearGradient>
+    <linearGradient id="plateWellGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#e9e4db"/>
+      <stop offset="50%" stop-color="#f8f6f2"/>
+      <stop offset="100%" stop-color="#ffffff"/>
+    </linearGradient>
+    <linearGradient id="silverGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#aeb6bf"/>
+      <stop offset="45%" stop-color="#f2f5f8"/>
+      <stop offset="100%" stop-color="#7c8691"/>
+    </linearGradient>
+    <linearGradient id="glassBowlGrad" x1="0" y1="0" x2="1" y2="0.4">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.72"/>
+      <stop offset="30%" stop-color="#d8ecf2" stop-opacity="0.22"/>
+      <stop offset="75%" stop-color="#b8d8e3" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.62"/>
+    </linearGradient>
+
+    <!-- Painting Frames & Landscapes -->
+    <linearGradient id="frameWoodGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#7a4c28"/>
+      <stop offset="50%" stop-color="#5a3418"/>
+      <stop offset="100%" stop-color="#3e220e"/>
+    </linearGradient>
+    <linearGradient id="skyPaint1" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#9dc3d4"/>
+      <stop offset="60%" stop-color="#e9dfc2"/>
+      <stop offset="100%" stop-color="#f5d5a7"/>
+    </linearGradient>
+    <linearGradient id="skyPaint2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#b8cde0"/>
+      <stop offset="55%" stop-color="#f2e2c4"/>
+      <stop offset="100%" stop-color="#f7c894"/>
+    </linearGradient>
+
+    <!-- Soft Shadow Filter -->
+    <filter id="softShadow" x="-15%" y="-15%" width="130%" height="130%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="3.5"/>
+      <feOffset dx="0" dy="3"/>
+      <feComponentTransfer>
+        <feFuncA type="linear" slope="0.26"/>
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- ==================== 1. ROOM ARCHITECTURE ==================== -->
+  <g id="room-architecture">
+    <!-- Ceiling -->
+    <polygon points="0,0 768,0 658,44 110,44" fill="url(#ceilingGrad)"/>
+    <!-- Ceiling decorative wooden beams in perspective -->
+    <polygon points="110,44 658,44 666,38 102,38" fill="#6b4226" opacity="0.85"/>
+    <polygon points="168,0 184,0 214,44 202,44" fill="#73482b" opacity="0.7"/>
+    <polygon points="378,0 390,0 388,44 380,44" fill="#73482b" opacity="0.7"/>
+    <polygon points="584,0 600,0 566,44 554,44" fill="#73482b" opacity="0.7"/>
+
+    <!-- Back Wall (Cream upper + wood wainscoting) -->
+    <rect x="110" y="44" width="548" height="176" fill="url(#creamWallGrad)"/>
+    <!-- Crown molding -->
+    <rect x="110" y="44" width="548" height="8" fill="#e8d8be" stroke="#cbb593" stroke-width="0.8"/>
+    <!-- Back wall wainscoting -->
+    <rect x="110" y="220" width="548" height="72" fill="url(#wainscotGrad)"/>
+    <!-- Dado rail -->
+    <rect x="110" y="216" width="548" height="6" fill="#8b5936" stroke="#472814" stroke-width="0.8"/>
+    <!-- Wainscoting recessed panels -->
+    <g fill="#5b351b" stroke="#8b5a37" stroke-width="1" opacity="0.75">
+      <rect x="128" y="230" width="76" height="50" rx="2"/>
+      <rect x="218" y="230" width="76" height="50" rx="2"/>
+      <rect x="308" y="230" width="70" height="50" rx="2"/>
+      <rect x="390" y="230" width="70" height="50" rx="2"/>
+      <rect x="474" y="230" width="76" height="50" rx="2"/>
+      <rect x="564" y="230" width="76" height="50" rx="2"/>
+    </g>
+    <!-- Baseboard -->
+    <rect x="110" y="286" width="548" height="7" fill="#3f2210"/>
+
+    <!-- Left Wall -->
+    <polygon points="0,0 110,44 110,220 0,248" fill="url(#leftWallGrad)"/>
+    <polygon points="0,248 110,220 110,293 0,368" fill="url(#wainscotGrad)"/>
+    <polygon points="0,243 110,216 110,222 0,252" fill="#8b5936"/>
+    <polygon points="0,360 110,286 110,293 0,368" fill="#3c200e"/>
+    <polygon points="18,262 92,235 92,282 18,325" fill="#5b351b" stroke="#8b5a37" stroke-width="1" opacity="0.7"/>
+
+    <!-- Left Wall Sunlit Window (pre-opening morning warmth) -->
+    <g id="left-window">
+      <polygon points="18,36 86,62 86,214 18,225" fill="#6b4226"/>
+      <polygon points="24,44 80,66 80,206 24,217" fill="url(#windowSkyGrad)"/>
+      <polygon points="50,54 55,56 55,211 50,212" fill="#7a4c2d"/>
+      <polygon points="24,104 80,115 80,120 24,110" fill="#7a4c2d"/>
+      <polygon points="24,158 80,162 80,167 24,164" fill="#7a4c2d"/>
+      <polygon points="20,40 34,45 31,218 18,220" fill="#fffaf0" opacity="0.68"/>
+      <polygon points="71,61 84,65 82,208 69,209" fill="#fffaf0" opacity="0.62"/>
+    </g>
+
+    <!-- Right Wall -->
+    <polygon points="768,0 658,44 658,220 768,248" fill="url(#rightWallGrad)"/>
+    <polygon points="768,248 658,220 658,293 768,368" fill="url(#wainscotGrad)"/>
+    <polygon points="768,243 658,216 658,222 768,252" fill="#8b5936"/>
+    <polygon points="768,360 658,286 658,293 768,368" fill="#3c200e"/>
+    <polygon points="750,262 676,235 676,282 750,325" fill="#522f18" stroke="#805030" stroke-width="1" opacity="0.7"/>
+
+    <!-- Right wall warm brass sconce -->
+    <g id="right-sconce">
+      <circle cx="712" cy="138" r="40" fill="url(#lampGlow)"/>
+      <path d="M710,145 L716,145 L714,164 L710,164 Z" fill="url(#brassGrad)"/>
+      <ellipse cx="712" cy="166" rx="5" ry="9" fill="url(#brassGrad)"/>
+      <polygon points="701,126 723,126 727,145 697,145" fill="url(#shadeGrad)" stroke="#b88435" stroke-width="0.7"/>
+    </g>
+
+    <!-- Hardwood Floor -->
+    <polygon points="0,368 110,293 658,293 768,368 768,512 0,512" fill="url(#floorGrad)"/>
+    <polygon points="0,368 110,293 658,293 768,368 768,512 0,512" fill="url(#floorSunlight)"/>
+
+    <!-- Perspective Oak Floor Plank Lines (vanishing point ~ 384, 185) -->
+    <g stroke="#633c1e" stroke-width="1" opacity="0.38">
+      <line x1="152" y1="293" x2="0" y2="394"/>
+      <line x1="205" y1="293" x2="0" y2="452"/>
+      <line x1="255" y1="293" x2="54" y2="512"/>
+      <line x1="302" y1="293" x2="184" y2="512"/>
+      <line x1="344" y1="293" x2="286" y2="512"/>
+      <line x1="384" y1="293" x2="384" y2="512"/>
+      <line x1="424" y1="293" x2="482" y2="512"/>
+      <line x1="466" y1="293" x2="584" y2="512"/>
+      <line x1="513" y1="293" x2="714" y2="512"/>
+      <line x1="563" y1="293" x2="768" y2="452"/>
+      <line x1="616" y1="293" x2="768" y2="394"/>
+    </g>
+    <!-- Horizontal floor board joints -->
+    <g stroke="#5c361a" stroke-width="0.9" opacity="0.25">
+      <line x1="88" y1="308" x2="680" y2="308"/>
+      <line x1="56" y1="330" x2="712" y2="330"/>
+      <line x1="14" y1="358" x2="754" y2="358"/>
+      <line x1="0" y1="396" x2="768" y2="396"/>
+      <line x1="0" y1="446" x2="768" y2="446"/>
+    </g>
+  </g>
+
+  <!-- ==================== 2. TWO FRAMED LANDSCAPE PAINTINGS (MOUNTED STRAIGHT) ==================== -->
+  <g id="wall-paintings">
+    <!-- Left Framed Landscape Painting (level, straight, centered at x=275, y=131) -->
+    <g id="painting-left">
+      <rect x="208" y="88" width="144" height="94" rx="1" fill="#6b4e31" opacity="0.22"/>
+      <rect x="203" y="84" width="144" height="94" rx="1" fill="url(#frameWoodGrad)" stroke="#381e0b" stroke-width="1"/>
+      <rect x="210" y="91" width="130" height="80" fill="#d4ad56"/>
+      <rect x="213" y="94" width="124" height="74" fill="#faf5eb"/>
+      <g transform="translate(221, 101)">
+        <rect x="0" y="0" width="108" height="60" fill="url(#skyPaint1)"/>
+        <polygon points="0,38 22,22 46,34 74,18 108,36 108,60 0,60" fill="#7c9aa6" opacity="0.72"/>
+        <path d="M0,42 Q30,30 62,40 T108,38 L108,60 L0,60 Z" fill="#5e7f52"/>
+        <path d="M22,52 Q54,46 88,52 Q64,58 34,60 L14,60 Z" fill="#a6c8d4" opacity="0.85"/>
+        <path d="M0,50 Q28,45 52,55 L52,60 L0,60 Z" fill="#47663c"/>
+        <ellipse cx="14" cy="40" rx="4" ry="12" fill="#324d29"/>
+        <ellipse cx="22" cy="43" rx="3.5" ry="9" fill="#3c5a32"/>
+        <ellipse cx="94" cy="42" rx="5" ry="10" fill="#3a5730"/>
+      </g>
+      <polygon points="221,101 258,101 232,161 221,161" fill="#ffffff" opacity="0.14"/>
+    </g>
+
+    <!-- Right Framed Landscape Painting (exact same height y=84, straight & level, centered at x=493) -->
+    <g id="painting-right">
+      <rect x="426" y="88" width="144" height="94" rx="1" fill="#6b4e31" opacity="0.22"/>
+      <rect x="421" y="84" width="144" height="94" rx="1" fill="url(#frameWoodGrad)" stroke="#381e0b" stroke-width="1"/>
+      <rect x="428" y="91" width="130" height="80" fill="#d4ad56"/>
+      <rect x="431" y="94" width="124" height="74" fill="#faf5eb"/>
+      <g transform="translate(439, 101)">
+        <rect x="0" y="0" width="108" height="60" fill="url(#skyPaint2)"/>
+        <circle cx="76" cy="24" r="9" fill="#fff3cf" opacity="0.85"/>
+        <polygon points="0,36 28,24 58,38 86,28 108,34 108,60 0,60" fill="#8e8296" opacity="0.65"/>
+        <path d="M0,40 Q42,32 76,44 L108,39 L108,60 L0,60 Z" fill="#6e7c44"/>
+        <path d="M0,51 Q48,46 108,52 L108,60 L0,60 Z" fill="#b79656"/>
+        <circle cx="24" cy="41" r="7" fill="#3c522c"/>
+        <circle cx="32" cy="43" r="6" fill="#496136"/>
+        <circle cx="17" cy="44" r="5" fill="#344825"/>
+      </g>
+      <polygon points="439,101 476,101 450,161 439,161" fill="#ffffff" opacity="0.14"/>
+    </g>
+  </g>
+
+  <!-- ==================== 3. WARM PENDANT LIGHTS ==================== -->
+  <g id="ceiling-lights">
+    <circle cx="235" cy="112" r="54" fill="url(#lampGlow)"/>
+    <line x1="235" y1="18" x2="235" y2="86" stroke="#3b2210" stroke-width="2"/>
+    <ellipse cx="235" cy="86" rx="5" ry="2.5" fill="url(#brassGrad)"/>
+    <path d="M214,108 Q235,84 256,108 Z" fill="url(#shadeGrad)" stroke="#a8762c" stroke-width="0.9"/>
+    <ellipse cx="235" cy="108" rx="21" ry="4.5" fill="#fff6d6" stroke="#b58338" stroke-width="0.7"/>
+
+    <circle cx="384" cy="106" r="58" fill="url(#lampGlow)"/>
+    <line x1="384" y1="12" x2="384" y2="80" stroke="#3b2210" stroke-width="2.2"/>
+    <ellipse cx="384" cy="80" rx="5.5" ry="2.5" fill="url(#brassGrad)"/>
+    <path d="M361,103 Q384,78 407,103 Z" fill="url(#shadeGrad)" stroke="#a8762c" stroke-width="0.9"/>
+    <ellipse cx="384" cy="103" rx="23" ry="5" fill="#fff6d6" stroke="#b58338" stroke-width="0.7"/>
+
+    <circle cx="533" cy="112" r="54" fill="url(#lampGlow)"/>
+    <line x1="533" y1="18" x2="533" y2="86" stroke="#3b2210" stroke-width="2"/>
+    <ellipse cx="533" cy="86" rx="5" ry="2.5" fill="url(#brassGrad)"/>
+    <path d="M512,108 Q533,84 554,108 Z" fill="url(#shadeGrad)" stroke="#a8762c" stroke-width="0.9"/>
+    <ellipse cx="533" cy="108" rx="21" ry="4.5" fill="#fff6d6" stroke="#b58338" stroke-width="0.7"/>
+  </g>
+
+  <!-- ==================== 4. BACKGROUND / MIDGROUND SQUARE TABLES ==================== -->
+  <g id="tables-back">
+    <!-- ===== BACK-LEFT SQUARE TABLE
+         True 1-pt perspective from VP(384,185):
+         Back edge y=258: x=266..342 (w=76, center=304)
+         Front edge y=294: x=208..321 (w=113, center=264.5) ===== -->
+    <g id="table-back-left">
+      <ellipse cx="282" cy="346" rx="76" ry="18" fill="#3b200d" opacity="0.28"/>
+
+      <!-- Back Chair (upright, centered at x=304) -->
+      <g id="chair-bl-back">
+        <rect x="288" y="253" width="4" height="72" fill="url(#chairWoodGrad)"/>
+        <rect x="316" y="253" width="4" height="72" fill="url(#chairWoodGrad)"/>
+        <rect x="287" y="230" width="34" height="28" rx="3" fill="url(#chairWoodGrad)"/>
+        <rect x="290" y="233" width="28" height="22" rx="2" fill="url(#upholsteryFront)"/>
+      </g>
+
+      <!-- Left Chair (upright, tucked on angled left edge around x=224) -->
+      <g id="chair-bl-left">
+        <rect x="210" y="286" width="4" height="48" fill="url(#chairWoodGrad)"/>
+        <rect x="226" y="290" width="4" height="48" fill="url(#chairWoodGrad)"/>
+        <polygon points="210,283 236,281 238,289 210,291" fill="url(#upholsterySide)"/>
+        <polygon points="206,242 214,243 216,287 208,287" fill="url(#chairWoodGrad)"/>
+        <polygon points="208,245 213,246 214,279 209,279" fill="url(#upholsterySide)"/>
+      </g>
+
+      <!-- Right Chair (upright, tucked on angled right edge around x=336) -->
+      <g id="chair-bl-right">
+        <rect x="342" y="286" width="4" height="48" fill="url(#chairWoodGrad)"/>
+        <rect x="326" y="290" width="4" height="48" fill="url(#chairWoodGrad)"/>
+        <polygon points="346,283 320,281 318,289 346,291" fill="url(#upholsterySide)"/>
+        <polygon points="342,243 350,242 348,287 340,287" fill="url(#chairWoodGrad)"/>
+        <polygon points="343,246 348,245 347,279 342,279" fill="url(#upholsterySide)"/>
+      </g>
+
+      <!-- Wooden table legs underneath tablecloth -->
+      <rect x="268" y="296" width="5" height="36" fill="url(#tableWoodGrad)"/>
+      <rect x="325" y="296" width="5" height="36" fill="url(#tableWoodGrad)"/>
+      <rect x="212" y="308" width="6" height="42" fill="url(#tableWoodGrad)"/>
+      <rect x="311" y="308" width="6" height="42" fill="url(#tableWoodGrad)"/>
+      <polygon points="210,305 319,305 319,311 210,311" fill="#59331a"/>
+
+      <!-- Crisp White Square Tablecloth (Back-Left) -->
+      <polygon points="266,258 208,294 208,312 266,274" fill="url(#clothDropSide)"/>
+      <polygon points="342,258 321,294 321,312 342,274" fill="url(#clothDropSide)"/>
+      <polygon points="208,294 321,294 321,310 208,310" fill="url(#clothDropFront)" stroke="#c7bfb3" stroke-width="0.6"/>
+      <polygon points="208,294 216,314 208,312" fill="#d4ccc0"/>
+      <polygon points="321,294 313,314 321,312" fill="#cfc7ba"/>
+      <polygon points="266,258 342,258 321,294 208,294" fill="url(#clothTopGrad)" stroke="#ded8ce" stroke-width="0.8"/>
+
+      <!-- Place Settings on Back-Left Table -->
+      <g id="settings-back-left">
+        <!-- Back -->
+        <ellipse cx="303" cy="265" rx="10.5" ry="3.8" fill="url(#plateRimGrad)" stroke="#cfcac0" stroke-width="0.6"/>
+        <ellipse cx="303" cy="265" rx="6.8" ry="2.3" fill="url(#plateWellGrad)"/>
+        <line x1="289" y1="263" x2="290" y2="268" stroke="#7d8792" stroke-width="1"/>
+        <line x1="316" y1="263" x2="317" y2="268" stroke="#7d8792" stroke-width="1"/>
+        <ellipse cx="317" cy="260" rx="2.9" ry="1" fill="#ffffff" fill-opacity="0.7" stroke="#99b6c2" stroke-width="0.5"/>
+        <line x1="317" y1="260" x2="317" y2="253" stroke="#b9d0da" stroke-width="1"/>
+        <path d="M313.5,247 C313.5,252 315.5,254 317,254 C318.5,254 320.5,252 320.5,247 Z" fill="url(#glassBowlGrad)" stroke="#a3c2ce" stroke-width="0.6"/>
+
+        <!-- Left -->
+        <ellipse cx="254" cy="276" rx="11" ry="4" fill="url(#plateRimGrad)" stroke="#cfcac0" stroke-width="0.6"/>
+        <ellipse cx="254" cy="276" rx="7" ry="2.4" fill="url(#plateWellGrad)"/>
+        <ellipse cx="265" cy="270" rx="3.1" ry="1.1" fill="#ffffff" fill-opacity="0.7" stroke="#99b6c2" stroke-width="0.5"/>
+        <line x1="265" y1="270" x2="265" y2="263" stroke="#b9d0da" stroke-width="1"/>
+        <path d="M261.5,257 C261.5,262 263.5,264 265,264 C266.5,264 268.5,262 268.5,257 Z" fill="url(#glassBowlGrad)" stroke="#a3c2ce" stroke-width="0.6"/>
+
+        <!-- Right -->
+        <ellipse cx="312" cy="276" rx="11" ry="4" fill="url(#plateRimGrad)" stroke="#cfcac0" stroke-width="0.6"/>
+        <ellipse cx="312" cy="276" rx="7" ry="2.4" fill="url(#plateWellGrad)"/>
+        <ellipse cx="301" cy="270" rx="3.1" ry="1.1" fill="#ffffff" fill-opacity="0.7" stroke="#99b6c2" stroke-width="0.5"/>
+        <line x1="301" y1="270" x2="301" y2="263" stroke="#b9d0da" stroke-width="1"/>
+        <path d="M297.5,257 C297.5,262 299.5,264 301,264 C302.5,264 304.5,262 304.5,257 Z" fill="url(#glassBowlGrad)" stroke="#a3c2ce" stroke-width="0.6"/>
+
+        <!-- Front -->
+        <ellipse cx="265" cy="286" rx="12" ry="4.3" fill="url(#plateRimGrad)" stroke="#cfcac0" stroke-width="0.6"/>
+        <ellipse cx="265" cy="286" rx="7.5" ry="2.6" fill="url(#plateWellGrad)"/>
+        <line x1="249" y1="283" x2="248" y2="289" stroke="#7d8792" stroke-width="1.1"/>
+        <line x1="281" y1="283" x2="282" y2="289" stroke="#7d8792" stroke-width="1.1"/>
+        <ellipse cx="280" cy="279" rx="3.3" ry="1.2" fill="#ffffff" fill-opacity="0.75" stroke="#99b6c2" stroke-width="0.5"/>
+        <line x1="280" y1="279" x2="280" y2="271" stroke="#b9d0da" stroke-width="1"/>
+        <path d="M276,265 C276,270 278,272 280,272 C282,272 284,270 284,265 Z" fill="url(#glassBowlGrad)" stroke="#a3c2ce" stroke-width="0.6"/>
+      </g>
+
+      <!-- Front Chair (upright, seen from behind, centered at x=265, below front setting) -->
+      <g id="chair-bl-front">
+        <rect x="246" y="302" width="4.5" height="54" fill="url(#chairWoodGrad)"/>
+        <rect x="281" y="302" width="4.5" height="54" fill="url(#chairWoodGrad)"/>
+        <rect x="246" y="317" width="39" height="6" rx="1" fill="#4f2d18"/>
+        <rect x="245" y="290" width="41" height="28" rx="3" fill="url(#chairWoodGrad)"/>
+        <rect x="248" y="293" width="35" height="22" rx="2" fill="url(#upholsteryBack)"/>
+      </g>
+    </g>
+
+    <!-- ===== BACK-RIGHT SQUARE TABLE (exact mirror around x=384)
+         Back edge y=258: x=426..502 (w=76, center=464)
+         Front edge y=294: x=447..560 (w=113, center=503.5) ===== -->
+    <g id="table-back-right">
+      <ellipse cx="486" cy="346" rx="76" ry="18" fill="#3b200d" opacity="0.28"/>
+
+      <!-- Back Chair -->
+      <g id="chair-br-back">
+        <rect x="448" y="253" width="4" height="72" fill="url(#chairWoodGrad)"/>
+        <rect x="476" y="253" width="4" height="72" fill="url(#chairWoodGrad)"/>
+        <rect x="447" y="230" width="34" height="28" rx="3" fill="url(#chairWoodGrad)"/>
+        <rect x="450" y="233" width="28" height="22" rx="2" fill="url(#upholsteryFront)"/>
+      </g>
+
+      <!-- Left Chair -->
+      <g id="chair-br-left">
+        <rect x="422" y="286" width="4" height="48" fill="url(#chairWoodGrad)"/>
+        <rect x="438" y="290" width="4" height="48" fill="url(#chairWoodGrad)"/>
+        <polygon points="422,283 448,281 450,289 422,291" fill="url(#upholsterySide)"/>
+        <polygon points="418,242 426,243 428,287 420,287" fill="url(#chairWoodGrad)"/>
+        <polygon points="420,245 425,246 426,279 421,279" fill="url(#upholsterySide)"/>
+      </g>
+
+      <!-- Right Chair -->
+      <g id="chair-br-right">
+        <rect x="554" y="286" width="4" height="48" fill="url(#chairWoodGrad)"/>
+        <rect x="538" y="290" width="4" height="48" fill="url(#chairWoodGrad)"/>
+        <polygon points="558,283 532,281 530,289 558,291" fill="url(#upholsterySide)"/>
+        <polygon points="554,243 562,242 560,287 552,287" fill="url(#chairWoodGrad)"/>
+        <polygon points="555,246 560,245 559,279 554,279" fill="url(#upholsterySide)"/>
+      </g>
+
+      <!-- Wooden table legs underneath tablecloth -->
+      <rect x="438" y="296" width="5" height="36" fill="url(#tableWoodGrad)"/>
+      <rect x="495" y="296" width="5" height="36" fill="url(#tableWoodGrad)"/>
+      <rect x="451" y="308" width="6" height="42" fill="url(#tableWoodGrad)"/>
+      <rect x="550" y="308" width="6" height="42" fill="url(#tableWoodGrad)"/>
+      <polygon points="449,305 558,305 558,311 449,311" fill="#59331a"/>
+
+      <!-- Crisp White Square Tablecloth (Back-Right) -->
+      <polygon points="426,258 447,294 447,312 426,274" fill="url(#clothDropSide)"/>
+      <polygon points="502,258 560,294 560,312 502,274" fill="url(#clothDropSide)"/>
+      <polygon points="447,294 560,294 560,310 447,310" fill="url(#clothDropFront)" stroke="#c7bfb3" stroke-width="0.6"/>
+      <polygon points="447,294 455,314 447,312" fill="#d4ccc0"/>
+      <polygon points="560,294 552,314 560,312" fill="#cfc7ba"/>
+      <polygon points="426,258 502,258 560,294 447,294" fill="url(#clothTopGrad)" stroke="#ded8ce" stroke-width="0.8"/>
+
+      <!-- Place Settings on Back-Right Table -->
+      <g id="settings-back-right">
+        <!-- Back -->
+        <ellipse cx="465" cy="265" rx="10.5" ry="3.8" fill="url(#plateRimGrad)" stroke="#cfcac0" stroke-width="0.6"/>
+        <ellipse cx="465" cy="265" rx="6.8" ry="2.3" fill="url(#plateWellGrad)"/>
+        <line x1="451" y1="263" x2="452" y2="268" stroke="#7d8792" stroke-width="1"/>
+        <line x1="478" y1="263" x2="479" y2="268" stroke="#7d8792" stroke-width="1"/>
+        <ellipse cx="479" cy="260" rx="2.9" ry="1" fill="#ffffff" fill-opacity="0.7" stroke="#99b6c2" stroke-width="0.5"/>
+        <line x1="479" y1="260" x2="479" y2="253" stroke="#b9d0da" stroke-width="1"/>
+        <path d="M475.5,247 C475.5,252 477.5,254 479,254 C480.5,254 482.5,252 482.5,247 Z" fill="url(#glassBowlGrad)" stroke="#a3c2ce" stroke-width="0.6"/>
+
+        <!-- Left -->
+        <ellipse cx="456" cy="276" rx="11" ry="4" fill="url(#plateRimGrad)" stroke="#cfcac0" stroke-width="0.6"/>
+        <ellipse cx="456" cy="276" rx="7" ry="2.4" fill="url(#plateWellGrad)"/>
+        <ellipse cx="467" cy="270" rx="3.1" ry="1.1" fill="#ffffff" fill-opacity="0.7" stroke="#99b6c2" stroke-width="0.5"/>
+        <line x1="467" y1="270" x2="467" y2="263" stroke="#b9d0da" stroke-width="1"/>
+        <path d="M463.5,257 C463.5,262 465.5,264 467,264 C468.5,264 470.5,262 470.5,257 Z" fill="url(#glassBowlGrad)" stroke="#a3c2ce" stroke-width="0.6"/>
+
+        <!-- Right -->
+        <ellipse cx="514" cy="276" rx="11" ry="4" fill="url(#plateRimGrad)" stroke="#cfcac0" stroke-width="0.6"/>
+        <ellipse cx="514" cy="276" rx="7" ry="2.4" fill="url(#plateWellGrad)"/>
+        <ellipse cx="503" cy="270" rx="3.1" ry="1.1" fill="#ffffff" fill-opacity="0.7" stroke="#99b6c2" stroke-width="0.5"/>
+        <line x1="503" y1="270" x2="503" y2="263" stroke="#b9d0da" stroke-width="1"/>
+        <path d="M499.5,257 C499.5,262 501.5,264 503,264 C504.5,264 506.5,262 506.5,257 Z" fill="url(#glassBowlGrad)" stroke="#a3c2ce" stroke-width="0.6"/>
+
+        <!-- Front -->
+        <ellipse cx="503" cy="286" rx="12" ry="4.3" fill="url(#plateRimGrad)" stroke="#cfcac0" stroke-width="0.6"/>
+        <ellipse cx="503" cy="286" rx="7.5" ry="2.6" fill="url(#plateWellGrad)"/>
+        <line x1="487" y1="283" x2="486" y2="289" stroke="#7d8792" stroke-width="1.1"/>
+        <line x1="519" y1="283" x2="520" y2="289" stroke="#7d8792" stroke-width="1.1"/>
+        <ellipse cx="518" cy="279" rx="3.3" ry="1.2" fill="#ffffff" fill-opacity="0.75" stroke="#99b6c2" stroke-width="0.5"/>
+        <line x1="518" y1="279" x2="518" y2="271" stroke="#b9d0da" stroke-width="1"/>
+        <path d="M514,265 C514,270 516,272 518,272 C520,272 522,270 522,265 Z" fill="url(#glassBowlGrad)" stroke="#a3c2ce" stroke-width="0.6"/>
+      </g>
+
+      <!-- Front Chair -->
+      <g id="chair-br-front">
+        <rect x="482" y="302" width="4.5" height="54" fill="url(#chairWoodGrad)"/>
+        <rect x="517" y="302" width="4.5" height="54" fill="url(#chairWoodGrad)"/>
+        <rect x="482" y="317" width="39" height="6" rx="1" fill="#4f2d18"/>
+        <rect x="481" y="290" width="41" height="28" rx="3" fill="url(#chairWoodGrad)"/>
+        <rect x="484" y="293" width="35" height="22" rx="2" fill="url(#upholsteryBack)"/>
+      </g>
+    </g>
+  </g>
+
+  <!-- ==================== 5. FOREGROUND SQUARE TABLES (HERO DETAIL) ==================== -->
+  <g id="tables-foreground">
+    <!-- ===== FOREGROUND-LEFT SQUARE TABLE
+         True 1-pt perspective from VP(384,185):
+         Back edge y=328: x=182..326 (w=144, center=254)
+         Front edge y=414: x=61..291 (w=230, center=176) ===== -->
+    <g id="table-fg-left">
+      <ellipse cx="195" cy="488" rx="135" ry="26" fill="#321908" opacity="0.33"/>
+
+      <!-- Back Chair (upright, facing forward, centered at x=254) -->
+      <g id="chair-fl-back">
+        <rect x="224" y="316" width="6.5" height="128" fill="url(#chairWoodGrad)"/>
+        <rect x="271" y="316" width="6.5" height="128" fill="url(#chairWoodGrad)"/>
+        <rect x="221" y="272" width="59" height="48" rx="4" fill="url(#chairWoodGrad)"/>
+        <rect x="226" y="277" width="49" height="39" rx="3" fill="url(#upholsteryFront)"/>
+        <line x1="226" y1="279" x2="275" y2="279" stroke="#b9564f" stroke-width="1" opacity="0.5"/>
+      </g>
+
+      <!-- Left Chair (upright, tucked on angled left side around x=92) -->
+      <g id="chair-fl-left">
+        <polygon points="62,374 70,374 74,464 66,464" fill="url(#chairWoodGrad)"/>
+        <polygon points="102,384 110,384 112,472 104,472" fill="url(#chairWoodGrad)"/>
+        <polygon points="66,368 118,366 122,382 66,384" fill="url(#upholsterySide)"/>
+        <polygon points="66,380 122,378 122,385 66,387" fill="#59331a"/>
+        <polygon points="54,304 68,306 73,384 61,384" fill="url(#chairWoodGrad)"/>
+        <polygon points="58,310 67,311 70,370 62,370" fill="url(#upholsterySide)"/>
+      </g>
+
+      <!-- Right Chair (upright, tucked on aisle side around x=322) -->
+      <g id="chair-fl-right">
+        <polygon points="332,374 340,374 336,464 328,464" fill="url(#chairWoodGrad)"/>
+        <polygon points="294,384 302,384 300,472 292,472" fill="url(#chairWoodGrad)"/>
+        <polygon points="336,368 284,366 280,382 336,384" fill="url(#upholsterySide)"/>
+        <polygon points="336,380 280,378 280,385 336,387" fill="#59331a"/>
+        <polygon points="334,306 348,304 341,384 329,384" fill="url(#chairWoodGrad)"/>
+        <polygon points="335,311 344,310 340,370 332,370" fill="url(#upholsterySide)"/>
+      </g>
+
+      <!-- Wooden Square Table Base (legs & dark oak apron visible below tablecloth) -->
+      <rect x="176" y="405" width="9" height="62" fill="url(#tableWoodGrad)"/>
+      <rect x="308" y="405" width="9" height="62" fill="url(#tableWoodGrad)"/>
+      <rect x="70" y="432" width="11" height="66" fill="url(#tableWoodGrad)"/>
+      <rect x="272" y="432" width="11" height="66" fill="url(#tableWoodGrad)"/>
+      <polygon points="67,434 285,434 285,444 67,444" fill="#5b341b"/>
+
+      <!-- Crisp White Square Tablecloth (Foreground-Left) -->
+      <!-- Left side drop -->
+      <polygon points="182,328 61,414 61,440 182,352" fill="url(#clothDropSide)"/>
+      <!-- Right side drop -->
+      <polygon points="326,328 291,414 291,440 326,352" fill="url(#clothDropSide)"/>
+      <!-- Front drop with tailored corner folds -->
+      <polygon points="61,414 291,414 291,436 61,436" fill="url(#clothDropFront)" stroke="#c7bfb2" stroke-width="0.8"/>
+      <polygon points="61,414 78,445 61,440" fill="#d0c8bc"/>
+      <polygon points="291,414 274,445 291,440" fill="#cbc3b6"/>
+      <line x1="118" y1="416" x2="118" y2="436" stroke="#c8c0b3" stroke-width="1"/>
+      <line x1="176" y1="416" x2="176" y2="436" stroke="#c8c0b3" stroke-width="1"/>
+      <line x1="234" y1="416" x2="234" y2="436" stroke="#c8c0b3" stroke-width="1"/>
+
+      <!-- Square Tabletop Surface -->
+      <polygon points="182,328 326,328 291,414 61,414" fill="url(#clothTopGrad)" stroke="#dcd6cc" stroke-width="1"/>
+      <!-- Subtle center crease lines -->
+      <line x1="254" y1="328" x2="176" y2="414" stroke="#eae5dc" stroke-width="0.9"/>
+      <line x1="121.5" y1="371" x2="308.5" y2="371" stroke="#eae5dc" stroke-width="0.9"/>
+
+      <!-- ===== PLACE SETTINGS ON FOREGROUND-LEFT TABLE (4 COMPLETE SETTINGS) ===== -->
+      <g id="settings-fg-left">
+        <!-- 1. BACK PLACE SETTING (center ~248, 343) -->
+        <ellipse cx="248" cy="344" rx="18" ry="6.2" fill="#cbc4b8" opacity="0.38"/>
+        <ellipse cx="248" cy="343" rx="17.5" ry="6" fill="url(#plateRimGrad)" stroke="#ccc6bc" stroke-width="0.8"/>
+        <ellipse cx="248" cy="343" rx="11.5" ry="3.8" fill="url(#plateWellGrad)" stroke="#e2ddd4" stroke-width="0.6"/>
+        <ellipse cx="219" cy="339" rx="7.5" ry="2.8" fill="url(#plateRimGrad)" stroke="#ccc6bc" stroke-width="0.6"/>
+        <ellipse cx="219" cy="339" rx="4.5" ry="1.6" fill="url(#plateWellGrad)"/>
+        <path d="M226,339 L227,348" stroke="url(#silverGrad)" stroke-width="2" stroke-linecap="round"/>
+        <path d="M270,339 L271,348" stroke="url(#silverGrad)" stroke-width="2" stroke-linecap="round"/>
+        <ellipse cx="270" cy="335" rx="4.8" ry="1.7" fill="#ffffff" fill-opacity="0.72" stroke="#94b3bf" stroke-width="0.7"/>
+        <line x1="270" y1="335" x2="270" y2="325" stroke="#c3d9e2" stroke-width="1.3"/>
+        <path d="M265,315 C265,322 268,325.5 270,325.5 C272,325.5 275,322 275,315 Z" fill="url(#glassBowlGrad)" stroke="#9ab8c4" stroke-width="0.8"/>
+        <ellipse cx="270" cy="315" rx="5" ry="1.6" fill="none" stroke="#eef7fa" stroke-width="0.8"/>
+
+        <!-- 2. LEFT PLACE SETTING (center ~148, 370) -->
+        <ellipse cx="148" cy="371" rx="19" ry="6.8" fill="#cbc4b8" opacity="0.38"/>
+        <ellipse cx="148" cy="370" rx="18.5" ry="6.5" fill="url(#plateRimGrad)" stroke="#ccc6bc" stroke-width="0.8"/>
+        <ellipse cx="148" cy="370" rx="12" ry="4.2" fill="url(#plateWellGrad)" stroke="#e2ddd4" stroke-width="0.6"/>
+        <ellipse cx="132" cy="357" rx="8" ry="3" fill="url(#plateRimGrad)" stroke="#ccc6bc" stroke-width="0.6"/>
+        <path d="M136,360 L149,358" stroke="url(#silverGrad)" stroke-width="2" stroke-linecap="round"/>
+        <path d="M148,380 L162,378" stroke="url(#silverGrad)" stroke-width="2.1" stroke-linecap="round"/>
+        <ellipse cx="173" cy="358" rx="5.2" ry="1.8" fill="#ffffff" fill-opacity="0.72" stroke="#94b3bf" stroke-width="0.7"/>
+        <line x1="173" y1="358" x2="173" y2="346" stroke="#c3d9e2" stroke-width="1.4"/>
+        <path d="M167.5,335 C167.5,343 170.5,347 173,347 C175.5,347 178.5,343 178.5,335 Z" fill="url(#glassBowlGrad)" stroke="#9ab8c4" stroke-width="0.8"/>
+        <ellipse cx="173" cy="335" rx="5.5" ry="1.7" fill="none" stroke="#eef7fa" stroke-width="0.8"/>
+        <path d="M169.2,337 Q169,342 171,345" fill="none" stroke="#ffffff" stroke-width="1" opacity="0.85"/>
+
+        <!-- 3. RIGHT PLACE SETTING (center ~272, 370) -->
+        <ellipse cx="272" cy="371" rx="19" ry="6.8" fill="#cbc4b8" opacity="0.38"/>
+        <ellipse cx="272" cy="370" rx="18.5" ry="6.5" fill="url(#plateRimGrad)" stroke="#ccc6bc" stroke-width="0.8"/>
+        <ellipse cx="272" cy="370" rx="12" ry="4.2" fill="url(#plateWellGrad)" stroke="#e2ddd4" stroke-width="0.6"/>
+        <ellipse cx="279" cy="382" rx="8" ry="3" fill="url(#plateRimGrad)" stroke="#ccc6bc" stroke-width="0.6"/>
+        <path d="M258,358 L273,360" stroke="url(#silverGrad)" stroke-width="2" stroke-linecap="round"/>
+        <path d="M258,378 L273,380" stroke="url(#silverGrad)" stroke-width="2.1" stroke-linecap="round"/>
+        <ellipse cx="246" cy="358" rx="5.2" ry="1.8" fill="#ffffff" fill-opacity="0.72" stroke="#94b3bf" stroke-width="0.7"/>
+        <line x1="246" y1="358" x2="246" y2="346" stroke="#c3d9e2" stroke-width="1.4"/>
+        <path d="M240.5,335 C240.5,343 243.5,347 246,347 C248.5,347 251.5,343 251.5,335 Z" fill="url(#glassBowlGrad)" stroke="#9ab8c4" stroke-width="0.8"/>
+        <ellipse cx="246" cy="335" rx="5.5" ry="1.7" fill="none" stroke="#eef7fa" stroke-width="0.8"/>
+        <path d="M242.2,337 Q242,342 244,345" fill="none" stroke="#ffffff" stroke-width="1" opacity="0.85"/>
+
+        <!-- 4. FRONT PLACE SETTING (center ~176, 394 — completely unobstructed above chair!) -->
+        <ellipse cx="176" cy="396" rx="22" ry="7.8" fill="#cbc4b8" opacity="0.42"/>
+        <ellipse cx="176" cy="394" rx="21.5" ry="7.5" fill="url(#plateRimGrad)" stroke="#ccc6bc" stroke-width="0.9"/>
+        <ellipse cx="176" cy="394" rx="14" ry="4.8" fill="url(#plateWellGrad)" stroke="#e2ddd4" stroke-width="0.7"/>
+        <!-- Small ceramic side plate -->
+        <ellipse cx="136" cy="389" rx="9" ry="3.3" fill="url(#plateRimGrad)" stroke="#ccc6bc" stroke-width="0.7"/>
+        <ellipse cx="136" cy="389" rx="5.5" ry="2" fill="url(#plateWellGrad)"/>
+        <!-- Silver fork (left, with tines!) -->
+        <g stroke="#79838e" stroke-width="0.6">
+          <path d="M149,391 L146,404" stroke="url(#silverGrad)" stroke-width="2.4" stroke-linecap="round"/>
+          <line x1="148.2" y1="386" x2="149" y2="391"/>
+          <line x1="149.8" y1="386" x2="149.5" y2="391"/>
+          <line x1="151.4" y1="386.2" x2="150" y2="391"/>
+        </g>
+        <!-- Silver knife (right, blade + handle!) -->
+        <path d="M204,385 L205.5,394 L207,404" stroke="url(#silverGrad)" stroke-width="2.6" stroke-linecap="round"/>
+        <path d="M203.2,384.5 Q206,387 205.5,393 L203.6,393 Z" fill="#e6ecf2" stroke="#85909c" stroke-width="0.5"/>
+        <!-- Clear stemmed wine glass (foreground hero!) -->
+        <ellipse cx="216" cy="381" rx="6" ry="2.1" fill="#ffffff" fill-opacity="0.78" stroke="#90b0bd" stroke-width="0.8"/>
+        <line x1="216" y1="381" x2="216" y2="367" stroke="#c3d9e2" stroke-width="1.6"/>
+        <path d="M209.5,354 C209.5,363 213,368 216,368 C219,368 222.5,363 222.5,354 Z" fill="url(#glassBowlGrad)" stroke="#8eb0be" stroke-width="0.9"/>
+        <ellipse cx="216" cy="354" rx="6.5" ry="2" fill="none" stroke="#ffffff" stroke-width="0.9"/>
+        <path d="M211.5,356.5 Q211.2,362 213.8,365.5" fill="none" stroke="#ffffff" stroke-width="1.2" opacity="0.9"/>
+      </g>
+
+      <!-- Front Chair (upright, seen from behind, centered at x=176, tucked at front edge) -->
+      <g id="chair-fl-front" filter="url(#softShadow)">
+        <rect x="144" y="432" width="7" height="72" fill="url(#chairWoodGrad)"/>
+        <rect x="202" y="432" width="7" height="72" fill="url(#chairWoodGrad)"/>
+        <rect x="144" y="446" width="65" height="9" rx="1" fill="#4f2d18"/>
+        <rect x="142" y="408" width="69" height="40" rx="4" fill="url(#chairWoodGrad)"/>
+        <rect x="147" y="413" width="59" height="30" rx="3" fill="url(#upholsteryBack)"/>
+        <line x1="147" y1="415" x2="206" y2="415" stroke="#9e3932" stroke-width="1" opacity="0.45"/>
+      </g>
+    </g>
+
+    <!-- ===== FOREGROUND-RIGHT SQUARE TABLE (exact mirror around x=384)
+         Back edge y=328: x=442..586 (w=144, center=514)
+         Front edge y=414: x=477..707 (w=230, center=592) ===== -->
+    <g id="table-fg-right">
+      <ellipse cx="573" cy="488" rx="135" ry="26" fill="#321908" opacity="0.33"/>
+
+      <!-- Back Chair (upright, centered at x=514) -->
+      <g id="chair-fr-back">
+        <rect x="490" y="316" width="6.5" height="128" fill="url(#chairWoodGrad)"/>
+        <rect x="537" y="316" width="6.5" height="128" fill="url(#chairWoodGrad)"/>
+        <rect x="487" y="272" width="59" height="48" rx="4" fill="url(#chairWoodGrad)"/>
+        <rect x="492" y="277" width="49" height="39" rx="3" fill="url(#upholsteryFront)"/>
+        <line x1="492" y1="279" x2="541" y2="279" stroke="#b9564f" stroke-width="1" opacity="0.5"/>
+      </g>
+
+      <!-- Left Chair (upright, aisle side around x=446) -->
+      <g id="chair-fr-left">
+        <polygon points="428,374 436,374 440,464 432,464" fill="url(#chairWoodGrad)"/>
+        <polygon points="466,384 474,384 476,472 468,472" fill="url(#chairWoodGrad)"/>
+        <polygon points="432,368 484,366 488,382 432,384" fill="url(#upholsterySide)"/>
+        <polygon points="432,380 488,378 488,385 432,387" fill="#59331a"/>
+        <polygon points="420,304 434,306 439,384 427,384" fill="url(#chairWoodGrad)"/>
+        <polygon points="424,310 433,311 436,370 428,370" fill="url(#upholsterySide)"/>
+      </g>
+
+      <!-- Right Chair (upright, tucked on angled right side around x=676) -->
+      <g id="chair-fr-right">
+        <polygon points="698,374 706,374 702,464 694,464" fill="url(#chairWoodGrad)"/>
+        <polygon points="658,384 666,384 664,472 656,472" fill="url(#chairWoodGrad)"/>
+        <polygon points="702,368 650,366 646,382 702,384" fill="url(#upholsterySide)"/>
+        <polygon points="702,380 646,378 646,385 702,387" fill="#59331a"/>
+        <polygon points="700,306 714,304 707,384 695,384" fill="url(#chairWoodGrad)"/>
+        <polygon points="701,311 710,310 706,370 698,370" fill="url(#upholsterySide)"/>
+      </g>
+
+      <!-- Wooden Square Table Base (legs & dark oak apron visible below tablecloth) -->
+      <rect x="451" y="405" width="9" height="62" fill="url(#tableWoodGrad)"/>
+      <rect x="583" y="405" width="9" height="62" fill="url(#tableWoodGrad)"/>
+      <rect x="485" y="432" width="11" height="66" fill="url(#tableWoodGrad)"/>
+      <rect x="687" y="432" width="11" height="66" fill="url(#tableWoodGrad)"/>
+      <polygon points="483,434 701,434 701,444 483,444" fill="#5b341b"/>
+
+      <!-- Crisp White Square Tablecloth (Foreground-Right) -->
+      <polygon points="442,328 477,414 477,440 442,352" fill="url(#clothDropSide)"/>
+      <polygon points="586,328 707,414 707,440 586,352" fill="url(#clothDropSide)"/>
+      <polygon points="477,414 707,414 707,436 477,436" fill="url(#clothDropFront)" stroke="#c7bfb2" stroke-width="0.8"/>
+      <polygon points="477,414 494,445 477,440" fill="#d0c8bc"/>
+      <polygon points="707,414 690,445 707,440" fill="#cbc3b6"/>
+      <line x1="534" y1="416" x2="534" y2="436" stroke="#c8c0b3" stroke-width="1"/>
+      <line x1="592" y1="416" x2="592" y2="436" stroke="#c8c0b3" stroke-width="1"/>
+      <line x1="650" y1="416" x2="650" y2="436" stroke="#c8c0b3" stroke-width="1"/>
+
+      <!-- Square Tabletop Surface -->
+      <polygon points="442,328 586,328 707,414 477,414" fill="url(#clothTopGrad)" stroke="#dcd6cc" stroke-width="1"/>
+      <line x1="514" y1="328" x2="592" y2="414" stroke="#eae5dc" stroke-width="0.9"/>
+      <line x1="459.5" y1="371" x2="646.5" y2="371" stroke="#eae5dc" stroke-width="0.9"/>
+
+      <!-- ===== PLACE SETTINGS ON FOREGROUND-RIGHT TABLE ===== -->
+      <g id="settings-fg-right">
+        <!-- 1. BACK PLACE SETTING (center ~520, 343) -->
+        <ellipse cx="520" cy="344" rx="18" ry="6.2" fill="#cbc4b8" opacity="0.38"/>
+        <ellipse cx="520" cy="343" rx="17.5" ry="6" fill="url(#plateRimGrad)" stroke="#ccc6bc" stroke-width="0.8"/>
+        <ellipse cx="520" cy="343" rx="11.5" ry="3.8" fill="url(#plateWellGrad)" stroke="#e2ddd4" stroke-width="0.6"/>
+        <ellipse cx="491" cy="339" rx="7.5" ry="2.8" fill="url(#plateRimGrad)" stroke="#ccc6bc" stroke-width="0.6"/>
+        <ellipse cx="491" cy="339" rx="4.5" ry="1.6" fill="url(#plateWellGrad)"/>
+        <path d="M498,339 L499,348" stroke="url(#silverGrad)" stroke-width="2" stroke-linecap="round"/>
+        <path d="M542,339 L543,348" stroke="url(#silverGrad)" stroke-width="2" stroke-linecap="round"/>
+        <ellipse cx="543" cy="335" rx="4.8" ry="1.7" fill="#ffffff" fill-opacity="0.72" stroke="#94b3bf" stroke-width="0.7"/>
+        <line x1="543" y1="335" x2="543" y2="325" stroke="#c3d9e2" stroke-width="1.3"/>
+        <path d="M538,315 C538,322 541,325.5 543,325.5 C545,325.5 548,322 548,315 Z" fill="url(#glassBowlGrad)" stroke="#9ab8c4" stroke-width="0.8"/>
+        <ellipse cx="543" cy="315" rx="5" ry="1.6" fill="none" stroke="#eef7fa" stroke-width="0.8"/>
+
+        <!-- 2. LEFT PLACE SETTING (center ~496, 370) -->
+        <ellipse cx="496" cy="371" rx="19" ry="6.8" fill="#cbc4b8" opacity="0.38"/>
+        <ellipse cx="496" cy="370" rx="18.5" ry="6.5" fill="url(#plateRimGrad)" stroke="#ccc6bc" stroke-width="0.8"/>
+        <ellipse cx="496" cy="370" rx="12" ry="4.2" fill="url(#plateWellGrad)" stroke="#e2ddd4" stroke-width="0.6"/>
+        <ellipse cx="482" cy="357" rx="8" ry="3" fill="url(#plateRimGrad)" stroke="#ccc6bc" stroke-width="0.6"/>
+        <path d="M484,360 L498,358" stroke="url(#silverGrad)" stroke-width="2" stroke-linecap="round"/>
+        <path d="M494,380 L509,378" stroke="url(#silverGrad)" stroke-width="2.1" stroke-linecap="round"/>
+        <ellipse cx="521" cy="358" rx="5.2" ry="1.8" fill="#ffffff" fill-opacity="0.72" stroke="#94b3bf" stroke-width="0.7"/>
+        <line x1="521" y1="358" x2="521" y2="346" stroke="#c3d9e2" stroke-width="1.4"/>
+        <path d="M515.5,335 C515.5,343 518.5,347 521,347 C523.5,347 526.5,343 526.5,335 Z" fill="url(#glassBowlGrad)" stroke="#9ab8c4" stroke-width="0.8"/>
+        <ellipse cx="521" cy="335" rx="5.5" ry="1.7" fill="none" stroke="#eef7fa" stroke-width="0.8"/>
+        <path d="M517.2,337 Q517,342 519,345" fill="none" stroke="#ffffff" stroke-width="1" opacity="0.85"/>
+
+        <!-- 3. RIGHT PLACE SETTING (center ~620, 370) -->
+        <ellipse cx="620" cy="371" rx="19" ry="6.8" fill="#cbc4b8" opacity="0.38"/>
+        <ellipse cx="620" cy="370" rx="18.5" ry="6.5" fill="url(#plateRimGrad)" stroke="#ccc6bc" stroke-width="0.8"/>
+        <ellipse cx="620" cy="370" rx="12" ry="4.2" fill="url(#plateWellGrad)" stroke="#e2ddd4" stroke-width="0.6"/>
+        <ellipse cx="633" cy="382" rx="8" ry="3" fill="url(#plateRimGrad)" stroke="#ccc6bc" stroke-width="0.6"/>
+        <path d="M606,358 L621,360" stroke="url(#silverGrad)" stroke-width="2" stroke-linecap="round"/>
+        <path d="M606,378 L621,380" stroke="url(#silverGrad)" stroke-width="2.1" stroke-linecap="round"/>
+        <ellipse cx="594" cy="358" rx="5.2" ry="1.8" fill="#ffffff" fill-opacity="0.72" stroke="#94b3bf" stroke-width="0.7"/>
+        <line x1="594" y1="358" x2="594" y2="346" stroke="#c3d9e2" stroke-width="1.4"/>
+        <path d="M588.5,335 C588.5,343 591.5,347 594,347 C596.5,347 599.5,343 599.5,335 Z" fill="url(#glassBowlGrad)" stroke="#9ab8c4" stroke-width="0.8"/>
+        <ellipse cx="594" cy="335" rx="5.5" ry="1.7" fill="none" stroke="#eef7fa" stroke-width="0.8"/>
+        <path d="M590.2,337 Q590,342 592,345" fill="none" stroke="#ffffff" stroke-width="1" opacity="0.85"/>
+
+        <!-- 4. FRONT PLACE SETTING (center ~592, 394 — unobstructed above chair!) -->
+        <ellipse cx="592" cy="396" rx="22" ry="7.8" fill="#cbc4b8" opacity="0.42"/>
+        <ellipse cx="592" cy="394" rx="21.5" ry="7.5" fill="url(#plateRimGrad)" stroke="#ccc6bc" stroke-width="0.9"/>
+        <ellipse cx="592" cy="394" rx="14" ry="4.8" fill="url(#plateWellGrad)" stroke="#e2ddd4" stroke-width="0.7"/>
+        <ellipse cx="552" cy="389" rx="9" ry="3.3" fill="url(#plateRimGrad)" stroke="#ccc6bc" stroke-width="0.7"/>
+        <ellipse cx="552" cy="389" rx="5.5" ry="2" fill="url(#plateWellGrad)"/>
+        <!-- Silver fork (left) -->
+        <g stroke="#79838e" stroke-width="0.6">
+          <path d="M565,391 L562,404" stroke="url(#silverGrad)" stroke-width="2.4" stroke-linecap="round"/>
+          <line x1="564.2" y1="386" x2="565" y2="391"/>
+          <line x1="565.8" y1="386" x2="565.5" y2="391"/>
+          <line x1="567.4" y1="386.2" x2="566" y2="391"/>
+        </g>
+        <!-- Silver knife (right) -->
+        <path d="M620,385 L621.5,394 L623,404" stroke="url(#silverGrad)" stroke-width="2.6" stroke-linecap="round"/>
+        <path d="M619.2,384.5 Q622,387 621.5,393 L619.6,393 Z" fill="#e6ecf2" stroke="#85909c" stroke-width="0.5"/>
+        <!-- Clear stemmed wine glass -->
+        <ellipse cx="632" cy="381" rx="6" ry="2.1" fill="#ffffff" fill-opacity="0.78" stroke="#90b0bd" stroke-width="0.8"/>
+        <line x1="632" y1="381" x2="632" y2="367" stroke="#c3d9e2" stroke-width="1.6"/>
+        <path d="M625.5,354 C625.5,363 629,368 632,368 C635,368 638.5,363 638.5,354 Z" fill="url(#glassBowlGrad)" stroke="#8eb0be" stroke-width="0.9"/>
+        <ellipse cx="632" cy="354" rx="6.5" ry="2" fill="none" stroke="#ffffff" stroke-width="0.9"/>
+        <path d="M627.5,356.5 Q627.2,362 629.8,365.5" fill="none" stroke="#ffffff" stroke-width="1.2" opacity="0.9"/>
+      </g>
+
+      <!-- Front Chair (upright, seen from behind, centered at x=592) -->
+      <g id="chair-fr-front" filter="url(#softShadow)">
+        <rect x="560" y="432" width="7" height="72" fill="url(#chairWoodGrad)"/>
+        <rect x="618" y="432" width="7" height="72" fill="url(#chairWoodGrad)"/>
+        <rect x="560" y="446" width="65" height="9" rx="1" fill="#4f2d18"/>
+        <rect x="558" y="408" width="69" height="40" rx="4" fill="url(#chairWoodGrad)"/>
+        <rect x="563" y="413" width="59" height="30" rx="3" fill="url(#upholsteryBack)"/>
+        <line x1="563" y1="415" x2="622" y2="415" stroke="#9e3932" stroke-width="1" opacity="0.45"/>
+      </g>
+    </g>
+  </g>
+
+  <!-- ==================== 6. SOFT PRE-OPENING SUNBEAM ATMOSPHERE ==================== -->
+  <g id="lighting-atmosphere" pointer-events="none">
+    <polygon points="80,66 310,335 160,365 24,217" fill="#fff5d9" opacity="0.09"/>
+  </g>
+</svg>

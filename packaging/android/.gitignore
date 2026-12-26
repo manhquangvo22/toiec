@@ -1,0 +1,9 @@
+.gradle/
+build/
+local.properties
+app/build/
+app/src/main/assets/toeic_bundle.zip
+app/src/main/assets/bundle_fingerprint.txt
+app/src/main/python/toeic_web/
+app/src/main/python/toeic_android_boot.py
+app/src/main/res/mipmap-*/ic_launcher*.png

@@ -1,0 +1,1662 @@
+{
+  "schema_version": 1,
+  "id": "ets2023_t07_reading",
+  "title": "ETS 2023 — Test 07 (Reading Part 5–7)",
+  "category": "Kho đề ETS 2023",
+  "source": "READING/2023/PART5/T7/DE.docx, READING/2023/PART6/T7/READING.docx + ETS 2023 TEST 7.pdf + ETS 2023 TEST 7.pdf",
+  "intro_md": "Bộ đề Đọc hiểu chuẩn ETS 2023 Test 07 (86 câu · Part 5: 30 câu, Part 6: 16 câu, Part 7: 40 câu). Đáp án khóa 100% theo bảng Answer Key gốc ETS 2023 kèm giải thích chi tiết tiếng Việt.",
+  "sections": [
+    {
+      "title": "Part 5 — Incomplete Sentences (Hoàn thành câu) (Câu 101–130)",
+      "part_hint": "Part 5",
+      "questions": [
+        {
+          "local_num": 101,
+          "qid": "ETS23_T07_Q101",
+          "part": "Part 5",
+          "stem": "The Sandville Community Center received _____ of art supplies.",
+          "options": {
+            "A": "donating",
+            "B": "donated",
+            "C": "donations",
+            "D": "donate"
+          },
+          "context_md": "",
+          "correct": "C",
+          "answer_text": "donations",
+          "dang_cau": "Từ loại (Danh từ)",
+          "explanation_md": "- **Dịch nghĩa:** Trung tâm Cộng đồng Sandville đã nhận được các khoản quyên góp đồ dùng nghệ thuật.\n- **Giải thích:** Chỗ trống đứng sau ngoại động từ \"received\" và trước giới từ \"of\", đóng vai trò làm tân ngữ chính nên cần một danh từ. *donations* (các khoản/món đồ quyên góp) là danh từ số nhiều phù hợp cả về ngữ pháp lẫn ngữ nghĩa.\n- **Loại trừ:** A. *donating* (V-ing/hiện tại phân từ), B. *donated* (động từ quá khứ/quá khứ phân từ), D. *donate* (động từ nguyên mẫu) không thể đứng trước cụm giới từ \"of art supplies\" làm danh từ đếm được số nhiều như *donations*.\n- **Mẹo TOEIC:** Sau ngoại động từ (*receive, make, accept*) và trước `of + danh từ`, hầu như luôn cần một danh từ.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 102,
+          "qid": "ETS23_T07_Q102",
+          "part": "Part 5",
+          "stem": "The sales associates often _____ potential client accounts at the weekly meeting.",
+          "options": {
+            "A": "discusses",
+            "B": "discuss",
+            "C": "discussion",
+            "D": "discussing"
+          },
+          "context_md": "",
+          "correct": "B",
+          "answer_text": "discuss",
+          "dang_cau": "Chia động từ & Sự hòa hợp chủ vị",
+          "explanation_md": "- **Dịch nghĩa:** Các nhân viên bán hàng thường thảo luận về tài khoản khách hàng tiềm năng tại cuộc họp hàng tuần.\n- **Giải thích:** Câu cần động từ chính chia theo chủ ngữ số nhiều \"The sales associates\". Trạng từ tần suất \"often\" và cụm \"at the weekly meeting\" chỉ thói quen lặp lại ở hiện tại, nên dùng động từ nguyên mẫu số nhiều thì hiện tại đơn là *discuss*.\n- **Loại trừ:** A. *discusses* chia cho chủ ngữ số ít; C. *discussion* là danh từ; D. *discussing* thiếu trợ động từ *to be* nên không làm động từ chính được.\n- **Mẹo TOEIC:** Luôn kiểm tra đuôi `-s/-es` của chủ ngữ (ở đây là *associates* — số nhiều) để không chọn nhầm động từ chia số ít.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 103,
+          "qid": "ETS23_T07_Q103",
+          "part": "Part 5",
+          "stem": "Ravelia Hotels is building a hotel _____ Wingate Mall.",
+          "options": {
+            "A": "up to",
+            "B": "since",
+            "C": "next to",
+            "D": "throughout"
+          },
+          "context_md": "",
+          "correct": "C",
+          "answer_text": "next to",
+          "dang_cau": "Giới từ chỉ vị trí",
+          "explanation_md": "- **Dịch nghĩa:** Khách sạn Ravelia đang xây dựng một khách sạn bên cạnh Trung tâm mua sắm Wingate.\n- **Giải thích:** Trước địa danh \"Wingate Mall\" cần một giới từ chỉ vị trí phù hợp với hành động xây dựng một tòa nhà mới. *next to* (bên cạnh) hợp nghĩa hoàn toàn.\n- **Loại trừ:** A. *up to* (lên đến/tùy thuộc vào), B. *since* (kể từ khi — chỉ thời gian), D. *throughout* (xuyên suốt khắp nơi/suốt khoảng thời gian) không hợp ngữ cảnh chỉ vị trí đặt khách sạn cạnh một tòa nhà khác.\n- **Mẹo TOEIC:** Gặp `building/located/situated _____ + [tên tòa nhà/địa điểm]`, ưu tiên các giới từ chỉ vị trí như *next to, across from, near, beside*.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 104,
+          "qid": "ETS23_T07_Q104",
+          "part": "Part 5",
+          "stem": "Starting this Thursday, all Tenacore employees will be required to wear _____ official uniforms.",
+          "options": {
+            "A": "their",
+            "B": "themselves",
+            "C": "they",
+            "D": "them"
+          },
+          "context_md": "",
+          "correct": "A",
+          "answer_text": "their",
+          "dang_cau": "Đại từ & Tính từ sở hữu",
+          "explanation_md": "- **Dịch nghĩa:** Bắt đầu từ thứ Năm này, tất cả nhân viên Tenacore sẽ được yêu cầu mặc đồng phục chính thức của họ.\n- **Giải thích:** Đứng trước cụm danh từ \"official uniforms\" cần một tính từ sở hữu để chỉ quyền sở hữu của \"all Tenacore employees\" (số nhiều). Vì vậy chọn *their*.\n- **Loại trừ:** B. *themselves* (đại từ phản thân), C. *they* (đại từ nhân xưng chủ ngữ), D. *them* (đại từ nhân xưng tân ngữ) đều không đứng trực tiếp trước danh từ để chỉ sở hữu.\n- **Mẹo TOEIC:** Trước một cụm danh từ đầy đủ (`tính từ + danh từ`) ở vị trí tân ngữ, vị trí còn thiếu giữa các biến thể đại từ luôn là tính từ sở hữu (*my, your, his, her, its, our, their*).",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 105,
+          "qid": "ETS23_T07_Q105",
+          "part": "Part 5",
+          "stem": "Mr. Kwon _____ guided the proposal through the difficult approval process.",
+          "options": {
+            "A": "skillful",
+            "B": "skilled",
+            "C": "skill",
+            "D": "skillfully"
+          },
+          "context_md": "",
+          "correct": "D",
+          "answer_text": "skillfully",
+          "dang_cau": "Từ loại (Trạng từ)",
+          "explanation_md": "- **Dịch nghĩa:** Ông Kwon đã hướng dẫn đề xuất một cách khéo léo vượt qua quy trình phê duyệt khó khăn.\n- **Giải thích:** Chỗ trống đứng giữa chủ ngữ \"Mr. Kwon\" và động từ chính \"guided\" nhằm bổ nghĩa cho cách thức thực hiện hành động, nên cần một trạng từ là *skillfully* (một cách khéo léo).\n- **Loại trừ:** A. *skillful* và B. *skilled* đều là tính từ; C. *skill* là danh từ, không dùng để bổ nghĩa trực tiếp cho động từ thường *guided*.\n- **Mẹo TOEIC:** Vị trí đứng ngay giữa `Chủ ngữ + _____ + Động từ chính` là vị trí kinh điển của trạng từ trong Part 5.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 106,
+          "qid": "ETS23_T07_Q106",
+          "part": "Part 5",
+          "stem": "The Standbridge Company _____ its staff to work remotely one or two days each week.",
+          "options": {
+            "A": "understands",
+            "B": "participates",
+            "C": "encourages",
+            "D": "remembers"
+          },
+          "context_md": "",
+          "correct": "C",
+          "answer_text": "encourages",
+          "dang_cau": "Từ vựng (Động từ) & Cấu trúc động từ",
+          "explanation_md": "- **Dịch nghĩa:** Công ty Standbridge khuyến khích nhân viên của mình làm việc từ xa một hoặc hai ngày mỗi tuần.\n- **Giải thích:** Xét cả về nghĩa và cấu trúc `V + tân ngữ (its staff) + to V (to work remotely)`, chỉ có *encourages* (khuyến khích ai đó làm gì) vừa đúng ngữ pháp vừa hợp logic chính sách công ty.\n- **Loại trừ:** A. *understands* (hiểu), B. *participates* (tham gia — thường là nội động từ đi với *in*), D. *remembers* (nhớ) đều không dùng theo cấu trúc `V + O + to V` mang nghĩa chính sách nhân sự như vậy.\n- **Mẹo TOEIC:** Ghi nhớ nhóm động từ thường gặp theo mẫu `V + sb + to V` trong TOEIC: *encourage, ask, advise, allow, remind, require, expect*.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 107,
+          "qid": "ETS23_T07_Q107",
+          "part": "Part 5",
+          "stem": "Please arrive ten minutes before your appointment to allow enough _____ to fill out some paperwork.",
+          "options": {
+            "A": "time",
+            "B": "staff",
+            "C": "seats",
+            "D": "funds"
+          },
+          "context_md": "",
+          "correct": "A",
+          "answer_text": "time",
+          "dang_cau": "Từ vựng (Danh từ)",
+          "explanation_md": "- **Dịch nghĩa:** Vui lòng đến trước cuộc hẹn mười phút để có đủ thời gian điền một số giấy tờ.\n- **Giải thích:** Sau `allow enough` cần một danh từ phù hợp về nghĩa đi với `to fill out some paperwork` (để điền giấy tờ) → `time` (thời gian) là chính xác.\n- **Loại trừ:** B. `staff` (nhân viên), C. `seats` (chỗ ngồi), D. `funds` (ngân quỹ) không hợp nghĩa trong ngữ cảnh \"có đủ ... để điền giấy tờ\".\n- **Mẹo TOEIC:** Ghi nhớ cụm `allow (enough) time to V` (dành/cho đủ thời gian để làm gì).",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 108,
+          "qid": "ETS23_T07_Q108",
+          "part": "Part 5",
+          "stem": "_____ you have any questions about the updated contract, please contact Human Resources.",
+          "options": {
+            "A": "If",
+            "B": "Though",
+            "C": "Either",
+            "D": "Beyond"
+          },
+          "context_md": "",
+          "correct": "A",
+          "answer_text": "If",
+          "dang_cau": "Liên từ (Câu điều kiện)",
+          "explanation_md": "- **Dịch nghĩa:** Nếu bạn có bất kỳ câu hỏi nào về hợp đồng đã cập nhật, vui lòng liên hệ với Bộ phận Nhân sự.\n- **Giải thích:** Mệnh đề sau dấu phẩy là câu mệnh lệnh `please contact...` (vui lòng liên hệ...), nên mệnh đề đầu cần liên từ điều kiện `If` (Nếu) để tạo câu điều kiện loại 1.\n- **Loại trừ:** B. `Though` (Mặc dù - sai nghĩa tương phản), C. `Either` (Hoặc - đi với `or`, không mở đầu mệnh đề điều kiện), D. `Beyond` (Ngoài/vượt quá - là giới từ, không đi với mệnh đề).\n- **Mẹo TOEIC:** Thấy cấu trúc `_____ you have any questions..., please + V`, chọn ngay `If` (hoặc `Should` nếu đảo ngữ).",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 109,
+          "qid": "ETS23_T07_Q109",
+          "part": "Part 5",
+          "stem": "The printed _____ for the upcoming musical are kept in the theater director’s office.",
+          "options": {
+            "A": "advertisements",
+            "B": "advertises",
+            "C": "advertised",
+            "D": "advertise"
+          },
+          "context_md": "",
+          "correct": "A",
+          "answer_text": "advertisements",
+          "dang_cau": "Từ loại (Danh từ)",
+          "explanation_md": "- **Dịch nghĩa:** Các tờ quảng cáo bản in cho vở nhạc kịch sắp tới được giữ trong văn phòng của giám đốc nhà hát.\n- **Giải thích:** Cụm danh từ làm chủ ngữ `The printed _____` đứng trước động từ số nhiều `are kept`, nên cần một danh từ số nhiều làm danh từ chính → `advertisements` (các tờ/mẫu quảng cáo).\n- **Loại trừ:** B. `advertises` (động từ chia ngôi 3 số ít), C. `advertised` (động từ quá khứ / phân từ), D. `advertise` (động từ nguyên mẫu).\n- **Mẹo TOEIC:** Sau `mạo từ + tính từ/phân từ` (`The printed...`) và trước động từ chia số nhiều (`are`), vị trí trống luôn là danh từ số nhiều.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 110,
+          "qid": "ETS23_T07_Q110",
+          "part": "Part 5",
+          "stem": "Laboratory chemicals should be stored no _____ than eye level and never on top of a tall cabinet.",
+          "options": {
+            "A": "upper",
+            "B": "further",
+            "C": "longer",
+            "D": "higher"
+          },
+          "context_md": "",
+          "correct": "D",
+          "answer_text": "higher",
+          "dang_cau": "Từ vựng (Trạng từ / So sánh hơn)",
+          "explanation_md": "- **Dịch nghĩa:** Hóa chất phòng thí nghiệm nên được bảo quản không cao hơn tầm mắt và không bao giờ đặt trên nóc tủ cao.\n- **Giải thích:** Ngữ cảnh nói về độ cao lưu trữ (`eye level` - tầm mắt; `on top of a tall cabinet` - trên nóc tủ cao), nên `no higher than` (không cao hơn) là chính xác.\n- **Loại trừ:** A. `upper` (trên/cao hơn - không dùng trong cấu trúc so sánh với `than`), B. `further` (xa hơn/thêm nữa - dùng cho khoảng cách/mức độ, không dùng cho độ cao), C. `longer` (dài hơn/lâu hơn - sai nghĩa).\n- **Mẹo TOEIC:** Gặp `eye level` (tầm mắt) hoặc vị trí trên/dưới, ưu tiên các từ chỉ độ cao như `higher` / `lower`.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 111,
+          "qid": "ETS23_T07_Q111",
+          "part": "Part 5",
+          "stem": "According to Reilly’s vehicle fleet manager, _____ company delivery vans will be serviced in August.",
+          "options": {
+            "A": "much",
+            "B": "total",
+            "C": "all",
+            "D": "highly"
+          },
+          "context_md": "",
+          "correct": "C",
+          "answer_text": "all",
+          "dang_cau": "Từ hạn định / Lượng từ",
+          "explanation_md": "- **Dịch nghĩa:** Theo người quản lý đội xe của Reilly, tất cả các xe tải giao hàng của công ty sẽ được bảo dưỡng vào tháng Tám.\n- **Giải thích:** Danh từ `company delivery vans` là danh từ đếm được số nhiều, nên dùng `all` (tất cả) đứng trước cụm danh từ này để bổ nghĩa.\n- **Loại trừ:** A. `much` (nhiều - chỉ đi với danh từ không đếm được), B. `total` (tổng cộng - cần mạo từ `the/a` phía trước như `a total of`), D. `highly` (trạng từ - không bổ nghĩa cho danh từ).\n- **Mẹo TOEIC:** `All + danh từ số nhiều` hoặc `All + danh từ không đếm được`; tránh nhầm `much` với danh từ đếm được số nhiều.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 112,
+          "qid": "ETS23_T07_Q112",
+          "part": "Part 5",
+          "stem": "Because airlines _____ revise baggagecheck policies, passengers should check for updates before a flight.",
+          "options": {
+            "A": "occasion",
+            "B": "occasional",
+            "C": "occasions",
+            "D": "occasionally"
+          },
+          "context_md": "",
+          "correct": "D",
+          "answer_text": "occasionally",
+          "dang_cau": "Từ loại (Trạng từ)",
+          "explanation_md": "- **Dịch nghĩa:** Bởi vì các hãng hàng không thỉnh thoảng sửa đổi chính sách kiểm tra hành lý, hành khách nên kiểm tra thông tin cập nhật trước chuyến bay.\n- **Giải thích:** Chỗ trống đứng giữa chủ ngữ `airlines` và động từ thường `revise` (sửa đổi), nên cần một trạng từ chỉ tần suất bổ nghĩa cho động từ → `occasionally` (thỉnh thoảng).\n- **Loại trừ:** A. `occasion` (danh từ số ít), B. `occasional` (tính từ), C. `occasions` (danh từ số nhiều).\n- **Mẹo TOEIC:** Cấu trúc `S + _____ + V (chia thì)` thường là vị trí của trạng từ bổ nghĩa cho động từ.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2023_T07"
+        },
+        {
+          "local_num": 113,
+          "qid": "ETS23_T07_Q113",
+          "part": "Part 5",
+          "stem": "Ms. Koffler is confident _____ the new manager will improve the department’s productivity.",
+          "options": {
+            "A": "in",
+            "B": "well",
+            "C": "that",
+            "D": "both"
+          },
+          "context_md": "",
+          "correct": "C",
+          "answer_text": "that",
+          "dang_cau": "Mệnh đề danh ngữ / Liên từ",
+          "explanation_md": "- **Dịch nghĩa:** Bà Koffler tin tưởng rằng người quản lý mới sẽ cải thiện năng suất của bộ phận.\n- **Giải thích:** Sau tính từ `confident` (tự tin/tin chắc) là một mệnh đề hoàn chỉnh (`the new manager will improve...`), nên dùng liên từ `that` để nối mệnh đề danh ngữ.\n- **Loại trừ:** A. `in` (giới từ - theo sau là danh từ/V-ing, không đi với mệnh đề S+V), B. `well` (trạng từ - không nối mệnh đề), D. `both` (liên từ/đại từ - cần cặp `both... and...`).\n- **Mẹo TOEIC:** Tính từ chỉ nhận thức/cảm xúc (`confident`, `sure`, `certain`, `pleased`, `aware`) + `that` + mệnh đề (S + V).",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2023_T07"
+        },
+        {
+          "local_num": 114,
+          "qid": "ETS23_T07_Q114",
+          "part": "Part 5",
+          "stem": "Some board members _____ that Mr. Saito's sales forecasts are too optimistic.",
+          "options": {
+            "A": "need",
+            "B": "pause",
+            "C": "refuse",
+            "D": "suspect"
+          },
+          "context_md": "",
+          "correct": "D",
+          "answer_text": "suspect",
+          "dang_cau": "Từ vựng / Động từ",
+          "explanation_md": "- **Dịch nghĩa:** Một số thành viên hội đồng nghi ngờ rằng các dự báo doanh số của ông Saito quá lạc quan.\n- **Giải thích:** Cần một động từ chia ở hiện tại đơn phù hợp với chủ ngữ số nhiều 'Some board members'. 'suspect' (nghi ngờ) là lựa chọn hợp lý về ngữ nghĩa.\n- **Loại trừ:** Các đáp án khác không phù hợp về ngữ nghĩa hoặc dạng từ trong ngữ cảnh này.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2023_T07"
+        },
+        {
+          "local_num": 115,
+          "qid": "ETS23_T07_Q115",
+          "part": "Part 5",
+          "stem": "Ms. Koffler is confident _____ the new manager will improve the department's productivity.",
+          "options": {
+            "A": "in",
+            "B": "well",
+            "C": "that",
+            "D": "both"
+          },
+          "context_md": "",
+          "correct": "C",
+          "answer_text": "that",
+          "dang_cau": "Liên từ",
+          "explanation_md": "- **Dịch nghĩa:** Cô Koffler tự tin rằng người quản lý mới sẽ cải thiện năng suất của bộ phận.\n- **Giải thích:** Cấu trúc tính từ + 'that'clause (confident that...). 'that' đóng vai trò liên từ kết nối mệnh đề phụ chỉ sự việc mà cô ấy tự tin.\n- **Loại trừ:** Các từ 'in', 'well', 'both' không tạo thành cấu trúc phù hợp sau tính từ 'confident'.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2023_T07"
+        },
+        {
+          "local_num": 116,
+          "qid": "ETS23_T07_Q116",
+          "part": "Part 5",
+          "stem": "Although the look of the new mobile phone model is _____ the previous one, the call quality is much improved.",
+          "options": {
+            "A": "similar to",
+            "B": "involved in",
+            "C": "happy with",
+            "D": "occupied by"
+          },
+          "context_md": "",
+          "correct": "A",
+          "answer_text": "similar to",
+          "dang_cau": "Cụm tính từ + giới từ",
+          "explanation_md": "- **Dịch nghĩa:** Mặc dù kiểu dáng của mẫu điện thoại di động mới tương tự mẫu trước đó, chất lượng cuộc gọi đã được cải thiện nhiều.\n- **Giải thích:** Câu có `Although` diễn tả sự đối lập giữa kiểu dáng (tương tự) và chất lượng cuộc gọi (cải thiện hơn). Cụm `similar to` (tương tự với) khớp ngữ pháp sau `is` và hợp nghĩa nhất.\n- **Loại trừ:** B. `involved in` (tham gia vào), C. `happy with` (hài lòng với), D. `occupied by` (bị chiếm bởi) không phù hợp về nghĩa khi so sánh hai mẫu điện thoại (`look` vs `the previous one`).\n- **Mẹo TOEIC:** Học thuộc giới từ đi kèm tính từ: `similar to`, `different from`, `responsible for`, `eligible for`.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 117,
+          "qid": "ETS23_T07_Q117",
+          "part": "Part 5",
+          "stem": "Roseville Resort is offering discounted accommodations _____ its first month of operation.",
+          "options": {
+            "A": "during",
+            "B": "among",
+            "C": "in front of",
+            "D": "away from"
+          },
+          "context_md": "",
+          "correct": "A",
+          "answer_text": "during",
+          "dang_cau": "Giới từ",
+          "explanation_md": "- **Dịch nghĩa:** Khu nghỉ dưỡng Roseville đang cung cấp các chỗ ở giảm giá trong suốt tháng đầu tiên hoạt động.\n- **Giải thích:** 'during' đi với khoảng thời gian hoặc sự kiện cụ thể kéo dài ('its first month of operation').\n- **Loại trừ:** 'among' (ở giữa nhiều vật), 'in front of' (phía trước), 'away from' (cách xa) không phù hợp về ngữ nghĩa thời gian.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2023_T07"
+        },
+        {
+          "local_num": 118,
+          "qid": "ETS23_T07_Q118",
+          "part": "Part 5",
+          "stem": "Although the look of the new mobile phone model is _____ the previous one, the call quality is much improved.",
+          "options": {
+            "A": "similar to",
+            "B": "involved in",
+            "C": "happy with",
+            "D": "occupied by"
+          },
+          "context_md": "",
+          "correct": "A",
+          "answer_text": "similar to",
+          "dang_cau": "Giới từ / Cụm giới từ",
+          "explanation_md": "- **Dịch nghĩa:** Mặc dù vẻ ngoài của mẫu điện thoại di động mới tương tự như mẫu trước, chất lượng cuộc gọi đã được cải thiện đáng kể.\n- **Giải thích:** Cấu trúc 'similar to' (tương tự như) dùng để so sánh hai đối tượng.\n- **Loại trừ:** 'involved in', 'happy with', 'occupied by' không đi với cấu trúc so sánh ngoại hình này.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2023_T07"
+        },
+        {
+          "local_num": 119,
+          "qid": "ETS23_T07_Q119",
+          "part": "Part 5",
+          "stem": "Dr. Simone Beaumont _____ to head of Research and Development at Brodeur Technology last week.",
+          "options": {
+            "A": "promoted",
+            "B": "was promoted",
+            "C": "promotes",
+            "D": "is promoting"
+          },
+          "context_md": "",
+          "correct": "B",
+          "answer_text": "was promoted",
+          "dang_cau": "Thì & Bị động",
+          "explanation_md": "- **Dịch nghĩa:** Tiến sĩ Simone Beaumont đã được thăng chức làm trưởng bộ phận Nghiên cứu và Phát triển tại Brodeur Technology vào tuần trước.\n- **Giải thích:** Trạng ngữ `last week` (tuần trước) đòi hỏi thì quá khứ đơn; đồng thời chủ ngữ `Dr. Simone Beaumont` là người *được* thăng chức (câu trúc `be promoted to + chức danh`), nên dùng bị động quá khứ đơn `was promoted`.\n- **Loại trừ:** A. `promoted` (chủ động - thiếu tân ngữ), C. `promotes` (hiện tại đơn chủ động), D. `is promoting` (hiện tại tiếp diễn chủ động).\n- **Mẹo TOEIC:** `promote` thường chia bị động (`be promoted to + vị trí`) khi phía sau là `to + chức danh` mà không có tân ngữ chỉ người ở giữa.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 120,
+          "qid": "ETS23_T07_Q120",
+          "part": "Part 5",
+          "stem": "Enertek Industries is developing an _____ safe method for refining lithium.",
+          "options": {
+            "A": "environmentalist",
+            "B": "environments",
+            "C": "environmental",
+            "D": "environmentally"
+          },
+          "context_md": "",
+          "correct": "D",
+          "answer_text": "environmentally",
+          "dang_cau": "Từ loại (Trạng từ)",
+          "explanation_md": "- **Dịch nghĩa:** Enertek Industries đang phát triển một phương pháp an toàn với môi trường để tinh chế lithium.\n- **Giải thích:** Trong cụm danh từ `an _____ safe method`, `safe` là tính từ bổ nghĩa cho danh từ `method`. Vị trí đứng ngay trước tính từ `safe` cần một trạng từ để bổ nghĩa cho tính từ đó → `environmentally` (`environmentally safe` = thân thiện/an toàn với môi trường).\n- **Loại trừ:** A. `environmentalist` (danh từ chỉ người), B. `environments` (danh từ số nhiều), C. `environmental` (tính từ - không bổ nghĩa cho tính từ `safe`).\n- **Mẹo TOEIC:** Gặp khung `mạo từ + _____ + tính từ + danh từ`, đáp án chuẩn là trạng từ (`-ly`) bổ nghĩa cho tính từ đứng sau.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 121,
+          "qid": "ETS23_T07_Q121",
+          "part": "Part 5",
+          "stem": "Before starting the motor, make sure the brake is _____.",
+          "options": {
+            "A": "engage",
+            "B": "engages",
+            "C": "engagement",
+            "D": "engaged"
+          },
+          "context_md": "",
+          "correct": "D",
+          "answer_text": "engaged",
+          "dang_cau": "Từ loại (Tính từ / Phân từ)",
+          "explanation_md": "- **Dịch nghĩa:** Trước khi khởi động động cơ, hãy đảm bảo phanh đã được gài/kích hoạt.\n- **Giải thích:** Sau động từ nối `is` (`the brake is _____`) cần tính từ hoặc phân từ quá khứ diễn tả trạng thái của cái phanh → `engaged` (đã được gài/khớp/kích hoạt).\n- **Loại trừ:** A. `engage` (động từ nguyên mẫu), B. `engages` (động từ chia ngôi 3 số ít), C. `engagement` (danh từ - cái phanh không thể là \"sự cam kết/giao kèo\").\n- **Mẹo TOEIC:** Trong ngữ cảnh kỹ thuật/máy móc, `engaged` có nghĩa là đang khớp/đang gài (phanh, số, khớp nối).",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2023_T07"
+        },
+        {
+          "local_num": 122,
+          "qid": "ETS23_T07_Q122",
+          "part": "Part 5",
+          "stem": "Henderson Technical College offers introductory computer _____ for free to community members.",
+          "options": {
+            "A": "purchases",
+            "B": "lessons",
+            "C": "graphics",
+            "D": "users"
+          },
+          "context_md": "",
+          "correct": "B",
+          "answer_text": "lessons",
+          "dang_cau": "Từ vựng (Danh từ)",
+          "explanation_md": "- **Dịch nghĩa:** Trường Cao đẳng Kỹ thuật Henderson cung cấp miễn phí các bài học máy tính nhập môn cho các thành viên trong cộng đồng.\n- **Giải thích:** Chủ ngữ là một trường cao đẳng (`College`) và cụm `introductory computer _____ for free` (miễn phí cho cộng đồng) cho thấy danh từ phù hợp nhất là `lessons` (các bài học/buổi học).\n- **Loại trừ:** A. `purchases` (lượt mua hàng), C. `graphics` (đồ họa), D. `users` (người dùng) đều không hợp với tính từ `introductory` (nhập môn) và động từ `offers` của trường học.\n- **Mẹo TOEIC:** Kết hợp từ khóa ngữ cảnh: `College` + `offers` + `introductory` → nghĩ ngay đến `courses`, `classes`, `lessons`, `workshops`.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2023_T07"
+        },
+        {
+          "local_num": 123,
+          "qid": "ETS23_T07_Q123",
+          "part": "Part 5",
+          "stem": "No fees will be charged for the time the agency _____ to search for records.",
+          "options": {
+            "A": "looks",
+            "B": "examines",
+            "C": "takes",
+            "D": "inspects"
+          },
+          "context_md": "",
+          "correct": "C",
+          "answer_text": "takes",
+          "dang_cau": "Từ vựng (Động từ)",
+          "explanation_md": "- **Dịch nghĩa:** Sẽ không có khoản phí nào được tính cho khoảng thời gian mà cơ quan dành ra để tìm kiếm hồ sơ.\n- **Giải thích:** Cụm `the time (that) the agency _____ to search for records` sử dụng cấu trúc `take (time) to V` (mất/dành bao nhiêu thời gian để làm gì) → `takes` là chính xác.\n- **Loại trừ:** A. `looks` (nhìn/tìm - không đi với tân ngữ `time`), B. `examines` (kiểm tra kỹ), D. `inspects` (thanh tra/kiểm tra) không kết hợp được với tân ngữ `time` theo nghĩa \"tốn/dành thời gian\".\n- **Mẹo TOEIC:** Ghi nhớ cấu trúc `take time to V` (dù `time` bị đảo lên trước thành mệnh đề quan hệ như `the time the agency takes to...`).",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2023_T07"
+        },
+        {
+          "local_num": 124,
+          "qid": "ETS23_T07_Q124",
+          "part": "Part 5",
+          "stem": "The Durand Concert Hall, _____ was built 80 years ago, has undergone a complete renovation.",
+          "options": {
+            "A": "where",
+            "B": "each",
+            "C": "there",
+            "D": "which"
+          },
+          "context_md": "",
+          "correct": "D",
+          "answer_text": "which",
+          "dang_cau": "Đại từ quan hệ",
+          "explanation_md": "- **Dịch nghĩa:** Phòng hòa nhạc Durand, nơi được xây dựng cách đây 80 năm, đã trải qua một cuộc cải tạo toàn diện.\n- **Giải thích:** Giữa hai dấu phẩy là mệnh đề quan hệ không xác định bổ nghĩa cho `The Durand Concert Hall` (vật/tòa nhà), và ngay sau chỗ trống là động từ `was built` (thiếu chủ ngữ), nên phải dùng đại từ quan hệ `which`.\n- **Loại trừ:** A. `where` (trạng từ quan hệ - sau `where` phải là một mệnh đề đầy đủ `S + V`, không đứng trực tiếp trước động từ `was built`), B. `each` và C. `there` không phải đại từ quan hệ để nối hai mệnh đề.\n- **Mẹo TOEIC:** Thấy danh từ chỉ địa điểm đứng trước, đừng vội chọn `where`! Hãy nhìn sau chỗ trống: nếu thiếu chủ ngữ (theo sau là động từ) → chọn `which`; nếu đủ `S + V` (nơi mà...) → mới chọn `where`.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 125,
+          "qid": "ETS23_T07_Q125",
+          "part": "Part 5",
+          "stem": "There may be flaws in the computer code that we are not _____ aware of.",
+          "options": {
+            "A": "yet",
+            "B": "soon",
+            "C": "far",
+            "D": "lately"
+          },
+          "context_md": "",
+          "correct": "A",
+          "answer_text": "yet",
+          "dang_cau": "Từ vựng (Trạng từ)",
+          "explanation_md": "- **Dịch nghĩa:** Có thể có những lỗi trong mã máy tính mà chúng ta vẫn chưa nhận thức được.\n- **Giải thích:** Trong mệnh đề phủ định `that we are not _____ aware of`, trạng từ `yet` đứng sau `not` (`not yet aware of` = vẫn chưa nhận thức được) là hoàn toàn tự nhiên và chuẩn ngữ pháp.\n- **Loại trừ:** B. `soon` (sớm - không đặt giữa `not` và tính từ như `not soon aware`), C. `far` (xa - không dùng trong `not far aware`), D. `lately` (gần đây - thường dùng cuối câu với thì hiện tại hoàn thành).\n- **Mẹo TOEIC:** Cụm `be not yet + adj/V3` (vẫn chưa...) là bẫy vị trí trạng từ quen thuộc trong Part 5.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 126,
+          "qid": "ETS23_T07_Q126",
+          "part": "Part 5",
+          "stem": "_____ who wishes to make a monetary gift to the Voltra Museum should fill out the form at the back of the brochure.",
+          "options": {
+            "A": "Anyone",
+            "B": "Whichever",
+            "C": "Each other",
+            "D": "Those"
+          },
+          "context_md": "",
+          "correct": "A",
+          "answer_text": "Anyone",
+          "dang_cau": "Đại từ bất định",
+          "explanation_md": "- **Dịch nghĩa:** Bất kỳ ai muốn đóng góp quà tặng tiền mặt cho Bảo tàng Voltra nên điền vào mẫu ở mặt sau của tờ rơi.\n- **Giải thích:** 'Anyone who...' là cấu trúc chuẩn để chỉ \"bất kỳ ai (làm gì)\".\n- **Loại trừ:** 'Whichever' (bất kỳ cái nào), 'Each other' (lẫn nhau), 'Those' không phù hợp ngữ pháp với mệnh đề quan hệ 'who' ở số ít.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2023_T07"
+        },
+        {
+          "local_num": 127,
+          "qid": "ETS23_T07_Q127",
+          "part": "Part 5",
+          "stem": "Companies that seek a stable workforce should focus on employee _____ as well as recruitment.",
+          "options": {
+            "A": "agents",
+            "B": "coverage",
+            "C": "retention",
+            "D": "authentication"
+          },
+          "context_md": "",
+          "correct": "C",
+          "answer_text": "retention",
+          "dang_cau": "Từ vựng / Danh từ",
+          "explanation_md": "- **Dịch nghĩa:** Các công ty tìm kiếm một lực lượng lao động ổn định nên tập trung vào việc giữ chân nhân viên cũng như tuyển dụng.\n- **Giải thích:** 'retention' (sự giữ chân) kết hợp với 'employee' tạo thành cụm từ phổ biến trong nhân sự (employee retention).\n- **Loại trừ:** 'agents' (đại lý), 'coverage' (phạm vi bảo hiểm), 'authentication' (xác thực) không phù hợp ngữ nghĩa.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2023_T07"
+        },
+        {
+          "local_num": 128,
+          "qid": "ETS23_T07_Q128",
+          "part": "Part 5",
+          "stem": "_____ a new userfriendly interface on its Web site, the KramerLee Company reported improved customer satisfaction.",
+          "options": {
+            "A": "Furthermore",
+            "B": "Owing to",
+            "C": "Subsequently",
+            "D": "At one time"
+          },
+          "context_md": "",
+          "correct": "B",
+          "answer_text": "Owing to",
+          "dang_cau": "Giới từ / Liên từ",
+          "explanation_md": "- **Dịch nghĩa:** Nhờ có giao diện thân thiện với người dùng mới trên trang web của mình, Công ty Kramer-Lee đã ghi nhận sự hài lòng của khách hàng được cải thiện.\n- **Giải thích:** Theo sau chỗ trống là một cụm danh từ (`a new user-friendly interface on its Web site`), nên cần một giới từ/cụm giới từ chỉ nguyên nhân → `Owing to` (nhờ có/do).\n- **Loại trừ:** A. `Furthermore` (Hơn nữa - trạng từ nối), C. `Subsequently` (Sau đó - trạng từ nối), D. `At one time` (Trước đây từng - trạng ngữ chỉ thời gian); cả ba đều không thể đứng trước cụm danh từ để tạo thành cụm nguyên nhân - kết quả.\n- **Mẹo TOEIC:** Phân biệt trạng từ nối (`Furthermore`, `Subsequently` - thường đi với dấu phẩy tách câu) với cụm giới từ (`Owing to`, `Due to`, `Because of` + cụm danh từ).",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2023_T07"
+        },
+        {
+          "local_num": 129,
+          "qid": "ETS23_T07_Q129",
+          "part": "Part 5",
+          "stem": "Chef Wingert is reluctant to open a second location of Antoine's Pizza _____ interest from many of his customers.",
+          "options": {
+            "A": "overall",
+            "B": "in addition to",
+            "C": "despite",
+            "D": "on the whole"
+          },
+          "context_md": "",
+          "correct": "C",
+          "answer_text": "despite",
+          "dang_cau": "Trạng từ",
+          "explanation_md": "- **Dịch nghĩa:** Bếp trưởng Wingert miễn cưỡng mở địa điểm thứ hai của Antoine's Pizza bất chấp sự quan tâm từ nhiều khách hàng của ông.\n- **Giải thích:** 'despite' là giới từ chỉ sự nhượng bộ, theo sau là danh từ/cụm danh từ ('interest from many of his customers').\n- **Loại trừ:** 'overall', 'in addition to', 'on the whole' không phù hợp về ngữ pháp và cấu trúc trong câu này.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2023_T07"
+        },
+        {
+          "local_num": 130,
+          "qid": "ETS23_T07_Q130",
+          "part": "Part 5",
+          "stem": "_____ thinking by Ms. Blakely's marketing team helped increase sales of the Mindi motorcycle.",
+          "options": {
+            "A": "Relative",
+            "B": "Potential",
+            "C": "Distant",
+            "D": "Creative"
+          },
+          "context_md": "",
+          "correct": "D",
+          "answer_text": "Creative",
+          "dang_cau": "Từ vựng / Tính từ",
+          "explanation_md": "- **Dịch nghĩa:** Suy nghĩ sáng tạo của đội ngũ marketing của cô Blakely đã giúp tăng doanh số bán xe máy Mindi.\n- **Giải thích:** 'Creative' (sáng tạo) kết hợp với 'thinking' tạo thành cụm từ 'creative thinking' (tư duy sáng tạo).\n- **Loại trừ:** 'Relative', 'Potential', 'Distant' không tạo thành cụm từ chuyên môn phù hợp bằng 'Creative'.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2023_T07"
+        }
+      ]
+    },
+    {
+      "title": "Part 6 — Text Completion (Hoàn thành đoạn văn) (Câu 131–146)",
+      "part_hint": "Part 6",
+      "questions": [
+        {
+          "local_num": 131,
+          "qid": "ETS23_T07_Q131",
+          "part": "Part 6",
+          "stem": "Chọn đáp án thích hợp điền vào chỗ trống [131].",
+          "options": {
+            "A": "protect",
+            "B": "to protect",
+            "C": "are protecting",
+            "D": "protected"
+          },
+          "context_md": "### Questions 131-134 refer to the following Web page.\n\n> Slipcovers\n>\n> Glen and Meadows Home Goods now sells a variety of practical covers — [131] — your chairs and sofas. Our slipcovers are available in a wide selection of sizes and colors. We have many options for your most heavily used — [132] —. There are many beautiful stain-resistant fabrics to choose from. — [133] —. If the use of synthetic materials is a concern, you can select from our Naturals Collection. Whatever your interior design plans, you can — [134] — change the look of any room with Glen and Meadows slipcovers.",
+          "correct": "B",
+          "answer_text": "to protect",
+          "dang_cau": "Động từ nguyên mẫu chỉ mục đích (Part 6)",
+          "explanation_md": "- **Dịch nghĩa:** Glen and Meadows Home Goods hiện bán nhiều loại bọc ghế tiện dụng để bảo vệ ghế và sofa của bạn.\n- **Giải thích:** Sau cụm danh từ \"practical covers\" cần động từ nguyên mẫu có \"to\" (**to protect**) để chỉ mục đích của sản phẩm (\"để bảo vệ...\").\n- **Loại trừ:** **A. protect** (động từ nguyên mẫu không \"to\", sai cấu trúc sau danh từ), **C. are protecting** (động từ chia thì hiện tại tiếp diễn, gây dư động từ chính trong mệnh đề), **D. protected** (quá khứ phân từ mang nghĩa bị động, không phù hợp với tân ngữ \"your chairs and sofas\" phía sau).\n- **Mẹo TOEIC:** Gặp dạng `S + V + O + ___ + O2`, thường ưu tiên dùng **to V** để diễn đạt mục đích (\"để làm gì\").",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2023_T07"
+        },
+        {
+          "local_num": 132,
+          "qid": "ETS23_T07_Q132",
+          "part": "Part 6",
+          "stem": "Chọn đáp án thích hợp điền vào chỗ trống [132].",
+          "options": {
+            "A": "furniture",
+            "B": "systems",
+            "C": "appliances",
+            "D": "routes"
+          },
+          "context_md": "### Questions 131-134 refer to the following Web page.\n\n> Slipcovers\n>\n> Glen and Meadows Home Goods now sells a variety of practical covers — [131] — your chairs and sofas. Our slipcovers are available in a wide selection of sizes and colors. We have many options for your most heavily used — [132] —. There are many beautiful stain-resistant fabrics to choose from. — [133] —. If the use of synthetic materials is a concern, you can select from our Naturals Collection. Whatever your interior design plans, you can — [134] — change the look of any room with Glen and Meadows slipcovers.",
+          "correct": "A",
+          "answer_text": "furniture",
+          "dang_cau": "Từ vựng (Danh từ) (Part 6)",
+          "explanation_md": "- **Dịch nghĩa:** Chúng tôi có nhiều lựa chọn cho các món đồ nội thất được bạn sử dụng nhiều nhất.\n- **Giải thích:** Câu trước nhắc tới \"chairs and sofas\" (ghế và sofa), nên danh từ tổng quát phù hợp nhất điền vào chỗ trống là **furniture** (đồ nội thất).\n- **Loại trừ:** **B. systems** (hệ thống), **C. appliances** (thiết bị gia dụng), **D. routes** (tuyến đường) đều không liên quan đến ghế và sofa.\n- **Mẹo TOEIC:** Lưu ý **furniture** là danh từ không đếm được trong tiếng Anh, không bao giờ thêm \"-s\".",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2023_T07"
+        },
+        {
+          "local_num": 133,
+          "qid": "ETS23_T07_Q133",
+          "part": "Part 6",
+          "stem": "Chọn đáp án thích hợp điền vào chỗ trống [133].",
+          "options": {
+            "A": "They do not hold up well with frequent use.",
+            "B": "They are no longer available on our online store.",
+            "C": "And we are adding more options every week.",
+            "D": "We find them fun and easy to wear."
+          },
+          "context_md": "### Questions 131-134 refer to the following Web page.\n\n> Slipcovers\n>\n> Glen and Meadows Home Goods now sells a variety of practical covers — [131] — your chairs and sofas. Our slipcovers are available in a wide selection of sizes and colors. We have many options for your most heavily used — [132] —. There are many beautiful stain-resistant fabrics to choose from. — [133] —. If the use of synthetic materials is a concern, you can select from our Naturals Collection. Whatever your interior design plans, you can — [134] — change the look of any room with Glen and Meadows slipcovers.",
+          "correct": "C",
+          "answer_text": "And we are adding more options every week.",
+          "dang_cau": "Điền câu (Part 6)",
+          "explanation_md": "- **Dịch nghĩa:** Và chúng tôi đang bổ sung thêm nhiều lựa chọn hơn mỗi tuần.\n- **Giải thích:** Câu liền trước giới thiệu \"Có rất nhiều loại vải chống bám bẩn đẹp mắt để lựa chọn\", câu **C** tiếp nối mạch quảng cáo tích cực bằng cách nhấn mạnh số lượng lựa chọn ngày càng đa dạng.\n- **Loại trừ:** **A** (không bền khi dùng thường xuyên — mang nghĩa tiêu cực, ngược ý bài quảng cáo), **B** (không còn bán trên cửa hàng trực tuyến — thiếu liên kết và không hợp lý), **D** (chúng tôi thấy chúng vui và dễ mặc — \"wear\" dùng cho quần áo, không dùng cho bọc ghế).\n- **Mẹo TOEIC:** Với câu hỏi điền câu ở Part 6, luôn kiểm tra sắc thái (tích cực/tiêu cực) và từ khóa lặp lại (ở đây là \"options\") giữa các câu liền kề.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2023_T07"
+        },
+        {
+          "local_num": 134,
+          "qid": "ETS23_T07_Q134",
+          "part": "Part 6",
+          "stem": "Chọn đáp án thích hợp điền vào chỗ trống [134].",
+          "options": {
+            "A": "quicken",
+            "B": "quickly",
+            "C": "quicker",
+            "D": "quick"
+          },
+          "context_md": "### Questions 131-134 refer to the following Web page.\n\n> Slipcovers\n>\n> Glen and Meadows Home Goods now sells a variety of practical covers — [131] — your chairs and sofas. Our slipcovers are available in a wide selection of sizes and colors. We have many options for your most heavily used — [132] —. There are many beautiful stain-resistant fabrics to choose from. — [133] —. If the use of synthetic materials is a concern, you can select from our Naturals Collection. Whatever your interior design plans, you can — [134] — change the look of any room with Glen and Meadows slipcovers.",
+          "correct": "B",
+          "answer_text": "quickly",
+          "dang_cau": "Từ loại (Trạng từ) (Part 6)",
+          "explanation_md": "- **Dịch nghĩa:** Dù kế hoạch thiết kế nội thất của bạn là gì, bạn đều có thể nhanh chóng thay đổi diện mạo của bất kỳ căn phòng nào với bọc ghế Glen and Meadows.\n- **Giải thích:** Khoảng trống đứng giữa trợ động từ \"can\" và động từ chính \"change\", cần một trạng từ (**quickly**) để bổ nghĩa cho động từ \"change\".\n- **Loại trừ:** **A. quicken** (động từ: đẩy nhanh), **C. quicker** (tính từ/trạng từ so sánh hơn, không hợp ngữ cảnh vì không có đối tượng so sánh), **D. quick** (tính từ, không bổ nghĩa cho động từ thường).\n- **Mẹo TOEIC:** Cấu trúc `modal verb (can/will/must) + ___ + V (nguyên mẫu)` gần như luôn điền **trạng từ (-ly)**.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2023_T07"
+        },
+        {
+          "local_num": 135,
+          "qid": "ETS23_T07_Q135",
+          "part": "Part 6",
+          "stem": "Chọn đáp án thích hợp điền vào chỗ trống [135].",
+          "options": {
+            "A": "uncomfortable",
+            "B": "lonely",
+            "C": "prompt",
+            "D": "overwhelmed"
+          },
+          "context_md": "### Questions 135-138 refer to the following e-mail.\n\n> To: All Staff staff@kelseytech.co.uk\n> From: Kosei Masutani kmasutani@kelseytech.co.uk\n> Subject: Information\n> Date: 26 January\n>\n> Some of you may have felt a bit — [135] — while sitting at your desk this morning. That's because one of the heating units in our building is broken. Unfortunately, the repair crew cannot come to fix the problem until Thursday. The open office space on the lower level is the most affected area, with only some heat. Our interns are — [136] — there, so they will be assigned temporary office spaces on other floors. — [137] —, upon arrival tomorrow morning, interns will need to check in with Ms. Connor to receive their alternative work-space assignments. — [138] —. In the meantime, be assured we will ensure everyone's safety and resolve this quickly.\n>\n> Kosei Masutani, Facilities Manager",
+          "correct": "A",
+          "answer_text": "uncomfortable",
+          "dang_cau": "Từ vựng (Tính từ) (Part 6)",
+          "explanation_md": "- **Dịch nghĩa:** Một số bạn có thể đã cảm thấy hơi khó chịu khi ngồi tại bàn làm việc sáng nay.\n- **Giải thích:** Câu sau giải thích nguyên nhân: \"Đó là vì một trong các thiết bị sưởi trong tòa nhà bị hỏng.\" Trời lạnh do hỏng máy sưởi khiến nhân viên cảm thấy **uncomfortable** (không thoải mái / khó chịu).\n- **Loại trừ:** **B. lonely** (cô đơn), **C. prompt** (nhanh chóng, đúng giờ), **D. overwhelmed** (choáng ngợp) không phù hợp với nguyên nhân hỏng máy sưởi.\n- **Mẹo TOEIC:** Ở Part 6, câu sau thường là manh mối trực tiếp giải thích cho từ vựng cần điền ở câu trước (đặc biệt khi có cụm \"That's because...\").",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2023_T07"
+        },
+        {
+          "local_num": 136,
+          "qid": "ETS23_T07_Q136",
+          "part": "Part 6",
+          "stem": "Chọn đáp án thích hợp điền vào chỗ trống [136].",
+          "options": {
+            "A": "a location",
+            "B": "to locate",
+            "C": "locating",
+            "D": "located"
+          },
+          "context_md": "### Questions 135-138 refer to the following e-mail.\n\n> To: All Staff staff@kelseytech.co.uk\n> From: Kosei Masutani kmasutani@kelseytech.co.uk\n> Subject: Information\n> Date: 26 January\n>\n> Some of you may have felt a bit — [135] — while sitting at your desk this morning. That's because one of the heating units in our building is broken. Unfortunately, the repair crew cannot come to fix the problem until Thursday. The open office space on the lower level is the most affected area, with only some heat. Our interns are — [136] — there, so they will be assigned temporary office spaces on other floors. — [137] —, upon arrival tomorrow morning, interns will need to check in with Ms. Connor to receive their alternative work-space assignments. — [138] —. In the meantime, be assured we will ensure everyone's safety and resolve this quickly.\n>\n> Kosei Masutani, Facilities Manager",
+          "correct": "D",
+          "answer_text": "located",
+          "dang_cau": "Thể bị động / Phân từ (Part 6)",
+          "explanation_md": "- **Dịch nghĩa:** Các thực tập sinh của chúng ta được bố trí ngồi làm việc ở đó, vì vậy họ sẽ được sắp xếp chỗ làm việc tạm thời ở các tầng khác.\n- **Giải thích:** Cụm `be located + trạng từ chỉ nơi chốn` dùng để diễn tả vị trí của người hoặc vật (\"ở tại đâu đó\").\n- **Loại trừ:** **A. a location** (danh từ: một địa điểm — sai nghĩa khi nói về người \"interns are a location\"), **B. to locate** (chỉ mục đích, không hợp nghĩa với \"there\"), **C. locating** (dạng chủ động cần tân ngữ phía sau).\n- **Mẹo TOEIC:** Ghi nhớ cụm cố định **be located in/at/near + địa điểm** (nằm ở / được bố trí tại...).",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2023_T07"
+        },
+        {
+          "local_num": 137,
+          "qid": "ETS23_T07_Q137",
+          "part": "Part 6",
+          "stem": "Chọn đáp án thích hợp điền vào chỗ trống [137].",
+          "options": {
+            "A": "However",
+            "B": "Likewise",
+            "C": "Consequently",
+            "D": "Otherwise"
+          },
+          "context_md": "### Questions 135-138 refer to the following e-mail.\n\n> To: All Staff staff@kelseytech.co.uk\n> From: Kosei Masutani kmasutani@kelseytech.co.uk\n> Subject: Information\n> Date: 26 January\n>\n> Some of you may have felt a bit — [135] — while sitting at your desk this morning. That's because one of the heating units in our building is broken. Unfortunately, the repair crew cannot come to fix the problem until Thursday. The open office space on the lower level is the most affected area, with only some heat. Our interns are — [136] — there, so they will be assigned temporary office spaces on other floors. — [137] —, upon arrival tomorrow morning, interns will need to check in with Ms. Connor to receive their alternative work-space assignments. — [138] —. In the meantime, be assured we will ensure everyone's safety and resolve this quickly.\n>\n> Kosei Masutani, Facilities Manager",
+          "correct": "C",
+          "answer_text": "Consequently",
+          "dang_cau": "Trạng từ liên kết (Part 6)",
+          "explanation_md": "- **Dịch nghĩa:** Do đó, khi đến nơi vào sáng mai, các thực tập sinh sẽ cần gặp cô Connor để nhận phân công chỗ làm việc thay thế.\n- **Giải thích:** Câu trước nêu việc các thực tập sinh sẽ được phân chỗ ngồi tạm thời ở tầng khác; câu sau nêu hành động hệ quả là sáng mai phải gặp cô Connor để nhận chỗ mới, nên dùng **Consequently** (Do đó / Vì vậy).\n- **Loại trừ:** **A. However** (Tuy nhiên — chỉ tương phản), **B. Likewise** (Tương tự như vậy — chỉ sự giống nhau), **D. Otherwise** (Nếu không thì — chỉ điều kiện trái ngược).\n- **Mẹo TOEIC:** Nhóm trạng từ liên kết chỉ kết quả hay gặp trong TOEIC: **Consequently = Therefore = As a result = Thus**.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2023_T07"
+        },
+        {
+          "local_num": 138,
+          "qid": "ETS23_T07_Q138",
+          "part": "Part 6",
+          "stem": "Chọn đáp án thích hợp điền vào chỗ trống [138].",
+          "options": {
+            "A": "The interns will not arrive here until June.",
+            "B": "I apologize for the inconvenience.",
+            "C": "We will soon be renovating the open office space.",
+            "D": "Heater maintenance is sometimes costly."
+          },
+          "context_md": "### Questions 135-138 refer to the following e-mail.\n\n> To: All Staff staff@kelseytech.co.uk\n> From: Kosei Masutani kmasutani@kelseytech.co.uk\n> Subject: Information\n> Date: 26 January\n>\n> Some of you may have felt a bit — [135] — while sitting at your desk this morning. That's because one of the heating units in our building is broken. Unfortunately, the repair crew cannot come to fix the problem until Thursday. The open office space on the lower level is the most affected area, with only some heat. Our interns are — [136] — there, so they will be assigned temporary office spaces on other floors. — [137] —, upon arrival tomorrow morning, interns will need to check in with Ms. Connor to receive their alternative work-space assignments. — [138] —. In the meantime, be assured we will ensure everyone's safety and resolve this quickly.\n>\n> Kosei Masutani, Facilities Manager",
+          "correct": "B",
+          "answer_text": "I apologize for the inconvenience.",
+          "dang_cau": "Điền câu (Part 6)",
+          "explanation_md": "- **Dịch nghĩa:** Tôi xin lỗi vì sự bất tiện này.\n- **Giải thích:** E-mail thông báo sự cố hỏng hệ thống sưởi và việc phải di dời chỗ ngồi tạm thời, ngay trước câu kết \"Trong lúc đó, hãy yên tâm rằng chúng tôi sẽ đảm bảo an toàn và khắc phục nhanh chóng\", lời xin lỗi (**B**) là phù hợp nhất về ngữ cảnh và văn phong công sở.\n- **Loại trừ:** **A** (mâu thuẫn vì thực tập sinh đang làm việc tại đây rồi), **C** (nội dung cải tạo văn phòng không liên quan đến việc sửa máy sưởi), **D** (bình luận chung về chi phí bảo trì máy sưởi, lạc mạch e-mail thông báo).\n- **Mẹo TOEIC:** Trong các e-mail thông báo sự cố/thay đổi ở công ty, câu gần cuối thường là lời xin lỗi (**I apologize for the inconvenience**) hoặc lời cảm ơn sự thông cảm.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2023_T07"
+        },
+        {
+          "local_num": 139,
+          "qid": "ETS23_T07_Q139",
+          "part": "Part 6",
+          "stem": "Blank [139]",
+          "options": {
+            "A": "produced",
+            "B": "have produced",
+            "C": "was producing",
+            "D": "producing"
+          },
+          "context_md": "### Questions 131–134 refer to the following Web page.\n\nSlipcovers\n\nGlen and Meadows Home Goods now sells a variety of practical covers — [131] — your chairs and sofas. Our slipcovers are available in a wide selection of sizes and colors. We have many options for your most heavily used — [132] —. There are many beautiful stain-resistant fabrics to choose from — [133] —. If the use of synthetic materials is a concern, you can select from our Naturals Collection. Whatever your interior design plans, you can — [134] — change the look of any room with Glen and Meadows slipcovers.",
+          "correct": "D",
+          "answer_text": "producing",
+          "dang_cau": "Part 6 — Từ vựng / Ngữ pháp đoạn văn",
+          "explanation_md": "- **Dịch nghĩa:** Southerby Designs là công ty hàng đầu trong việc thiết kế không gian bán lẻ và trưng bày sản phẩm tại khu vực Greater Chennington. Trong gần ba thập kỷ, Southerby Designs đã hợp tác với vô số cửa hàng, — [139] — thiết kế đẹp mắt cho không gian bán lẻ của họ.\n- **Giải thích:** Cần phân từ hiện đại (V-ing) rút gọn mệnh đề quan hệ để mô tả hành động của công ty. 'producing' phù hợp.\n- **Loại trừ:** Các dạng chia động từ khác không đúng cấu trúc ngữ pháp bổ nghĩa.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2023_T07"
+        },
+        {
+          "local_num": 140,
+          "qid": "ETS23_T07_Q140",
+          "part": "Part 6",
+          "stem": "Blank [140]",
+          "options": {
+            "A": "even",
+            "B": "instead",
+            "C": "therefore",
+            "D": "nevertheless"
+          },
+          "context_md": "### Questions 131–134 refer to the following Web page.\n\nSlipcovers\n\nGlen and Meadows Home Goods now sells a variety of practical covers — [131] — your chairs and sofas. Our slipcovers are available in a wide selection of sizes and colors. We have many options for your most heavily used — [132] —. There are many beautiful stain-resistant fabrics to choose from — [133] —. If the use of synthetic materials is a concern, you can select from our Naturals Collection. Whatever your interior design plans, you can — [134] — change the look of any room with Glen and Meadows slipcovers.",
+          "correct": "A",
+          "answer_text": "even",
+          "dang_cau": "Part 6 — Trạng từ / Từ nối",
+          "explanation_md": "- **Dịch nghĩa:** Chúng tôi đã — [140] — làm việc với nhiều bảo tàng và công ty sản xuất sự kiện để tạo ra trải nghiệm tuyệt vời cho khách tham quan.\n- **Giải thích:** 'even' dùng để nhấn mạnh mức độ rộng lớn trong việc hợp tác ('We have even worked with...').\n- **Loại trừ:** Các trạng từ khác không phù hợp ngữ cảnh nhấn mạnh.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2023_T07"
+        },
+        {
+          "local_num": 141,
+          "qid": "ETS23_T07_Q141",
+          "part": "Part 6",
+          "stem": "Blank [141]",
+          "options": {
+            "A": "By",
+            "B": "Over",
+            "C": "After",
+            "D": "From"
+          },
+          "context_md": "### Questions 131–134 refer to the following Web page.\n\nSlipcovers\n\nGlen and Meadows Home Goods now sells a variety of practical covers — [131] — your chairs and sofas. Our slipcovers are available in a wide selection of sizes and colors. We have many options for your most heavily used — [132] —. There are many beautiful stain-resistant fabrics to choose from — [133] —. If the use of synthetic materials is a concern, you can select from our Naturals Collection. Whatever your interior design plans, you can — [134] — change the look of any room with Glen and Meadows slipcovers.",
+          "correct": "D",
+          "answer_text": "From",
+          "dang_cau": "Part 6 — Giới từ",
+          "explanation_md": "- **Dịch nghĩa:** — [141] — thiết kế màn hình bán lẻ đến việc hoàn thành các dự án cho các tổ chức văn hóa hàng đầu, Southerby Designs có thể hợp tác với tổ chức của bạn...\n- **Giải thích:** Cấu trúc 'From [A] to [B]' (Từ... đến...).\n- **Loại trừ:** Các giới từ khác không tạo thành cấu trúc đi kèm với 'to ... completing'.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2023_T07"
+        },
+        {
+          "local_num": 142,
+          "qid": "ETS23_T07_Q142",
+          "part": "Part 6",
+          "stem": "Blank [142]",
+          "options": {
+            "A": "We worked with a large portfolio of designers and artists at that time.",
+            "B": "Contact us today and let us know what design challenges you are facing.",
+            "C": "In fact, we raised our rates for the first time last year.",
+            "D": "In contrast, our business has grown substantially over the past ten years."
+          },
+          "context_md": "### Questions 131–134 refer to the following Web page.\n\nSlipcovers\n\nGlen and Meadows Home Goods now sells a variety of practical covers — [131] — your chairs and sofas. Our slipcovers are available in a wide selection of sizes and colors. We have many options for your most heavily used — [132] —. There are many beautiful stain-resistant fabrics to choose from — [133] —. If the use of synthetic materials is a concern, you can select from our Naturals Collection. Whatever your interior design plans, you can — [134] — change the look of any room with Glen and Meadows slipcovers.",
+          "correct": "B",
+          "answer_text": "Contact us today and let us know what design challenges you are facing.",
+          "dang_cau": "Part 6 — Điền câu hoàn chỉnh",
+          "explanation_md": "- **Dịch nghĩa:** Giải pháp thiết kế hoàn hảo phù hợp với nhu cầu của bạn — [142] —. Chúng tôi tự tin rằng chúng tôi có thể phát triển một giải pháp giúp ích cho bạn!\n- **Giải thích:** Câu phù hợp nhất để điền vào chỗ trống [142] là câu giới thiệu dịch vụ/kinh nghiệm thực tế (B: \"Contact us today and let us know what design challenges you are facing.\").\n- **Loại trừ:** Các câu khác không khớp với mạch văn đề xuất giải pháp và kêu gọi hành động tiếp theo.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2023_T07"
+        },
+        {
+          "local_num": 143,
+          "qid": "ETS23_T07_Q143",
+          "part": "Part 6",
+          "stem": "Chọn đáp án thích hợp điền vào chỗ trống [143].",
+          "options": {
+            "A": "easily",
+            "B": "easier",
+            "C": "easy",
+            "D": "ease"
+          },
+          "context_md": "### Questions 143-146 refer to the following Web page.\n\n> Central Train Service makes it — [143] — than ever to give the gift of travel. Our gift cards are the perfect way to give someone special an unforgettable journey. Traveling by train can provide passengers with a worry-free experience. — [144] —. Enjoy visiting amazing cities and beautiful national parks.\n>\n> Central Train Service gift cards never — [145] —. They can be redeemed online or at any major train station. Cards can be purchased in amounts up to $500. There are no additional — [146] —. The full value of the gift card can be applied to any ticket purchase.",
+          "correct": "B",
+          "answer_text": "easier",
+          "dang_cau": "Từ loại & So sánh hơn (Part 6)",
+          "explanation_md": "- **Dịch nghĩa:** Central Train Service giúp việc tặng món quà du lịch trở nên dễ dàng hơn bao giờ hết.\n- **Giải thích:** Cấu trúc `make it + adj + to V` (khiến việc gì trở nên như thế nào), kết hợp với từ khóa so sánh **than ever** phía sau nên phải chọn tính từ dạng so sánh hơn **easier**.\n- **Loại trừ:** **A. easily** (trạng từ, không dùng trong cấu trúc `make it + adj`), **C. easy** (tính từ dạng nguyên mẫu, thiếu dạng so sánh hơn với \"than\"), **D. ease** (danh từ/động từ).\n- **Mẹo TOEIC:** Khi thấy mẫu `make it + ___ + than ... + to V`, luôn chọn **tính từ so sánh hơn** (easier, faster, better...).",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2023_T07"
+        },
+        {
+          "local_num": 144,
+          "qid": "ETS23_T07_Q144",
+          "part": "Part 6",
+          "stem": "Chọn đáp án thích hợp điền vào chỗ trống [144].",
+          "options": {
+            "A": "The tourists often visit Paris and London.",
+            "B": "There are several ways to change your seat selection.",
+            "C": "Travelers are free to relax and enjoy the adventure.",
+            "D": "Passengers must travel with personal identification."
+          },
+          "context_md": "### Questions 143-146 refer to the following Web page.\n\n> Central Train Service makes it — [143] — than ever to give the gift of travel. Our gift cards are the perfect way to give someone special an unforgettable journey. Traveling by train can provide passengers with a worry-free experience. — [144] —. Enjoy visiting amazing cities and beautiful national parks.\n>\n> Central Train Service gift cards never — [145] —. They can be redeemed online or at any major train station. Cards can be purchased in amounts up to $500. There are no additional — [146] —. The full value of the gift card can be applied to any ticket purchase.",
+          "correct": "C",
+          "answer_text": "Travelers are free to relax and enjoy the adventure.",
+          "dang_cau": "Điền câu (Part 6)",
+          "explanation_md": "- **Dịch nghĩa:** Hành khách có thể thoải mái thư giãn và tận hưởng chuyến phiêu lưu.\n- **Giải thích:** Câu trước nói về việc đi tàu mang lại \"trải nghiệm không lo âu (worry-free experience)\", câu sau kêu gọi \"Hãy tận hưởng việc tham quan các thành phố tuyệt vời...\". Câu **C** nối tiếp trực tiếp ý \"thoải mái thư giãn và tận hưởng\".\n- **Loại trừ:** **A** (nhắc đến Paris và London cụ thể, không ăn nhập với bối cảnh chung), **B** (hướng dẫn đổi chỗ ngồi — lạc đề), **D** (quy định mang giấy tờ tùy thân — mang tính ràng buộc, lệch tông với đoạn quảng cáo trải nghiệm thư giãn).\n- **Mẹo TOEIC:** Chú ý các cặp từ đồng nghĩa/liên kết ý giữa các câu trong Part 6: `worry-free` ↔ `free to relax`, `enjoy` ↔ `Enjoy`.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2023_T07"
+        },
+        {
+          "local_num": 145,
+          "qid": "ETS23_T07_Q145",
+          "part": "Part 6",
+          "stem": "Chọn đáp án thích hợp điền vào chỗ trống [145].",
+          "options": {
+            "A": "expire",
+            "B": "expiring",
+            "C": "expired",
+            "D": "expiration"
+          },
+          "context_md": "### Questions 143-146 refer to the following Web page.\n\n> Central Train Service makes it — [143] — than ever to give the gift of travel. Our gift cards are the perfect way to give someone special an unforgettable journey. Traveling by train can provide passengers with a worry-free experience. — [144] —. Enjoy visiting amazing cities and beautiful national parks.\n>\n> Central Train Service gift cards never — [145] —. They can be redeemed online or at any major train station. Cards can be purchased in amounts up to $500. There are no additional — [146] —. The full value of the gift card can be applied to any ticket purchase.",
+          "correct": "A",
+          "answer_text": "expire",
+          "dang_cau": "Từ loại & Chia động từ (Part 6)",
+          "explanation_md": "- **Dịch nghĩa:** Thẻ quà tặng của Central Train Service không bao giờ hết hạn.\n- **Giải thích:** Chủ ngữ số nhiều \"gift cards\" cần một động từ chính chia ở thì hiện tại đơn (**expire** — hết hạn) để nêu quy định chung của thẻ.\n- **Loại trừ:** **B. expiring** (V-ing, thiếu trợ động từ), **C. expired** (thì quá khứ đơn, sai thì vì đây là chính sách hiện hành), **D. expiration** (danh từ: sự hết hạn).\n- **Mẹo TOEIC:** Trạng từ tần suất **never** thường đi với động từ chia ở thì **hiện tại đơn** khi mô tả tính năng/chính sách sản phẩm.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2023_T07"
+        },
+        {
+          "local_num": 146,
+          "qid": "ETS23_T07_Q146",
+          "part": "Part 6",
+          "stem": "Chọn đáp án thích hợp điền vào chỗ trống [146].",
+          "options": {
+            "A": "comments",
+            "B": "instructions",
+            "C": "dates",
+            "D": "fees"
+          },
+          "context_md": "### Questions 143-146 refer to the following Web page.\n\n> Central Train Service makes it — [143] — than ever to give the gift of travel. Our gift cards are the perfect way to give someone special an unforgettable journey. Traveling by train can provide passengers with a worry-free experience. — [144] —. Enjoy visiting amazing cities and beautiful national parks.\n>\n> Central Train Service gift cards never — [145] —. They can be redeemed online or at any major train station. Cards can be purchased in amounts up to $500. There are no additional — [146] —. The full value of the gift card can be applied to any ticket purchase.",
+          "correct": "D",
+          "answer_text": "fees",
+          "dang_cau": "Từ vựng (Danh từ) (Part 6)",
+          "explanation_md": "- **Dịch nghĩa:** Không có bất kỳ khoản phụ phí nào thêm.\n- **Giải thích:** Câu liền sau khẳng định \"Toàn bộ giá trị của thẻ quà tặng có thể được áp dụng cho bất kỳ lần mua vé nào\", chứng tỏ người dùng không mất thêm khoản phí (**fees**) nào.\n- **Loại trừ:** **A. comments** (bình luận), **B. instructions** (hướng dẫn), **C. dates** (ngày tháng) đều không khớp với ý \"toàn bộ giá trị thẻ được giữ nguyên\".\n- **Mẹo TOEIC:** Cụm cố định thường gặp trong quảng cáo dịch vụ/thẻ thanh toán: **no additional fees / no extra charges** (không thu thêm phí).",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2023_T07"
+        }
+      ]
+    },
+    {
+      "title": "Part 7 — Reading Comprehension (Đọc hiểu) (Câu 147–200)",
+      "part_hint": "Part 7",
+      "questions": [
+        {
+          "local_num": 161,
+          "qid": "ETS23_T07_Q161",
+          "part": "Part 7",
+          "stem": "What will a Club Freshen-Up subscriber receive every month?",
+          "options": {
+            "A": "Vegetarian cooking ingredients",
+            "B": "Fitness training equipment",
+            "C": "Household cleaning supplies",
+            "D": "Personal care merchandise"
+          },
+          "context_md": "### Questions 161–164 refer to the following e-mail.\n\n***E-mail***\n\n| | |\n| :--- | :--- |\n| **To:** | Kristen Coetzee \\<kcoetzee@rhyta.co.za\\> |\n| **From:** | Anita Ngubane \\<angubane@clubfreshenup.co.za\\> |\n| **Subject:** | Welcome to Club Freshen-Up |\n| **Date:** | 12 January |\n\nDear Ms. Coetzee,\n\nThank you for joining Club Freshen-Up. We are delighted to be a part of your continuing journey to well-being for the next twelve months.\n\nYour membership in Club Freshen-Up entitles you to a monthly delivery of six essential health-care and beauty products. Each shipment will contain a variety of individually packaged items in attractive and reusable containers. Accompanying every shipment will be an itemised receipt listing product numbers. Please refer to these numbers when contacting us with questions about a product.\n\nEverything from vitamins to lotions to cosmetics will be chosen just for you based on the eight answers you provided in the personal-preferences questionnaire. Every item you receive is guaranteed for one full year from the date of shipment. If you wish to return an item, simply send us the unused portion along with a short note describing the reason for your dissatisfaction. Upon receipt, we will send you an alternative of equal value.\n\nSincerely,\n\nAnita Ngubane\nMember Services Specialist, Club Freshen-Up",
+          "correct": "D",
+          "answer_text": "Personal care merchandise",
+          "dang_cau": "Câu hỏi chi tiết (Detail)",
+          "explanation_md": "- **Dịch nghĩa:** Người đăng ký gói Club Freshen-Up sẽ nhận được gì hằng tháng? (A) Nguyên liệu nấu ăn chay / (B) Thiết bị tập thể dục / (C) Dụng cụ vệ sinh gia đình / (D) Hàng hóa chăm sóc cá nhân.\n- **Giải thích:** Đoạn 2 nêu rõ quyền lợi thành viên gồm giao hàng hằng tháng sáu sản phẩm chăm sóc sức khỏe và làm đẹp thiết yếu (\"a monthly delivery of six essential health-care and beauty products\"), đoạn 3 liệt kê từ vitamin, kem dưỡng đến mỹ phẩm — đồng nghĩa với \"Personal care merchandise\".\n- **Loại trừ:** (A), (B) và (C) không được nhắc tới trong e-mail.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2023_T07"
+        },
+        {
+          "local_num": 162,
+          "qid": "ETS23_T07_Q162",
+          "part": "Part 7",
+          "stem": "What does Club Freshen-Up offer its customers?",
+          "options": {
+            "A": "Monthly consultations",
+            "B": "Free shipping",
+            "C": "A product guarantee",
+            "D": "A print catalog"
+          },
+          "context_md": "### Questions 161–164 refer to the following e-mail.\n\n***E-mail***\n\n| | |\n| :--- | :--- |\n| **To:** | Kristen Coetzee \\<kcoetzee@rhyta.co.za\\> |\n| **From:** | Anita Ngubane \\<angubane@clubfreshenup.co.za\\> |\n| **Subject:** | Welcome to Club Freshen-Up |\n| **Date:** | 12 January |\n\nDear Ms. Coetzee,\n\nThank you for joining Club Freshen-Up. We are delighted to be a part of your continuing journey to well-being for the next twelve months.\n\nYour membership in Club Freshen-Up entitles you to a monthly delivery of six essential health-care and beauty products. Each shipment will contain a variety of individually packaged items in attractive and reusable containers. Accompanying every shipment will be an itemised receipt listing product numbers. Please refer to these numbers when contacting us with questions about a product.\n\nEverything from vitamins to lotions to cosmetics will be chosen just for you based on the eight answers you provided in the personal-preferences questionnaire. Every item you receive is guaranteed for one full year from the date of shipment. If you wish to return an item, simply send us the unused portion along with a short note describing the reason for your dissatisfaction. Upon receipt, we will send you an alternative of equal value.\n\nSincerely,\n\nAnita Ngubane\nMember Services Specialist, Club Freshen-Up",
+          "correct": "C",
+          "answer_text": "A product guarantee",
+          "dang_cau": "Câu hỏi chi tiết (Detail)",
+          "explanation_md": "- **Dịch nghĩa:** Club Freshen-Up cung cấp điều gì cho khách hàng của mình? (A) Tư vấn hằng tháng / (B) Giao hàng miễn phí / (C) Bảo hành sản phẩm / (D) Ca-ta-lô bản in.\n- **Giải thích:** Đoạn 3 viết: \"Every item you receive is guaranteed for one full year from the date of shipment\" (Mọi mặt hàng bạn nhận đều được bảo hành trọn một năm kể từ ngày giao hàng).\n- **Loại trừ:** (A) không có dịch vụ tư vấn hằng tháng, (B) không nhắc miễn phí vận chuyển, (D) không đề cập ca-ta-lô giấy.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2023_T07"
+        },
+        {
+          "local_num": 163,
+          "qid": "ETS23_T07_Q163",
+          "part": "Part 7",
+          "stem": "According to the e-mail, what should accompany every product return?",
+          "options": {
+            "A": "The original shipping material",
+            "B": "A written explanation",
+            "C": "A copy of the receipt",
+            "D": "The preferences questionnaire"
+          },
+          "context_md": "### Questions 161–164 refer to the following e-mail.\n\n***E-mail***\n\n| | |\n| :--- | :--- |\n| **To:** | Kristen Coetzee \\<kcoetzee@rhyta.co.za\\> |\n| **From:** | Anita Ngubane \\<angubane@clubfreshenup.co.za\\> |\n| **Subject:** | Welcome to Club Freshen-Up |\n| **Date:** | 12 January |\n\nDear Ms. Coetzee,\n\nThank you for joining Club Freshen-Up. We are delighted to be a part of your continuing journey to well-being for the next twelve months.\n\nYour membership in Club Freshen-Up entitles you to a monthly delivery of six essential health-care and beauty products. Each shipment will contain a variety of individually packaged items in attractive and reusable containers. Accompanying every shipment will be an itemised receipt listing product numbers. Please refer to these numbers when contacting us with questions about a product.\n\nEverything from vitamins to lotions to cosmetics will be chosen just for you based on the eight answers you provided in the personal-preferences questionnaire. Every item you receive is guaranteed for one full year from the date of shipment. If you wish to return an item, simply send us the unused portion along with a short note describing the reason for your dissatisfaction. Upon receipt, we will send you an alternative of equal value.\n\nSincerely,\n\nAnita Ngubane\nMember Services Specialist, Club Freshen-Up",
+          "correct": "B",
+          "answer_text": "A written explanation",
+          "dang_cau": "Câu hỏi chi tiết (Detail)",
+          "explanation_md": "- **Dịch nghĩa:** Theo e-mail, thứ gì cần gửi kèm theo mỗi lần trả hàng? (A) Vật liệu đóng gói ban đầu / (B) Một lời giải thích bằng văn bản / (C) Một bản sao hóa đơn / (D) Bảng câu hỏi sở thích.\n- **Giải thích:** Đoạn 3 hướng dẫn: \"send us the unused portion along with a short note describing the reason for your dissatisfaction\" (gửi lại phần chưa dùng kèm một ghi chú ngắn mô tả lý do không hài lòng). \"A short note describing the reason\" khớp với (B) \"A written explanation\".\n- **Loại trừ:** (A) chỉ nhắc hộp đựng tái sử dụng trong lúc giao hàng chứ không bắt gửi kèm khi trả hàng; (C) hóa đơn có mã sản phẩm dùng khi liên hệ hỏi đáp; (D) bảng câu hỏi đã điền trước đó để chọn sản phẩm.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2023_T07"
+        },
+        {
+          "local_num": 164,
+          "qid": "ETS23_T07_Q164",
+          "part": "Part 7",
+          "stem": "What will Club Freshen-Up do when it receives a product return?",
+          "options": {
+            "A": "Provide the customer with a discount on a future membership fee",
+            "B": "Refund the purchase price",
+            "C": "Replace the item with another product",
+            "D": "Increase the number of products included in a future shipment"
+          },
+          "context_md": "### Questions 161–164 refer to the following e-mail.\n\n***E-mail***\n\n| | |\n| :--- | :--- |\n| **To:** | Kristen Coetzee \\<kcoetzee@rhyta.co.za\\> |\n| **From:** | Anita Ngubane \\<angubane@clubfreshenup.co.za\\> |\n| **Subject:** | Welcome to Club Freshen-Up |\n| **Date:** | 12 January |\n\nDear Ms. Coetzee,\n\nThank you for joining Club Freshen-Up. We are delighted to be a part of your continuing journey to well-being for the next twelve months.\n\nYour membership in Club Freshen-Up entitles you to a monthly delivery of six essential health-care and beauty products. Each shipment will contain a variety of individually packaged items in attractive and reusable containers. Accompanying every shipment will be an itemised receipt listing product numbers. Please refer to these numbers when contacting us with questions about a product.\n\nEverything from vitamins to lotions to cosmetics will be chosen just for you based on the eight answers you provided in the personal-preferences questionnaire. Every item you receive is guaranteed for one full year from the date of shipment. If you wish to return an item, simply send us the unused portion along with a short note describing the reason for your dissatisfaction. Upon receipt, we will send you an alternative of equal value.\n\nSincerely,\n\nAnita Ngubane\nMember Services Specialist, Club Freshen-Up",
+          "correct": "C",
+          "answer_text": "Replace the item with another product",
+          "dang_cau": "Câu hỏi chi tiết (Detail)",
+          "explanation_md": "- **Dịch nghĩa:** Club Freshen-Up sẽ làm gì khi nhận được sản phẩm trả lại? (A) Giảm giá phí thành viên kỳ tới cho khách / (B) Hoàn lại tiền mua hàng / (C) Thay thế món hàng bằng một sản phẩm khác / (D) Tăng số lượng sản phẩm trong đợt giao sau.\n- **Giải thích:** Câu cuối đoạn 3 cho biết: \"Upon receipt, we will send you an alternative of equal value\" (Sau khi nhận được, chúng tôi sẽ gửi cho bạn một sản phẩm thay thế có giá trị tương đương).\n- **Loại trừ:** (A) không giảm phí hội viên, (B) không hoàn tiền, (D) không tăng số lượng sản phẩm của lô sau.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2023_T07"
+        },
+        {
+          "local_num": 165,
+          "qid": "ETS23_T07_Q165",
+          "part": "Part 7",
+          "stem": "What is indicated about Ms. Delgado's work?",
+          "options": {
+            "A": "It has increased public awareness of her company.",
+            "B": "It involves evaluating contributions made by employees.",
+            "C": "It includes collecting feedback from consumer surveys.",
+            "D": "It was instrumental in launching a new award."
+          },
+          "context_md": "### Questions 165–167 refer to the following letter.\n\n9 September\n\nSoraya Delgado\nCarrer de Bergara, 2, 08139\nSant Cugat del Valles\nBarcelona, Spain\n\nDear Ms. Delgado,\n\nI am writing to notify you that the board of directors has selected you to receive the Ondae Award for Leadership for the Mediterranean region. Your contributions to Allegrino Travel Agency helped place our company on the radar this year. Due to your relentless work, your direction of the \"Find a New Way\" marketing initiative, and your strategic development and placement of advertising, our travel agency is now one of the most recognized brands in Europe.\n\nThe award ceremony will be held at the next shareholders' meeting of Allegrino Travel Agency in Copenhagen on 19 November. I would like to ask you to consider being a featured speaker at the meeting in addition to accepting your award. I believe your insights into boosting market share and finding new ways to reframe our services would be incredibly valuable for shareholders and other employees to hear. Of course, all the expenses associated with your travel to Copenhagen would be covered by the company. Please let me know whether you will be available to accept your award and speak about your recent initiatives.\n\nSincerely,\n\nNoor Darwish\nNoor Darwish, CEO\nAllegrino Travel Agency",
+          "correct": "A",
+          "answer_text": "It has increased public awareness of her company.",
+          "dang_cau": "Câu hỏi suy luận (Inference)",
+          "explanation_md": "- **Dịch nghĩa:** Điều gì được chỉ ra về công việc của cô Delgado? (A) Nó đã nâng cao nhận diện của công chúng về công ty cô ấy. / (B) Nó bao gồm việc đánh giá đóng góp của nhân viên. / (C) Nó gồm việc thu thập phản hồi từ khảo sát người tiêu dùng. / (D) Nó đóng vai trò then chốt trong việc ra mắt một giải thưởng mới.\n- **Giải thích:** Đoạn 1 viết: \"Your contributions to Allegrino Travel Agency helped place our company on the radar this year... our travel agency is now one of the most recognized brands in Europe\" (Đóng góp của cô giúp công ty được chú ý trong năm nay và trở thành một trong những thương hiệu được nhận diện cao nhất ở châu Âu).\n- **Loại trừ:** (B) và (C) không có trong thư; (D) cô ấy được chọn nhận giải thưởng Ondae sẵn có chứ không phải người lập giải.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2023_T07"
+        },
+        {
+          "local_num": 166,
+          "qid": "ETS23_T07_Q166",
+          "part": "Part 7",
+          "stem": "What is Ms. Delgado asked to do?",
+          "options": {
+            "A": "Share her travel arrangements",
+            "B": "Present an award to a colleague",
+            "C": "Consider becoming a shareholder",
+            "D": "Give a speech at a company meeting"
+          },
+          "context_md": "### Questions 165–167 refer to the following letter.\n\n9 September\n\nSoraya Delgado\nCarrer de Bergara, 2, 08139\nSant Cugat del Valles\nBarcelona, Spain\n\nDear Ms. Delgado,\n\nI am writing to notify you that the board of directors has selected you to receive the Ondae Award for Leadership for the Mediterranean region. Your contributions to Allegrino Travel Agency helped place our company on the radar this year. Due to your relentless work, your direction of the \"Find a New Way\" marketing initiative, and your strategic development and placement of advertising, our travel agency is now one of the most recognized brands in Europe.\n\nThe award ceremony will be held at the next shareholders' meeting of Allegrino Travel Agency in Copenhagen on 19 November. I would like to ask you to consider being a featured speaker at the meeting in addition to accepting your award. I believe your insights into boosting market share and finding new ways to reframe our services would be incredibly valuable for shareholders and other employees to hear. Of course, all the expenses associated with your travel to Copenhagen would be covered by the company. Please let me know whether you will be available to accept your award and speak about your recent initiatives.\n\nSincerely,\n\nNoor Darwish\nNoor Darwish, CEO\nAllegrino Travel Agency",
+          "correct": "D",
+          "answer_text": "Give a speech at a company meeting",
+          "dang_cau": "Câu hỏi chi tiết (Detail)",
+          "explanation_md": "- **Dịch nghĩa:** Cô Delgado được đề nghị làm gì? (A) Chia sẻ lịch trình đi lại của cô / (B) Trao giải thưởng cho một đồng nghiệp / (C) Cân nhắc trở thành cổ đông / (D) Phát biểu tại một cuộc họp của công ty.\n- **Giải thích:** Đoạn 2 đề cập: \"I would like to ask you to consider being a featured speaker at the meeting in addition to accepting your award\" (Tôi muốn mời cô cân nhắc làm diễn giả chính tại cuộc họp ngoài việc nhận giải).\n- **Loại trừ:** (A) công ty chi trả chi phí đi lại chứ không yêu cầu cô chia sẻ lịch trình; (B) cô là người nhận giải; (C) không mời cô làm cổ đông.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2023_T07"
+        },
+        {
+          "local_num": 167,
+          "qid": "ETS23_T07_Q167",
+          "part": "Part 7",
+          "stem": "The word \"covered\" in paragraph 2, line 7, is closest in meaning to",
+          "options": {
+            "A": "paid",
+            "B": "hidden",
+            "C": "insured",
+            "D": "guarded"
+          },
+          "context_md": "### Questions 165–167 refer to the following letter.\n\n9 September\n\nSoraya Delgado\nCarrer de Bergara, 2, 08139\nSant Cugat del Valles\nBarcelona, Spain\n\nDear Ms. Delgado,\n\nI am writing to notify you that the board of directors has selected you to receive the Ondae Award for Leadership for the Mediterranean region. Your contributions to Allegrino Travel Agency helped place our company on the radar this year. Due to your relentless work, your direction of the \"Find a New Way\" marketing initiative, and your strategic development and placement of advertising, our travel agency is now one of the most recognized brands in Europe.\n\nThe award ceremony will be held at the next shareholders' meeting of Allegrino Travel Agency in Copenhagen on 19 November. I would like to ask you to consider being a featured speaker at the meeting in addition to accepting your award. I believe your insights into boosting market share and finding new ways to reframe our services would be incredibly valuable for shareholders and other employees to hear. Of course, all the expenses associated with your travel to Copenhagen would be covered by the company. Please let me know whether you will be available to accept your award and speak about your recent initiatives.\n\nSincerely,\n\nNoor Darwish\nNoor Darwish, CEO\nAllegrino Travel Agency",
+          "correct": "A",
+          "answer_text": "paid",
+          "dang_cau": "Câu hỏi từ vựng (Vocabulary in Context)",
+          "explanation_md": "- **Dịch nghĩa:** Từ \"covered\" ở đoạn 2, dòng 7 gần nghĩa nhất với từ nào? (A) được chi trả / (B) được che giấu / (C) được bảo hiểm / (D) được bảo vệ.\n- **Giải thích:** Trong câu \"all the expenses associated with your travel to Copenhagen would be covered by the company\", động từ \"covered\" đi với \"expenses\" mang nghĩa công ty chi trả toàn bộ chi phí, đồng nghĩa với \"paid\".\n- **Loại trừ:** (B) ẩn giấu, (C) mua bảo hiểm, và (D) canh gác/bảo vệ không phù hợp ngữ cảnh thanh toán chi phí đi lại.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2023_T07"
+        },
+        {
+          "local_num": 168,
+          "qid": "ETS23_T07_Q168",
+          "part": "Part 7",
+          "stem": "Why did Mr. Benedict contact Mr. Clayton?",
+          "options": {
+            "A": "To apply for a job",
+            "B": "To request a service",
+            "C": "To complain about a repair",
+            "D": "To welcome a new neighbor"
+          },
+          "context_md": "### Questions 168–171 refer to the following text-message chain.\n\n**Vincent Benedict (9:45 A.M.)** Hello. I was given your contact information by my neighbor, Ms. Ryan. You did some work in her home yesterday. I was wondering if you would be able to move a power outlet in my house.\n\n**Matt Clayton (9:55 A.M.)** We can help with that. Where is the outlet? By the way, I'm adding my business partner, Denise Bosworth, to this message.\n\n**Vincent Benedict (9:57 A.M.)** It's in my living room, near the floor. I want to have a television screen mounted on my wall, and it will look ugly if there are cords hanging down to the outlet.\n\n**Matt Clayton (10:00 A.M.)** OK. We can do this type of work for you.\n\n**Vincent Benedict (10:02 A.M.)** How much would something like that cost?\n\n**Matt Clayton (10:03 A.M.)** That will probably be between one and two hours of labor. We charge $50 per hour.\n\n**Denise Bosworth (10:05 A.M.)** However, we might find pipes, insulation, or other wiring in the wall once we open it.\n\n**Vincent Benedict (10:08 A.M.)** I understand. Thank you for the information. Are you available to come out and see what needs to be done?\n\n**Matt Clayton (10:12 A.M.)** I will have someone from our office get in touch with you by phone to schedule a visit.",
+          "correct": "B",
+          "answer_text": "To request a service",
+          "dang_cau": "Câu hỏi mục đích (Purpose)",
+          "explanation_md": "- **Dịch nghĩa:** Tại sao ông Benedict lại liên hệ với ông Clayton? (A) Để xin việc / (B) Để yêu cầu một dịch vụ / (C) Để phàn nàn về việc sửa chữa / (D) Để chào mừng người hàng xóm mới.\n- **Giải thích:** Ở tin nhắn đầu tiên lúc 9:45 A.M., ông Benedict hỏi: \"I was wondering if you would be able to move a power outlet in my house\" (Tôi muốn hỏi liệu anh có thể dời một ổ cắm điện trong nhà tôi không), tức là yêu cầu dịch vụ.\n- **Loại trừ:** (A), (C) và (D) đều sai ngữ cảnh cuộc trò chuyện.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2023_T07"
+        },
+        {
+          "local_num": 169,
+          "qid": "ETS23_T07_Q169",
+          "part": "Part 7",
+          "stem": "What most likely is Mr. Clayton's job?",
+          "options": {
+            "A": "Electrician",
+            "B": "Inspector",
+            "C": "Plumber",
+            "D": "Salesperson"
+          },
+          "context_md": "### Questions 168–171 refer to the following text-message chain.\n\n**Vincent Benedict (9:45 A.M.)** Hello. I was given your contact information by my neighbor, Ms. Ryan. You did some work in her home yesterday. I was wondering if you would be able to move a power outlet in my house.\n\n**Matt Clayton (9:55 A.M.)** We can help with that. Where is the outlet? By the way, I'm adding my business partner, Denise Bosworth, to this message.\n\n**Vincent Benedict (9:57 A.M.)** It's in my living room, near the floor. I want to have a television screen mounted on my wall, and it will look ugly if there are cords hanging down to the outlet.\n\n**Matt Clayton (10:00 A.M.)** OK. We can do this type of work for you.\n\n**Vincent Benedict (10:02 A.M.)** How much would something like that cost?\n\n**Matt Clayton (10:03 A.M.)** That will probably be between one and two hours of labor. We charge $50 per hour.\n\n**Denise Bosworth (10:05 A.M.)** However, we might find pipes, insulation, or other wiring in the wall once we open it.\n\n**Vincent Benedict (10:08 A.M.)** I understand. Thank you for the information. Are you available to come out and see what needs to be done?\n\n**Matt Clayton (10:12 A.M.)** I will have someone from our office get in touch with you by phone to schedule a visit.",
+          "correct": "A",
+          "answer_text": "Electrician",
+          "dang_cau": "Câu hỏi suy luận (Inference)",
+          "explanation_md": "- **Dịch nghĩa:** Nghề nghiệp của ông Clayton nhiều khả năng nhất là gì? (A) Thợ điện / (B) Thanh tra viên / (C) Thợ sửa ống nước / (D) Nhân viên bán hàng.\n- **Giải thích:** Ông Benedict nhờ dời ổ cắm điện (\"move a power outlet\") và đối tác Denise Bosworth nhắc đến khả năng gặp đường dây điện trong tường (\"other wiring in the wall\"), cho thấy ông Clayton là thợ điện.\n- **Loại trừ:** (B), (C) và (D) không phù hợp với công việc dời ổ cắm điện.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2023_T07"
+        },
+        {
+          "local_num": 170,
+          "qid": "ETS23_T07_Q170",
+          "part": "Part 7",
+          "stem": "At 10:08 A.M., what does Mr. Benedict most likely mean when he writes, \"I understand\"?",
+          "options": {
+            "A": "He will reschedule a visit.",
+            "B": "He will follow up with Ms. Bosworth.",
+            "C": "He knows that the final cost may vary from the estimate.",
+            "D": "He knows what materials need to be purchased."
+          },
+          "context_md": "### Questions 168–171 refer to the following text-message chain.\n\n**Vincent Benedict (9:45 A.M.)** Hello. I was given your contact information by my neighbor, Ms. Ryan. You did some work in her home yesterday. I was wondering if you would be able to move a power outlet in my house.\n\n**Matt Clayton (9:55 A.M.)** We can help with that. Where is the outlet? By the way, I'm adding my business partner, Denise Bosworth, to this message.\n\n**Vincent Benedict (9:57 A.M.)** It's in my living room, near the floor. I want to have a television screen mounted on my wall, and it will look ugly if there are cords hanging down to the outlet.\n\n**Matt Clayton (10:00 A.M.)** OK. We can do this type of work for you.\n\n**Vincent Benedict (10:02 A.M.)** How much would something like that cost?\n\n**Matt Clayton (10:03 A.M.)** That will probably be between one and two hours of labor. We charge $50 per hour.\n\n**Denise Bosworth (10:05 A.M.)** However, we might find pipes, insulation, or other wiring in the wall once we open it.\n\n**Vincent Benedict (10:08 A.M.)** I understand. Thank you for the information. Are you available to come out and see what needs to be done?\n\n**Matt Clayton (10:12 A.M.)** I will have someone from our office get in touch with you by phone to schedule a visit.",
+          "correct": "C",
+          "answer_text": "He knows that the final cost may vary from the estimate.",
+          "dang_cau": "Câu hỏi ý định tác giả (Writer's Intent)",
+          "explanation_md": "- **Dịch nghĩa:** Lúc 10:08 A.M., ông Benedict nhiều khả năng có ý gì khi viết \"I understand\"? (A) Ông ấy sẽ dời lại lịch ghé thăm. / (B) Ông ấy sẽ liên hệ lại với cô Bosworth. / (C) Ông ấy biết rằng chi phí cuối cùng có thể khác với ước tính. / (D) Ông ấy biết cần phải mua vật tư gì.\n- **Giải thích:** Lúc 10:03 A.M., ông Clayton ước tính tốn 1–2 giờ công ($50/giờ), nhưng lúc 10:05 A.M. cô Bosworth lưu ý rằng khi mở tường ra có thể gặp ống nước, vật liệu cách nhiệt hoặc dây điện khác. Do đó \"I understand\" của ông Benedict thể hiện ông hiểu chi phí thực tế có thể thay đổi so với mức ước tính ban đầu.\n- **Loại trừ:** (A) ông ấy đang hỏi để hẹn người tới xem chứ chưa dời lịch; (B) cô Bosworth đã ở sẵn trong nhóm chat; (D) không hề bàn về vật tư cần mua.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2023_T07"
+        },
+        {
+          "local_num": 171,
+          "qid": "ETS23_T07_Q171",
+          "part": "Part 7",
+          "stem": "What should Mr. Benedict expect next?",
+          "options": {
+            "A": "Delivery of a television",
+            "B": "Removal of some wires",
+            "C": "A call from Mr. Clayton's office",
+            "D": "An invoice for completed work"
+          },
+          "context_md": "### Questions 168–171 refer to the following text-message chain.\n\n**Vincent Benedict (9:45 A.M.)** Hello. I was given your contact information by my neighbor, Ms. Ryan. You did some work in her home yesterday. I was wondering if you would be able to move a power outlet in my house.\n\n**Matt Clayton (9:55 A.M.)** We can help with that. Where is the outlet? By the way, I'm adding my business partner, Denise Bosworth, to this message.\n\n**Vincent Benedict (9:57 A.M.)** It's in my living room, near the floor. I want to have a television screen mounted on my wall, and it will look ugly if there are cords hanging down to the outlet.\n\n**Matt Clayton (10:00 A.M.)** OK. We can do this type of work for you.\n\n**Vincent Benedict (10:02 A.M.)** How much would something like that cost?\n\n**Matt Clayton (10:03 A.M.)** That will probably be between one and two hours of labor. We charge $50 per hour.\n\n**Denise Bosworth (10:05 A.M.)** However, we might find pipes, insulation, or other wiring in the wall once we open it.\n\n**Vincent Benedict (10:08 A.M.)** I understand. Thank you for the information. Are you available to come out and see what needs to be done?\n\n**Matt Clayton (10:12 A.M.)** I will have someone from our office get in touch with you by phone to schedule a visit.",
+          "correct": "C",
+          "answer_text": "A call from Mr. Clayton's office",
+          "dang_cau": "Câu hỏi chi tiết (Detail)",
+          "explanation_md": "- **Dịch nghĩa:** Ông Benedict nên mong đợi điều gì tiếp theo? (A) Giao một chiếc tivi / (B) Tháo dỡ một số dây điện / (C) Một cuộc gọi từ văn phòng ông Clayton / (D) Hóa đơn cho công việc đã hoàn thành.\n- **Giải thích:** Tin nhắn cuối lúc 10:12 A.M. của ông Clayton nói rõ: \"I will have someone from our office get in touch with you by phone to schedule a visit\" (Tôi sẽ bảo người ở văn phòng gọi điện liên hệ với ông để sắp xếp lịch đến kiểm tra).\n- **Loại trừ:** (A), (B) và (D) không phải việc sẽ diễn ra ngay tiếp theo theo lời hẹn.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2023_T07"
+        },
+        {
+          "local_num": 172,
+          "qid": "ETS23_T07_Q172",
+          "part": "Part 7",
+          "stem": "What is one purpose of the e-mail?",
+          "options": {
+            "A": "To request a job transfer",
+            "B": "To describe some pharmaceutical products",
+            "C": "To ask for help with a new project",
+            "D": "To announce a decision to colleagues"
+          },
+          "context_md": "### Questions 172–175 refer to the following e-mail.\n\n| | |\n| :--- | :--- |\n| **From:** | Sita J. Kumar |\n| **To:** | Homestead Natural Pharmaceuticals Staff |\n| **Subject:** | News |\n| **Date:** | October 10 |\n\n— [1] —. Thank you all for the wonderful fifteen years I have spent with Homestead Natural Pharmaceuticals. I am especially grateful for all the coworkers and mentors I have worked with over the years. Moreover, for those who worked on the projects that I directed, your commitment to developing safe, effective medicines has always been appreciated. — [2] —.\n\nI will be returning to India to be near my extended family. — [3] —. However, I am not leaving the field. I will be taking a job with Aithal Research, where I will continue the work of making natural pharmaceuticals. — [4] —.\n\nI wish you all the best. Keep up the great work!\n\nSincerely,\n\nSita Kumar",
+          "correct": "D",
+          "answer_text": "To announce a decision to colleagues",
+          "dang_cau": "Câu hỏi mục đích (Purpose)",
+          "explanation_md": "- **Dịch nghĩa:** Một mục đích của e-mail này là gì? (A) Để xin chuyển công tác / (B) Để mô tả một số sản phẩm dược phẩm / (C) Để nhờ giúp đỡ với một dự án mới / (D) Để thông báo một quyết định cho các đồng nghiệp.\n- **Giải thích:** Cô Kumar gửi e-mail cho toàn thể nhân viên Homestead Natural Pharmaceuticals để cảm ơn sau 15 năm làm việc và thông báo quyết định trở về Ấn Độ nhận công việc mới tại Aithal Research.\n- **Loại trừ:** (A) cô ấy chuyển sang công ty khác chứ không xin thuyên chuyển nội bộ; (B) và (C) không có trong e-mail.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2023_T07"
+        },
+        {
+          "local_num": 173,
+          "qid": "ETS23_T07_Q173",
+          "part": "Part 7",
+          "stem": "What most likely is Ms. Kumar's position at Homestead Natural Pharmaceuticals?",
+          "options": {
+            "A": "Accountant",
+            "B": "Project manager",
+            "C": "Chief executive officer",
+            "D": "Administrative assistant"
+          },
+          "context_md": "### Questions 172–175 refer to the following e-mail.\n\n| | |\n| :--- | :--- |\n| **From:** | Sita J. Kumar |\n| **To:** | Homestead Natural Pharmaceuticals Staff |\n| **Subject:** | News |\n| **Date:** | October 10 |\n\n— [1] —. Thank you all for the wonderful fifteen years I have spent with Homestead Natural Pharmaceuticals. I am especially grateful for all the coworkers and mentors I have worked with over the years. Moreover, for those who worked on the projects that I directed, your commitment to developing safe, effective medicines has always been appreciated. — [2] —.\n\nI will be returning to India to be near my extended family. — [3] —. However, I am not leaving the field. I will be taking a job with Aithal Research, where I will continue the work of making natural pharmaceuticals. — [4] —.\n\nI wish you all the best. Keep up the great work!\n\nSincerely,\n\nSita Kumar",
+          "correct": "B",
+          "answer_text": "Project manager",
+          "dang_cau": "Câu hỏi suy luận (Inference)",
+          "explanation_md": "- **Dịch nghĩa:** Chức vụ của cô Kumar tại Homestead Natural Pharmaceuticals nhiều khả năng nhất là gì? (A) Kế toán / (B) Quản lý dự án / (C) Giám đốc điều hành / (D) Trợ lý hành chính.\n- **Giải thích:** Ở đoạn 1, cô viết: \"for those who worked on the projects that I directed\" (đối với những người đã làm việc trong các dự án mà tôi chỉ đạo/quản lý), suy ra cô là người quản lý dự án (Project manager).\n- **Loại trừ:** (A) và (D) không phù hợp với việc trực tiếp chỉ đạo các dự án bào chế thuốc; (C) không có thông tin cho thấy cô là CEO (cô còn nhắc đến các người cố vấn \"mentors\").",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2023_T07"
+        },
+        {
+          "local_num": 174,
+          "qid": "ETS23_T07_Q174",
+          "part": "Part 7",
+          "stem": "What is indicated about Ms. Kumar?",
+          "options": {
+            "A": "She is retiring from work.",
+            "B": "She has started her own company.",
+            "C": "She is relocating to be closer to her relatives.",
+            "D": "She completed an internship at Aithal Research."
+          },
+          "context_md": "### Questions 172–175 refer to the following e-mail.\n\n| | |\n| :--- | :--- |\n| **From:** | Sita J. Kumar |\n| **To:** | Homestead Natural Pharmaceuticals Staff |\n| **Subject:** | News |\n| **Date:** | October 10 |\n\n— [1] —. Thank you all for the wonderful fifteen years I have spent with Homestead Natural Pharmaceuticals. I am especially grateful for all the coworkers and mentors I have worked with over the years. Moreover, for those who worked on the projects that I directed, your commitment to developing safe, effective medicines has always been appreciated. — [2] —.\n\nI will be returning to India to be near my extended family. — [3] —. However, I am not leaving the field. I will be taking a job with Aithal Research, where I will continue the work of making natural pharmaceuticals. — [4] —.\n\nI wish you all the best. Keep up the great work!\n\nSincerely,\n\nSita Kumar",
+          "correct": "C",
+          "answer_text": "She is relocating to be closer to her relatives.",
+          "dang_cau": "Câu hỏi chi tiết (Detail)",
+          "explanation_md": "- **Dịch nghĩa:** Điều gì được chỉ ra về cô Kumar? (A) Cô ấy sắp nghỉ hưu. / (B) Cô ấy đã mở công ty riêng. / (C) Cô ấy đang chuyển chỗ ở để gần họ hàng hơn. / (D) Cô ấy từng hoàn thành kỳ thực tập tại Aithal Research.\n- **Giải thích:** Câu đầu đoạn 2 viết: \"I will be returning to India to be near my extended family\" (Tôi sẽ trở về Ấn Độ để ở gần đại gia đình), khớp với \"relocating to be closer to her relatives\".\n- **Loại trừ:** (A) cô ấy vẫn làm việc ở chỗ mới; (B) cô ấy nhận việc tại Aithal Research chứ không tự lập công ty; (D) cô ấy sắp nhận việc chính thức chứ không phải từng thực tập tại đó.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2023_T07"
+        },
+        {
+          "local_num": 175,
+          "qid": "ETS23_T07_Q175",
+          "part": "Part 7",
+          "stem": "In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong?\n\n\"I am proud that, together, we have made positive advances in our industry.\"",
+          "options": {
+            "A": "[1]",
+            "B": "[2]",
+            "C": "[3]",
+            "D": "[4]"
+          },
+          "context_md": "### Questions 172–175 refer to the following e-mail.\n\n| | |\n| :--- | :--- |\n| **From:** | Sita J. Kumar |\n| **To:** | Homestead Natural Pharmaceuticals Staff |\n| **Subject:** | News |\n| **Date:** | October 10 |\n\n— [1] —. Thank you all for the wonderful fifteen years I have spent with Homestead Natural Pharmaceuticals. I am especially grateful for all the coworkers and mentors I have worked with over the years. Moreover, for those who worked on the projects that I directed, your commitment to developing safe, effective medicines has always been appreciated. — [2] —.\n\nI will be returning to India to be near my extended family. — [3] —. However, I am not leaving the field. I will be taking a job with Aithal Research, where I will continue the work of making natural pharmaceuticals. — [4] —.\n\nI wish you all the best. Keep up the great work!\n\nSincerely,\n\nSita Kumar",
+          "correct": "B",
+          "answer_text": "[2]",
+          "dang_cau": "Câu hỏi chèn câu (Text Insertion)",
+          "explanation_md": "- **Dịch nghĩa:** Câu sau đây phù hợp nhất ở vị trí nào trong các chỗ được đánh dấu [1], [2], [3] và [4]? \"Tôi tự hào rằng chúng ta đã cùng nhau tạo ra những bước tiến tích cực trong ngành của mình.\"\n- **Giải thích:** Đoạn 1 bày tỏ lòng biết ơn với đồng nghiệp, người hướng dẫn và đội ngũ phát triển các loại thuốc an toàn, hiệu quả (\"developing safe, effective medicines\"). Chèn câu nói về niềm tự hào khi cùng nhau đạt bước tiến trong ngành tại vị trí [2] sẽ khép lại đoạn tri ân này rất tự nhiên trước khi đoạn 2 chuyển sang kế hoạch rời công ty.\n- **Loại trừ:** [1] nằm trước cả lời cảm ơn 15 năm nên thiếu mạch nối; [3] đứng giữa việc về Ấn Độ và câu \"However, I am not leaving the field\"; [4] đứng ngay sau câu giới thiệu công ty mới Aithal Research nên không hợp với chữ \"together, we\".",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2023_T07"
+        },
+        {
+          "local_num": 176,
+          "qid": "ETS23_T07_Q176",
+          "part": "Part 7",
+          "stem": "What is the focus of Ms. Chien's book?",
+          "options": {
+            "A": "How to properly train chefs",
+            "B": "How to develop recipes",
+            "C": "How to manage a restaurant",
+            "D": "How to write an engaging story"
+          },
+          "context_md": "### Questions 176-180 refer to the following review and e-mail.\n\n### Text 1: Review\n\n**In the Kitchen**\n*Reviewed by Peter Gottlieb*\n\nQi Chien understands how restaurants work. Her new book, *In the Kitchen: How to Thrive in the Restaurant Business*, expertly advises restaurant managers on handling challenges in the industry, from creating reasonable schedules for chefs to appeasing picky diners. Throughout the book, Chien offers concise, practical suggestions with easy-to-understand concepts. Overall, the book offers a colorful snapshot of the various tasks involved in the day-to-day operations of a restaurant.\n\nChien's book is unique among other industry guides in that she interviewed restaurant owners, managers, and customers as part of her research. She even spoke to journalists who write restaurant reviews to get a good sense of what they most prize in a dining experience. My only criticism is that the book should have also included the perspective of chefs, especially since their role is crucial to a restaurant's success. This caveat aside, *In the Kitchen* is an insightful and instructive read.\n\n### Text 2: E-mail\n\n**To:** editor@lakecountyherald.com\n**From:** qichien@rapidonline.com\n**Date:** August 5\n**Subject:** *In the Kitchen*\n\nTo the Editor:\n\nI was delighted to read Peter Gottlieb's review of my latest book, *In the Kitchen*, in your newspaper. I have appreciated his thoughtful comments about my works over the years, even if they are sometimes negative. In this case, I was especially glad that he liked the chapter about restaurant reviewers, since initially I had been reluctant to interview journalists for the book. It is true that I could have included a greater variety of insights, but unfortunately the people whose views he most wanted to hear were just too busy to speak with me before the publishing deadline. Perhaps this is something I can address in an updated edition of the book.\n\nQi Chien",
+          "correct": "C",
+          "answer_text": "How to manage a restaurant",
+          "dang_cau": "Tìm thông tin chi tiết (chủ đề chính)",
+          "explanation_md": "- **Dịch nghĩa:** Trọng tâm cuốn sách của cô Chien là gì? (A) Cách đào tạo đầu bếp đúng cách; (B) Cách phát triển công thức nấu ăn; (C) Cách quản lý một nhà hàng; (D) Cách viết một câu chuyện lôi cuốn.\n- **Giải thích:** Ở đoạn 1 của bài đánh giá: *\"Her new book, In the Kitchen: How to Thrive in the Restaurant Business, expertly advises restaurant managers on handling challenges in the industry...\"* và *\"Overall, the book offers a colorful snapshot of the various tasks involved in the day-to-day operations of a restaurant.\"* Cuốn sách tập trung tư vấn cho người quản lý nhà hàng cách xử lý thách thức và vận hành nhà hàng hằng ngày.\n- **Loại trừ:** (A) Việc lên lịch cho đầu bếp chỉ là một ví dụ nhỏ, không phải đào tạo đầu bếp; (B) và (D) không được đề cập trong bài.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2023_T07"
+        },
+        {
+          "local_num": 177,
+          "qid": "ETS23_T07_Q177",
+          "part": "Part 7",
+          "stem": "What does Mr. Gottlieb indicate about Ms. Chien's writing?",
+          "options": {
+            "A": "It is informative.",
+            "B": "It is outdated.",
+            "C": "It is imaginative.",
+            "D": "It is well organized."
+          },
+          "context_md": "### Questions 176-180 refer to the following review and e-mail.\n\n### Text 1: Review\n\n**In the Kitchen**\n*Reviewed by Peter Gottlieb*\n\nQi Chien understands how restaurants work. Her new book, *In the Kitchen: How to Thrive in the Restaurant Business*, expertly advises restaurant managers on handling challenges in the industry, from creating reasonable schedules for chefs to appeasing picky diners. Throughout the book, Chien offers concise, practical suggestions with easy-to-understand concepts. Overall, the book offers a colorful snapshot of the various tasks involved in the day-to-day operations of a restaurant.\n\nChien's book is unique among other industry guides in that she interviewed restaurant owners, managers, and customers as part of her research. She even spoke to journalists who write restaurant reviews to get a good sense of what they most prize in a dining experience. My only criticism is that the book should have also included the perspective of chefs, especially since their role is crucial to a restaurant's success. This caveat aside, *In the Kitchen* is an insightful and instructive read.\n\n### Text 2: E-mail\n\n**To:** editor@lakecountyherald.com\n**From:** qichien@rapidonline.com\n**Date:** August 5\n**Subject:** *In the Kitchen*\n\nTo the Editor:\n\nI was delighted to read Peter Gottlieb's review of my latest book, *In the Kitchen*, in your newspaper. I have appreciated his thoughtful comments about my works over the years, even if they are sometimes negative. In this case, I was especially glad that he liked the chapter about restaurant reviewers, since initially I had been reluctant to interview journalists for the book. It is true that I could have included a greater variety of insights, but unfortunately the people whose views he most wanted to hear were just too busy to speak with me before the publishing deadline. Perhaps this is something I can address in an updated edition of the book.\n\nQi Chien",
+          "correct": "A",
+          "answer_text": "It is informative.",
+          "dang_cau": "Diễn giải ý (paraphrase) / Đọc hiểu chi tiết",
+          "explanation_md": "- **Dịch nghĩa:** Ông Gottlieb cho biết điều gì về văn phong/tác phẩm của cô Chien? (A) Nó giàu thông tin/bổ ích; (B) Nó lỗi thời; (C) Nó giàu trí tưởng tượng; (D) Nó được tổ chức tốt.\n- **Giải thích:** Câu cuối đoạn 2 của bài đánh giá viết: *\"This caveat aside, In the Kitchen is an insightful and instructive read.\"* (\"insightful and instructive\" = sâu sắc và mang tính hướng dẫn/bổ ích, đồng nghĩa với \"informative\").\n- **Loại trừ:** (B) \"outdated\" (lỗi thời), (C) \"imaginative\" (giàu trí tưởng tượng) và (D) \"well organized\" (bố cục chặt chẽ) đều không được nhắc tới trong bài đánh giá.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2023_T07"
+        },
+        {
+          "local_num": 178,
+          "qid": "ETS23_T07_Q178",
+          "part": "Part 7",
+          "stem": "In the review, the word \"sense\" in paragraph 2, line 3, is closest in meaning to",
+          "options": {
+            "A": "intelligence",
+            "B": "idea",
+            "C": "chance",
+            "D": "direction"
+          },
+          "context_md": "### Questions 176-180 refer to the following review and e-mail.\n\n### Text 1: Review\n\n**In the Kitchen**\n*Reviewed by Peter Gottlieb*\n\nQi Chien understands how restaurants work. Her new book, *In the Kitchen: How to Thrive in the Restaurant Business*, expertly advises restaurant managers on handling challenges in the industry, from creating reasonable schedules for chefs to appeasing picky diners. Throughout the book, Chien offers concise, practical suggestions with easy-to-understand concepts. Overall, the book offers a colorful snapshot of the various tasks involved in the day-to-day operations of a restaurant.\n\nChien's book is unique among other industry guides in that she interviewed restaurant owners, managers, and customers as part of her research. She even spoke to journalists who write restaurant reviews to get a good sense of what they most prize in a dining experience. My only criticism is that the book should have also included the perspective of chefs, especially since their role is crucial to a restaurant's success. This caveat aside, *In the Kitchen* is an insightful and instructive read.\n\n### Text 2: E-mail\n\n**To:** editor@lakecountyherald.com\n**From:** qichien@rapidonline.com\n**Date:** August 5\n**Subject:** *In the Kitchen*\n\nTo the Editor:\n\nI was delighted to read Peter Gottlieb's review of my latest book, *In the Kitchen*, in your newspaper. I have appreciated his thoughtful comments about my works over the years, even if they are sometimes negative. In this case, I was especially glad that he liked the chapter about restaurant reviewers, since initially I had been reluctant to interview journalists for the book. It is true that I could have included a greater variety of insights, but unfortunately the people whose views he most wanted to hear were just too busy to speak with me before the publishing deadline. Perhaps this is something I can address in an updated edition of the book.\n\nQi Chien",
+          "correct": "B",
+          "answer_text": "idea",
+          "dang_cau": "Từ vựng trong ngữ cảnh",
+          "explanation_md": "- **Dịch nghĩa:** Trong bài đánh giá, từ \"sense\" ở đoạn 2, dòng 3 gần nghĩa nhất với từ nào? (A) trí thông minh; (B) ý niệm / hình dung; (C) cơ hội; (D) phương hướng.\n- **Giải thích:** Trong câu *\"She even spoke to journalists who write restaurant reviews to get a good sense of what they most prize in a dining experience\"*, cụm *\"get a good sense of\"* mang nghĩa có được sự hiểu biết, hình dung hoặc ý niệm rõ ràng về điều gì đó — tương đương với *\"idea\"*.\n- **Loại trừ:** (A) \"intelligence\" (trí tuệ), (C) \"chance\" (cơ hội) và (D) \"direction\" (phương hướng) không phù hợp với ngữ cảnh của cụm \"get a good sense of\".",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2023_T07"
+        },
+        {
+          "local_num": 179,
+          "qid": "ETS23_T07_Q179",
+          "part": "Part 7",
+          "stem": "What is suggested about Mr. Gottlieb in the e-mail?",
+          "options": {
+            "A": "He has worked at the same company as Ms. Chien.",
+            "B": "He met Ms. Chien at a restaurant industry conference.",
+            "C": "He was interviewed by Ms. Chien for one of her books.",
+            "D": "He has reviewed other books written by Ms. Chien."
+          },
+          "context_md": "### Questions 176-180 refer to the following review and e-mail.\n\n### Text 1: Review\n\n**In the Kitchen**\n*Reviewed by Peter Gottlieb*\n\nQi Chien understands how restaurants work. Her new book, *In the Kitchen: How to Thrive in the Restaurant Business*, expertly advises restaurant managers on handling challenges in the industry, from creating reasonable schedules for chefs to appeasing picky diners. Throughout the book, Chien offers concise, practical suggestions with easy-to-understand concepts. Overall, the book offers a colorful snapshot of the various tasks involved in the day-to-day operations of a restaurant.\n\nChien's book is unique among other industry guides in that she interviewed restaurant owners, managers, and customers as part of her research. She even spoke to journalists who write restaurant reviews to get a good sense of what they most prize in a dining experience. My only criticism is that the book should have also included the perspective of chefs, especially since their role is crucial to a restaurant's success. This caveat aside, *In the Kitchen* is an insightful and instructive read.\n\n### Text 2: E-mail\n\n**To:** editor@lakecountyherald.com\n**From:** qichien@rapidonline.com\n**Date:** August 5\n**Subject:** *In the Kitchen*\n\nTo the Editor:\n\nI was delighted to read Peter Gottlieb's review of my latest book, *In the Kitchen*, in your newspaper. I have appreciated his thoughtful comments about my works over the years, even if they are sometimes negative. In this case, I was especially glad that he liked the chapter about restaurant reviewers, since initially I had been reluctant to interview journalists for the book. It is true that I could have included a greater variety of insights, but unfortunately the people whose views he most wanted to hear were just too busy to speak with me before the publishing deadline. Perhaps this is something I can address in an updated edition of the book.\n\nQi Chien",
+          "correct": "D",
+          "answer_text": "He has reviewed other books written by Ms. Chien.",
+          "dang_cau": "Suy luận từ chi tiết trong bài",
+          "explanation_md": "- **Dịch nghĩa:** Điều gì được gợi ý về ông Gottlieb trong bức e-mail? (A) Ông từng làm việc cùng công ty với cô Chien; (B) Ông đã gặp cô Chien tại một hội nghị ngành nhà hàng; (C) Ông đã được cô Chien phỏng vấn cho một trong các cuốn sách của cô; (D) Ông đã từng đánh giá những cuốn sách khác do cô Chien viết.\n- **Giải thích:** Trong e-mail, cô Chien viết: *\"I have appreciated his thoughtful comments about my works over the years, even if they are sometimes negative.\"* (\"my works\" số nhiều và \"over the years\" cho thấy ông đã nhận xét/đánh giá nhiều tác phẩm trước đây của cô qua nhiều năm).\n- **Loại trừ:** (A) và (B) không có thông tin nhắc đến; (C) cô Chien có phỏng vấn các nhà báo viết bài đánh giá, nhưng không có chi tiết nào nói ông Gottlieb là một trong số những người được phỏng vấn.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2023_T07"
+        },
+        {
+          "local_num": 180,
+          "qid": "ETS23_T07_Q180",
+          "part": "Part 7",
+          "stem": "What group of people was Ms. Chien unable to speak to before her deadline?",
+          "options": {
+            "A": "Chefs",
+            "B": "Diners",
+            "C": "Journalists",
+            "D": "Restaurant owners"
+          },
+          "context_md": "### Questions 176-180 refer to the following review and e-mail.\n\n### Text 1: Review\n\n**In the Kitchen**\n*Reviewed by Peter Gottlieb*\n\nQi Chien understands how restaurants work. Her new book, *In the Kitchen: How to Thrive in the Restaurant Business*, expertly advises restaurant managers on handling challenges in the industry, from creating reasonable schedules for chefs to appeasing picky diners. Throughout the book, Chien offers concise, practical suggestions with easy-to-understand concepts. Overall, the book offers a colorful snapshot of the various tasks involved in the day-to-day operations of a restaurant.\n\nChien's book is unique among other industry guides in that she interviewed restaurant owners, managers, and customers as part of her research. She even spoke to journalists who write restaurant reviews to get a good sense of what they most prize in a dining experience. My only criticism is that the book should have also included the perspective of chefs, especially since their role is crucial to a restaurant's success. This caveat aside, *In the Kitchen* is an insightful and instructive read.\n\n### Text 2: E-mail\n\n**To:** editor@lakecountyherald.com\n**From:** qichien@rapidonline.com\n**Date:** August 5\n**Subject:** *In the Kitchen*\n\nTo the Editor:\n\nI was delighted to read Peter Gottlieb's review of my latest book, *In the Kitchen*, in your newspaper. I have appreciated his thoughtful comments about my works over the years, even if they are sometimes negative. In this case, I was especially glad that he liked the chapter about restaurant reviewers, since initially I had been reluctant to interview journalists for the book. It is true that I could have included a greater variety of insights, but unfortunately the people whose views he most wanted to hear were just too busy to speak with me before the publishing deadline. Perhaps this is something I can address in an updated edition of the book.\n\nQi Chien",
+          "correct": "A",
+          "answer_text": "Chefs",
+          "dang_cau": "Liên kết thông tin đa văn bản (Multi-passage)",
+          "explanation_md": "- **Dịch nghĩa:** Nhóm người nào mà cô Chien đã không thể trò chuyện cùng trước hạn chót xuất bản? (A) Các đầu bếp; (B) Thực khách; (C) Các nhà báo; (D) Chủ nhà hàng.\n- **Giải thích:** Kết hợp hai văn bản: trong bài đánh giá, ông Gottlieb phê bình *\"My only criticism is that the book should have also included the perspective of chefs\"* (góc nhìn của các đầu bếp). Trong e-mail phản hồi, cô Chien giải thích *\"the people whose views he most wanted to hear were just too busy to speak with me before the publishing deadline\"* — đối tượng mà ông muốn nghe quan điểm chính là các đầu bếp.\n- **Loại trừ:** (B) \"diners\" (tức \"customers\"), (C) \"journalists\" và (D) \"restaurant owners\" đều đã được cô Chien phỏng vấn trong quá trình nghiên cứu như nêu ở đoạn 2 bài đánh giá.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2023_T07"
+        },
+        {
+          "local_num": 181,
+          "qid": "ETS23_T07_Q181",
+          "part": "Part 7",
+          "stem": "What does Mr. Vinton suggest in the e-mail?",
+          "options": {
+            "A": "He has worked with Ms. Trimble before.",
+            "B": "A neon sign has already been delivered to Vint Apparel's new location.",
+            "C": "He plans to inspect the store on Monday.",
+            "D": "Vint Apparel's new location is in a shopping center."
+          },
+          "context_md": "### Text 1: E-mail\n\n**To:** Harriet Trimble <htrimble@decobusinessdesign.com>\n**From:** Karl Vinton <karl.vinton@vintapparel.com>\n**Date:** May 26\n**Subject:** Layout for Vint Apparel store\n**Attachment:** 📎 Store layout\n\nHello, Harriet,\n\nI am delighted you are available for this latest project; we were very pleased with your previous work. Here are some general instructions to start.\n\nOn the back wall, hang the Vint Apparel neon sign high enough to be seen over other furniture in the store. The sign has already shipped and should be delivered next Monday.\n\nThe rectangular light fixtures will also arrive on Monday. There should be four—two for each of the side walls. The racks and shelving to display clothing are already there. Please place the three circular racks in the center of the store and put the two shelving units along the left side as you enter the store. Finally, place the cashier station to the right as you enter the store.\n\nI have attached a drawing of the layout that includes more detail.\n\nRegards,\n\nKarl Vinton, Owner\n\n---\n\n### Text 2: Text Message\n\n**Harriet Trimble [8:05 A.M.]**\nI stopped by the Vint Apparel job site. We will have to put everything in place by June 15 because the grand opening is fast approaching. Mr. Vinton stressed that they need to start stocking merchandise the week of June 20 to be ready for the official event on July 1.\n\n**Jackson Ortega [8:06 A.M.]**\nWe can do that.\n\n**Harriet Trimble [8:07 A.M.]**\nO. Also, there has been a change to the layout drawing. Now we are to install a mannequin display where the two shelving units were and then move the shelving units to the side walls. I will bring an updated copy for you when I come over this afternoon.",
+          "correct": "A",
+          "answer_text": "He has worked with Ms. Trimble before.",
+          "dang_cau": "Reading Comprehension - Email Details",
+          "explanation_md": "- **Dịch nghĩa:** Ông Vinton gợi ý điều gì trong email? - Ông ấy đã từng làm việc với bà Trimble trước đây.\n- **Giải thích:** Trong email, ông Vinton viết: \"I am delighted you are available for this latest project; we were very pleased with your previous work.\" (Tôi rất vui vì cô có thể nhận dự án mới nhất này; chúng tôi rất hài lòng với công việc trước đây của cô). Điều này cho thấy họ đã từng hợp tác trước đó.\n- **Loại trừ:** Các đáp án B, C, D không đúng với nội dung email hoặc suy luận sai.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2023_T07"
+        },
+        {
+          "local_num": 182,
+          "qid": "ETS23_T07_Q182",
+          "part": "Part 7",
+          "stem": "According to the e-mail, how many rectangular light fixtures will be delivered?",
+          "options": {
+            "A": "One",
+            "B": "Two",
+            "C": "Three",
+            "D": "Four"
+          },
+          "context_md": "### Text 1: E-mail\n\n**To:** Harriet Trimble <htrimble@decobusinessdesign.com>\n**From:** Karl Vinton <karl.vinton@vintapparel.com>\n**Date:** May 26\n**Subject:** Layout for Vint Apparel store\n**Attachment:** 📎 Store layout\n\nHello, Harriet,\n\nI am delighted you are available for this latest project; we were very pleased with your previous work. Here are some general instructions to start.\n\nOn the back wall, hang the Vint Apparel neon sign high enough to be seen over other furniture in the store. The sign has already shipped and should be delivered next Monday.\n\nThe rectangular light fixtures will also arrive on Monday. There should be four—two for each of the side walls. The racks and shelving to display clothing are already there. Please place the three circular racks in the center of the store and put the two shelving units along the left side as you enter the store. Finally, place the cashier station to the right as you enter the store.\n\nI have attached a drawing of the layout that includes more detail.\n\nRegards,\n\nKarl Vinton, Owner\n\n---\n\n### Text 2: Text Message\n\n**Harriet Trimble [8:05 A.M.]**\nI stopped by the Vint Apparel job site. We will have to put everything in place by June 15 because the grand opening is fast approaching. Mr. Vinton stressed that they need to start stocking merchandise the week of June 20 to be ready for the official event on July 1.\n\n**Jackson Ortega [8:06 A.M.]**\nWe can do that.\n\n**Harriet Trimble [8:07 A.M.]**\nO. Also, there has been a change to the layout drawing. Now we are to install a mannequin display where the two shelving units were and then move the shelving units to the side walls. I will bring an updated copy for you when I come over this afternoon.",
+          "correct": "D",
+          "answer_text": "Four",
+          "dang_cau": "Reading Comprehension - Detail Query",
+          "explanation_md": "- **Dịch nghĩa:** Theo email, có bao nhiêu thiết bị chiếu sáng hình chữ nhật sẽ được giao?\n- **Giải thích:** Đoạn văn nêu rõ: \"There should be four—two for each of the side walls.\" (Có bốn cái — hai cái cho mỗi bức tường bên). Do đó tổng cộng có 4 thiết bị.\n- **Loại trừ:** Các đáp án A, B, C không khớp với số lượng được đề cập trong văn bản.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2023_T07"
+        },
+        {
+          "local_num": 183,
+          "qid": "ETS23_T07_Q183",
+          "part": "Part 7",
+          "stem": "Where will the mannequin display be installed?",
+          "options": {
+            "A": "Against the back wall",
+            "B": "In the center of the store",
+            "C": "To the left of the entrance",
+            "D": "To the right of the cashier station"
+          },
+          "context_md": "### Text 1: E-mail\n\n**To:** Harriet Trimble <htrimble@decobusinessdesign.com>\n**From:** Karl Vinton <karl.vinton@vintapparel.com>\n**Date:** May 26\n**Subject:** Layout for Vint Apparel store\n**Attachment:** 📎 Store layout\n\nHello, Harriet,\n\nI am delighted you are available for this latest project; we were very pleased with your previous work. Here are some general instructions to start.\n\nOn the back wall, hang the Vint Apparel neon sign high enough to be seen over other furniture in the store. The sign has already shipped and should be delivered next Monday.\n\nThe rectangular light fixtures will also arrive on Monday. There should be four—two for each of the side walls. The racks and shelving to display clothing are already there. Please place the three circular racks in the center of the store and put the two shelving units along the left side as you enter the store. Finally, place the cashier station to the right as you enter the store.\n\nI have attached a drawing of the layout that includes more detail.\n\nRegards,\n\nKarl Vinton, Owner\n\n---\n\n### Text 2: Text Message\n\n**Harriet Trimble [8:05 A.M.]**\nI stopped by the Vint Apparel job site. We will have to put everything in place by June 15 because the grand opening is fast approaching. Mr. Vinton stressed that they need to start stocking merchandise the week of June 20 to be ready for the official event on July 1.\n\n**Jackson Ortega [8:06 A.M.]**\nWe can do that.\n\n**Harriet Trimble [8:07 A.M.]**\nO. Also, there has been a change to the layout drawing. Now we are to install a mannequin display where the two shelving units were and then move the shelving units to the side walls. I will bring an updated copy for you when I come over this afternoon.",
+          "correct": "C",
+          "answer_text": "To the left of the entrance",
+          "dang_cau": "Reading Comprehension - Specific Location Query",
+          "explanation_md": "- **Dịch nghĩa:** Trưng bày ma-nơ-canh sẽ được lắp đặt ở đâu?\n- **Giải thích:** Trong tin nhắn văn bản (Text message), Harriet Trimble trao đổi: \"Now we are to install a mannequin display where the two shelving units were and then move the shelving units to the side walls.\" (Bây giờ chúng ta sẽ lắp đặt tủ trưng bày ma-nơ-canh ở vị trí của hai kệ hàng và sau đó chuyển các kệ hàng sang tường bên). Ban đầu các kệ hàng được đặt \"along the left side as you enter the store\" (dọc theo bên trái khi bạn bước vào cửa hàng), tức là phía bên trái của lối vào.\n- **Loại trừ:** Các đáp án khác không chính xác theo sự thay đổi vị trí trong tin nhắn.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2023_T07"
+        },
+        {
+          "local_num": 184,
+          "qid": "ETS23_T07_Q184",
+          "part": "Part 7",
+          "stem": "What does Ms. Trimble suggest is the date of the new Vint Apparel location's grand opening?",
+          "options": {
+            "A": "May 26",
+            "B": "June 15",
+            "C": "June 20",
+            "D": "July 1"
+          },
+          "context_md": "### Text 1: E-mail\n\n**To:** Harriet Trimble <htrimble@decobusinessdesign.com>\n**From:** Karl Vinton <karl.vinton@vintapparel.com>\n**Date:** May 26\n**Subject:** Layout for Vint Apparel store\n**Attachment:** 📎 Store layout\n\nHello, Harriet,\n\nI am delighted you are available for this latest project; we were very pleased with your previous work. Here are some general instructions to start.\n\nOn the back wall, hang the Vint Apparel neon sign high enough to be seen over other furniture in the store. The sign has already shipped and should be delivered next Monday.\n\nThe rectangular light fixtures will also arrive on Monday. There should be four—two for each of the side walls. The racks and shelving to display clothing are already there. Please place the three circular racks in the center of the store and put the two shelving units along the left side as you enter the store. Finally, place the cashier station to the right as you enter the store.\n\nI have attached a drawing of the layout that includes more detail.\n\nRegards,\n\nKarl Vinton, Owner\n\n---\n\n### Text 2: Text Message\n\n**Harriet Trimble [8:05 A.M.]**\nI stopped by the Vint Apparel job site. We will have to put everything in place by June 15 because the grand opening is fast approaching. Mr. Vinton stressed that they need to start stocking merchandise the week of June 20 to be ready for the official event on July 1.\n\n**Jackson Ortega [8:06 A.M.]**\nWe can do that.\n\n**Harriet Trimble [8:07 A.M.]**\nO. Also, there has been a change to the layout drawing. Now we are to install a mannequin display where the two shelving units were and then move the shelving units to the side walls. I will bring an updated copy for you when I come over this afternoon.",
+          "correct": "D",
+          "answer_text": "July 1",
+          "dang_cau": "Reading Comprehension - Date/Event Query",
+          "explanation_md": "- **Dịch nghĩa:** Bà Trimble gợi ý ngày nào là ngày khai trương lớn của địa điểm Vint Apparel mới?\n- **Giải thích:** Tin nhắn đề cập: \"to be ready for the official event on July 1.\" (để sẵn sàng cho sự kiện chính thức vào ngày 1 tháng 7). Grand opening (khai trương lớn) chính là sự kiện chính thức này.\n- **Loại trừ:** Các mốc thời gian khác (May 26, June 15, June 20) dùng cho các mốc công việc khác nhau.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2023_T07"
+        },
+        {
+          "local_num": 185,
+          "qid": "ETS23_T07_Q185",
+          "part": "Part 7",
+          "stem": "What will Ms. Trimble do with the updated layout drawing?",
+          "options": {
+            "A": "She will hang it in her office.",
+            "B": "She will review it with Mr. Vinton.",
+            "C": "She will take it to Mr. Ortega.",
+            "D": "She will mail it to Vint Apparel."
+          },
+          "context_md": "### Text 1: E-mail\n\n**To:** Harriet Trimble <htrimble@decobusinessdesign.com>\n**From:** Karl Vinton <karl.vinton@vintapparel.com>\n**Date:** May 26\n**Subject:** Layout for Vint Apparel store\n**Attachment:** 📎 Store layout\n\nHello, Harriet,\n\nI am delighted you are available for this latest project; we were very pleased with your previous work. Here are some general instructions to start.\n\nOn the back wall, hang the Vint Apparel neon sign high enough to be seen over other furniture in the store. The sign has already shipped and should be delivered next Monday.\n\nThe rectangular light fixtures will also arrive on Monday. There should be four—two for each of the side walls. The racks and shelving to display clothing are already there. Please place the three circular racks in the center of the store and put the two shelving units along the left side as you enter the store. Finally, place the cashier station to the right as you enter the store.\n\nI have attached a drawing of the layout that includes more detail.\n\nRegards,\n\nKarl Vinton, Owner\n\n---\n\n### Text 2: Text Message\n\n**Harriet Trimble [8:05 A.M.]**\nI stopped by the Vint Apparel job site. We will have to put everything in place by June 15 because the grand opening is fast approaching. Mr. Vinton stressed that they need to start stocking merchandise the week of June 20 to be ready for the official event on July 1.\n\n**Jackson Ortega [8:06 A.M.]**\nWe can do that.\n\n**Harriet Trimble [8:07 A.M.]**\nO. Also, there has been a change to the layout drawing. Now we are to install a mannequin display where the two shelving units were and then move the shelving units to the side walls. I will bring an updated copy for you when I come over this afternoon.",
+          "correct": "C",
+          "answer_text": "She will take it to Mr. Ortega.",
+          "dang_cau": "Reading Comprehension - Action/Intent Query",
+          "explanation_md": "- **Dịch nghĩa:** Bà Trimble sẽ làm gì với bản vẽ bố cục đã cập nhật?\n- **Giải thích:** Tin nhắn kết luận của Harriet Trimble: \"I will bring an updated copy for you when I come over this afternoon.\" (Tôi sẽ mang một bản sao được cập nhật cho bạn khi tôi ghé qua vào chiều nay). Ở đây \"you\" là người đang trò chuyện cùng trong nhóm tin nhắn/người quản lý (ông Ortega / hoặc ngữ cảnh chung). Cụ thể đối chiếu với lựa chọn: \"She will take it to Mr. Ortega.\" (hoặc người nhận tin nhắn trực tiếp cùng cô ấy - Jackson Ortega).\n- **Loại trừ:** Các đáp án A, B, D không đúng với hành động mang bản vẽ cập nhật tới gặp đồng nghiệp vào chiều hôm đó.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2023_T07"
+        },
+        {
+          "local_num": 186,
+          "qid": "ETS23_T07_Q186",
+          "part": "Part 7",
+          "stem": "What is true about all of the apartments listed on the Web site?",
+          "options": {
+            "A": "They are in downtown Miltonville.",
+            "B": "They are near public transportation.",
+            "C": "They have swimming pools.",
+            "D": "They are in high-rise buildings."
+          },
+          "context_md": "### Questions 186–190 refer to the following Web page and e-mails.\n\n### Text 1: Web page\nFoursquare Housing offers corporate housing with apartment units in the greater Miltonville area. The apartments are fully furnished and include wireless Internet service. Floor plans and photos of apartment interiors can be viewed online.\n\n**Center Tower**\nLocated in downtown Miltonville, the ten-story building has shops on the ground level. Center Tower is on the southwest corner of Beeman Square, features a rooftop garden, and is close to public transportation.\n\n**Angora Plaza**\nLocated near downtown Miltonville, the building has a self-service laundromat and a large parking garage. It is also close to two subway stations.\n\n**Regent Apartments**\nLocated approximately six miles outside of Miltonville, the building features an on-site business center and is within walking distance of public transportation.\n\n**Cityview Gardens**\nCityview Gardens is a complex of four two-story buildings located in Dayton, about a twenty-minute drive from downtown Miltonville. The property boasts a fitness center and a swimming pool and is adjacent to a community park. A bus line operates a route through the neighborhood.\n\n---\n\n### Text 2: E-mail (July 12)\n**From:** gsteuber@wardertechnology.com\n**To:** info@foursquarehousing.com\n**Date:** July 12\n**Subject:** Inquiry\n\nFoursquare Housing,\n\nI work in the human resources office of Warder Technology's Miltonville division. We are seeking an apartment that can be used by employees from outside the area who will work at our headquarters temporarily.\n\nWe need an apartment for employees who will be in Miltonville for two months or more. The apartment should have amenities like a gym and a pool.\n\nSincerely,\n\nGina Steuber\n\n---\n\n### Text 3: E-mail (July 12)\n**From:** info@foursquarehousing.com\n**To:** gsteuber@wardertechnology.com\n**Date:** July 12\n**Subject:** Information you requested\n**Attachment:** Pricing_Leases.pdf\n\nDear Ms. Steuber,\n\nThank you for your interest in Foursquare Housing. We have a two-room apartment that will be available on August 15 that should meet your requirements. I have attached a price list for this unit and our other apartments as well. If you agree that this meets your needs, I can send a contract.\n\nI should point out that your corporate headquarters in Beeman Square is next to apartments owned by Foursquare. One apartment here will also become available in August. This would be very convenient if you have short-term visitors.\n\nSincerely,\n\nSam Flannery\nLeasing Agent",
+          "correct": "B",
+          "answer_text": "They are near public transportation.",
+          "dang_cau": "Chi tiết Web page",
+          "explanation_md": "- **Dịch nghĩa:** Điều gì là đúng về tất cả các căn hộ được liệt kê trên trang web?\n- **Giải thích:** Trong phần mô tả các tòa nhà trên trang web, Center Tower (\"close to public transportation\"), Angora Plaza (\"close to two subway stations\"), Regent Apartments (\"within walking distance of public transportation\"), và Cityview Gardens (\"A bus line operates a route through the neighborhood\") đều nằm gần các phương tiện giao thông công cộng.\n- **Loại trừ:** Các lựa chọn (A), (C), và (D) không đúng với mọi căn hộ được liệt kê (ví dụ Regent cách Miltonville 6 dặm, không phải tất cả đều có hồ bơi hoặc là nhà cao tầng).",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2023_T07"
+        },
+        {
+          "local_num": 187,
+          "qid": "ETS23_T07_Q187",
+          "part": "Part 7",
+          "stem": "What apartment would best fit the requirements mentioned by Ms. Steuber?",
+          "options": {
+            "A": "Center Tower",
+            "B": "Angora Plaza",
+            "C": "Regent Apartments",
+            "D": "Cityview Gardens"
+          },
+          "context_md": "### Questions 186–190 refer to the following Web page and e-mails.\n\n### Text 1: Web page\nFoursquare Housing offers corporate housing with apartment units in the greater Miltonville area. The apartments are fully furnished and include wireless Internet service. Floor plans and photos of apartment interiors can be viewed online.\n\n**Center Tower**\nLocated in downtown Miltonville, the ten-story building has shops on the ground level. Center Tower is on the southwest corner of Beeman Square, features a rooftop garden, and is close to public transportation.\n\n**Angora Plaza**\nLocated near downtown Miltonville, the building has a self-service laundromat and a large parking garage. It is also close to two subway stations.\n\n**Regent Apartments**\nLocated approximately six miles outside of Miltonville, the building features an on-site business center and is within walking distance of public transportation.\n\n**Cityview Gardens**\nCityview Gardens is a complex of four two-story buildings located in Dayton, about a twenty-minute drive from downtown Miltonville. The property boasts a fitness center and a swimming pool and is adjacent to a community park. A bus line operates a route through the neighborhood.\n\n---\n\n### Text 2: E-mail (July 12)\n**From:** gsteuber@wardertechnology.com\n**To:** info@foursquarehousing.com\n**Date:** July 12\n**Subject:** Inquiry\n\nFoursquare Housing,\n\nI work in the human resources office of Warder Technology's Miltonville division. We are seeking an apartment that can be used by employees from outside the area who will work at our headquarters temporarily.\n\nWe need an apartment for employees who will be in Miltonville for two months or more. The apartment should have amenities like a gym and a pool.\n\nSincerely,\n\nGina Steuber\n\n---\n\n### Text 3: E-mail (July 12)\n**From:** info@foursquarehousing.com\n**To:** gsteuber@wardertechnology.com\n**Date:** July 12\n**Subject:** Information you requested\n**Attachment:** Pricing_Leases.pdf\n\nDear Ms. Steuber,\n\nThank you for your interest in Foursquare Housing. We have a two-room apartment that will be available on August 15 that should meet your requirements. I have attached a price list for this unit and our other apartments as well. If you agree that this meets your needs, I can send a contract.\n\nI should point out that your corporate headquarters in Beeman Square is next to apartments owned by Foursquare. One apartment here will also become available in August. This would be very convenient if you have short-term visitors.\n\nSincerely,\n\nSam Flannery\nLeasing Agent",
+          "correct": "D",
+          "answer_text": "Cityview Gardens",
+          "dang_cau": "Suy luận / Phù hợp yêu cầu",
+          "explanation_md": "- **Dịch nghĩa:** Căn hộ nào phù hợp nhất với các yêu cầu được đề cập bởi Ms. Steuber?\n- **Giải thích:** Ms. Steuber yêu cầu một căn hộ có các tiện ích như phòng gym (fitness center) và hồ bơi (pool). Trong số các lựa chọn, Cityview Gardens là nơi duy nhất có cả \"a fitness center and a swimming pool\".\n- **Loại trừ:** Các tòa nhà khác không được liệt kê đầy đủ các tiện ích gym và hồ bơi trong phần mô tả.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2023_T07"
+        },
+        {
+          "local_num": 188,
+          "qid": "ETS23_T07_Q188",
+          "part": "Part 7",
+          "stem": "According to Mr. Flannery, what will happen in August?",
+          "options": {
+            "A": "Two apartments will become available.",
+            "B": "Foursquare Housing will purchase a new building.",
+            "C": "Warder Technology will reach the end of its lease.",
+            "D": "An apartment building will be renovated."
+          },
+          "context_md": "### Questions 186–190 refer to the following Web page and e-mails.\n\n### Text 1: Web page\nFoursquare Housing offers corporate housing with apartment units in the greater Miltonville area. The apartments are fully furnished and include wireless Internet service. Floor plans and photos of apartment interiors can be viewed online.\n\n**Center Tower**\nLocated in downtown Miltonville, the ten-story building has shops on the ground level. Center Tower is on the southwest corner of Beeman Square, features a rooftop garden, and is close to public transportation.\n\n**Angora Plaza**\nLocated near downtown Miltonville, the building has a self-service laundromat and a large parking garage. It is also close to two subway stations.\n\n**Regent Apartments**\nLocated approximately six miles outside of Miltonville, the building features an on-site business center and is within walking distance of public transportation.\n\n**Cityview Gardens**\nCityview Gardens is a complex of four two-story buildings located in Dayton, about a twenty-minute drive from downtown Miltonville. The property boasts a fitness center and a swimming pool and is adjacent to a community park. A bus line operates a route through the neighborhood.\n\n---\n\n### Text 2: E-mail (July 12)\n**From:** gsteuber@wardertechnology.com\n**To:** info@foursquarehousing.com\n**Date:** July 12\n**Subject:** Inquiry\n\nFoursquare Housing,\n\nI work in the human resources office of Warder Technology's Miltonville division. We are seeking an apartment that can be used by employees from outside the area who will work at our headquarters temporarily.\n\nWe need an apartment for employees who will be in Miltonville for two months or more. The apartment should have amenities like a gym and a pool.\n\nSincerely,\n\nGina Steuber\n\n---\n\n### Text 3: E-mail (July 12)\n**From:** info@foursquarehousing.com\n**To:** gsteuber@wardertechnology.com\n**Date:** July 12\n**Subject:** Information you requested\n**Attachment:** Pricing_Leases.pdf\n\nDear Ms. Steuber,\n\nThank you for your interest in Foursquare Housing. We have a two-room apartment that will be available on August 15 that should meet your requirements. I have attached a price list for this unit and our other apartments as well. If you agree that this meets your needs, I can send a contract.\n\nI should point out that your corporate headquarters in Beeman Square is next to apartments owned by Foursquare. One apartment here will also become available in August. This would be very convenient if you have short-term visitors.\n\nSincerely,\n\nSam Flannery\nLeasing Agent",
+          "correct": "A",
+          "answer_text": "Two apartments will become available.",
+          "dang_cau": "Chi tiết Email",
+          "explanation_md": "- **Dịch nghĩa:** Theo ông Flannery, điều gì sẽ xảy ra vào tháng Tám?\n- **Giải thích:** Trong email phản hồi, ông Sam Flannery viết: \"We have a two-room apartment that will be available on August 15...\" và \"One apartment here will also become available in August.\" Như vậy, sẽ có hai căn hộ trở nên trống/có sẵn vào tháng Tám.\n- **Loại trừ:** Các phương án khác không khớp với thông tin về việc căn hộ có sẵn trong email.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2023_T07"
+        },
+        {
+          "local_num": 189,
+          "qid": "ETS23_T07_Q189",
+          "part": "Part 7",
+          "stem": "What does Mr. Flannery offer to send Ms. Steuber?",
+          "options": {
+            "A": "A map of Miltonville",
+            "B": "A rental contract",
+            "C": "Photos of apartments",
+            "D": "Resident reviews of properties"
+          },
+          "context_md": "### Questions 186–190 refer to the following Web page and e-mails.\n\n### Text 1: Web page\nFoursquare Housing offers corporate housing with apartment units in the greater Miltonville area. The apartments are fully furnished and include wireless Internet service. Floor plans and photos of apartment interiors can be viewed online.\n\n**Center Tower**\nLocated in downtown Miltonville, the ten-story building has shops on the ground level. Center Tower is on the southwest corner of Beeman Square, features a rooftop garden, and is close to public transportation.\n\n**Angora Plaza**\nLocated near downtown Miltonville, the building has a self-service laundromat and a large parking garage. It is also close to two subway stations.\n\n**Regent Apartments**\nLocated approximately six miles outside of Miltonville, the building features an on-site business center and is within walking distance of public transportation.\n\n**Cityview Gardens**\nCityview Gardens is a complex of four two-story buildings located in Dayton, about a twenty-minute drive from downtown Miltonville. The property boasts a fitness center and a swimming pool and is adjacent to a community park. A bus line operates a route through the neighborhood.\n\n---\n\n### Text 2: E-mail (July 12)\n**From:** gsteuber@wardertechnology.com\n**To:** info@foursquarehousing.com\n**Date:** July 12\n**Subject:** Inquiry\n\nFoursquare Housing,\n\nI work in the human resources office of Warder Technology's Miltonville division. We are seeking an apartment that can be used by employees from outside the area who will work at our headquarters temporarily.\n\nWe need an apartment for employees who will be in Miltonville for two months or more. The apartment should have amenities like a gym and a pool.\n\nSincerely,\n\nGina Steuber\n\n---\n\n### Text 3: E-mail (July 12)\n**From:** info@foursquarehousing.com\n**To:** gsteuber@wardertechnology.com\n**Date:** July 12\n**Subject:** Information you requested\n**Attachment:** Pricing_Leases.pdf\n\nDear Ms. Steuber,\n\nThank you for your interest in Foursquare Housing. We have a two-room apartment that will be available on August 15 that should meet your requirements. I have attached a price list for this unit and our other apartments as well. If you agree that this meets your needs, I can send a contract.\n\nI should point out that your corporate headquarters in Beeman Square is next to apartments owned by Foursquare. One apartment here will also become available in August. This would be very convenient if you have short-term visitors.\n\nSincerely,\n\nSam Flannery\nLeasing Agent",
+          "correct": "B",
+          "answer_text": "A rental contract",
+          "dang_cau": "Chi tiết Email",
+          "explanation_md": "- **Dịch nghĩa:** Ông Flannery đề nghị gửi gì cho Ms. Steuber?\n- **Giải shuts:** Trong email thứ hai, ông Flannery đề cập: \"I have attached a price list for this unit and our other apartments as well. If you agree that this meets your needs, I can send a contract.\" Đồng thời phần đính kèm có tên `Pricing_Leases.pdf`, và ông ngỏ ý gửi hợp đồng (`contract`) nếu cô đồng ý.\n- **Loại trừ:** Các lựa chọn khác không phải là tài liệu chính xác được đề nghị gửi thêm theo yêu cầu/thỏa thuận.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2023_T07"
+        },
+        {
+          "local_num": 190,
+          "qid": "ETS23_T07_Q190",
+          "part": "Part 7",
+          "stem": "What does Mr. Flannery suggest about Warder Technology's corporate headquarters?",
+          "options": {
+            "A": "It is a twenty-minute drive from Miltonville.",
+            "B": "It is next to the Center Tower building.",
+            "C": "It is on the same road as the Regent Apartments.",
+            "D": "It has a large parking garage."
+          },
+          "context_md": "### Questions 186–190 refer to the following Web page and e-mails.\n\n### Text 1: Web page\nFoursquare Housing offers corporate housing with apartment units in the greater Miltonville area. The apartments are fully furnished and include wireless Internet service. Floor plans and photos of apartment interiors can be viewed online.\n\n**Center Tower**\nLocated in downtown Miltonville, the ten-story building has shops on the ground level. Center Tower is on the southwest corner of Beeman Square, features a rooftop garden, and is close to public transportation.\n\n**Angora Plaza**\nLocated near downtown Miltonville, the building has a self-service laundromat and a large parking garage. It is also close to two subway stations.\n\n**Regent Apartments**\nLocated approximately six miles outside of Miltonville, the building features an on-site business center and is within walking distance of public transportation.\n\n**Cityview Gardens**\nCityview Gardens is a complex of four two-story buildings located in Dayton, about a twenty-minute drive from downtown Miltonville. The property boasts a fitness center and a swimming pool and is adjacent to a community park. A bus line operates a route through the neighborhood.\n\n---\n\n### Text 2: E-mail (July 12)\n**From:** gsteuber@wardertechnology.com\n**To:** info@foursquarehousing.com\n**Date:** July 12\n**Subject:** Inquiry\n\nFoursquare Housing,\n\nI work in the human resources office of Warder Technology's Miltonville division. We are seeking an apartment that can be used by employees from outside the area who will work at our headquarters temporarily.\n\nWe need an apartment for employees who will be in Miltonville for two months or more. The apartment should have amenities like a gym and a pool.\n\nSincerely,\n\nGina Steuber\n\n---\n\n### Text 3: E-mail (July 12)\n**From:** info@foursquarehousing.com\n**To:** gsteuber@wardertechnology.com\n**Date:** July 12\n**Subject:** Information you requested\n**Attachment:** Pricing_Leases.pdf\n\nDear Ms. Steuber,\n\nThank you for your interest in Foursquare Housing. We have a two-room apartment that will be available on August 15 that should meet your requirements. I have attached a price list for this unit and our other apartments as well. If you agree that this meets your needs, I can send a contract.\n\nI should point out that your corporate headquarters in Beeman Square is next to apartments owned by Foursquare. One apartment here will also become available in August. This would be very convenient if you have short-term visitors.\n\nSincerely,\n\nSam Flannery\nLeasing Agent",
+          "correct": "B",
+          "answer_text": "It is next to the Center Tower building.",
+          "dang_cau": "Suy luận vị trí",
+          "explanation_md": "- **Dịch nghĩa:** Ông Flannery gợi ý gì về trụ sở công ty của Warder Technology?\n- **Giải thích:** Trong email thứ ba, ông Flannery viết: \"I should point out that your corporate headquarters in Beeman Square is next to apartments owned by Foursquare.\" Mặt khác, trên trang web, Center Tower nằm ở \"southwest corner of Beeman Square\". Do đó, trụ sở nằm ngay cạnh tòa nhà Center Tower.\n- **Loại trừ:** Các phương án còn lại không đúng với vị trí thực tế của Beeman Square và Center Tower được mô tả trong bài.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2023_T07"
+        },
+        {
+          "local_num": 191,
+          "qid": "ETS23_T07_Q191",
+          "part": "Part 7",
+          "stem": "What is the purpose of the first e-mail?",
+          "options": {
+            "A": "To describe an upcoming inspection",
+            "B": "To invite nurses to give feedback",
+            "C": "To announce an employment opportunity",
+            "D": "To request suggestions for naming a robot"
+          },
+          "context_md": "### Text 1: E-mail\n\n**To:** Everlast Hospital Nursing Staff\n**From:** Gretchen Robertson\n**Date:** February 3\n**Subject:** Deonardo pilot testing\n\nThank you for agreeing to work with the team at Cybernetic Robotics as they tested their new robot, Deonardo, in our hospital. As you know, Deonardo was developed to allow you, our nursing staff, more time to focus on patients. This is exciting work.\n\nIt has been a month, and Cybernetic Robotics would like to hear about your experiences with Deonardo. Please use the following link to complete an online survey. The team especially wants to know about your experiences with Deonardo during the state reviewers' inspection on January 28. At the end of the survey, you may leave any additional comments you have about the robot.\n\nwww.cyberneticrobotics.com/survey/everlast/\n\nBest regards,\n\nGretchen Robertson\nDirector, Everlast Hospital\n\n---\n\n### Text 2: Web page\n\n`https://www.cyberneticrobotics.com/survey/everlast/01282`\n\nDeonardo is easy to work with. I like that I don't have to tell Deonardo directly what to do. When I update patient information in our system, Deonardo's tasks are updated as well. I have been better able to concentrate on my patients because I know Deonardo takes care of little things that used to take up so much of my time. Deonardo was particularly helpful during a recent state review because it delivered patients' medications for all the nurses so that we didn't have to, and were able to focus on patient care. I believe Deonardo helped us receive positive comments from the inspectors.\n\nI do wish Deonardo could respond to voice commands. And occasionally, its wheels squeak as it moves around. But patients like watching it work, and everyone wants to take pictures with it. I wonder if you could get Deonardo to stand still for pictures?\n\nLan Duy, BSN\n\n---\n\n### Text 3: E-mail\n\n**To:** Everlast Hospital Nursing Staff\n**From:** Gretchen Robertson\n**Date:** February 13\n**Subject:** Deonardo in-house pilot\n\nThank you all for your help with Deonardo, our nursing robot. I'm glad that our staff has been able to take part in such groundbreaking work.\n\nThose of you who work directly with Deonardo can expect it to behave a bit differently in the coming week. It will be programmed to perform some new tasks. Previously, it waited at the nurse's station between tasks. Now, it will spend some of this time interacting with patients who may want to pose for pictures with it. When Deonardo is in this socializing mode, the eyes on its LED face will be heart-shaped instead of the round eyes that indicate that it is in work mode.\n\nFinally, the hospital will be purchasing two additional robots in the next few months to work in other areas of the hospital. I appreciate your willingness to work with this new technology. We look forward to learning how robots can further improve employee and patient experiences.\n\nSincerely,\n\nGretchen Robertson\nDirector, Everlast Hospital",
+          "correct": "B",
+          "answer_text": "To invite nurses to give feedback",
+          "dang_cau": "Chi tiết mục đích email",
+          "explanation_md": "- **Dịch nghĩa:** Mục đích của email đầu tiên là gì? \n- **Giải thích:** Email thứ nhất từ Gretchen Robertson cảm ơn y tá và mời họ hoàn thành một khảo sát trực tuyến về robot Deonardo. \n- **Loại trừ:** Các đáp án khác không phù hợp với nội dung thông báo mời làm khảo sát.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2023_T07"
+        },
+        {
+          "local_num": 192,
+          "qid": "ETS23_T07_Q192",
+          "part": "Part 7",
+          "stem": "What task did Deonardo perform on January 28?",
+          "options": {
+            "A": "It analyzed patients' health data.",
+            "B": "It made copies of patients' records.",
+            "C": "It brought medications to patients.",
+            "D": "It played music to entertain patients."
+          },
+          "context_md": "### Text 1: E-mail\n\n**To:** Everlast Hospital Nursing Staff\n**From:** Gretchen Robertson\n**Date:** February 3\n**Subject:** Deonardo pilot testing\n\nThank you for agreeing to work with the team at Cybernetic Robotics as they tested their new robot, Deonardo, in our hospital. As you know, Deonardo was developed to allow you, our nursing staff, more time to focus on patients. This is exciting work.\n\nIt has been a month, and Cybernetic Robotics would like to hear about your experiences with Deonardo. Please use the following link to complete an online survey. The team especially wants to know about your experiences with Deonardo during the state reviewers' inspection on January 28. At the end of the survey, you may leave any additional comments you have about the robot.\n\nwww.cyberneticrobotics.com/survey/everlast/\n\nBest regards,\n\nGretchen Robertson\nDirector, Everlast Hospital\n\n---\n\n### Text 2: Web page\n\n`https://www.cyberneticrobotics.com/survey/everlast/01282`\n\nDeonardo is easy to work with. I like that I don't have to tell Deonardo directly what to do. When I update patient information in our system, Deonardo's tasks are updated as well. I have been better able to concentrate on my patients because I know Deonardo takes care of little things that used to take up so much of my time. Deonardo was particularly helpful during a recent state review because it delivered patients' medications for all the nurses so that we didn't have to, and were able to focus on patient care. I believe Deonardo helped us receive positive comments from the inspectors.\n\nI do wish Deonardo could respond to voice commands. And occasionally, its wheels squeak as it moves around. But patients like watching it work, and everyone wants to take pictures with it. I wonder if you could get Deonardo to stand still for pictures?\n\nLan Duy, BSN\n\n---\n\n### Text 3: E-mail\n\n**To:** Everlast Hospital Nursing Staff\n**From:** Gretchen Robertson\n**Date:** February 13\n**Subject:** Deonardo in-house pilot\n\nThank you all for your help with Deonardo, our nursing robot. I'm glad that our staff has been able to take part in such groundbreaking work.\n\nThose of you who work directly with Deonardo can expect it to behave a bit differently in the coming week. It will be programmed to perform some new tasks. Previously, it waited at the nurse's station between tasks. Now, it will spend some of this time interacting with patients who may want to pose for pictures with it. When Deonardo is in this socializing mode, the eyes on its LED face will be heart-shaped instead of the round eyes that indicate that it is in work mode.\n\nFinally, the hospital will be purchasing two additional robots in the next few months to work in other areas of the hospital. I appreciate your willingness to work with this new technology. We look forward to learning how robots can further improve employee and patient experiences.\n\nSincerely,\n\nGretchen Robertson\nDirector, Everlast Hospital",
+          "correct": "C",
+          "answer_text": "It brought medications to patients.",
+          "dang_cau": "Chi tiết nhiệm vụ của robot",
+          "explanation_md": "- **Dịch nghĩa:** Deonardo đã thực hiện nhiệm vụ gì vào ngày 28 tháng 1? \n- **Giải thích:** Trong phản hồi khảo sát, Lan Duy đề cập rằng Deonardo rất hữu ích trong đợt kiểm tra vì nó đã đi phát thuốc cho bệnh nhân thay cho các y tá (\"it delivered patients' medications for all the nurses\"). \n- **Loại trừ:** Các phương án khác không đúng với nội dung bài đọc về ngày 28 tháng 1.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2023_T07"
+        },
+        {
+          "local_num": 193,
+          "qid": "ETS23_T07_Q193",
+          "part": "Part 7",
+          "stem": "In the second e-mail, what does Ms. Robertson indicate about Deonardo?",
+          "options": {
+            "A": "It has a display that looks like a face.",
+            "B": "It works closely with doctors.",
+            "C": "It will begin serving patients their meals.",
+            "D": "It has a special charging base."
+          },
+          "context_md": "### Text 1: E-mail\n\n**To:** Everlast Hospital Nursing Staff\n**From:** Gretchen Robertson\n**Date:** February 3\n**Subject:** Deonardo pilot testing\n\nThank you for agreeing to work with the team at Cybernetic Robotics as they tested their new robot, Deonardo, in our hospital. As you know, Deonardo was developed to allow you, our nursing staff, more time to focus on patients. This is exciting work.\n\nIt has been a month, and Cybernetic Robotics would like to hear about your experiences with Deonardo. Please use the following link to complete an online survey. The team especially wants to know about your experiences with Deonardo during the state reviewers' inspection on January 28. At the end of the survey, you may leave any additional comments you have about the robot.\n\nwww.cyberneticrobotics.com/survey/everlast/\n\nBest regards,\n\nGretchen Robertson\nDirector, Everlast Hospital\n\n---\n\n### Text 2: Web page\n\n`https://www.cyberneticrobotics.com/survey/everlast/01282`\n\nDeonardo is easy to work with. I like that I don't have to tell Deonardo directly what to do. When I update patient information in our system, Deonardo's tasks are updated as well. I have been better able to concentrate on my patients because I know Deonardo takes care of little things that used to take up so much of my time. Deonardo was particularly helpful during a recent state review because it delivered patients' medications for all the nurses so that we didn't have to, and were able to focus on patient care. I believe Deonardo helped us receive positive comments from the inspectors.\n\nI do wish Deonardo could respond to voice commands. And occasionally, its wheels squeak as it moves around. But patients like watching it work, and everyone wants to take pictures with it. I wonder if you could get Deonardo to stand still for pictures?\n\nLan Duy, BSN\n\n---\n\n### Text 3: E-mail\n\n**To:** Everlast Hospital Nursing Staff\n**From:** Gretchen Robertson\n**Date:** February 13\n**Subject:** Deonardo in-house pilot\n\nThank you all for your help with Deonardo, our nursing robot. I'm glad that our staff has been able to take part in such groundbreaking work.\n\nThose of you who work directly with Deonardo can expect it to behave a bit differently in the coming week. It will be programmed to perform some new tasks. Previously, it waited at the nurse's station between tasks. Now, it will spend some of this time interacting with patients who may want to pose for pictures with it. When Deonardo is in this socializing mode, the eyes on its LED face will be heart-shaped instead of the round eyes that indicate that it is in work mode.\n\nFinally, the hospital will be purchasing two additional robots in the next few months to work in other areas of the hospital. I appreciate your willingness to work with this new technology. We look forward to learning how robots can further improve employee and patient experiences.\n\nSincerely,\n\nGretchen Robertson\nDirector, Everlast Hospital",
+          "correct": "A",
+          "answer_text": "It has a display that looks like a face.",
+          "dang_cau": "Chi tiết so sánh email thứ hai",
+          "explanation_md": "- **Dịch nghĩa:** Trong email thứ hai, Ms. Robertson đã nêu điều gì về Deonardo? \n- **Giải thích:** Email thứ ba đề cập đến việc mắt trên khuôn mặt LED của robot sẽ thay đổi hình trái tim khi ở chế độ giao tiếp xã hội (\"the eyes on its LED face will be heart-shaped\"). \n- **Loại trừ:** Các lựa chọn khác không chính xác với mô tả ngoại hình/tính năng ở email thứ ba.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2023_T07"
+        },
+        {
+          "local_num": 194,
+          "qid": "ETS23_T07_Q194",
+          "part": "Part 7",
+          "stem": "What suggestion from Ms. Duy did the robotics company most likely apply?",
+          "options": {
+            "A": "The robot will now play games with patients.",
+            "B": "The robot will get quieter wheels.",
+            "C": "The robot will respond to voice commands.",
+            "D": "The robot will now be available for photographs with patients."
+          },
+          "context_md": "### Text 1: E-mail\n\n**To:** Everlast Hospital Nursing Staff\n**From:** Gretchen Robertson\n**Date:** February 3\n**Subject:** Deonardo pilot testing\n\nThank you for agreeing to work with the team at Cybernetic Robotics as they tested their new robot, Deonardo, in our hospital. As you know, Deonardo was developed to allow you, our nursing staff, more time to focus on patients. This is exciting work.\n\nIt has been a month, and Cybernetic Robotics would like to hear about your experiences with Deonardo. Please use the following link to complete an online survey. The team especially wants to know about your experiences with Deonardo during the state reviewers' inspection on January 28. At the end of the survey, you may leave any additional comments you have about the robot.\n\nwww.cyberneticrobotics.com/survey/everlast/\n\nBest regards,\n\nGretchen Robertson\nDirector, Everlast Hospital\n\n---\n\n### Text 2: Web page\n\n`https://www.cyberneticrobotics.com/survey/everlast/01282`\n\nDeonardo is easy to work with. I like that I don't have to tell Deonardo directly what to do. When I update patient information in our system, Deonardo's tasks are updated as well. I have been better able to concentrate on my patients because I know Deonardo takes care of little things that used to take up so much of my time. Deonardo was particularly helpful during a recent state review because it delivered patients' medications for all the nurses so that we didn't have to, and were able to focus on patient care. I believe Deonardo helped us receive positive comments from the inspectors.\n\nI do wish Deonardo could respond to voice commands. And occasionally, its wheels squeak as it moves around. But patients like watching it work, and everyone wants to take pictures with it. I wonder if you could get Deonardo to stand still for pictures?\n\nLan Duy, BSN\n\n---\n\n### Text 3: E-mail\n\n**To:** Everlast Hospital Nursing Staff\n**From:** Gretchen Robertson\n**Date:** February 13\n**Subject:** Deonardo in-house pilot\n\nThank you all for your help with Deonardo, our nursing robot. I'm glad that our staff has been able to take part in such groundbreaking work.\n\nThose of you who work directly with Deonardo can expect it to behave a bit differently in the coming week. It will be programmed to perform some new tasks. Previously, it waited at the nurse's station between tasks. Now, it will spend some of this time interacting with patients who may want to pose for pictures with it. When Deonardo is in this socializing mode, the eyes on its LED face will be heart-shaped instead of the round eyes that indicate that it is in work mode.\n\nFinally, the hospital will be purchasing two additional robots in the next few months to work in other areas of the hospital. I appreciate your willingness to work with this new technology. We look forward to learning how robots can further improve employee and patient experiences.\n\nSincerely,\n\nGretchen Robertson\nDirector, Everlast Hospital",
+          "correct": "D",
+          "answer_text": "The robot will now be available for photographs with patients.",
+          "dang_cau": "Suy luận ý kiến phản hồi",
+          "explanation_md": "- **Dịch nghĩa:** Gợi ý nào từ Ms. Duy mà công ty chế tạo robot rất có thể sẽ áp dụng? \n- **Giải thích:** Trong phản hồi, Ms. Duy thắc mắc liệu robot có thể đứng yên để chụp ảnh không (\"I wonder if you could get Deonardo to stand still for pictures?\"), và email thứ ba thông báo robot sẽ dành thời gian tương tác với bệnh nhân muốn chụp ảnh cùng nó. \n- **Loại trừ:** Các lựa chọn khác không phải là điểm được ghi nhận trong phần phản hồi và được áp dụng chỉnh sửa.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2023_T07"
+        },
+        {
+          "local_num": 195,
+          "qid": "ETS23_T07_Q195",
+          "part": "Part 7",
+          "stem": "What does the hospital plan to do in the near future?",
+          "options": {
+            "A": "Replace the robot",
+            "B": "Buy more robots",
+            "C": "Advertise its robot",
+            "D": "Repair the robot"
+          },
+          "context_md": "### Text 1: E-mail\n\n**To:** Everlast Hospital Nursing Staff\n**From:** Gretchen Robertson\n**Date:** February 3\n**Subject:** Deonardo pilot testing\n\nThank you for agreeing to work with the team at Cybernetic Robotics as they tested their new robot, Deonardo, in our hospital. As you know, Deonardo was developed to allow you, our nursing staff, more time to focus on patients. This is exciting work.\n\nIt has been a month, and Cybernetic Robotics would like to hear about your experiences with Deonardo. Please use the following link to complete an online survey. The team especially wants to know about your experiences with Deonardo during the state reviewers' inspection on January 28. At the end of the survey, you may leave any additional comments you have about the robot.\n\nwww.cyberneticrobotics.com/survey/everlast/\n\nBest regards,\n\nGretchen Robertson\nDirector, Everlast Hospital\n\n---\n\n### Text 2: Web page\n\n`https://www.cyberneticrobotics.com/survey/everlast/01282`\n\nDeonardo is easy to work with. I like that I don't have to tell Deonardo directly what to do. When I update patient information in our system, Deonardo's tasks are updated as well. I have been better able to concentrate on my patients because I know Deonardo takes care of little things that used to take up so much of my time. Deonardo was particularly helpful during a recent state review because it delivered patients' medications for all the nurses so that we didn't have to, and were able to focus on patient care. I believe Deonardo helped us receive positive comments from the inspectors.\n\nI do wish Deonardo could respond to voice commands. And occasionally, its wheels squeak as it moves around. But patients like watching it work, and everyone wants to take pictures with it. I wonder if you could get Deonardo to stand still for pictures?\n\nLan Duy, BSN\n\n---\n\n### Text 3: E-mail\n\n**To:** Everlast Hospital Nursing Staff\n**From:** Gretchen Robertson\n**Date:** February 13\n**Subject:** Deonardo in-house pilot\n\nThank you all for your help with Deonardo, our nursing robot. I'm glad that our staff has been able to take part in such groundbreaking work.\n\nThose of you who work directly with Deonardo can expect it to behave a bit differently in the coming week. It will be programmed to perform some new tasks. Previously, it waited at the nurse's station between tasks. Now, it will spend some of this time interacting with patients who may want to pose for pictures with it. When Deonardo is in this socializing mode, the eyes on its LED face will be heart-shaped instead of the round eyes that indicate that it is in work mode.\n\nFinally, the hospital will be purchasing two additional robots in the next few months to work in other areas of the hospital. I appreciate your willingness to work with this new technology. We look forward to learning how robots can further improve employee and patient experiences.\n\nSincerely,\n\nGretchen Robertson\nDirector, Everlast Hospital",
+          "correct": "B",
+          "answer_text": "Buy more robots",
+          "dang_cau": "Chi tiết kế hoạch tương lai bệnh viện",
+          "explanation_md": "- **Dịch nghĩa:** Bệnh viện có kế hoạch làm gì trong tương lai gần? \n- **Giải thích:** Đoạn cuối email thứ ba nêu rõ: \"bệnh viện sẽ mua thêm hai robot nữa trong vài tháng tới\" (\"the hospital will be purchasing two additional robots in the next few months\"). \n- **Loại trừ:** Các phương án khác không khớp với kế hoạch mua thêm robot của bệnh viện.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2023_T07"
+        },
+        {
+          "local_num": 196,
+          "qid": "ETS23_T07_Q196",
+          "part": "Part 7",
+          "stem": "Why did Ms. Chakravarty write the e-mail?",
+          "options": {
+            "A": "To describe her work experience",
+            "B": "To propose a new line of products",
+            "C": "To provide information about some job applicants",
+            "D": "To offer feedback on a pending research project"
+          },
+          "context_md": "### Text 1: E-mail\n\nTo: management_team@pfi.co.uk\nFrom: schakravarty@pfi.co.uk\nSubject: R&D Director Search\nDate: 24 July\nAttachment: Files.txt\n\nDear Management Team Members,\n\nOn behalf of the hiring committee, I am pleased to report that the search for a new research and development director is nearing completion.\n\nGiven the key selection criteria the candidate must meet—a demonstrated ability to improve product offerings, a keen awareness of consumers' tastes, and in-depth knowledge of nutritional science—we have narrowed the applicant pool to Alex Mooring and Inez Fuentes. While either makes for an excellent choice, I believe that Ms. Fuentes is better suited to the role. Though somewhat less experienced than Mr. Mooring, she has innovative ideas that are in line with our company's needs.\n\nAttached are the résumés and references of the two candidates. The dates, times, and location of their final interviews will be forthcoming in another e-mail when that information is finalized. We look forward to your participation in these meetings as well as your final hiring decision.\n\nSincerely,\n\nSupriya Chakravarty, Chair, Hiring Committee\nPrimidian Food Industries\n\n***\n\n### Text 2: Advertisement\n\nUpcoming Events at Primidian Food Industries\n\nOn 7 October at 10 A.M., Ms. Inez Fuentes, director of research and development at Primidian Food Industries (PFI), will facilitate a workshop titled Food Innovation for the Future. Among other things, she will explain why PFI recently reformulated its pasta products and demonstrate how they can be prepared in novel, tasty ways.\n\nMs. Fuentes is a certified nutritionist with a degree in food science from Mexico City's Academy of Science and Technology. Upon graduation, she accepted a two-year internship at Italy's prestigious Rome Institute of Culinary Arts. Before joining PFI's executive team, she served for five years as lead product development manager at Zesty Meals, based in Montreal, Canada.\n\nRegister for free event at www.pfi.co.uk/events/register, specifying whether you will attend online or in person at our corporate headquarters in Birmingham.\n\n***\n\n### Text 3: Online Form\n\nhttps://www.pfi.co.uk/contact-us\n\nWho We Are | Our Brands | News and Events | Contact Us\n\nPlease complete the form below so someone from our team can contact you.\n\nName: Chaim Auerbach\n\nE-mail: chaim_auerbach@equisend.net.uk\n\nYour Message:\n\nI thoroughly enjoyed the Food Innovation for the Future workshop led by Ms. Fuentes on 28 October. I almost missed it, though. Apparently, when details about the workshop were updated, including that it would be an online-only event, my registration—and, I learned, that of some other participants—was not transferred over. Luckily, a staffer charged with online registration was able to quickly reregister me. PFI may want to analyse its electronic registration system and make improvements where necessary so that this problem does not reoccur.",
+          "correct": "C",
+          "answer_text": "To provide information about some job applicants",
+          "dang_cau": "Chi tiết mục đích viết email",
+          "explanation_md": "- **Dịch nghĩa:** Tại sao cô Chakravarty viết email?\n- **Giải thích:** Email mở đầu bằng việc thông báo quá trình tìm kiếm giám đốc R&D mới sắp hoàn thành và đề cập đến hai ứng viên, qua đó cung cấp thông tin về họ cho ban quản lý.\n- **Loại trừ:** Các lựa chọn khác không phản ánh đúng mục đích chính của email.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2023_T07"
+        },
+        {
+          "local_num": 197,
+          "qid": "ETS23_T07_Q197",
+          "part": "Part 7",
+          "stem": "According to the e-mail, what will Ms. Chakravarty send to committee members in the near future?",
+          "options": {
+            "A": "An interview schedule",
+            "B": "A list of desired leadership skills",
+            "C": "An analysis of a consumer survey",
+            "D": "A collection of tips for revising résumés"
+          },
+          "context_md": "### Text 1: E-mail\n\nTo: management_team@pfi.co.uk\nFrom: schakravarty@pfi.co.uk\nSubject: R&D Director Search\nDate: 24 July\nAttachment: Files.txt\n\nDear Management Team Members,\n\nOn behalf of the hiring committee, I am pleased to report that the search for a new research and development director is nearing completion.\n\nGiven the key selection criteria the candidate must meet—a demonstrated ability to improve product offerings, a keen awareness of consumers' tastes, and in-depth knowledge of nutritional science—we have narrowed the applicant pool to Alex Mooring and Inez Fuentes. While either makes for an excellent choice, I believe that Ms. Fuentes is better suited to the role. Though somewhat less experienced than Mr. Mooring, she has innovative ideas that are in line with our company's needs.\n\nAttached are the résumés and references of the two candidates. The dates, times, and location of their final interviews will be forthcoming in another e-mail when that information is finalized. We look forward to your participation in these meetings as well as your final hiring decision.\n\nSincerely,\n\nSupriya Chakravarty, Chair, Hiring Committee\nPrimidian Food Industries\n\n***\n\n### Text 2: Advertisement\n\nUpcoming Events at Primidian Food Industries\n\nOn 7 October at 10 A.M., Ms. Inez Fuentes, director of research and development at Primidian Food Industries (PFI), will facilitate a workshop titled Food Innovation for the Future. Among other things, she will explain why PFI recently reformulated its pasta products and demonstrate how they can be prepared in novel, tasty ways.\n\nMs. Fuentes is a certified nutritionist with a degree in food science from Mexico City's Academy of Science and Technology. Upon graduation, she accepted a two-year internship at Italy's prestigious Rome Institute of Culinary Arts. Before joining PFI's executive team, she served for five years as lead product development manager at Zesty Meals, based in Montreal, Canada.\n\nRegister for free event at www.pfi.co.uk/events/register, specifying whether you will attend online or in person at our corporate headquarters in Birmingham.\n\n***\n\n### Text 3: Online Form\n\nhttps://www.pfi.co.uk/contact-us\n\nWho We Are | Our Brands | News and Events | Contact Us\n\nPlease complete the form below so someone from our team can contact you.\n\nName: Chaim Auerbach\n\nE-mail: chaim_auerbach@equisend.net.uk\n\nYour Message:\n\nI thoroughly enjoyed the Food Innovation for the Future workshop led by Ms. Fuentes on 28 October. I almost missed it, though. Apparently, when details about the workshop were updated, including that it would be an online-only event, my registration—and, I learned, that of some other participants—was not transferred over. Luckily, a staffer charged with online registration was able to quickly reregister me. PFI may want to analyse its electronic registration system and make improvements where necessary so that this problem does not reoccur.",
+          "correct": "A",
+          "answer_text": "An interview schedule",
+          "dang_cau": "Chi tiết thông tin trong email",
+          "explanation_md": "- **Dịch nghĩa:** Theo email, cô Chakravarty sẽ gửi gì cho các thành viên ủy ban trong thời gian tới?\n- **Giải thích:** Đoạn 3 của email nêu rõ: \"The dates, times, and location of their final interviews will be forthcoming in another e-mail...\" (Ngày, giờ và địa điểm phỏng vấn cuối cùng sẽ được gửi trong một email khác...).\n- **Loại trừ:** Các phương án khác không được đề cập trong ngữ cảnh gửi tiếp theo cho ủy ban.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2023_T07"
+        },
+        {
+          "local_num": 198,
+          "qid": "ETS23_T07_Q198",
+          "part": "Part 7",
+          "stem": "What can be concluded about the management team?",
+          "options": {
+            "A": "It agreed with Ms. Chakravarty's recommendation.",
+            "B": "It recently added more members.",
+            "C": "It updated the key selection criteria for a job in July.",
+            "D": "It contacted Mr. Mooring for references."
+          },
+          "context_md": "### Text 1: E-mail\n\nTo: management_team@pfi.co.uk\nFrom: schakravarty@pfi.co.uk\nSubject: R&D Director Search\nDate: 24 July\nAttachment: Files.txt\n\nDear Management Team Members,\n\nOn behalf of the hiring committee, I am pleased to report that the search for a new research and development director is nearing completion.\n\nGiven the key selection criteria the candidate must meet—a demonstrated ability to improve product offerings, a keen awareness of consumers' tastes, and in-depth knowledge of nutritional science—we have narrowed the applicant pool to Alex Mooring and Inez Fuentes. While either makes for an excellent choice, I believe that Ms. Fuentes is better suited to the role. Though somewhat less experienced than Mr. Mooring, she has innovative ideas that are in line with our company's needs.\n\nAttached are the résumés and references of the two candidates. The dates, times, and location of their final interviews will be forthcoming in another e-mail when that information is finalized. We look forward to your participation in these meetings as well as your final hiring decision.\n\nSincerely,\n\nSupriya Chakravarty, Chair, Hiring Committee\nPrimidian Food Industries\n\n***\n\n### Text 2: Advertisement\n\nUpcoming Events at Primidian Food Industries\n\nOn 7 October at 10 A.M., Ms. Inez Fuentes, director of research and development at Primidian Food Industries (PFI), will facilitate a workshop titled Food Innovation for the Future. Among other things, she will explain why PFI recently reformulated its pasta products and demonstrate how they can be prepared in novel, tasty ways.\n\nMs. Fuentes is a certified nutritionist with a degree in food science from Mexico City's Academy of Science and Technology. Upon graduation, she accepted a two-year internship at Italy's prestigious Rome Institute of Culinary Arts. Before joining PFI's executive team, she served for five years as lead product development manager at Zesty Meals, based in Montreal, Canada.\n\nRegister for free event at www.pfi.co.uk/events/register, specifying whether you will attend online or in person at our corporate headquarters in Birmingham.\n\n***\n\n### Text 3: Online Form\n\nhttps://www.pfi.co.uk/contact-us\n\nWho We Are | Our Brands | News and Events | Contact Us\n\nPlease complete the form below so someone from our team can contact you.\n\nName: Chaim Auerbach\n\nE-mail: chaim_auerbach@equisend.net.uk\n\nYour Message:\n\nI thoroughly enjoyed the Food Innovation for the Future workshop led by Ms. Fuentes on 28 October. I almost missed it, though. Apparently, when details about the workshop were updated, including that it would be an online-only event, my registration—and, I learned, that of some other participants—was not transferred over. Luckily, a staffer charged with online registration was able to quickly reregister me. PFI may want to analyse its electronic registration system and make improvements where necessary so that this problem does not reoccur.",
+          "correct": "A",
+          "answer_text": "It agreed with Ms. Chakravarty's recommendation.",
+          "dang_cau": "Suy luận thông tin từ email",
+          "explanation_md": "- **Dịch nghĩa:** Điều gì có thể được kết luận về ban quản lý?\n- **Giải thích:** Email đề nghị ban quản lý tham gia các cuộc họp phỏng vấn và đưa ra quyết định tuyển dụng cuối cùng sau khi xem xét đề xuất của cô Chakravarty.\n- **Loại trừ:** Các phương án khác không có căn cứ suy luận chính xác từ văn bản.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2023_T07"
+        },
+        {
+          "local_num": 199,
+          "qid": "ETS23_T07_Q199",
+          "part": "Part 7",
+          "stem": "Based on the advertisement, where most likely does Ms. Fuentes currently live?",
+          "options": {
+            "A": "In Rome",
+            "B": "In Montreal",
+            "C": "In Mexico City",
+            "D": "In Birmingham"
+          },
+          "context_md": "### Text 1: E-mail\n\nTo: management_team@pfi.co.uk\nFrom: schakravarty@pfi.co.uk\nSubject: R&D Director Search\nDate: 24 July\nAttachment: Files.txt\n\nDear Management Team Members,\n\nOn behalf of the hiring committee, I am pleased to report that the search for a new research and development director is nearing completion.\n\nGiven the key selection criteria the candidate must meet—a demonstrated ability to improve product offerings, a keen awareness of consumers' tastes, and in-depth knowledge of nutritional science—we have narrowed the applicant pool to Alex Mooring and Inez Fuentes. While either makes for an excellent choice, I believe that Ms. Fuentes is better suited to the role. Though somewhat less experienced than Mr. Mooring, she has innovative ideas that are in line with our company's needs.\n\nAttached are the résumés and references of the two candidates. The dates, times, and location of their final interviews will be forthcoming in another e-mail when that information is finalized. We look forward to your participation in these meetings as well as your final hiring decision.\n\nSincerely,\n\nSupriya Chakravarty, Chair, Hiring Committee\nPrimidian Food Industries\n\n***\n\n### Text 2: Advertisement\n\nUpcoming Events at Primidian Food Industries\n\nOn 7 October at 10 A.M., Ms. Inez Fuentes, director of research and development at Primidian Food Industries (PFI), will facilitate a workshop titled Food Innovation for the Future. Among other things, she will explain why PFI recently reformulated its pasta products and demonstrate how they can be prepared in novel, tasty ways.\n\nMs. Fuentes is a certified nutritionist with a degree in food science from Mexico City's Academy of Science and Technology. Upon graduation, she accepted a two-year internship at Italy's prestigious Rome Institute of Culinary Arts. Before joining PFI's executive team, she served for five years as lead product development manager at Zesty Meals, based in Montreal, Canada.\n\nRegister for free event at www.pfi.co.uk/events/register, specifying whether you will attend online or in person at our corporate headquarters in Birmingham.\n\n***\n\n### Text 3: Online Form\n\nhttps://www.pfi.co.uk/contact-us\n\nWho We Are | Our Brands | News and Events | Contact Us\n\nPlease complete the form below so someone from our team can contact you.\n\nName: Chaim Auerbach\n\nE-mail: chaim_auerbach@equisend.net.uk\n\nYour Message:\n\nI thoroughly enjoyed the Food Innovation for the Future workshop led by Ms. Fuentes on 28 October. I almost missed it, though. Apparently, when details about the workshop were updated, including that it would be an online-only event, my registration—and, I learned, that of some other participants—was not transferred over. Luckily, a staffer charged with online registration was able to quickly reregister me. PFI may want to analyse its electronic registration system and make improvements where necessary so that this problem does not reoccur.",
+          "correct": "D",
+          "answer_text": "In Birmingham",
+          "dang_cau": "Chi tiết thông tin từ quảng cáo",
+          "explanation_md": "- **Dịch nghĩa:** Dựa vào quảng cáo, cô Fuentes hiện có nhiều khả năng đang sống ở đâu?\n- **Giải thích:** Quảng cáo ghi rõ cô là giám đốc R&D tại Primidian Food Industries (trụ sở tại Birmingham, Anh). Ngoài ra email cũng đề cập công ty này và sự kiện diễn ra tại trụ sở doanh nghiệp.\n- **Loại trừ:** Các địa điểm khác là nơi học tập hoặc làm việc trước đây của cô.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2023_T07"
+        },
+        {
+          "local_num": 200,
+          "qid": "ETS23_T07_Q200",
+          "part": "Part 7",
+          "stem": "What is suggested about the workshop?",
+          "options": {
+            "A": "It was mainly an in-person event.",
+            "B": "It was held later than originally scheduled.",
+            "C": "It cost more than was budgeted.",
+            "D": "It had more participants than expected."
+          },
+          "context_md": "### Text 1: E-mail\n\nTo: management_team@pfi.co.uk\nFrom: schakravarty@pfi.co.uk\nSubject: R&D Director Search\nDate: 24 July\nAttachment: Files.txt\n\nDear Management Team Members,\n\nOn behalf of the hiring committee, I am pleased to report that the search for a new research and development director is nearing completion.\n\nGiven the key selection criteria the candidate must meet—a demonstrated ability to improve product offerings, a keen awareness of consumers' tastes, and in-depth knowledge of nutritional science—we have narrowed the applicant pool to Alex Mooring and Inez Fuentes. While either makes for an excellent choice, I believe that Ms. Fuentes is better suited to the role. Though somewhat less experienced than Mr. Mooring, she has innovative ideas that are in line with our company's needs.\n\nAttached are the résumés and references of the two candidates. The dates, times, and location of their final interviews will be forthcoming in another e-mail when that information is finalized. We look forward to your participation in these meetings as well as your final hiring decision.\n\nSincerely,\n\nSupriya Chakravarty, Chair, Hiring Committee\nPrimidian Food Industries\n\n***\n\n### Text 2: Advertisement\n\nUpcoming Events at Primidian Food Industries\n\nOn 7 October at 10 A.M., Ms. Inez Fuentes, director of research and development at Primidian Food Industries (PFI), will facilitate a workshop titled Food Innovation for the Future. Among other things, she will explain why PFI recently reformulated its pasta products and demonstrate how they can be prepared in novel, tasty ways.\n\nMs. Fuentes is a certified nutritionist with a degree in food science from Mexico City's Academy of Science and Technology. Upon graduation, she accepted a two-year internship at Italy's prestigious Rome Institute of Culinary Arts. Before joining PFI's executive team, she served for five years as lead product development manager at Zesty Meals, based in Montreal, Canada.\n\nRegister for free event at www.pfi.co.uk/events/register, specifying whether you will attend online or in person at our corporate headquarters in Birmingham.\n\n***\n\n### Text 3: Online Form\n\nhttps://www.pfi.co.uk/contact-us\n\nWho We Are | Our Brands | News and Events | Contact Us\n\nPlease complete the form below so someone from our team can contact you.\n\nName: Chaim Auerbach\n\nE-mail: chaim_auerbach@equisend.net.uk\n\nYour Message:\n\nI thoroughly enjoyed the Food Innovation for the Future workshop led by Ms. Fuentes on 28 October. I almost missed it, though. Apparently, when details about the workshop were updated, including that it would be an online-only event, my registration—and, I learned, that of some other participants—was not transferred over. Luckily, a staffer charged with online registration was able to quickly reregister me. PFI may want to analyse its electronic registration system and make improvements where necessary so that this problem does not reoccur.",
+          "correct": "B",
+          "answer_text": "It was held later than originally scheduled.",
+          "dang_cau": "Suy luận thông tin kết hợp giữa quảng cáo và biểu mẫu",
+          "explanation_md": "- **Dịch nghĩa:** Điều gì được gợi ý về buổi hội thảo?\n- **Giải thích:** Quảng cáo ban đầu ghi ngày tổ chức là 7 tháng 10, nhưng trong biểu mẫu phản hồi, người tham gia cho biết sự kiện diễn ra vào ngày 28 tháng 10, cho thấy sự kiện đã được dời lịch muộn hơn so với dự kiến ban đầu.\n- **Loại trừ:** Các phương án về hình thức trực tiếp hoàn toàn hay chi phí không chính xác so với thực tế.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2023_T07"
+        }
+      ]
+    }
+  ]
+}

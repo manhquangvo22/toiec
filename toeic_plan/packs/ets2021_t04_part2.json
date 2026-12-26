@@ -1,0 +1,466 @@
+{
+  "schema_version": 1,
+  "id": "ets2021_t04_part2",
+  "title": "ETS Summer 2021 — Test 04 (Part 2: Hỏi – Đáp)",
+  "category": "Kho đề ETS 2021",
+  "source": "LISTENING/2021/T4/Anh.docx",
+  "intro_md": "Bộ câu hỏi chuẩn ETS (25 câu · Part 2: 25 câu). Đáp án đã được đối chiếu 100% với khóa gốc và kiểm định độc lập 2 tầng kèm giải thích chi tiết tiếng Việt.",
+  "sections": [
+    {
+      "title": "Part 2 — Question-Response (Hỏi – Đáp) (Câu 7–31)",
+      "part_hint": "Part 2",
+      "questions": [
+        {
+          "local_num": 7,
+          "qid": "ETS21_T04_Q007",
+          "part": "Part 2",
+          "stem": "Who's in charge of the storeroom inventory?",
+          "options": {
+            "A": "Sure, sounds great.",
+            "B": "How much does it cost?",
+            "C": "Ms. Kim takes care of it."
+          },
+          "context_md": "",
+          "correct": "C",
+          "answer_text": "Ms. Kim takes care of it.",
+          "dang_cau": "Câu hỏi Who (Part 2)",
+          "explanation_md": "- **Dịch nghĩa:** \"Ai phụ trách việc kiểm kê kho hàng vậy?\" — \"Cô Kim lo việc đó.\"\n- **Giải thích:** Câu hỏi *Who's in charge of...?* hỏi về người chịu trách nhiệm; đáp án (C) nêu đúng tên người (*Ms. Kim*) kèm cụm đồng nghĩa *takes care of it*.\n- **Loại trừ:** (A) trả lời *Sure* thường dùng cho câu đề nghị/yêu cầu, không hợp câu hỏi *Who*; (B) hỏi ngược giá tiền (*How much*), lệch trọng tâm.\n- **Mẹo TOEIC:** Ghi nhớ cặp đồng nghĩa hay gặp trong Part 2: *be in charge of* = *take care of* = *be responsible for* (phụ trách).",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2021_T04"
+        },
+        {
+          "local_num": 8,
+          "qid": "ETS21_T04_Q008",
+          "part": "Part 2",
+          "stem": "Where's the filing cabinet?",
+          "options": {
+            "A": "We'll need sixteen folders.",
+            "B": "The pile on the shelf.",
+            "C": "Next to the water cooler."
+          },
+          "context_md": "",
+          "correct": "C",
+          "answer_text": "Next to the water cooler.",
+          "dang_cau": "Câu hỏi Where (Part 2)",
+          "explanation_md": "- **Dịch nghĩa:** \"Tủ đựng hồ sơ ở đâu vậy?\" — \"Ngay cạnh bình lọc nước ấy.\"\n- **Giải thích:** Câu hỏi *Where* hỏi vị trí của *the filing cabinet*; đáp án (C) chỉ chính xác vị trí với giới từ nơi chốn (*Next to the water cooler*).\n- **Loại trừ:** (A) trả lời số lượng kẹp hồ sơ (*sixteen folders*) do liên tưởng từ *filing*; (B) bẫy gần âm/liên tưởng (*filing* – *pile*), hơn nữa *The pile on the shelf* không chỉ vị trí của cả cái tủ hồ sơ.\n- **Mẹo TOEIC:** Với câu hỏi *Where*, ưu tiên phương án bắt đầu bằng giới từ chỉ vị trí (*next to, across from, in, on, behind...*); cẩn thận bẫy từ gần âm *filing* / *pile*.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2021_T04"
+        },
+        {
+          "local_num": 9,
+          "qid": "ETS21_T04_Q009",
+          "part": "Part 2",
+          "stem": "When does the train from Hamburg arrive?",
+          "options": {
+            "A": "Early in the morning.",
+            "B": "Yes, I've been trained.",
+            "C": "There's room for four."
+          },
+          "context_md": "",
+          "correct": "A",
+          "answer_text": "Early in the morning.",
+          "dang_cau": "Câu hỏi When (Part 2)",
+          "explanation_md": "- **Dịch nghĩa:** \"Chuyến tàu từ Hamburg khi nào tới nơi?\" — \"Vào sáng sớm.\"\n- **Giải thích:** Câu hỏi *When* hỏi thời gian tàu đến; đáp án (A) cung cấp mốc thời gian chính xác (*Early in the morning*).\n- **Loại trừ:** (B) trả lời *Yes* cho câu hỏi *Wh-* và bẫy từ cùng gốc (*train* – *trained*); (C) nói sức chứa (*room for four*), không trả lời thời gian.\n- **Mẹo TOEIC:** Loại ngay phương án có *Yes/No* khi gặp câu hỏi *Wh-* (*When, Where, Who, What, Why, How*); đồng thời tránh bẫy từ đồng âm khác nghĩa (*train* = tàu hỏa vs. *trained* = được đào tạo).",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2021_T04"
+        },
+        {
+          "local_num": 10,
+          "qid": "ETS21_T04_Q010",
+          "part": "Part 2",
+          "stem": "Can you stop by my office later?",
+          "options": {
+            "A": "No, last week.",
+            "B": "Yes, I'll come by after lunch.",
+            "C": "I started here last year."
+          },
+          "context_md": "",
+          "correct": "B",
+          "answer_text": "Yes, I'll come by after lunch.",
+          "dang_cau": "Câu hỏi Yes/No yêu cầu (Part 2)",
+          "explanation_md": "- **Dịch nghĩa:** \"Lát nữa bạn có thể ghé qua văn phòng tôi được không?\" — \"Được chứ, sau bữa trưa tôi sẽ ghé qua.\"\n- **Giải thích:** Câu hỏi yêu cầu cho tương lai (*later*); đáp án (B) đồng ý (*Yes*) và nêu cụ thể thời gian thực hiện (*after lunch*), dùng cụm đồng nghĩa *come by* = *stop by*.\n- **Loại trừ:** (A) dùng mốc quá khứ (*last week*) sai thì với *later*; (C) cũng nói về quá khứ (*started here last year*), không trả lời lời đề nghị.\n- **Mẹo TOEIC:** Chú ý sự hòa hợp về thì: câu hỏi có *later* (tương lai) không thể đi với trạng từ quá khứ (*last week, last year*). Ghi nhớ *stop by* = *come by* = *drop by* (ghé qua).",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2021_T04"
+        },
+        {
+          "local_num": 11,
+          "qid": "ETS21_T04_Q011",
+          "part": "Part 2",
+          "stem": "Why was the meeting postponed?",
+          "options": {
+            "A": "At two P.M.",
+            "B": "Because the report hasn't been finalized.",
+            "C": "Yes, I need to go to the post office."
+          },
+          "context_md": "",
+          "correct": "B",
+          "answer_text": "Because the report hasn't been finalized.",
+          "dang_cau": "Câu hỏi Why (Part 2)",
+          "explanation_md": "- **Dịch nghĩa:** \"Tại sao cuộc họp lại bị hoãn vậy?\" — \"Vì báo cáo vẫn chưa được hoàn tất.\"\n- **Giải thích:** Câu hỏi *Why* hỏi lý do hoãn họp; đáp án (B) trả lời trực tiếp nguyên nhân bằng *Because...* phù hợp ngữ cảnh công sở.\n- **Loại trừ:** (A) chỉ giờ giấc (*At two P.M.*), hợp với câu *When* hơn là *Why*; (C) trả lời *Yes* cho câu hỏi *Why* và bẫy gần âm (*postponed* – *post office*).\n- **Mẹo TOEIC:** Khi nghe *Why*, loại các đáp án chỉ thời gian/địa điểm đơn thuần hoặc mở đầu bằng *Yes/No*; cảnh giác bẫy âm *post-* (*postponed* / *post office*).",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2021_T04"
+        },
+        {
+          "local_num": 12,
+          "qid": "ETS21_T04_Q012",
+          "part": "Part 2",
+          "stem": "When are you going to the art gallery?",
+          "options": {
+            "A": "By the park down the road.",
+            "B": "Photographs and paintings.",
+            "C": "Probably right after work."
+          },
+          "context_md": "",
+          "correct": "C",
+          "answer_text": "Probably right after work.",
+          "dang_cau": "Câu hỏi When (Part 2)",
+          "explanation_md": "- **Dịch nghĩa:** \"Khi nào bạn sẽ đi tới phòng trưng bày nghệ thuật?\" — \"Có lẽ ngay sau giờ làm.\"\n- **Giải thích:** Câu hỏi *When* hỏi thời điểm dự định đi (*are you going*); đáp án (C) nêu mốc thời gian tương lai hợp lý (*Probably right after work*).\n- **Loại trừ:** (A) chỉ địa điểm (*By the park...*), dùng cho câu *Where*; (B) liệt kê tác phẩm trưng bày (*Photographs and paintings*), lệch trọng tâm thời gian.\n- **Mẹo TOEIC:** Phân biệt nhanh *Where* (chỉ nơi chốn như *by the park*) và *When* (chỉ thời gian như *right after work*); các từ *probably, maybe* thường đi kèm đáp án đúng để tăng tính tự nhiên.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2021_T04"
+        },
+        {
+          "local_num": 13,
+          "qid": "ETS21_T04_Q013",
+          "part": "Part 2",
+          "stem": "Where are the loading dock supervisors?",
+          "options": {
+            "A": "The downtown supermarket is the best.",
+            "B": "They're at a meeting now.",
+            "C": "No, not usually."
+          },
+          "context_md": "",
+          "correct": "B",
+          "answer_text": "They're at a meeting now.",
+          "dang_cau": "Câu hỏi Where (Part 2)",
+          "explanation_md": "- **Dịch nghĩa:** \"Các giám sát viên khu vực bốc dỡ hàng đang ở đâu?\" — \"Bây giờ họ đang ở trong một cuộc họp.\"\n- **Giải thích:** Câu hỏi *Where* hỏi vị trí của nhiều người (*supervisors* – số nhiều); đáp án (B) dùng đúng đại từ *They're* và chỉ nơi họ đang có mặt (*at a meeting now*).\n- **Loại trừ:** (A) bẫy gần âm (*supervisors* – *supermarket*); (C) trả lời *No* không phù hợp với câu hỏi *Where*.\n- **Mẹo TOEIC:** Để ý sự hòa hợp đại từ: chủ ngữ số nhiều (*supervisors*) khớp với *they*. Ngoài địa điểm địa lý, đáp án câu *Where* còn có thể là một sự kiện/hoạt động (*at a meeting, at lunch*).",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2021_T04"
+        },
+        {
+          "local_num": 14,
+          "qid": "ETS21_T04_Q014",
+          "part": "Part 2",
+          "stem": "You haven't always worn glasses, have you?",
+          "options": {
+            "A": "I didn't see the memo.",
+            "B": "No, only since last year.",
+            "C": "Two glasses of water, please."
+          },
+          "context_md": "",
+          "correct": "B",
+          "answer_text": "No, only since last year.",
+          "dang_cau": "Câu hỏi đuôi (Part 2)",
+          "explanation_md": "- **Dịch nghĩa:** \"Không phải lúc nào bạn cũng đeo kính, đúng không?\" — \"Không, chỉ từ năm ngoái thôi.\"\n- **Giải thích:** Câu hỏi đuôi phủ định hỏi xác nhận thói quen đeo kính trước đây; đáp án (B) xác nhận đúng là không phải lúc nào cũng đeo (*No*) và bổ sung mốc thời gian bắt đầu đeo (*only since last year*).\n- **Loại trừ:** (A) nói không thấy thông báo (*memo*), lệch ngữ cảnh; (C) bẫy lặp từ đồng âm khác nghĩa *glasses* (cặp kính mắt vs. cốc thủy tinh *glasses of water*).\n- **Mẹo TOEIC:** Với câu hỏi đuôi tiếng Anh, *No* nghĩa là khẳng định vế phủ định (\"Không, tôi không luôn đeo\"). Cảnh giác cao với từ đa nghĩa *glasses* (kính / cốc).",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2021_T04"
+        },
+        {
+          "local_num": 15,
+          "qid": "ETS21_T04_Q015",
+          "part": "Part 2",
+          "stem": "Isn't that apartment we looked at last week still available?",
+          "options": {
+            "A": "I can order that part for you.",
+            "B": "Actually, it was rented yesterday.",
+            "C": "It's in the hallway."
+          },
+          "context_md": "",
+          "correct": "B",
+          "answer_text": "Actually, it was rented yesterday.",
+          "dang_cau": "Câu hỏi phủ định gián tiếp (Part 2)",
+          "explanation_md": "- **Dịch nghĩa:** \"Căn hộ mà tuần trước chúng ta xem không còn trống nữa à / vẫn còn trống chứ?\" — \"Thật ra nó đã được cho thuê hôm qua rồi.\"\n- **Giải thích:** Câu hỏi xác nhận tình trạng còn trống (*still available*) của căn hộ; đáp án (B) trả lời trực tiếp vào tình trạng hiện tại rằng căn hộ đã có người thuê hôm qua rồi (*rented yesterday*), hàm ý không còn trống nữa.\n- **Loại trừ:** (A) bẫy tách âm *apartment* – *part*; (C) trả lời vị trí (*in the hallway*), không khớp câu hỏi Yes/No về tình trạng cho thuê.\n- **Mẹo TOEIC:** Từ *Actually* rất thường mở đầu cho đáp án phủ định lịch sự hoặc đính chính thông tin trong Part 2; tránh bẫy âm một phần của từ (*a**part**ment* / *part*).",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2021_T04"
+        },
+        {
+          "local_num": 16,
+          "qid": "ETS21_T04_Q016",
+          "part": "Part 2",
+          "stem": "Why don't we go on vacation to London?",
+          "options": {
+            "A": "It was good, thanks.",
+            "B": "At the travel agency.",
+            "C": "Yes, that sounds wonderful."
+          },
+          "context_md": "",
+          "correct": "C",
+          "answer_text": "Yes, that sounds wonderful.",
+          "dang_cau": "Câu đề nghị Why don't we (Part 2)",
+          "explanation_md": "- **Dịch nghĩa:** \"Sao chúng ta không đi nghỉ ở Luân Đôn nhỉ?\" — \"Ừ, nghe tuyệt đấy.\"\n- **Giải thích:** Cấu trúc *Why don't we + V?* là lời đề nghị/rủ rê chứ không phải câu hỏi lý do; đáp án (C) bày tỏ sự đồng ý hào hứng (*Yes, that sounds wonderful*).\n- **Loại trừ:** (A) dùng thì quá khứ (*It was good*), không hợp với lời đề nghị cho tương lai; (B) chỉ địa điểm (*At the travel agency*), dùng cho câu *Where*.\n- **Mẹo TOEIC:** Gặp *Why don't we / Why don't you...*, đừng tìm *Because*; đây là lời đề nghị nên đáp án đúng thường là *Yes, let's do that / That sounds great / Sure...*.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2021_T04"
+        },
+        {
+          "local_num": 17,
+          "qid": "ETS21_T04_Q017",
+          "part": "Part 2",
+          "stem": "How do I start a conference call on this system?",
+          "options": {
+            "A": "It's usually held in November.",
+            "B": "We discussed the latest project.",
+            "C": "Just press the green button."
+          },
+          "context_md": "",
+          "correct": "C",
+          "answer_text": "Just press the green button.",
+          "dang_cau": "Câu hỏi How (Part 2)",
+          "explanation_md": "- **Dịch nghĩa:** \"Làm sao để tôi bắt đầu một cuộc gọi hội nghị trên hệ thống này?\" — \"Chỉ cần nhấn nút màu xanh lá cây.\"\n- **Giải thích:** Câu hỏi *How do I...?* hỏi cách thao tác sử dụng thiết bị/hệ thống; đáp án (C) đưa ra hướng dẫn ngắn gọn, trực tiếp (*Just press the green button*).\n- **Loại trừ:** (A) trả lời tần suất/thời gian (*in November*), hợp với câu *When* về một hội nghị (*conference*); (B) nói về nội dung đã thảo luận ở quá khứ (*discussed*), lệch ngữ cảnh hướng dẫn thao tác.\n- **Mẹo TOEIC:** Phân biệt *conference* (hội nghị) và *conference call* (cuộc gọi hội nghị); câu hỏi *How do I + V* thường trả lời bằng câu mệnh lệnh hướng dẫn (*Just press..., Click on...*).",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2021_T04"
+        },
+        {
+          "local_num": 18,
+          "qid": "ETS21_T04_Q018",
+          "part": "Part 2",
+          "stem": "The new printers are very popular.",
+          "options": {
+            "A": "I'm writing a first draft.",
+            "B": "Yeah, they're selling quickly.",
+            "C": "Please print five copies."
+          },
+          "context_md": "",
+          "correct": "B",
+          "answer_text": "Yeah, they're selling quickly.",
+          "dang_cau": "Câu trần thuật (Part 2)",
+          "explanation_md": "- **Dịch nghĩa:** \"Những chiếc máy in mới rất được ưa chuộng.\" — \"Ừ, chúng đang bán rất chạy.\"\n- **Giải thích:** Câu trần thuật nhận xét sản phẩm bán chạy/được yêu thích (*very popular*); đáp án (B) đồng tình (*Yeah*) và diễn đạt lại bằng ý tương đương (*selling quickly*).\n- **Loại trừ:** (A) nói về việc viết bản nháp (*first draft*), không liên quan đến độ phổ biến của máy in; (C) bẫy từ cùng gốc (*printers* – *print*).\n- **Mẹo TOEIC:** Với câu trần thuật nhận xét xu hướng sản phẩm (*popular*), đáp án đúng thường paraphrase ý đó (*selling quickly / in high demand*); tránh bẫy lặp gốc từ (*printers* / *print*).",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2021_T04"
+        },
+        {
+          "local_num": 19,
+          "qid": "ETS21_T04_Q019",
+          "part": "Part 2",
+          "stem": "What's on the agenda for today's meeting?",
+          "options": {
+            "A": "Didn't you get the memo from Julia?",
+            "B": "No, in the conference room.",
+            "C": "Generally they do."
+          },
+          "context_md": "",
+          "correct": "A",
+          "answer_text": "Didn't you get the memo from Julia?",
+          "dang_cau": "Câu hỏi What gián tiếp (Part 2)",
+          "explanation_md": "- **Dịch nghĩa:** Chương trình nghị sự cho cuộc họp hôm nay có những gì? — Bạn chưa nhận được bản ghi nhớ từ Julia à?\n- **Giải thích:** Đây là câu trả lời gián tiếp bằng cách hỏi lại, ngụ ý rằng nội dung chương trình họp đã được gửi trong bản ghi nhớ (`memo`) của Julia.\n- **Loại trừ:** (B) trả lời Yes/No + nơi chốn, sai với câu hỏi `What`; (C) dùng `Generally they do` không khớp chủ ngữ số ít và dạng câu hỏi thông tin.\n- **Mẹo TOEIC:** Câu hỏi What/Who/When ở phần giữa–cuối Part 2 thường được đáp bằng câu hỏi ngược hoặc nhắc tới nguồn chứa thông tin (`memo`, `e-mail`, `schedule`).",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2021_T04"
+        },
+        {
+          "local_num": 20,
+          "qid": "ETS21_T04_Q020",
+          "part": "Part 2",
+          "stem": "Are you sure we'll be able to meet this deadline?",
+          "options": {
+            "A": "Sorry, are you in line?",
+            "B": "The long table.",
+            "C": "Yes, I think so."
+          },
+          "context_md": "",
+          "correct": "C",
+          "answer_text": "Yes, I think so.",
+          "dang_cau": "Câu hỏi Yes/No (Part 2)",
+          "explanation_md": "- **Dịch nghĩa:** Bạn có chắc chúng ta sẽ kịp hạn chót này không? — Vâng, tôi nghĩ vậy.\n- **Giải thích:** Câu hỏi `Are you sure...` là dạng Yes/No; phương án (C) khẳng định trực tiếp và thể hiện mức độ chắc chắn phù hợp với ngữ cảnh.\n- **Loại trừ:** (A) bẫy đồng âm/gần nghĩa `deadline` – `in line` và lạc đề; (B) chỉ là cụm danh từ chỉ đồ vật (`The long table`), không trả lời câu hỏi Yes/No.\n- **Mẹo TOEIC:** Cảnh giác bẫy từ cùng âm hoặc gần nghĩa ở Part 2 như `deadline` (hạn chót) với `in line` (xếp hàng).",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2021_T04"
+        },
+        {
+          "local_num": 21,
+          "qid": "ETS21_T04_Q021",
+          "part": "Part 2",
+          "stem": "Why don't we make special T-shirts to sell at the music festival?",
+          "options": {
+            "A": "Thanks, it was a gift.",
+            "B": "The event is in three days.",
+            "C": "Rock music is my favorite."
+          },
+          "context_md": "",
+          "correct": "B",
+          "answer_text": "The event is in three days.",
+          "dang_cau": "Câu đề nghị Why don't we (Part 2)",
+          "explanation_md": "- **Dịch nghĩa:** Sao chúng ta không làm áo thun đặc biệt để bán tại lễ hội âm nhạc nhỉ? — Sự kiện chỉ còn ba ngày nữa thôi.\n- **Giải thích:** `Why don't we...` là lời đề xuất ý tưởng; phương án (B) từ chối khéo bằng cách nêu rào cản thời gian (sự kiện sắp diễn ra trong 3 ngày nên không kịp làm áo).\n- **Loại trừ:** (A) đáp lời khen hoặc cảm ơn món quà, sai ngữ cảnh; (C) lặp từ `music` (`Rock music`) nhưng không phản hồi lời đề nghị.\n- **Mẹo TOEIC:** Với câu đề xuất `Why don't we...`, đáp án đúng thường nêu lý do không khả thi hoặc tán thành thay vì trả lời `Because...`.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2021_T04"
+        },
+        {
+          "local_num": 22,
+          "qid": "ETS21_T04_Q022",
+          "part": "Part 2",
+          "stem": "We should update our logo design, shouldn't we?",
+          "options": {
+            "A": "A famous fashion designer.",
+            "B": "No, our customers like this one.",
+            "C": "He left yesterday."
+          },
+          "context_md": "",
+          "correct": "B",
+          "answer_text": "No, our customers like this one.",
+          "dang_cau": "Câu hỏi đuôi (Part 2)",
+          "explanation_md": "- **Dịch nghĩa:** Chúng ta nên cập nhật thiết kế logo, phải không? — Không, khách hàng của chúng ta thích mẫu này.\n- **Giải thích:** Câu hỏi đuôi hỏi ý kiến xác nhận; phương án (B) trả lời trực tiếp `No` kèm lý do thuyết phục (khách hàng vẫn thích mẫu logo hiện tại).\n- **Loại trừ:** (A) bẫy lặp gốc từ `design` – `designer` và trả lời như câu hỏi `Who`; (C) dùng đại từ `He` không tương ứng với chủ ngữ `We`.\n- **Mẹo TOEIC:** Với câu hỏi đuôi (`..., shouldn't we?`), hãy tập trung vào mệnh đề chính như một câu hỏi Yes/No thông thường và loại ngay đáp án lặp từ.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2021_T04"
+        },
+        {
+          "local_num": 23,
+          "qid": "ETS21_T04_Q023",
+          "part": "Part 2",
+          "stem": "Was the research project approved?",
+          "options": {
+            "A": "There isn't enough money in the budget.",
+            "B": "The survey results.",
+            "C": "I agree, there's room to improve."
+          },
+          "context_md": "",
+          "correct": "A",
+          "answer_text": "There isn't enough money in the budget.",
+          "dang_cau": "Câu hỏi Yes/No gián tiếp (Part 2)",
+          "explanation_md": "- **Dịch nghĩa:** Dự án nghiên cứu đã được phê duyệt chưa? — Trong ngân sách không còn đủ tiền.\n- **Giải thích:** Phương án (A) là câu trả lời gián tiếp mang nghĩa \"chưa/không được duyệt\", đưa ra lý do tài chính (`not enough money in the budget`) khiến dự án khó thông qua.\n- **Loại trừ:** (B) cụm danh từ nêu kết quả khảo sát, không trả lời trạng thái phê duyệt; (C) bẫy gần âm `approved` – `improve` và ngữ cảnh không hợp.\n- **Mẹo TOEIC:** Bẫy cặp từ phát âm gần giống rất hay gặp: `approve` (phê duyệt) và `improve` (cải thiện).",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2021_T04"
+        },
+        {
+          "local_num": 24,
+          "qid": "ETS21_T04_Q024",
+          "part": "Part 2",
+          "stem": "Do you need help setting up for the performance?",
+          "options": {
+            "A": "The audience was delighted.",
+            "B": "My coworker will be here in a minute.",
+            "C": "I don't have a reservation."
+          },
+          "context_md": "",
+          "correct": "B",
+          "answer_text": "My coworker will be here in a minute.",
+          "dang_cau": "Câu hỏi Yes/No gián tiếp (Part 2)",
+          "explanation_md": "- **Dịch nghĩa:** Bạn có cần giúp chuẩn bị cho buổi biểu diễn không? — Đồng nghiệp của tôi sẽ tới đây trong một phút nữa.\n- **Giải thích:** Đây là cách từ chối khéo lời đề nghị giúp đỡ: báo rằng đã có đồng nghiệp sắp đến hỗ trợ nên không cần thêm người.\n- **Loại trừ:** (A) nói về cảm nhận của khán giả sau buổi diễn, sai thì và ngữ cảnh; (C) nói về việc đặt chỗ (`reservation`), không liên quan đến `setting up`.\n- **Mẹo TOEIC:** Khi gặp lời đề nghị giúp đỡ (`Do you need help...`), đáp án gián tiếp thường nói \"sắp có người khác làm/tới rồi\" hoặc hướng dẫn việc cụ thể cần làm.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2021_T04"
+        },
+        {
+          "local_num": 25,
+          "qid": "ETS21_T04_Q025",
+          "part": "Part 2",
+          "stem": "Fairway Motors just ordered another thousand extra-large tires.",
+          "options": {
+            "A": "I enjoyed the retirement party, too.",
+            "B": "No, they're in alphabetical order.",
+            "C": "Great, I'll check our inventory."
+          },
+          "context_md": "",
+          "correct": "C",
+          "answer_text": "Great, I'll check our inventory.",
+          "dang_cau": "Câu trần thuật (Part 2)",
+          "explanation_md": "- **Dịch nghĩa:** Hãng Fairway Motors vừa đặt thêm một nghìn chiếc lốp cỡ cực lớn. — Tuyệt quá, tôi sẽ kiểm tra hàng tồn kho của chúng ta.\n- **Giải thích:** Sau câu thông báo có đơn hàng lớn mới, phản hồi tự nhiên nhất là bày tỏ thái độ tích cực và hành động tiếp theo: kiểm tra kho hàng (`check our inventory`).\n- **Loại trừ:** (A) bẫy đồng âm `tires` (lốp xe) – `retirement` (nghỉ hưu); (B) bẫy lặp từ `ordered` – `order` (thứ tự) và bắt đầu bằng `No` vô lý với câu trần thuật.\n- **Mẹo TOEIC:** Chú ý bẫy từ đa nghĩa/đồng âm: `order` (đặt hàng vs. thứ tự) và `tire` (lốp xe vs. `retire`).",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2021_T04"
+        },
+        {
+          "local_num": 26,
+          "qid": "ETS21_T04_Q026",
+          "part": "Part 2",
+          "stem": "The labor costs will be itemized on the receipt, right?",
+          "options": {
+            "A": "The main course was delicious.",
+            "B": "Our finance office handles billing.",
+            "C": "Approximately 200 dollars."
+          },
+          "context_md": "",
+          "correct": "B",
+          "answer_text": "Our finance office handles billing.",
+          "dang_cau": "Câu hỏi đuôi gián tiếp (Part 2)",
+          "explanation_md": "- **Dịch nghĩa:** Chi phí nhân công sẽ được liệt kê chi tiết trên hóa đơn, đúng không? — Phòng tài chính của chúng tôi phụ trách việc xuất hóa đơn.\n- **Giải thích:** Người nghe không xác nhận trực tiếp mà chuyển hướng sang bộ phận chuyên trách (`finance office handles billing`), ngụ ý cần hỏi hoặc bên đó xử lý phần hóa đơn.\n- **Loại trừ:** (A) nói về món ăn (`main course`), lạc đề hoàn toàn; (C) trả lời số tiền như cho câu hỏi `How much`, không khớp câu hỏi xác nhận cách ghi hóa đơn.\n- **Mẹo TOEIC:** Câu trả lời \"đẩy trách nhiệm/giới thiệu bộ phận phụ trách\" (VD: `finance office`, `HR`, `receptionist`) là đáp án gián tiếp kinh điển của Part 2.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2021_T04"
+        },
+        {
+          "local_num": 27,
+          "qid": "ETS21_T04_Q027",
+          "part": "Part 2",
+          "stem": "I don't think we'll have time to eat before the next conference session.",
+          "options": {
+            "A": "I just left the file you requested on your desk.",
+            "B": "There's a café right around the corner.",
+            "C": "Yes, the session was really interesting."
+          },
+          "context_md": "",
+          "correct": "B",
+          "answer_text": "There's a café right around the corner.",
+          "dang_cau": "Câu trần thuật (Part 2)",
+          "explanation_md": "- **Dịch nghĩa:** Tôi không nghĩ chúng ta sẽ có thời gian ăn trước phiên hội thảo tiếp theo. — Có một quán cà phê ngay ở góc phố.\n- **Giải thích:** Trước lo ngại thiếu thời gian ăn uống, phương án (B) đưa ra giải pháp thực tế là một quán cà phê ở rất gần (`right around the corner`) để kịp ăn nhanh.\n- **Loại trừ:** (A) nói về hồ sơ để trên bàn, không liên quan chuyện ăn uống; (C) lặp từ `session` và trả lời `Yes` nói về phiên đã qua, sai thì tương lai.\n- **Mẹo TOEIC:** Với câu trần thuật nêu vấn đề/lo ngại (`I don't think we'll have time...`), đáp án đúng thường là một gợi ý giải pháp.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2021_T04"
+        },
+        {
+          "local_num": 28,
+          "qid": "ETS21_T04_Q028",
+          "part": "Part 2",
+          "stem": "Are you in charge of supply chain management?",
+          "options": {
+            "A": "I just joined the team.",
+            "B": "Where's the supply cabinet?",
+            "C": "For no extra charge."
+          },
+          "context_md": "",
+          "correct": "A",
+          "answer_text": "I just joined the team.",
+          "dang_cau": "Câu hỏi Yes/No gián tiếp (Part 2)",
+          "explanation_md": "- **Dịch nghĩa:** Bạn có phải là người phụ trách quản lý chuỗi cung ứng không? — Tôi mới gia nhập nhóm thôi.\n- **Giải thích:** Phương án (A) phủ định gián tiếp: vì mới vào nhóm nên chắc chắn không phải người phụ trách mảng đó.\n- **Loại trừ:** (B) bẫy lặp từ `supply` và hỏi ngược không hợp ngữ cảnh (`supply cabinet` là tủ văn phòng phẩm); (C) bẫy lặp từ `charge` (phụ trách vs. chi phí).\n- **Mẹo TOEIC:** Luôn cảnh giác từ đa nghĩa trong Part 2: `in charge of` (phụ trách) khác hẳn `extra charge` (phụ phí).",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2021_T04"
+        },
+        {
+          "local_num": 29,
+          "qid": "ETS21_T04_Q029",
+          "part": "Part 2",
+          "stem": "I think we should ask Ms. Sato for her opinion.",
+          "options": {
+            "A": "I have some extras in my desk.",
+            "B": "That clock is an hour ahead.",
+            "C": "All the supervisors are at a seminar."
+          },
+          "context_md": "",
+          "correct": "C",
+          "answer_text": "All the supervisors are at a seminar.",
+          "dang_cau": "Câu trần thuật (Part 2)",
+          "explanation_md": "- **Dịch nghĩa:** Tôi nghĩ chúng ta nên hỏi ý kiến cô Sato. — Tất cả các giám sát viên đều đang dự hội thảo rồi.\n- **Giải thích:** Phương án (C) nêu lý do gián tiếp giải thích vì sao hiện tại không thể hỏi ý kiến cô Sato (cô ấy là giám sát viên và đang bận dự hội thảo).\n- **Loại trừ:** (A) nói về đồ dư trong bàn làm việc, không liên quan; (B) nói về đồng hồ chạy nhanh một tiếng, lạc đề.\n- **Mẹo TOEIC:** Khi câu nói nhắc đến việc gặp/hỏi ai đó, đáp án gián tiếp hay báo người đó hoặc nhóm chức danh của họ (`supervisors`, `managers`) đang đi vắng/bận họp.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2021_T04"
+        },
+        {
+          "local_num": 30,
+          "qid": "ETS21_T04_Q030",
+          "part": "Part 2",
+          "stem": "Would you like a table by the window or the buffet area?",
+          "options": {
+            "A": "We requested a view of the city.",
+            "B": "I ordered that the last time.",
+            "C": "For the furniture delivery."
+          },
+          "context_md": "",
+          "correct": "A",
+          "answer_text": "We requested a view of the city.",
+          "dang_cau": "Câu hỏi lựa chọn (Part 2)",
+          "explanation_md": "- **Dịch nghĩa:** Quý khách muốn bàn gần cửa sổ hay khu vực tiệc buffet? — Chúng tôi đã yêu cầu chỗ có tầm nhìn ra thành phố.\n- **Giải thích:** Câu hỏi đưa ra 2 lựa chọn (`by the window` hoặc `buffet area`). Phương án (A) diễn đạt lại lựa chọn thứ nhất (`view of the city` tương ứng với ngồi cạnh cửa sổ).\n- **Loại trừ:** (B) nói về việc gọi món lần trước, không trả lời vị trí bàn; (C) nói về việc giao đồ nội thất, lạc đề.\n- **Mẹo TOEIC:** Câu hỏi lựa chọn `A or B` thường tránh lặp nguyên văn mà dùng cách diễn đạt đồng nghĩa (paraphrase), như `window` ↔ `view of the city`.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2021_T04"
+        },
+        {
+          "local_num": 31,
+          "qid": "ETS21_T04_Q031",
+          "part": "Part 2",
+          "stem": "Hasn't your parking permit expired?",
+          "options": {
+            "A": "I'm signed up for automatic renewal.",
+            "B": "Pick me up at the station, please.",
+            "C": "You can transfer here."
+          },
+          "context_md": "",
+          "correct": "A",
+          "answer_text": "I'm signed up for automatic renewal.",
+          "dang_cau": "Câu hỏi phủ định gián tiếp (Part 2)",
+          "explanation_md": "- **Dịch nghĩa:** Thẻ đỗ xe của bạn chưa hết hạn sao? — Tôi đã đăng ký gia hạn tự động rồi.\n- **Giải thích:** Câu hỏi phủ định dùng để xác nhận thông tin; phương án (A) gián tiếp phủ nhận việc hết hạn bằng cách giải thích thẻ được tự động gia hạn (`automatic renewal`).\n- **Loại trừ:** (B) nói về việc đón ở nhà ga, không liên quan thẻ đỗ xe; (C) bẫy liên tưởng `parking` – `transfer` (chuyển tuyến/chuyển nhượng), sai ngữ cảnh.\n- **Mẹo TOEIC:** Với câu hỏi phủ định (`Hasn't...`, `Didn't...`), hãy bỏ `n't` để hiểu ý chính và chú ý các đáp án giải thích tình trạng hiện tại.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2021_T04"
+        }
+      ]
+    }
+  ]
+}

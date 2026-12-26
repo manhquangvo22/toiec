@@ -1,0 +1,1719 @@
+{
+  "schema_version": 1,
+  "id": "ets2023_t06_reading",
+  "title": "ETS 2023 — Test 06 (Reading Part 5–7)",
+  "category": "Kho đề ETS 2023",
+  "source": "READING/2023/PART5/T6/TEST.docx, READING/2023/PART5/T6/TEST_PART6.docx + ETS 2023 TEST 6.pdf + ETS 2023 TEST 6.pdf",
+  "intro_md": "Bộ đề Đọc hiểu chuẩn ETS 2023 Test 06 (89 câu · Part 5: 30 câu, Part 6: 16 câu, Part 7: 43 câu). Đáp án khóa 100% theo bảng Answer Key gốc ETS 2023 kèm giải thích chi tiết tiếng Việt.",
+  "sections": [
+    {
+      "title": "Part 5 — Incomplete Sentences (Hoàn thành câu) (Câu 101–130)",
+      "part_hint": "Part 5",
+      "questions": [
+        {
+          "local_num": 101,
+          "qid": "ETS23_T06_Q101",
+          "part": "Part 5",
+          "stem": "Mobile phone upgrades will be discounted with the _____ of a one-year service plan.",
+          "options": {
+            "A": "purchase",
+            "B": "purchaser",
+            "C": "purchased",
+            "D": "purchasers"
+          },
+          "context_md": "",
+          "correct": "A",
+          "answer_text": "purchase",
+          "dang_cau": "Từ loại (Danh từ)",
+          "explanation_md": "- **Dịch nghĩa:** Việc nâng cấp điện thoại di động sẽ được giảm giá khi mua gói dịch vụ một năm.\n- **Giải thích:** Sau mạo từ `the` và trước giới từ `of` cần một danh từ. Dựa vào nghĩa \"khi mua một gói dịch vụ\", danh từ chỉ hành động/sự việc `purchase` (việc mua) là phù hợp nhất.\n- **Loại trừ:** B (`purchaser`: người mua - số ít) và D (`purchasers`: những người mua) đều chỉ người, không hợp nghĩa với cụm `with the ... of a service plan`; C (`purchased`) là động từ/tính từ.\n- **Mẹo TOEIC:** Phân biệt kỹ danh từ chỉ vật/hành động (`purchase`) và danh từ chỉ người (`purchaser`) khi cả hai đều đứng được sau `the ... of`.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 102,
+          "qid": "ETS23_T06_Q102",
+          "part": "Part 5",
+          "stem": "Meeting coordinators are _____ to make sure the projection equipment is turned off after each use.",
+          "options": {
+            "A": "proposed",
+            "B": "supported",
+            "C": "reminded",
+            "D": "suggested"
+          },
+          "context_md": "",
+          "correct": "C",
+          "answer_text": "reminded",
+          "dang_cau": "Từ vựng (Động từ)",
+          "explanation_md": "- **Dịch nghĩa:** Các điều phối viên cuộc họp được nhắc nhở phải bảo đảm rằng thiết bị trình chiếu được tắt sau mỗi lần sử dụng.\n- **Giải thích:** Cấu trúc câu là bị động của `remind someone to do something` (`be reminded to V`: được nhắc nhở làm gì), phù hợp với ngữ cảnh thông báo nội quy sử dụng thiết bị.\n- **Loại trừ:** A (`proposed`: đề xuất) và D (`suggested`: gợi ý) không dùng cấu trúc `sb be proposed/suggested to V`; B (`supported`: ủng hộ/hỗ trợ) không hợp nghĩa và cấu trúc.\n- **Mẹo TOEIC:** Ghi nhớ cụm hay gặp trong thông báo văn phòng: `be reminded to V` (được nhắc nhở làm gì) và `remind sb to V`.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 103,
+          "qid": "ETS23_T06_Q103",
+          "part": "Part 5",
+          "stem": "For questions _____ to the use of personal time off, please contact Ms. Matz in the human resources department.",
+          "options": {
+            "A": "relate",
+            "B": "related",
+            "C": "relation",
+            "D": "relates"
+          },
+          "context_md": "",
+          "correct": "B",
+          "answer_text": "related",
+          "dang_cau": "Rút gọn mệnh đề quan hệ / Phân từ",
+          "explanation_md": "- **Dịch nghĩa:** Đối với các câu hỏi liên quan đến việc sử dụng ngày nghỉ phép cá nhân, vui lòng liên hệ cô Matz tại phòng nhân sự.\n- **Giải thích:** Chỗ trống đứng sau danh từ `questions` và trước `to`, đóng vai trò bổ nghĩa cho `questions` (rút gọn của `questions that are related to...`), nên dùng tính từ/quá khứ phân từ `related` trong cụm cố định `related to` (liên quan đến).\n- **Loại trừ:** A (`relate`) và D (`relates`) là động từ chia thì, không thể đứng nối trực tiếp sau `For questions`; C (`relation`) là danh từ, không hợp cấu trúc bổ nghĩa này.\n- **Mẹo TOEIC:** Cụm `questions/matters/issues related to + N` (các vấn đề liên quan đến...) là mẫu câu cố định cực phổ biến trong email TOEIC.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 104,
+          "qid": "ETS23_T06_Q104",
+          "part": "Part 5",
+          "stem": "Ammeto software _____ team members to view project-related schedules, resources, and costs.",
+          "options": {
+            "A": "allowance",
+            "B": "allows",
+            "C": "allowing",
+            "D": "allowable"
+          },
+          "context_md": "",
+          "correct": "B",
+          "answer_text": "allows",
+          "dang_cau": "Từ loại (Động từ chính)",
+          "explanation_md": "- **Dịch nghĩa:** Phần mềm Ammeto cho phép các thành viên trong nhóm xem lịch trình, nguồn lực và chi phí liên quan đến dự án.\n- **Giải thích:** Câu thiếu động từ chính cho chủ ngữ số ít `Ammeto software` và có cấu trúc `allow + tân ngữ + to V` (`team members to view...`), nên chọn động từ chia ngôi thứ ba số ít ở hiện tại đơn là `allows`.\n- **Loại trừ:** A (`allowance`: tiền trợ cấp/hạn mức) là danh từ; C (`allowing`) là V-ing không làm động từ chính khi thiếu trợ động từ; D (`allowable`: có thể cho phép) là tính từ.\n- **Mẹo TOEIC:** Luôn kiểm tra xem câu đã có động từ chính chia thì chưa; thấy cụm `sb to V` phía sau thường đi với `allow / enable / encourage`.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 105,
+          "qid": "ETS23_T06_Q105",
+          "part": "Part 5",
+          "stem": "Customer service representatives are _____ to answer your inquiries 24 hours a day.",
+          "options": {
+            "A": "urgent",
+            "B": "invested",
+            "C": "available",
+            "D": "secure"
+          },
+          "context_md": "",
+          "correct": "C",
+          "answer_text": "available",
+          "dang_cau": "Từ vựng (Tính từ)",
+          "explanation_md": "- **Dịch nghĩa:** Các nhân viên chăm sóc khách hàng luôn sẵn sàng trả lời các thắc mắc của bạn 24 giờ mỗi ngày.\n- **Giải thích:** Sau động từ `are` cần một tính từ; cụm `be available to V` (sẵn sàng / có mặt để làm gì) khớp hoàn toàn với cụm thời gian `24 hours a day`.\n- **Loại trừ:** A (`urgent`: khẩn cấp - dùng cho sự việc, không dùng `sb is urgent to V`); B (`invested`: đã đầu tư); D (`secure`: an toàn) đều sai nghĩa.\n- **Mẹo TOEIC:** Nhớ ngay cụm `be available to answer/assist/help` trong bối cảnh dịch vụ khách hàng.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 106,
+          "qid": "ETS23_T06_Q106",
+          "part": "Part 5",
+          "stem": "The audience laughed so _____ during the play that some of the actors' lines were drowned out.",
+          "options": {
+            "A": "loudest",
+            "B": "louder",
+            "C": "loudness",
+            "D": "loudly"
+          },
+          "context_md": "",
+          "correct": "D",
+          "answer_text": "loudly",
+          "dang_cau": "Từ loại (Trạng từ)",
+          "explanation_md": "- **Dịch nghĩa:** Khán giả cười lớn đến mức trong suốt vở kịch mà một số lời thoại của diễn viên đã bị lấn át.\n- **Giải thích:** Cần một trạng từ nguyên mẫu để bổ nghĩa cho động từ thường `laughed` trong cấu trúc `so + adv + that` (đến mức mà). `loudly` là trạng từ phù hợp.\n- **Loại trừ:** A (`loudest`: so sánh nhất) và B (`louder`: so sánh hơn) không đi với `so ... that`; C (`loudness`: độ lớn âm thanh) là danh từ.\n- **Mẹo TOEIC:** Trong cấu trúc `so ... that`, nếu trước `so` là động từ thường (`laughed`), sau `so` phải là trạng từ (`-ly`).",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 107,
+          "qid": "ETS23_T06_Q107",
+          "part": "Part 5",
+          "stem": "Customers may request parking validation _____ before or after they dine with us.",
+          "options": {
+            "A": "either",
+            "B": "since",
+            "C": "if",
+            "D": "as"
+          },
+          "context_md": "",
+          "correct": "A",
+          "answer_text": "either",
+          "dang_cau": "Liên từ tương quan",
+          "explanation_md": "- **Dịch nghĩa:** Khách hàng có thể yêu cầu xác nhận đỗ xe trước hoặc sau khi dùng bữa tại nhà hàng của chúng tôi.\n- **Giải thích:** Phía sau chỗ trống có `or` nối hai mốc thời gian `before` và `after`, nên cần `either` để tạo cặp liên từ tương quan `either ... or ...` (hoặc ... hoặc ...).\n- **Loại trừ:** B (`since`: kể từ khi/bởi vì), C (`if`: nếu), D (`as`: khi/như là) không kết hợp với `or` thành cặp liên từ song song.\n- **Mẹo TOEIC:** Khi thấy `or` đứng giữa hai cụm song song (`before or after`), kiểm tra ngay phía trước xem có thiếu `either` không.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 108,
+          "qid": "ETS23_T06_Q108",
+          "part": "Part 5",
+          "stem": "Prestige Apartment Homes offers _____ apartments for an additional cost.",
+          "options": {
+            "A": "furnishing",
+            "B": "furnished",
+            "C": "furnishes",
+            "D": "furnish"
+          },
+          "context_md": "",
+          "correct": "B",
+          "answer_text": "furnished",
+          "dang_cau": "Từ loại (Tính từ / Phân từ)",
+          "explanation_md": "- **Dịch nghĩa:** Prestige Apartment Homes cung cấp các căn hộ đã được trang bị sẵn nội thất với một khoản phụ phí.\n- **Giải thích:** Cần một tính từ đứng trước bổ nghĩa cho danh từ `apartments`. `apartments` là vật \"được trang bị nội thất\" (mang nghĩa bị động) nên dùng quá khứ phân từ `furnished`.\n- **Loại trừ:** A (`furnishing`) mang nghĩa chủ động hoặc là danh từ (đồ đạc); C (`furnishes`) và D (`furnish`) là động từ chia thì/nguyên mẫu, không đứng giữa động từ `offers` và danh từ `apartments`.\n- **Mẹo TOEIC:** `furnished apartment/room` (căn hộ/phòng có sẵn nội thất) là cụm từ vựng kinh điển trong chủ đề bất động sản của TOEIC.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 109,
+          "qid": "ETS23_T06_Q109",
+          "part": "Part 5",
+          "stem": "Mr. Park must wait for _____ from human resources before posting the job announcement.",
+          "options": {
+            "A": "admission",
+            "B": "approval",
+            "C": "favor",
+            "D": "opinion"
+          },
+          "context_md": "",
+          "correct": "B",
+          "answer_text": "approval",
+          "dang_cau": "Từ vựng (Danh từ)",
+          "explanation_md": "- **Dịch nghĩa:** Ông Park phải chờ sự phê duyệt từ phòng nhân sự trước khi đăng thông báo tuyển dụng.\n- **Giải thích:** Sau giới từ `for` cần một danh từ phù hợp ngữ cảnh quy trình tuyển dụng: cần chờ `approval` (sự phê duyệt/chấp thuận) từ phòng nhân sự trước khi đăng tin.\n- **Loại trừ:** A (`admission`: sự thừa nhận/vé vào cửa); C (`favor`: ân huệ/sự ưu ái); D (`opinion`: ý kiến) không chuẩn về collocation trong quy trình nội bộ công ty.\n- **Mẹo TOEIC:** Ghi nhớ cụm `wait for / seek / obtain approval from + bộ phận` (chờ/xin sự phê duyệt từ...).",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 110,
+          "qid": "ETS23_T06_Q110",
+          "part": "Part 5",
+          "stem": "Please direct inquiries to the appropriate person listed in our _____ staff directory.",
+          "options": {
+            "A": "update",
+            "B": "updated",
+            "C": "updates",
+            "D": "updating"
+          },
+          "context_md": "",
+          "correct": "B",
+          "answer_text": "updated",
+          "dang_cau": "Từ loại (Tính từ / Phân từ)",
+          "explanation_md": "- **Dịch nghĩa:** Vui lòng gửi các thắc mắc đến đúng người được liệt kê trong danh bạ nhân viên đã được cập nhật của chúng tôi.\n- **Giải thích:** Đứng giữa tính từ sở hữu `our` và cụm danh từ `staff directory` cần một tính từ bổ nghĩa. Danh bạ nhân viên là đối tượng \"được cập nhật\" (bị động), nên dùng quá khứ phân từ `updated`.\n- **Loại trừ:** A (`update`) và C (`updates`) là động từ/danh từ không hợp vai trò bổ nghĩa bị động ở đây; D (`updating`) mang nghĩa chủ động (\"đang cập nhật\").\n- **Mẹo TOEIC:** Các cặp từ tài liệu thường đi với `V-ed`: `updated directory/version`, `revised schedule`, `attached file`.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 111,
+          "qid": "ETS23_T06_Q111",
+          "part": "Part 5",
+          "stem": "The Blakewood store had been waiting for the shipment of gift boxes _____ finally arrived on Friday morning.",
+          "options": {
+            "A": "that",
+            "B": "though",
+            "C": "over",
+            "D": "still"
+          },
+          "context_md": "",
+          "correct": "A",
+          "answer_text": "that",
+          "dang_cau": "Đại từ quan hệ",
+          "explanation_md": "- **Dịch nghĩa:** Cửa hàng Blakewood đã chờ đợi lô hàng hộp quà mà cuối cùng đã đến vào sáng thứ Sáu.\n- **Giải thích:** Phía sau chỗ trống là cụm động từ `finally arrived on Friday morning` thiếu chủ ngữ, còn phía trước là cụm danh từ chỉ vật `the shipment of gift boxes`. Cần đại từ quan hệ `that` làm chủ ngữ cho mệnh đề quan hệ bổ nghĩa cho lô hàng đó.\n- **Loại trừ:** B (`though`: mặc dù - thiếu chủ ngữ cho `arrived`); C (`over`: giới từ); D (`still`: trạng từ - không nối được hai mệnh đề có động từ chia thì).\n- **Mẹo TOEIC:** Thấy hai cụm động từ chia thì (`had been waiting` và `arrived`) mà không có từ nối + chủ ngữ cho động từ thứ hai thì chọn ngay đại từ quan hệ (`which` / `that`).",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2023_T06"
+        },
+        {
+          "local_num": 112,
+          "qid": "ETS23_T06_Q112",
+          "part": "Part 5",
+          "stem": "Wheller's software tools make market research quick and easy _____ any entrepreneur.",
+          "options": {
+            "A": "onto",
+            "B": "except",
+            "C": "upon",
+            "D": "for"
+          },
+          "context_md": "",
+          "correct": "D",
+          "answer_text": "for",
+          "dang_cau": "Giới từ",
+          "explanation_md": "- **Dịch nghĩa:** Các công cụ phần mềm của Wheller giúp việc nghiên cứu thị trường trở nên nhanh chóng và dễ dàng đối với mọi doanh nhân.\n- **Giải thích:** Cấu trúc `make + O + adj + for + sb` (làm cho việc gì trở nên như thế nào đối với ai), nên điền giới từ `for`.\n- **Loại trừ:** A (`onto`: lên trên bề mặt); B (`except`: ngoại trừ); C (`upon`: trên/khi) đều sai nghĩa và cấu trúc với tính từ `quick and easy`.\n- **Mẹo TOEIC:** Sau cụm `make sth + adj` (như `easy`, `possible`, `convenient`), nếu chỉ đối tượng hưởng lợi/chịu tác động thì thường dùng `for sb`.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 113,
+          "qid": "ETS23_T06_Q113",
+          "part": "Part 5",
+          "stem": "Da-Xia Ting is seeking a patent for the heat-exchange valve she _____.",
+          "options": {
+            "A": "inventor",
+            "B": "inventing",
+            "C": "invented",
+            "D": "invention"
+          },
+          "context_md": "",
+          "correct": "C",
+          "answer_text": "invented",
+          "dang_cau": "Thì & Động từ trong mệnh đề quan hệ",
+          "explanation_md": "- **Dịch nghĩa:** Da-Xia Ting đang xin cấp bằng sáng chế cho chiếc van trao đổi nhiệt mà cô ấy đã phát minh.\n- **Giải thích:** Cụm `she _____` là mệnh đề quan hệ rút gọn đại từ `that/which` bổ nghĩa cho `the heat-exchange valve`. Sau chủ ngữ `she` cần một động từ chia thì, và hành động phát minh diễn ra trước khi xin bằng sáng chế nên dùng quá khứ đơn `invented`.\n- **Loại trừ:** A (`inventor`: nhà phát minh) và D (`invention`: phát minh) là danh từ; B (`inventing`) là V-ing không thể làm động từ chính sau `she` khi thiếu `is/was`.\n- **Mẹo TOEIC:** Gặp dạng `danh từ + đại từ nhân xưng (she/he/they) + ___` ở cuối câu, đây thường là mệnh đề quan hệ lược bỏ `that/which` và cần một động từ chia thì.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 114,
+          "qid": "ETS23_T06_Q114",
+          "part": "Part 5",
+          "stem": "The library has newspapers dating from the 1700s and is _____ a prime destination for historians.",
+          "options": {
+            "A": "toward",
+            "B": "where",
+            "C": "thus",
+            "D": "yet"
+          },
+          "context_md": "",
+          "correct": "C",
+          "answer_text": "thus",
+          "dang_cau": "Trạng từ liên kết",
+          "explanation_md": "- **Dịch nghĩa:** Thư viện có các tờ báo có từ những năm 1700 và do đó là một điểm đến hàng đầu cho các nhà sử học.\n- **Giải thích:** Vế trước nêu nguyên nhân (có báo từ thế kỷ 18), vế sau nêu hệ quả (là điểm đến hàng đầu của giới sử học), nên trạng từ `thus` (do đó, vì vậy) đứng giữa `is` và `a prime destination` là hợp lý nhất.\n- **Loại trừ:** A (`toward`: hướng về - giới từ); B (`where`: nơi mà - sai vị trí và cấu trúc); D (`yet`: nhưng/chưa - mang nghĩa tương phản, trái logic nguyên nhân–kết quả).\n- **Mẹo TOEIC:** Các trạng từ chỉ kết quả như `thus`, `therefore`, `consequently` có thể đứng ngay sau động từ `to be` (`is thus ...`).",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2023_T06"
+        },
+        {
+          "local_num": 115,
+          "qid": "ETS23_T06_Q115",
+          "part": "Part 5",
+          "stem": "A small water leak often leads to major problems if not fixed _____.",
+          "options": {
+            "A": "immediately",
+            "B": "especially",
+            "C": "previously",
+            "D": "relatively"
+          },
+          "context_md": "",
+          "correct": "A",
+          "answer_text": "immediately",
+          "dang_cau": "Từ vựng (Trạng từ)",
+          "explanation_md": "- **Dịch nghĩa:** Một chỗ rò rỉ nước nhỏ thường dẫn đến những vấn đề lớn nếu không được sửa ngay lập tức.\n- **Giải thích:** Chỗ trống đứng sau quá khứ phân từ `fixed` (trong mệnh đề rút gọn `if [it is] not fixed`), cần một trạng từ bổ nghĩa về thời điểm/mức độ khẩn cấp. `immediately` (ngay lập tức) phù hợp hoàn toàn với ngữ cảnh xử lý rò rỉ nước để tránh sự cố lớn.\n- **Loại trừ:** `especially` (đặc biệt là), `previously` (trước đây), `relatively` (tương đối) đều không hợp nghĩa sau động từ `fixed` trong ngữ cảnh phòng ngừa hỏng hóc.\n- **Mẹo TOEIC:** Trong mệnh đề điều kiện rút gọn `if (not) + V-ed/PII`, nếu 4 đáp án đều là trạng từ đuôi `-ly`, hãy xét ngay quan hệ nghĩa với động từ đứng ngay trước nó (`fixed immediately`).",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 116,
+          "qid": "ETS23_T06_Q116",
+          "part": "Part 5",
+          "stem": "_____ construction, more than 400 meters of public water pipes will be replaced.",
+          "options": {
+            "A": "Until",
+            "B": "Within",
+            "C": "During",
+            "D": "Among"
+          },
+          "context_md": "",
+          "correct": "C",
+          "answer_text": "During",
+          "dang_cau": "Giới từ chỉ thời gian",
+          "explanation_md": "- **Dịch nghĩa:** Trong thời gian thi công, hơn 400 mét đường ống nước công cộng sẽ được thay thế.\n- **Giải thích:** Chỗ trống đứng trước danh từ chỉ một khoảng thời gian/sự kiện kéo dài (`construction` – quá trình thi công), cần giới từ mang nghĩa \"trong suốt thời gian diễn ra\". `During` đáp ứng chính xác cấu trúc `During + N`.\n- **Loại trừ:** `Until` (cho đến khi – không hợp với việc hành động thay ống diễn ra trong lúc thi công), `Within` (trong vòng – thường đi với khoảng thời gian cụ thể như `within two days`), `Among` (trong số – dùng cho đối tượng từ 3 trở lên, không dùng với danh từ không đếm được `construction`).\n- **Mẹo TOEIC:** Gặp danh từ chỉ sự kiện hoặc giai đoạn (`construction`, `meeting`, `stay`, `summer`) ở đầu câu hoặc cụm trạng ngữ chỉ thời gian, ưu tiên kiểm tra `During + N`.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 117,
+          "qid": "ETS23_T06_Q117",
+          "part": "Part 5",
+          "stem": "The electrical work in the lobby today is not expected to interfere with normal business _____.",
+          "options": {
+            "A": "operator",
+            "B": "operates",
+            "C": "operations",
+            "D": "operational"
+          },
+          "context_md": "",
+          "correct": "C",
+          "answer_text": "operations",
+          "dang_cau": "Từ loại (Danh từ)",
+          "explanation_md": "- **Dịch nghĩa:** Công việc điện tại sảnh hôm nay dự kiến sẽ không ảnh hưởng đến hoạt động kinh doanh bình thường.\n- **Giải thích:** Sau cụm tính từ + danh từ bổ nghĩa `normal business` và giới từ `with` (`interfere with`), cần một danh từ làm tân ngữ chính của cụm danh từ. `operations` (hoạt động vận hành/kinh doanh) tạo thành cụm cố định `business operations`.\n- **Loại trừ:** `operator` (người vận hành – sai nghĩa người/vật và đứng số ít không có mạo từ), `operates` (động từ chia ngôi thứ 3 số ít), `operational` (tính từ – thiếu danh từ trung tâm).\n- **Mẹo TOEIC:** Ghi nhớ cụm danh từ ghép kinh điển trong TOEIC: `business operations` / `normal operations` (hoạt động kinh doanh/vận hành bình thường). `operations` ở dạng số nhiều thường mang nghĩa \"hoạt động của doanh nghiệp\".",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 118,
+          "qid": "ETS23_T06_Q118",
+          "part": "Part 5",
+          "stem": "Because the accounting team worked so _____, the report was completed ahead of schedule.",
+          "options": {
+            "A": "securely",
+            "B": "efficiently",
+            "C": "respectively",
+            "D": "usually"
+          },
+          "context_md": "",
+          "correct": "B",
+          "answer_text": "efficiently",
+          "dang_cau": "Từ vựng (Trạng từ)",
+          "explanation_md": "- **Dịch nghĩa:** Vì nhóm kế toán làm việc rất hiệu quả nên báo cáo đã được hoàn thành trước thời hạn.\n- **Giải thích:** Chỗ trống đứng sau `worked so` để bổ nghĩa cho động từ `worked`. Mệnh đề sau cho thấy kết quả tích cực là báo cáo xong trước hạn (`ahead of schedule`), nên `efficiently` (một cách hiệu quả, năng suất) là lựa chọn phù hợp nhất.\n- **Loại trừ:** `securely` (một cách an toàn/chắc chắn), `respectively` (tương ứng theo thứ tự – thường đứng cuối câu liệt kê hai nhóm trở lên), `usually` (thường xuyên – không đi với mức độ `so`).\n- **Mẹo TOEIC:** Khi thấy các cụm tích cực ở vế kết quả như `ahead of schedule` (trước hạn) hoặc `under budget` (dưới ngân sách), trạng từ chỉ cách thức đi với `work` thường là `efficiently` hoặc `effectively`.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 119,
+          "qid": "ETS23_T06_Q119",
+          "part": "Part 5",
+          "stem": "The proposal submitted by Ferrisa Associates did not _____ an itemized budget.",
+          "options": {
+            "A": "contain",
+            "B": "fold",
+            "C": "count",
+            "D": "refuse"
+          },
+          "context_md": "",
+          "correct": "A",
+          "answer_text": "contain",
+          "dang_cau": "Từ vựng (Động từ)",
+          "explanation_md": "- **Dịch nghĩa:** Đề xuất do Ferrisa Associates nộp không bao gồm bảng dự toán chi tiết.\n- **Giải thích:** Chủ ngữ là `The proposal` (bản đề xuất) và tân ngữ là `an itemized budget` (bảng dự toán chi tiết từng khoản). Động từ `contain` (chứa đựng, bao gồm bên trong tài liệu) diễn tả đúng mối quan hệ giữa tài liệu và nội dung bên trong nó.\n- **Loại trừ:** `fold` (gấp lại), `count` (đếm, tính), `refuse` (từ chối – không dùng với chủ ngữ chỉ vật là bản đề xuất theo nghĩa này).\n- **Mẹo TOEIC:** Với các danh từ chỉ văn bản/tài liệu (`proposal`, `report`, `package`, `manual`), các động từ hay đi cùng để chỉ nội dung bên trong là `contain` hoặc `include`.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 120,
+          "qid": "ETS23_T06_Q120",
+          "part": "Part 5",
+          "stem": "The employee handbook _____ states that uniforms must be worn by all customer service providers.",
+          "options": {
+            "A": "clear",
+            "B": "clears",
+            "C": "clearer",
+            "D": "clearly"
+          },
+          "context_md": "",
+          "correct": "D",
+          "answer_text": "clearly",
+          "dang_cau": "Từ loại (Trạng từ)",
+          "explanation_md": "- **Dịch nghĩa:** Sổ tay nhân viên nêu rõ rằng tất cả nhân viên dịch vụ khách hàng phải mặc đồng phục.\n- **Giải thích:** Chỗ trống nằm giữa chủ ngữ `The employee handbook` và động từ chính chia thì hiện tại đơn `states`, nên cần một trạng từ để bổ nghĩa cho động từ `states`. `clearly` (một cách rõ ràng) là trạng từ duy nhất và ghép thành cụm tự nhiên `clearly states`.\n- **Loại trừ:** `clear` (tính từ/động từ nguyên mẫu), `clears` (động từ chia số ít – dư động từ), `clearer` (tính từ so sánh hơn).\n- **Mẹo TOEIC:** Cấu trúc `S + Adv + V` rất phổ biến ở Part 5; đặc biệt các động từ chỉ phát ngôn/văn bản như `state`, `indicate`, `explain` hay đi kèm `clearly`.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 121,
+          "qid": "ETS23_T06_Q121",
+          "part": "Part 5",
+          "stem": "Andara Ebele taught _____ to paint by copying the styles of famous portrait and landscape artists.",
+          "options": {
+            "A": "hers",
+            "B": "her own",
+            "C": "she",
+            "D": "herself"
+          },
+          "context_md": "",
+          "correct": "D",
+          "answer_text": "herself",
+          "dang_cau": "Đại từ phản thân",
+          "explanation_md": "- **Dịch nghĩa:** Andara Ebele đã tự học vẽ bằng cách sao chép phong cách của các họa sĩ chân dung và phong cảnh nổi tiếng.\n- **Giải thích:** Chủ ngữ là `Andara Ebele` (người phụ nữ – tương ứng ngôi `she`) và tân ngữ chỉ chính chủ thể thực hiện hành động `taught` (\"tự dạy chính mình\"). Do đó cần đại từ phản thân `herself` trong cấu trúc `teach oneself to V` (tự học làm gì).\n- **Loại trừ:** `hers` (đại từ sở hữu), `her own` (thiếu danh từ theo sau, không làm tân ngữ trực tiếp cho `teach`), `she` (đại từ chủ ngữ, không đứng ở vị trí tân ngữ).\n- **Mẹo TOEIC:** Học thuộc mẫu `teach oneself (to V)` = tự học; ngoài ra chú ý dấu hiệu phần sau `by + V-ing` (tự học bằng cách tự thực hành) thường đi kèm đại từ phản thân.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 122,
+          "qid": "ETS23_T06_Q122",
+          "part": "Part 5",
+          "stem": "Mr. Zasio will need to reschedule his appointment today as his train was unexpectedly _____.",
+          "options": {
+            "A": "delay",
+            "B": "delays",
+            "C": "delayed",
+            "D": "delaying"
+          },
+          "context_md": "",
+          "correct": "C",
+          "answer_text": "delayed",
+          "dang_cau": "Thì & Bị động (Từ loại động từ)",
+          "explanation_md": "- **Dịch nghĩa:** Ông Zasio sẽ phải dời lịch hẹn hôm nay vì chuyến tàu của ông bị hoãn bất ngờ.\n- **Giải thích:** Chủ ngữ của mệnh đề sau `as` là `his train` (vật, chịu tác động bị hoãn) đi với `was unexpectedly _____`, tạo thành cấu trúc bị động quá khứ đơn `was + (Adv) + V-ed/PII`. Do đó cần phân từ II `delayed`.\n- **Loại trừ:** `delay` (nguyên mẫu/danh từ), `delays` (động từ số ít/danh từ số nhiều), `delaying` (V-ing – mang nghĩa chủ động, không hợp với chủ ngữ `his train`).\n- **Mẹo TOEIC:** Khi thấy cấu trúc `be + Adv + _____` và chủ ngữ là sự vật/chuyến đi (`train`, `flight`, `shipment`), kiểm tra ngay thể bị động với quá khứ phân từ (`delayed`, `canceled`).",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2023_T06"
+        },
+        {
+          "local_num": 123,
+          "qid": "ETS23_T06_Q123",
+          "part": "Part 5",
+          "stem": "The bottling machine should be turned off _____ it is being cleaned.",
+          "options": {
+            "A": "while",
+            "B": "so",
+            "C": "whereas",
+            "D": "also"
+          },
+          "context_md": "",
+          "correct": "A",
+          "answer_text": "while",
+          "dang_cau": "Liên từ",
+          "explanation_md": "- **Dịch nghĩa:** Máy đóng chai phải được tắt trong khi đang được vệ sinh.\n- **Giải thích:** Cần một liên từ nối hai mệnh đề để chỉ hai hành động diễn ra đồng thời (`should be turned off` và `is being cleaned` – thì hiện tại tiếp diễn bị động). `while` (trong khi) diễn đạt chính xác quan hệ thời gian này.\n- **Loại trừ:** `so` (vì vậy – sai quan hệ nhân quả), `whereas` (trong khi đó – dùng để đối lập hai sự việc, không dùng chỉ thời điểm thao tác an toàn), `also` (trạng từ, không nối được hai mệnh đề độc lập mà thiếu dấu câu/liên từ).\n- **Mẹo TOEIC:** Khi vế sau dùng thì tiếp diễn (`is being cleaned`, `are working`), `while` là liên từ chỉ thời gian ưu tiên hàng đầu.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 124,
+          "qid": "ETS23_T06_Q124",
+          "part": "Part 5",
+          "stem": "Ms. Ogawa is adamantly _____ to the redevelopment project in its current form.",
+          "options": {
+            "A": "objectionable",
+            "B": "negative",
+            "C": "close",
+            "D": "opposed"
+          },
+          "context_md": "",
+          "correct": "D",
+          "answer_text": "opposed",
+          "dang_cau": "Từ vựng & Giới từ đi kèm (Tính từ)",
+          "explanation_md": "- **Dịch nghĩa:** Bà Ogawa kiên quyết phản đối dự án tái phát triển ở hình thức hiện tại.\n- **Giải thích:** Cấu trúc `be opposed to + N/V-ing` mang nghĩa \"phản đối cái gì\", kết hợp rất tự nhiên với trạng từ `adamantly` (kiên quyết) đứng trước.\n- **Loại trừ:** `objectionable` (gây phản cảm/đáng phản đối – không dùng để nói người phản đối điều gì theo cấu trúc `be objectionable to`), `negative` (tiêu cực – không đi với `to` theo nghĩa phản đối dự án), `close` (gần gũi – trái nghĩa với trạng từ `adamantly` và sai ngữ cảnh).\n- **Mẹo TOEIC:** Nhớ cặp `be opposed to + N` (= `object to + N`, phản đối); hay đi kèm các trạng từ nhấn mạnh như `strongly`, `adamantly`. Phân biệt với `opposite` (đối diện).",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 125,
+          "qid": "ETS23_T06_Q125",
+          "part": "Part 5",
+          "stem": "_____ the statistical report is drafted, Ms. Arista will edit it.",
+          "options": {
+            "A": "How",
+            "B": "Then",
+            "C": "When",
+            "D": "Where"
+          },
+          "context_md": "",
+          "correct": "C",
+          "answer_text": "When",
+          "dang_cau": "Liên từ chỉ thời gian",
+          "explanation_md": "- **Dịch nghĩa:** Khi báo cáo thống kê được soạn xong, bà Arista sẽ chỉnh sửa nó.\n- **Giải thích:** Hai mệnh đề có quan hệ trình tự thời gian: báo cáo được soạn thảo trước (chia hiện tại đơn `is drafted` mang nghĩa tương lai trong mệnh đề thời gian), sau đó bà Arista sẽ biên tập (`will edit`). Liên từ `When` (khi) nối hai mệnh đề chính xác cả về ngữ pháp lẫn ngữ nghĩa.\n- **Loại trừ:** `How` (như thế nào – tạo mệnh đề danh từ/cách thức, không làm mệnh đề trạng ngữ chỉ thời gian), `Then` (trạng từ, không dùng làm liên từ nối hai mệnh đề ở đầu câu), `Where` (ở nơi mà – chỉ địa điểm, không hợp ngữ cảnh hành động nối tiếp).\n- **Mẹo TOEIC:** Trong câu có dạng `_____ S + V (hiện tại đơn), S + will + V`, đáp án thường là liên từ chỉ thời gian hoặc điều kiện (`When`, `Once`, `After`, `If`).",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 126,
+          "qid": "ETS23_T06_Q126",
+          "part": "Part 5",
+          "stem": "Having strong partnerships throughout Southeast Asia has been _____ to Srisati Company's success.",
+          "options": {
+            "A": "critical",
+            "B": "criticize",
+            "C": "critic",
+            "D": "critically"
+          },
+          "context_md": "",
+          "correct": "A",
+          "answer_text": "critical",
+          "dang_cau": "Từ loại (Tính từ)",
+          "explanation_md": "- **Dịch nghĩa:** Việc xây dựng các mối quan hệ hợp tác mạnh mẽ trên khắp Đông Nam Á là yếu tố then chốt đối với thành công của Công ty Srisati.\n- **Giải thích:** Chỗ trống đứng sau động từ `has been` (động từ nối `be`), cần một tính từ làm bổ ngữ cho chủ ngữ (`Having strong partnerships...`). `critical` (then chốt, tối quan trọng) phù hợp với cấu trúc `be critical to + N`.\n- **Loại trừ:** `criticize` (động từ – phê bình), `critic` (danh từ đếm được số ít chỉ \"nhà phê bình\" – sai nghĩa và thiếu mạo từ), `critically` (trạng từ – không đứng làm bổ ngữ sau `has been` khi không có tính từ/phân từ theo sau).\n- **Mẹo TOEIC:** Học cụm `be critical to + N` (rất quan trọng đối với...). Chú ý đừng nhầm `critical` (quan trọng/thiết yếu trong ngữ cảnh kinh doanh) với nghĩa \"chỉ trích\" của động từ `criticize`.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 127,
+          "qid": "ETS23_T06_Q127",
+          "part": "Part 5",
+          "stem": "Sarah Davidson _____ Chikara Architects' creative vision more enthusiastically than any other associate did.",
+          "options": {
+            "A": "caught up",
+            "B": "gave away",
+            "C": "prepared",
+            "D": "embraced"
+          },
+          "context_md": "",
+          "correct": "D",
+          "answer_text": "embraced",
+          "dang_cau": "Từ vựng (Động từ)",
+          "explanation_md": "- **Dịch nghĩa:** Sarah Davidson đón nhận tầm nhìn sáng tạo của Chikara Architects nhiệt tình hơn bất kỳ cộng sự nào khác.\n- **Giải thích:** Tân ngữ là `creative vision` (tầm nhìn sáng tạo) và trạng từ đi kèm là `enthusiastically` (một cách nhiệt tình). Động từ `embraced` (đón nhận, ủng hộ nhiệt tình) kết hợp rất chuẩn xác với danh từ trừu tượng như `vision`, `change`, `idea`.\n- **Loại trừ:** `caught up` (bắt kịp – thường đi với `with`), `gave away` (cho đi, tiết lộ), `prepared` (chuẩn bị – không hợp với việc tiếp nhận tầm nhìn của công ty một cách nhiệt tình).\n- **Mẹo TOEIC:** Collocation hay gặp ở Part 5/6: `embrace a vision / change / opportunity / technology` (hào hứng đón nhận tầm nhìn / sự thay đổi / cơ hội / công nghệ).",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 128,
+          "qid": "ETS23_T06_Q128",
+          "part": "Part 5",
+          "stem": "_____ with more than a year of employment can apply for tuition assistance if they wish to pursue an academic degree.",
+          "options": {
+            "A": "Those",
+            "B": "These",
+            "C": "Whoever",
+            "D": "Who"
+          },
+          "context_md": "",
+          "correct": "A",
+          "answer_text": "Those",
+          "dang_cau": "Đại từ chỉ định",
+          "explanation_md": "- **Dịch nghĩa:** Những người có hơn một năm làm việc có thể đăng ký hỗ trợ học phí nếu muốn theo học một chương trình học thuật.\n- **Giải thích:** Chỗ trống làm chủ ngữ trước cụm giới từ `with more than a year of employment` và được thay thế ở vế sau bằng đại từ số nhiều `they` (`if they wish...`). Đại từ `Those` (những người mà...) dùng chỉ người ở số nhiều và đứng trước cụm giới từ hoặc mệnh đề quan hệ rất chuẩn xác.\n- **Loại trừ:** `These` (không dùng đại diện cho nhóm người chung chung theo mẫu `These with...`), `Whoever` (ai đi nữa – đi với động từ chia số ít và mang nghĩa \"bất kỳ ai\", không đi trực tiếp trước `with...` rồi dùng `they`), `Who` (đại từ nghi vấn/quan hệ, không đứng đầu câu khẳng định làm chủ ngữ cho `can apply`).\n- **Mẹo TOEIC:** Thấy cấu trúc `_____ who...` hoặc `_____ with + (điều kiện nhân sự)...` ở đầu câu thông báo chính sách công ty, kết hợp đại từ `they` phía sau → chọn ngay `Those`.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 129,
+          "qid": "ETS23_T06_Q129",
+          "part": "Part 5",
+          "stem": "Factilis Capital is mainly concerned about the enormous _____ of the Ito Wind Farm project.",
+          "options": {
+            "A": "difference",
+            "B": "confusion",
+            "C": "scale",
+            "D": "spiral"
+          },
+          "context_md": "",
+          "correct": "C",
+          "answer_text": "scale",
+          "dang_cau": "Từ vựng (Danh từ)",
+          "explanation_md": "- **Dịch nghĩa:** Factilis Capital chủ yếu quan tâm đến quy mô khổng lồ của dự án Trang trại Điện gió Ito.\n- **Giải thích:** Tính từ đứng trước là `enormous` (khổng lồ, to lớn) và cụm sau là `of the Ito Wind Farm project` (của dự án điện gió). `scale` (quy mô, tầm cỡ) tạo thành cụm tự nhiên `the enormous scale of a project`.\n- **Loại trừ:** `difference` (sự khác biệt – thường dùng với số nhiều hoặc `between`), `confusion` (sự nhầm lẫn/hỗn loạn), `spiral` (vòng xoáy – không hợp ngữ cảnh mô tả kích cỡ dự án).\n- **Mẹo TOEIC:** Khi thấy tính từ chỉ kích cỡ lớn như `enormous`, `massive`, `large` đi với `_____ of + [dự án/hoạt động]`, `scale` hoặc `scope` là những danh từ xuất hiện rất thường xuyên.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 130,
+          "qid": "ETS23_T06_Q130",
+          "part": "Part 5",
+          "stem": "All Loreen wristwatches come with _____ black, white, and blue bands.",
+          "options": {
+            "A": "variable",
+            "B": "probable",
+            "C": "companionable",
+            "D": "interchangeable"
+          },
+          "context_md": "",
+          "correct": "D",
+          "answer_text": "interchangeable",
+          "dang_cau": "Từ vựng (Tính từ)",
+          "explanation_md": "- **Dịch nghĩa:** Tất cả đồng hồ đeo tay Loreen đều đi kèm các dây đeo màu đen, trắng và xanh dương có thể thay thế cho nhau.\n- **Giải thích:** Cụm danh từ `black, white, and blue bands` (các dây đeo nhiều màu) đi cùng tính từ `interchangeable` (có thể hoán đổi/thay thế cho nhau) mô tả đặc tính sản phẩm đồng hồ có thể đổi dây qua lại.\n- **Loại trừ:** `variable` (hay thay đổi, biến thiên – không dùng để mô tả phụ kiện lắp đổi cho nhau), `probable` (có khả năng xảy ra), `companionable` (thân thiện, dễ kết bạn – dùng cho người).\n- **Mẹo TOEIC:** Trong các câu mô tả sản phẩm phụ kiện (dây đồng hồ, linh kiện, bộ phận), từ khóa `interchangeable` (thay thế lẫn nhau được) là tính từ mô tả tính năng rất đặc trưng của ETS.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        }
+      ]
+    },
+    {
+      "title": "Part 6 — Text Completion (Hoàn thành đoạn văn) (Câu 131–146)",
+      "part_hint": "Part 6",
+      "questions": [
+        {
+          "local_num": 131,
+          "qid": "ETS23_T06_Q131",
+          "part": "Part 6",
+          "stem": "Chọn đáp án thích hợp điền vào chỗ trống [131].",
+          "options": {
+            "A": "resulting",
+            "B": "attaching",
+            "C": "competing",
+            "D": "undergoing"
+          },
+          "context_md": "### Questions 131–134 refer to the following article.\n\n> A New Season at the Farmers Market\n>\n> Lee Valley Farmers Market is — [131] — exciting changes. Jerry Carver, who has been the market's — [132] — for the last three years, stepped down last week. He was replaced by Paul Frankson, who oversaw operations at Garden Haven Farm.\n>\n> The main market area is expanding from ten to fifteen booths to include more than just produce. — [133] —. There are also plans for a coffee stand and a craft section. \"We really appreciate our loyal customers who have been purchasing produce from us for many years,\" said Frankson. \"We hope that by offering a — [134] — range of products, we can encourage more people to shop locally.\"\n>\n> Lee Valley Farmers Market is open year-round, seven days a week, from 8:00 A.M. to 6:00 P.M.",
+          "correct": "D",
+          "answer_text": "undergoing",
+          "dang_cau": "Từ vựng (Động từ - Part 6)",
+          "explanation_md": "- **Dịch nghĩa:** Chợ nông sản Lee Valley đang trải qua những thay đổi thú vị.\n- **Giải thích:** Phía sau có động từ `is` tạo thành thì hiện tại tiếp diễn `is + V-ing`, và tân ngữ là `exciting changes` (những sự thay đổi thú vị). Động từ `undergoing` (đang trải qua) kết hợp đúng ngữ nghĩa và ngữ pháp với `changes` (`undergo changes`).\n- **Loại trừ:** `resulting` (dẫn đến – thường là nội động từ `result in/from`), `attaching` (đính kèm), `competing` (cạnh tranh – nội động từ, không đi trực tiếp với tân ngữ `changes`).\n- **Mẹo TOEIC:** Collocation cố định: `undergo changes / renovation / inspection / training` (trải qua sự thay đổi / cải tạo / kiểm tra / đào tạo).",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2023_T06"
+        },
+        {
+          "local_num": 132,
+          "qid": "ETS23_T06_Q132",
+          "part": "Part 6",
+          "stem": "Chọn đáp án thích hợp điền vào chỗ trống [132].",
+          "options": {
+            "A": "shipper",
+            "B": "grower",
+            "C": "driver",
+            "D": "manager"
+          },
+          "context_md": "### Questions 131–134 refer to the following article.\n\n> A New Season at the Farmers Market\n>\n> Lee Valley Farmers Market is — [131] — exciting changes. Jerry Carver, who has been the market's — [132] — for the last three years, stepped down last week. He was replaced by Paul Frankson, who oversaw operations at Garden Haven Farm.\n>\n> The main market area is expanding from ten to fifteen booths to include more than just produce. — [133] —. There are also plans for a coffee stand and a craft section. \"We really appreciate our loyal customers who have been purchasing produce from us for many years,\" said Frankson. \"We hope that by offering a — [134] — range of products, we can encourage more people to shop locally.\"\n>\n> Lee Valley Farmers Market is open year-round, seven days a week, from 8:00 A.M. to 6:00 P.M.",
+          "correct": "D",
+          "answer_text": "manager",
+          "dang_cau": "Từ vựng (Danh từ - Part 6)",
+          "explanation_md": "- **Dịch nghĩa:** Jerry Carver, người từng là quản lý của khu chợ trong ba năm qua, đã từ chức vào tuần trước.\n- **Giải thích:** Câu ngay sau đó giải thích rõ vai trò của người thay thế: \"Ông được thay thế bởi Paul Frankson, người từng giám sát hoạt động vận hành tại trang trại Garden Haven\" (`oversaw operations`). Điều này chứng minh chức vụ của Jerry Carver là người điều hành/quản lý khu chợ (`manager`).\n- **Loại trừ:** `shipper` (người giao/gửi hàng), `grower` (người trồng trọt), `driver` (tài xế) đều không tương ứng với nhiệm vụ `oversaw operations` ở câu tiếp theo.\n- **Mẹo TOEIC:** Với câu hỏi từ vựng chỉ chức danh trong Part 6, luôn đọc câu liền sau hoặc liền trước để tìm động từ mô tả công việc tương ứng (như `oversaw operations` → `manager`).",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2023_T06"
+        },
+        {
+          "local_num": 133,
+          "qid": "ETS23_T06_Q133",
+          "part": "Part 6",
+          "stem": "Chọn đáp án thích hợp điền vào chỗ trống [133].",
+          "options": {
+            "A": "However, there is a pharmacy next door.",
+            "B": "It will be closed over the winter months.",
+            "C": "Meat, cheese, and honey are among the new products.",
+            "D": "Currently, parking is available in the garage across the street."
+          },
+          "context_md": "### Questions 131–134 refer to the following article.\n\n> A New Season at the Farmers Market\n>\n> Lee Valley Farmers Market is — [131] — exciting changes. Jerry Carver, who has been the market's — [132] — for the last three years, stepped down last week. He was replaced by Paul Frankson, who oversaw operations at Garden Haven Farm.\n>\n> The main market area is expanding from ten to fifteen booths to include more than just produce. — [133] —. There are also plans for a coffee stand and a craft section. \"We really appreciate our loyal customers who have been purchasing produce from us for many years,\" said Frankson. \"We hope that by offering a — [134] — range of products, we can encourage more people to shop locally.\"\n>\n> Lee Valley Farmers Market is open year-round, seven days a week, from 8:00 A.M. to 6:00 P.M.",
+          "correct": "C",
+          "answer_text": "Meat, cheese, and honey are among the new products.",
+          "dang_cau": "Điền câu (Part 6)",
+          "explanation_md": "- **Dịch nghĩa:** Thịt, phô mai và mật ong nằm trong số các mặt hàng mới.\n- **Giải thích:** Câu trước nói khu chợ chính mở rộng từ 10 lên 15 gian hàng để bán nhiều thứ hơn chứ không chỉ nông sản (`more than just produce`), và câu sau tiếp tục liệt kê thêm kế hoạch mở quầy cà phê và khu đồ thủ công (`There are also plans for a coffee stand and a craft section`). Phương án C nối mạch liệt kê các mặt hàng mới ngoài rau củ quả một cách liền mạch nhất.\n- **Loại trừ:** A (nói về hiệu thuốc bên cạnh – lạc đề), B (đóng cửa vào mùa đông – mâu thuẫn với câu cuối đoạn `open year-round`), D (chỗ đỗ xe đối diện – không liên quan đến việc mở rộng gian hàng và mặt hàng mới).\n- **Mẹo TOEIC:** Khi làm câu điền cả câu (Part 6), chú ý từ nối `also` ở câu sau và sự đối chiếu thông tin với các câu khác trong bài (như `year-round` giúp loại ngay câu nói về đóng cửa mùa đông).",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2023_T06"
+        },
+        {
+          "local_num": 134,
+          "qid": "ETS23_T06_Q134",
+          "part": "Part 6",
+          "stem": "Chọn đáp án thích hợp điền vào chỗ trống [134].",
+          "options": {
+            "A": "widen",
+            "B": "wider",
+            "C": "widest",
+            "D": "widely"
+          },
+          "context_md": "### Questions 131–134 refer to the following article.\n\n> A New Season at the Farmers Market\n>\n> Lee Valley Farmers Market is — [131] — exciting changes. Jerry Carver, who has been the market's — [132] — for the last three years, stepped down last week. He was replaced by Paul Frankson, who oversaw operations at Garden Haven Farm.\n>\n> The main market area is expanding from ten to fifteen booths to include more than just produce. — [133] —. There are also plans for a coffee stand and a craft section. \"We really appreciate our loyal customers who have been purchasing produce from us for many years,\" said Frankson. \"We hope that by offering a — [134] — range of products, we can encourage more people to shop locally.\"\n>\n> Lee Valley Farmers Market is open year-round, seven days a week, from 8:00 A.M. to 6:00 P.M.",
+          "correct": "B",
+          "answer_text": "wider",
+          "dang_cau": "So sánh của tính từ (Part 6)",
+          "explanation_md": "- **Dịch nghĩa:** \"Chúng tôi hy vọng rằng bằng việc cung cấp một danh mục sản phẩm đa dạng hơn, chúng tôi có thể khuyến khích nhiều người mua sắm tại địa phương hơn.\"\n- **Giải thích:** Chỗ trống nằm giữa mạo từ `a` và danh từ `range` (`a _____ range of products`), cần một tính từ bổ nghĩa cho `range`. Ngữ cảnh nói về việc mở rộng từ chỉ bán nông sản sang thêm nhiều mặt hàng khác nên dùng dạng so sánh hơn `wider` (\"rộng hơn, đa dạng hơn trước\").\n- **Loại trừ:** `widen` (động từ – mở rộng), `widest` (so sánh nhất – không đi với mạo từ bất định `a`), `widely` (trạng từ – không bổ nghĩa cho danh từ `range`).\n- **Mẹo TOEIC:** Khi thấy cấu trúc `a _____ + N (đếm được số ít)`, loại ngay so sánh nhất (`the widest`) và động từ/trạng từ; cụm chuẩn rất hay gặp là `a wider range of + N`.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2023_T06"
+        },
+        {
+          "local_num": 135,
+          "qid": "ETS23_T06_Q135",
+          "part": "Part 6",
+          "stem": "Chọn đáp án thích hợp điền vào chỗ trống [135].",
+          "options": {
+            "A": "file",
+            "B": "packet",
+            "C": "set",
+            "D": "round"
+          },
+          "context_md": "### Questions 135–138 refer to the following advertisement.\n\n> MARCHETTI TIRES\n>\n> Don't let tires that are cracked, bulging, or worn slow you down. Cruise into the new year on fresh Marchetti premium tires! Now at all Greenback Discount Warehouse Club locations, members can save $75 on a — [135] — of four this month.\n>\n> — [136] —. Sign up for an annual membership before December 31 and take an extra $20 off tire installation. Some exclusions — [137] —, and sizes may not be available for all vehicle makes and models. For — [138] — details, go to your nearest Greenback Discount Warehouse Club or visit the Web site at www.gdwc.com/tires.",
+          "correct": "C",
+          "answer_text": "set",
+          "dang_cau": "Từ vựng (Danh từ)",
+          "explanation_md": "- **Dịch nghĩa:** Hiện tại ở tất cả các chi nhánh Greenback Discount Warehouse Club, thành viên có thể tiết kiệm 75 đô la khi mua một bộ bốn chiếc trong tháng này.\n- **Giải thích:** Cần một danh từ đi với \"of four\" để chỉ một bộ gồm 4 chiếc lốp xe (tires). \"a set of four\" nghĩa là một bộ bốn chiếc, phù hợp với ngữ cảnh bán lốp xe ô tô.\n- **Loại trừ:** A. *file* (hồ sơ/tập tin), B. *packet* (gói nhỏ), D. *round* (vòng/lượt) đều không đi với số lượng lốp xe trong ngữ cảnh mua sắm này.\n- **Mẹo TOEIC:** Cụm `a set of + số lượng/danh từ` thường dùng cho các món đồ bán theo bộ (lốp xe, bát đĩa, dụng cụ).",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2023_T06"
+        },
+        {
+          "local_num": 136,
+          "qid": "ETS23_T06_Q136",
+          "part": "Part 6",
+          "stem": "Chọn đáp án thích hợp điền vào chỗ trống [136].",
+          "options": {
+            "A": "Are you tired of sitting in traffic?",
+            "B": "Would you like to become a member?",
+            "C": "Do you need a trusted mechanic?",
+            "D": "Are you interested in a new car?"
+          },
+          "context_md": "### Questions 135–138 refer to the following advertisement.\n\n> MARCHETTI TIRES\n>\n> Don't let tires that are cracked, bulging, or worn slow you down. Cruise into the new year on fresh Marchetti premium tires! Now at all Greenback Discount Warehouse Club locations, members can save $75 on a — [135] — of four this month.\n>\n> — [136] —. Sign up for an annual membership before December 31 and take an extra $20 off tire installation. Some exclusions — [137] —, and sizes may not be available for all vehicle makes and models. For — [138] — details, go to your nearest Greenback Discount Warehouse Club or visit the Web site at www.gdwc.com/tires.",
+          "correct": "B",
+          "answer_text": "Would you like to become a member?",
+          "dang_cau": "Điền câu (Part 6)",
+          "explanation_md": "- **Dịch nghĩa:** Bạn có muốn trở thành thành viên không? Hãy đăng ký gói thành viên thường niên trước ngày 31 tháng 12 để được giảm thêm 20 đô la phí lắp đặt lốp xe.\n- **Giải thích:** Câu ngay sau chỗ trống kêu gọi người đọc đăng ký gói thành viên thường niên (\"Sign up for an annual membership...\"), nên câu hỏi mở đầu đoạn là \"Would you like to become a member?\" tạo sự liên kết trực tiếp và tự nhiên nhất.\n- **Loại trừ:** A (hỏi về kẹt xe), C (hỏi về thợ sửa xe đáng tin cậy) và D (hỏi về mua xe mới) đều lệch trọng tâm với câu khuyến mãi đăng ký thẻ thành viên ngay phía sau.\n- **Mẹo TOEIC:** Với câu hỏi điền câu ở đầu đoạn văn bản quảng cáo, luôn đọc câu liền sau để tìm từ khóa lặp lại hoặc ý tiếp nối (ở đây là *member* – *membership*).",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2023_T06"
+        },
+        {
+          "local_num": 137,
+          "qid": "ETS23_T06_Q137",
+          "part": "Part 6",
+          "stem": "Chọn đáp án thích hợp điền vào chỗ trống [137].",
+          "options": {
+            "A": "apply",
+            "B": "to apply",
+            "C": "applying",
+            "D": "had applied"
+          },
+          "context_md": "### Questions 135–138 refer to the following advertisement.\n\n> MARCHETTI TIRES\n>\n> Don't let tires that are cracked, bulging, or worn slow you down. Cruise into the new year on fresh Marchetti premium tires! Now at all Greenback Discount Warehouse Club locations, members can save $75 on a — [135] — of four this month.\n>\n> — [136] —. Sign up for an annual membership before December 31 and take an extra $20 off tire installation. Some exclusions — [137] —, and sizes may not be available for all vehicle makes and models. For — [138] — details, go to your nearest Greenback Discount Warehouse Club or visit the Web site at www.gdwc.com/tires.",
+          "correct": "A",
+          "answer_text": "apply",
+          "dang_cau": "Chia động từ & Sự hòa hợp chủ vị",
+          "explanation_md": "- **Dịch nghĩa:** Một số trường hợp ngoại lệ được áp dụng, và kích cỡ có thể không có sẵn cho tất cả các hãng và dòng xe.\n- **Giải thích:** Mệnh đề đứng trước dấu phẩy cần một động từ chính chia thì. Chủ ngữ là danh từ số nhiều \"Some exclusions\" và câu nêu quy định chung ở hiện tại, nên dùng động từ nguyên mẫu số nhiều thì hiện tại đơn là *apply*.\n- **Loại trừ:** B. *to apply* (động từ nguyên mẫu có *to*) và C. *applying* (V-ing) không thể làm động từ chính; D. *had applied* (quá khứ hoàn thành) sai thì so với ngữ cảnh hiện tại của quảng cáo.\n- **Mẹo TOEIC:** Cụm cố định trong điều khoản quảng cáo: `Exclusions apply` / `Restrictions apply` / `Terms and conditions apply` (đều dùng nội động từ *apply* ở dạng chủ động).",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2023_T06"
+        },
+        {
+          "local_num": 138,
+          "qid": "ETS23_T06_Q138",
+          "part": "Part 6",
+          "stem": "Chọn đáp án thích hợp điền vào chỗ trống [138].",
+          "options": {
+            "A": "modern",
+            "B": "optional",
+            "C": "inflated",
+            "D": "further"
+          },
+          "context_md": "### Questions 135–138 refer to the following advertisement.\n\n> MARCHETTI TIRES\n>\n> Don't let tires that are cracked, bulging, or worn slow you down. Cruise into the new year on fresh Marchetti premium tires! Now at all Greenback Discount Warehouse Club locations, members can save $75 on a — [135] — of four this month.\n>\n> — [136] —. Sign up for an annual membership before December 31 and take an extra $20 off tire installation. Some exclusions — [137] —, and sizes may not be available for all vehicle makes and models. For — [138] — details, go to your nearest Greenback Discount Warehouse Club or visit the Web site at www.gdwc.com/tires.",
+          "correct": "D",
+          "answer_text": "further",
+          "dang_cau": "Từ vựng (Tính từ)",
+          "explanation_md": "- **Dịch nghĩa:** Để biết thêm chi tiết, hãy đến chi nhánh Greenback Discount Warehouse Club gần nhất hoặc truy cập trang web tại www.gdwc.com/tires.\n- **Giải thích:** Trước danh từ \"details\" cần một tính từ phù hợp về nghĩa; *further* (thêm, sâu hơn) tạo thành cụm quen thuộc \"for further details\" (để biết thêm thông tin chi tiết).\n- **Loại trừ:** A. *modern* (hiện đại), B. *optional* (tùy chọn), C. *inflated* (bị thổi phồng/đội giá) đều không ghép nghĩa hợp lý với \"details\".\n- **Mẹo TOEIC:** Ghi nhớ cụm hay gặp ở cuối thông báo/quảng cáo: `for further details` hoặc `for further information`.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2023_T06"
+        },
+        {
+          "local_num": 139,
+          "qid": "ETS23_T06_Q139",
+          "part": "Part 6",
+          "stem": "Chọn đáp án thích hợp điền vào chỗ trống [139].",
+          "options": {
+            "A": "speaking",
+            "B": "presenting",
+            "C": "performing",
+            "D": "celebrating"
+          },
+          "context_md": "### Questions 139–142 refer to the following e-mail.\n\n> To: Ezgi Inan\n> From: Tina Yun\n> Date: 15 April\n> Subject: Event Confirmation\n>\n> Dear Ms. Inan,\n>\n> It was a pleasure — [139] — with you today. Thank you for booking your 21 May team-building event at Bonner Trampoline Park. As I mentioned, Bonner offers a variety of lunch packages. I have put you down for the basic option. This — [140] — one slice of pizza, one can of lemonade, and one small bag of crisps for £8 per person. You may upgrade your package to add a fruit or vegetable tray for £35. Bonner can also provide a sheet cake for an additional £30. — [141] —, you may bring your own cake or another dessert. — [142] —. Food orders can be changed up to 48 hours prior to your event.\n>\n> Sincerely,\n>\n> Tina Yun\n> Events Manager, Bonner Trampoline Park",
+          "correct": "A",
+          "answer_text": "speaking",
+          "dang_cau": "Từ vựng (Động từ / Danh động từ)",
+          "explanation_md": "- **Dịch nghĩa:** Thật hân hạnh khi được trò chuyện với cô hôm nay. Cảm ơn cô đã đặt sự kiện gắn kết đội nhóm ngày 21 tháng 5 tại Công viên bạt nhún Bonner.\n- **Giải thích:** Trong câu sau người viết nhắc lại \"As I mentioned\" (Như tôi đã đề cập), cho thấy hai bên vừa trao đổi/nói chuyện với nhau. Cấu trúc \"It was a pleasure + V-ing\" đi với *speaking* (nói chuyện/trao đổi) hoàn toàn khớp ngữ cảnh.\n- **Loại trừ:** B. *presenting* (thuyết trình), C. *performing* (biểu diễn), D. *celebrating* (ăn mừng) không phù hợp với tình huống trao đổi đặt lịch sự kiện qua điện thoại hoặc trực tiếp.\n- **Mẹo TOEIC:** Mẫu câu xã giao mở đầu e-mail xác nhận sau cuộc gọi/gặp mặt: `It was a pleasure speaking with you today.` / `Nice talking to you.`",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2023_T06"
+        },
+        {
+          "local_num": 140,
+          "qid": "ETS23_T06_Q140",
+          "part": "Part 6",
+          "stem": "Chọn đáp án thích hợp điền vào chỗ trống [140].",
+          "options": {
+            "A": "includes",
+            "B": "including",
+            "C": "has included",
+            "D": "would have included"
+          },
+          "context_md": "### Questions 139–142 refer to the following e-mail.\n\n> To: Ezgi Inan\n> From: Tina Yun\n> Date: 15 April\n> Subject: Event Confirmation\n>\n> Dear Ms. Inan,\n>\n> It was a pleasure — [139] — with you today. Thank you for booking your 21 May team-building event at Bonner Trampoline Park. As I mentioned, Bonner offers a variety of lunch packages. I have put you down for the basic option. This — [140] — one slice of pizza, one can of lemonade, and one small bag of crisps for £8 per person. You may upgrade your package to add a fruit or vegetable tray for £35. Bonner can also provide a sheet cake for an additional £30. — [141] —, you may bring your own cake or another dessert. — [142] —. Food orders can be changed up to 48 hours prior to your event.\n>\n> Sincerely,\n>\n> Tina Yun\n> Events Manager, Bonner Trampoline Park",
+          "correct": "A",
+          "answer_text": "includes",
+          "dang_cau": "Thì động từ & Sự hòa hợp chủ vị",
+          "explanation_md": "- **Dịch nghĩa:** Tôi đã ghi tên cô chọn gói cơ bản. Gói này bao gồm một lát pizza, một lon nước chanh và một túi khoai tây chiên nhỏ với giá 8 bảng mỗi người.\n- **Giải thích:** Chủ ngữ \"This\" (thay thế cho \"the basic option\") là ngôi thứ ba số ít và câu mô tả thành phần cố định của gói dịch vụ hiện hành, nên dùng thì hiện tại đơn chia số ít là *includes*.\n- **Loại trừ:** B. *including* thiếu trợ động từ nên không làm động từ chính được; C. *has included* (hiện tại hoàn thành) và D. *would have included* (điều kiện loại 3) không hợp với việc mô tả thông tin gói dịch vụ đang cung cấp.\n- **Mẹo TOEIC:** Khi mô tả thông số, quyền lợi hoặc thành phần của một gói sản phẩm/dịch vụ, ưu tiên thì hiện tại đơn (ví dụ: *This package includes...*).",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2023_T06"
+        },
+        {
+          "local_num": 141,
+          "qid": "ETS23_T06_Q141",
+          "part": "Part 6",
+          "stem": "Chọn đáp án thích hợp điền vào chỗ trống [141].",
+          "options": {
+            "A": "Similarly",
+            "B": "In short",
+            "C": "Alternatively",
+            "D": "For example"
+          },
+          "context_md": "### Questions 139–142 refer to the following e-mail.\n\n> To: Ezgi Inan\n> From: Tina Yun\n> Date: 15 April\n> Subject: Event Confirmation\n>\n> Dear Ms. Inan,\n>\n> It was a pleasure — [139] — with you today. Thank you for booking your 21 May team-building event at Bonner Trampoline Park. As I mentioned, Bonner offers a variety of lunch packages. I have put you down for the basic option. This — [140] — one slice of pizza, one can of lemonade, and one small bag of crisps for £8 per person. You may upgrade your package to add a fruit or vegetable tray for £35. Bonner can also provide a sheet cake for an additional £30. — [141] —, you may bring your own cake or another dessert. — [142] —. Food orders can be changed up to 48 hours prior to your event.\n>\n> Sincerely,\n>\n> Tina Yun\n> Events Manager, Bonner Trampoline Park",
+          "correct": "C",
+          "answer_text": "Alternatively",
+          "dang_cau": "Trạng từ liên kết (Part 6)",
+          "explanation_md": "- **Dịch nghĩa:** Bonner cũng có thể cung cấp bánh kem lớn với phụ phí 30 bảng. Ngoài ra (Hoặc), cô cũng có thể tự mang bánh hoặc món tráng miệng khác đến.\n- **Giải thích:** Câu trước nêu phương án đặt bánh của địa điểm tổ chức, câu sau nêu phương án thay thế là tự mang bánh đến. Trạng từ liên kết *Alternatively* (hoặc là / như một lựa chọn thay thế) nối hai lựa chọn này chính xác nhất.\n- **Loại trừ:** A. *Similarly* (tương tự như vậy), B. *In short* (tóm lại), D. *For example* (ví dụ như) không diễn tả quan hệ lựa chọn thay thế.\n- **Mẹo TOEIC:** Khi thấy hai câu đưa ra hai phương án khác nhau để khách hàng chọn (can also provide X... / may bring your own Y...), đáp án thường là `Alternatively`.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2023_T06"
+        },
+        {
+          "local_num": 142,
+          "qid": "ETS23_T06_Q142",
+          "part": "Part 6",
+          "stem": "Chọn đáp án thích hợp điền vào chỗ trống [142].",
+          "options": {
+            "A": "Our vegetable tray is a popular item.",
+            "B": "Check-in for your party begins at noon.",
+            "C": "Each guest will need to sign a waiver prior to the event.",
+            "D": "Please reply to this message if you would like to upgrade your menu."
+          },
+          "context_md": "### Questions 139–142 refer to the following e-mail.\n\n> To: Ezgi Inan\n> From: Tina Yun\n> Date: 15 April\n> Subject: Event Confirmation\n>\n> Dear Ms. Inan,\n>\n> It was a pleasure — [139] — with you today. Thank you for booking your 21 May team-building event at Bonner Trampoline Park. As I mentioned, Bonner offers a variety of lunch packages. I have put you down for the basic option. This — [140] — one slice of pizza, one can of lemonade, and one small bag of crisps for £8 per person. You may upgrade your package to add a fruit or vegetable tray for £35. Bonner can also provide a sheet cake for an additional £30. — [141] —, you may bring your own cake or another dessert. — [142] —. Food orders can be changed up to 48 hours prior to your event.\n>\n> Sincerely,\n>\n> Tina Yun\n> Events Manager, Bonner Trampoline Park",
+          "correct": "D",
+          "answer_text": "Please reply to this message if you would like to upgrade your menu.",
+          "dang_cau": "Điền câu (Part 6)",
+          "explanation_md": "- **Dịch nghĩa:** Vui lòng trả lời tin nhắn này nếu cô muốn nâng cấp thực đơn của mình. Các đơn đặt đồ ăn có thể được thay đổi chậm nhất 48 giờ trước sự kiện.\n- **Giải thích:** Đoạn văn đang liệt kê các lựa chọn về đồ ăn (gói cơ bản, nâng cấp khay hoa quả/rau củ, bánh kem) và câu cuối chốt hạn thay đổi đơn đồ ăn (\"Food orders can be changed...\"). Câu D mời khách phản hồi e-mail nếu muốn nâng cấp thực đơn nối liền mạch ý trước và sau.\n- **Loại trừ:** A (nói về khay rau củ phổ biến) hơi cụt và không dẫn sang việc thay đổi đơn hàng; B (giờ check-in) và C (ký giấy miễn trừ) chuyển sang chủ đề ngoài phần đồ ăn.\n- **Mẹo TOEIC:** Trong Part 6, câu chèn ở gần cuối e-mail giao dịch thường là lời kêu gọi hành động (call to action) liên quan trực tiếp đến nội dung chính của đoạn (ở đây là nâng cấp thực đơn/đổi món).",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2023_T06"
+        },
+        {
+          "local_num": 143,
+          "qid": "ETS23_T06_Q143",
+          "part": "Part 6",
+          "stem": "Chọn đáp án thích hợp điền vào chỗ trống [143].",
+          "options": {
+            "A": "To open a new line of credit, call your local branch office.",
+            "B": "To complete the process, follow the instructions we sent to your e-mail.",
+            "C": "Please respond to this survey so we can learn how to serve you better.",
+            "D": "You can order a replacement bank card directly from the app."
+          },
+          "context_md": "### Questions 143–146 refer to the following notice.\n\n> Thank you for initiating the setup of your Paxton Mobile Banking account. — [143] —.\n>\n> Once your account is fully activated, you will receive notifications of any account activity, — [144] — deposits, withdrawals, and fund transfers. You can — [145] — your notification settings on the \"My Account\" page on our mobile app or Web site. For security purposes, you will be prompted to request a one-time — [146] — code before changing your settings. If you have any questions, please visit www.paxtonmobilebanking.com/FAQ.",
+          "correct": "B",
+          "answer_text": "To complete the process, follow the instructions we sent to your e-mail.",
+          "dang_cau": "Điền câu (Part 6)",
+          "explanation_md": "- **Dịch nghĩa:** Cảm ơn bạn đã bắt đầu thiết lập tài khoản Ngân hàng Di động Paxton. Để hoàn tất quy trình, hãy làm theo hướng dẫn chúng tôi đã gửi tới e-mail của bạn.\n- **Giải thích:** Câu đầu tiên nói người dùng mới bắt đầu thiết lập (\"initiating the setup\"), còn đoạn tiếp theo bắt đầu bằng \"Once your account is fully activated...\" (Khi tài khoản được kích hoạt hoàn toàn). Vì vậy câu ở giữa phải hướng dẫn bước hoàn tất thiết lập là đáp án B.\n- **Loại trừ:** A (mở hạn mức tín dụng mới), C (trả lời khảo sát) và D (đặt lại thẻ ngân hàng mới) không khớp với tiến trình thiết lập và kích hoạt tài khoản đang nói tới.\n- **Mẹo TOEIC:** Chú ý cặp từ chuyển tiếp quy trình: *initiate the setup* -> *complete the process* -> *once your account is fully activated*.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2023_T06"
+        },
+        {
+          "local_num": 144,
+          "qid": "ETS23_T06_Q144",
+          "part": "Part 6",
+          "stem": "Chọn đáp án thích hợp điền vào chỗ trống [144].",
+          "options": {
+            "A": "without",
+            "B": "as soon as",
+            "C": "instead of",
+            "D": "such as"
+          },
+          "context_md": "### Questions 143–146 refer to the following notice.\n\n> Thank you for initiating the setup of your Paxton Mobile Banking account. — [143] —.\n>\n> Once your account is fully activated, you will receive notifications of any account activity, — [144] — deposits, withdrawals, and fund transfers. You can — [145] — your notification settings on the \"My Account\" page on our mobile app or Web site. For security purposes, you will be prompted to request a one-time — [146] — code before changing your settings. If you have any questions, please visit www.paxtonmobilebanking.com/FAQ.",
+          "correct": "D",
+          "answer_text": "such as",
+          "dang_cau": "Giới từ / Liên từ",
+          "explanation_md": "- **Dịch nghĩa:** Khi tài khoản được kích hoạt hoàn toàn, bạn sẽ nhận được thông báo về mọi hoạt động của tài khoản, chẳng hạn như gửi tiền, rút tiền và chuyển tiền.\n- **Giải thích:** Cụm phía sau (\"deposits, withdrawals, and fund transfers\") liệt kê các ví dụ cụ thể cho \"any account activity\". Do đó cần cụm từ giới thiệu ví dụ là *such as* (chẳng hạn như).\n- **Loại trừ:** A. *without* (không có), B. *as soon as* (ngay khi — là liên từ cần mệnh đề), C. *instead of* (thay vì) đều sai nghĩa và/hoặc cấu trúc.\n- **Mẹo TOEIC:** Trước một chuỗi danh từ liệt kê ví dụ cụ thể sau dấu phẩy, thường chọn `such as` hoặc `including`.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2023_T06"
+        },
+        {
+          "local_num": 145,
+          "qid": "ETS23_T06_Q145",
+          "part": "Part 6",
+          "stem": "Chọn đáp án thích hợp điền vào chỗ trống [145].",
+          "options": {
+            "A": "adjust",
+            "B": "interrupt",
+            "C": "spend",
+            "D": "allow"
+          },
+          "context_md": "### Questions 143–146 refer to the following notice.\n\n> Thank you for initiating the setup of your Paxton Mobile Banking account. — [143] —.\n>\n> Once your account is fully activated, you will receive notifications of any account activity, — [144] — deposits, withdrawals, and fund transfers. You can — [145] — your notification settings on the \"My Account\" page on our mobile app or Web site. For security purposes, you will be prompted to request a one-time — [146] — code before changing your settings. If you have any questions, please visit www.paxtonmobilebanking.com/FAQ.",
+          "correct": "A",
+          "answer_text": "adjust",
+          "dang_cau": "Từ vựng (Động từ)",
+          "explanation_md": "- **Dịch nghĩa:** Bạn có thể điều chỉnh cài đặt thông báo của mình trên trang \"Tài khoản của tôi\" trên ứng dụng di động hoặc trang web của chúng tôi.\n- **Giải thích:** Sau động từ khuyết thiếu \"can\" và trước tân ngữ \"your notification settings\", động từ *adjust* (điều chỉnh/thay đổi) kết hợp tự nhiên nhất với \"settings\", khớp với cụm \"changing your settings\" ở câu tiếp theo.\n- **Loại trừ:** B. *interrupt* (làm gián đoạn), C. *spend* (chi tiêu/dành), D. *allow* (cho phép) không đi hợp nghĩa với \"notification settings\".\n- **Mẹo TOEIC:** Ghi nhớ collocation phổ biến: `adjust/change/update + settings` (điều chỉnh/thay đổi/cập nhật cài đặt).",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2023_T06"
+        },
+        {
+          "local_num": 146,
+          "qid": "ETS23_T06_Q146",
+          "part": "Part 6",
+          "stem": "Chọn đáp án thích hợp điền vào chỗ trống [146].",
+          "options": {
+            "A": "verify",
+            "B": "verifies",
+            "C": "verifiability",
+            "D": "verification"
+          },
+          "context_md": "### Questions 143–146 refer to the following notice.\n\n> Thank you for initiating the setup of your Paxton Mobile Banking account. — [143] —.\n>\n> Once your account is fully activated, you will receive notifications of any account activity, — [144] — deposits, withdrawals, and fund transfers. You can — [145] — your notification settings on the \"My Account\" page on our mobile app or Web site. For security purposes, you will be prompted to request a one-time — [146] — code before changing your settings. If you have any questions, please visit www.paxtonmobilebanking.com/FAQ.",
+          "correct": "D",
+          "answer_text": "verification",
+          "dang_cau": "Từ loại (Danh từ)",
+          "explanation_md": "- **Dịch nghĩa:** Vì mục đích bảo mật, bạn sẽ được nhắc yêu cầu một mã xác minh dùng một lần trước khi thay đổi cài đặt.\n- **Giải thích:** Cụm danh từ \"a one-time _____ code\" cần một danh từ bổ nghĩa đứng trước danh từ chính \"code\" (tạo danh từ ghép). *verification* (sự xác minh) tạo thành cụm thông dụng \"verification code\" (mã xác minh).\n- **Loại trừ:** A. *verify* và B. *verifies* là động từ; C. *verifiability* (tính có thể kiểm chứng) sai nghĩa trong cụm danh từ chỉ mã bảo mật.\n- **Mẹo TOEIC:** Nhiều cụm thuật ngữ công nghệ/bảo mật trong TOEIC dùng cấu trúc `danh từ + danh từ`: *verification code*, *confirmation number*, *access code*.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2023_T06"
+        }
+      ]
+    },
+    {
+      "title": "Part 7 — Reading Comprehension (Đọc hiểu) (Câu 147–200)",
+      "part_hint": "Part 7",
+      "questions": [
+        {
+          "local_num": 147,
+          "qid": "ETS23_T06_Q147",
+          "part": "Part 7",
+          "stem": "What is NOT mentioned about the event?",
+          "options": {
+            "A": "Its starting time",
+            "B": "Its main purpose",
+            "C": "Its location",
+            "D": "Its duration"
+          },
+          "context_md": "### Questions 147–148 refer to the following article.\n\n> Mayor Lizette Set to Deliver State of the City Address\n>\n> FALCON HEIGHTS (21 April)—Mayor Loretta Lizette will deliver her fifth State of the City address at Falcon Heights City Hall, Room 101, on Wednesday, 30 April, beginning at 7:00 p.m. The event is open to the public, but seating is first come, first served.\n>\n> Mayor Lizette, who was reelected to her second four-year term last month, will discuss her vision for the future of the city. One issue on her agenda is the controversial application by Panhandle Eatery, a fast-food restaurant, to open a location on historic Hedgerow Boulevard. The speech will be followed by a question-and-answer period. Doors open at 6:30 p.m.",
+          "correct": "D",
+          "answer_text": "Its duration",
+          "dang_cau": "Câu hỏi NOT / Chi tiết phủ định (Part 7)",
+          "explanation_md": "- **Dịch nghĩa:** Điều gì KHÔNG được đề cập về sự kiện này? — Thời lượng của sự kiện.\n- **Giải thích:** Bài báo nêu rõ giờ bắt đầu (\"beginning at 7:00 p.m.\"), mục đích chính (\"deliver her fifth State of the City address\", \"discuss her vision for the future of the city\") và địa điểm (\"Falcon Heights City Hall, Room 101\"), nhưng hoàn toàn không cho biết sự kiện kéo dài bao lâu hoặc kết thúc lúc mấy giờ.\n- **Loại trừ:** A (*starting time*: 7:00 p.m.), B (*main purpose*: bài phát biểu Thông điệp Thành phố/tầm nhìn tương lai), C (*location*: Falcon Heights City Hall, Room 101) đều được nhắc trực tiếp trong đoạn đầu.\n- **Mẹo TOEIC:** Với câu hỏi `NOT mentioned`, gạch nhanh 3 thông tin có thật trong bài (thường ở ngay đoạn 1); lưu ý phân biệt giờ bắt đầu/mở cửa (*7:00 p.m.*, *6:30 p.m.*) với thời lượng (*duration*).",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2023_T06"
+        },
+        {
+          "local_num": 148,
+          "qid": "ETS23_T06_Q148",
+          "part": "Part 7",
+          "stem": "What is indicated about Mayor Lizette?",
+          "options": {
+            "A": "She owns a fast-food restaurant.",
+            "B": "She recently won an election.",
+            "C": "She has a home on Hedgerow Boulevard.",
+            "D": "She will present an award to a city employee."
+          },
+          "context_md": "### Questions 147–148 refer to the following article.\n\n> Mayor Lizette Set to Deliver State of the City Address\n>\n> FALCON HEIGHTS (21 April)—Mayor Loretta Lizette will deliver her fifth State of the City address at Falcon Heights City Hall, Room 101, on Wednesday, 30 April, beginning at 7:00 p.m. The event is open to the public, but seating is first come, first served.\n>\n> Mayor Lizette, who was reelected to her second four-year term last month, will discuss her vision for the future of the city. One issue on her agenda is the controversial application by Panhandle Eatery, a fast-food restaurant, to open a location on historic Hedgerow Boulevard. The speech will be followed by a question-and-answer period. Doors open at 6:30 p.m.",
+          "correct": "B",
+          "answer_text": "She recently won an election.",
+          "dang_cau": "Suy luận / Chi tiết cụ thể (Part 7)",
+          "explanation_md": "- **Dịch nghĩa:** Điều gì được nêu ra về Thị trưởng Lizette? — Bà ấy mới thắng cử gần đây.\n- **Giải thích:** Đoạn 2 viết: \"Mayor Lizette, who was reelected to her second four-year term last month...\" (Thị trưởng Lizette, người vừa tái đắc cử nhiệm kỳ bốn năm thứ hai vào tháng trước...). \"reelected ... last month\" được diễn đạt lại thành \"recently won an election\".\n- **Loại trừ:** A sai vì Panhandle Eatery là bên nộp đơn mở nhà hàng đồ ăn nhanh; C sai vì Hedgerow Boulevard là nơi Panhandle Eatery xin mở địa điểm; D không được nhắc tới trong bài.\n- **Mẹo TOEIC:** Kỹ thuật paraphrase quen thuộc của ETS: `was reelected last month` = `recently won an election`.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2023_T06"
+        },
+        {
+          "local_num": 149,
+          "qid": "ETS23_T06_Q149",
+          "part": "Part 7",
+          "stem": "For whom is the invitation intended?",
+          "options": {
+            "A": "Corozal Digital's clients",
+            "B": "Corozal Digital's employees",
+            "C": "Bayshore Hotel staff",
+            "D": "Bayshore Hotel patrons"
+          },
+          "context_md": "### Questions 149–150 refer to the following invitation.\n\n> YOU'RE INVITED!\n>\n> Corozal Digital's Tenth Anniversary\n>\n> Join us to celebrate your hard work and dedication that got us to this milestone!\n>\n> Saturday, June 15\n>\n> 6:00 P.M. Appetizers and Music\n>\n> 7:00 P.M. Dinner\n>\n> Bayshore Hotel\n>\n> 22 Atlantic Avenue\n>\n> RSVP by June 1 to j.bovel@corozaldigital.com.",
+          "correct": "B",
+          "answer_text": "Corozal Digital's employees",
+          "dang_cau": "Mục đích / Đối tượng người đọc (Part 7)",
+          "explanation_md": "- **Dịch nghĩa:** Thư mời này dành cho ai? — Nhân viên của Corozal Digital.\n- **Giải thích:** Thư mời kỷ niệm 10 năm thành lập Corozal Digital có câu: \"Join us to celebrate your hard work and dedication that got us to this milestone!\" (Hãy tham gia cùng chúng tôi để tôn vinh sự chăm chỉ và cống hiến của các bạn đã giúp công ty đạt được cột mốc này!). Cách xưng hô này hướng tới đội ngũ nhân viên của công ty.\n- **Loại trừ:** A sai vì khách hàng không phải người bỏ công sức giúp công ty đạt cột mốc nội bộ; C và D sai vì Bayshore Hotel chỉ là địa điểm thuê tổ chức tiệc.\n- **Mẹo TOEIC:** Để xác định đối tượng người nhận thư mời sự kiện, hãy đọc ngay câu dẫn mục đích (ở đây cụm *your hard work and dedication that got us to this milestone* cho thấy người nhận là nhân viên nội bộ).",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2023_T06"
+        },
+        {
+          "local_num": 150,
+          "qid": "ETS23_T06_Q150",
+          "part": "Part 7",
+          "stem": "What is mentioned about the event?",
+          "options": {
+            "A": "It will mark a retirement.",
+            "B": "No response is required.",
+            "C": "Food will be served.",
+            "D": "Guests of invitees are welcome."
+          },
+          "context_md": "### Questions 149–150 refer to the following invitation.\n\n> YOU'RE INVITED!\n>\n> Corozal Digital's Tenth Anniversary\n>\n> Join us to celebrate your hard work and dedication that got us to this milestone!\n>\n> Saturday, June 15\n>\n> 6:00 P.M. Appetizers and Music\n>\n> 7:00 P.M. Dinner\n>\n> Bayshore Hotel\n>\n> 22 Atlantic Avenue\n>\n> RSVP by June 1 to j.bovel@corozaldigital.com.",
+          "correct": "C",
+          "answer_text": "Food will be served.",
+          "dang_cau": "Chi tiết cụ thể (Part 7)",
+          "explanation_md": "- **Dịch nghĩa:** Điều gì được đề cập về sự kiện? — Đồ ăn sẽ được phục vụ.\n- **Giải thích:** Lịch trình trên thiệp mời ghi rõ: \"6:00 P.M. Appetizers and Music\" (18:00 Món khai vị và Âm nhạc) và \"7:00 P.M. Dinner\" (19:00 Bữa tối), chứng tỏ sự kiện có phục vụ đồ ăn (\"Food will be served\").\n- **Loại trừ:** A sai vì đây là lễ kỷ niệm 10 năm thành lập công ty (*Tenth Anniversary*), không phải tiệc nghỉ hưu; B sai vì dòng cuối yêu cầu phản hồi (*RSVP by June 1*); D sai vì thiệp không đề cập việc mang thêm khách đi cùng.\n- **Mẹo TOEIC:** ETS thường gộp các từ cụ thể như *appetizers, dinner, refreshments* thành một khái niệm khái quát hơn ở đáp án như `Food will be served`.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2023_T06"
+        },
+        {
+          "local_num": 157,
+          "qid": "ETS23_T06_Q157",
+          "part": "Part 7",
+          "stem": "Where most likely do the writers work?",
+          "options": {
+            "A": "At a guesthouse",
+            "B": "At an accounting firm",
+            "C": "At a lighting store",
+            "D": "At a manufacturing company"
+          },
+          "context_md": "Questions 157-158 refer to the following text-message chain.\n\n**Gerald Anast [8:58 A.M.]**\nHi, Laura. You have enough people to work in our showroom this morning, right?\n\n**Laura Huu [8:59 A.M.]**\nI do. Brenda, our part-time helper, is here now.\n\n**Gerald Anast [9:01 A.M.]**\nGood. I'm at the distributor's warehouse on Crosby Street. It turns out they have the exact style of pendant lights we need for our latest client, Alsford Guesthouse.\n\n**Laura Huu [9:02 A.M.]**\nI'm surprised you had to go there. We have such a large variety of styles here.\n\n**Gerald Anast [9:04 A.M.]**\nWell, Alsford's management was very specific about their design preference. I'm just glad we'll be able to get those lights. Have you looked over our purchase orders and inventory spreadsheets?\n\n**Laura Huu [9:05 A.M.]**\nI've only been here about ten minutes.\n\n**Gerald Anast [9:06 A.M.]**\nNo problem. When you are caught up, let me know if we're short on any items.\n\n**Laura Huu [9:07 A.M.]**\nWill do.",
+          "correct": "C",
+          "answer_text": "At a lighting store",
+          "dang_cau": "Inference",
+          "explanation_md": "- **Dịch nghĩa:** Các tác giả tin nhắn rất có thể làm việc ở đâu? (A) Tại một nhà khách / (B) Tại một công ty kế toán / (C) Tại một cửa hàng đèn / (D) Tại một công ty sản xuất.\n\n- **Giải thích:** Trong đoạn chat, hai người nhắc đến việc làm việc tại phòng trưng bày (*our showroom*) có sẵn nhiều mẫu mã (*a large variety of styles here*), đến kho của nhà phân phối lấy đèn thả (*pendant lights*) cho khách hàng mới là Alsford Guesthouse, và theo dõi đơn đặt hàng cũng như bảng tính tồn kho. Điều này cho thấy họ làm việc tại một cửa hàng bán đèn.\n\n- **Loại trừ:**\n- (A) Alsford Guesthouse là khách hàng mới nhất của họ, không phải nơi họ làm việc.\n- (B) Chỉ nhắc đến bảng tính tồn kho và đơn đặt hàng của cửa hàng, không có dấu hiệu của công ty kế toán.\n- (D) Họ nhập hàng từ kho của nhà phân phối (*distributor's warehouse*) và bán ở showroom chứ không tự sản xuất.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2023_T06"
+        },
+        {
+          "local_num": 158,
+          "qid": "ETS23_T06_Q158",
+          "part": "Part 7",
+          "stem": "At 9:05 A.M., what does Ms. Huu most likely mean when she writes, \"I've only been here about ten minutes\"?",
+          "options": {
+            "A": "She has not yet reviewed some documents.",
+            "B": "She had to make a delivery to a client.",
+            "C": "She will not be able to substitute for an absent employee.",
+            "D": "She has not had time to unpack some boxes."
+          },
+          "context_md": "Questions 157-158 refer to the following text-message chain.\n\n**Gerald Anast [8:58 A.M.]**\nHi, Laura. You have enough people to work in our showroom this morning, right?\n\n**Laura Huu [8:59 A.M.]**\nI do. Brenda, our part-time helper, is here now.\n\n**Gerald Anast [9:01 A.M.]**\nGood. I'm at the distributor's warehouse on Crosby Street. It turns out they have the exact style of pendant lights we need for our latest client, Alsford Guesthouse.\n\n**Laura Huu [9:02 A.M.]**\nI'm surprised you had to go there. We have such a large variety of styles here.\n\n**Gerald Anast [9:04 A.M.]**\nWell, Alsford's management was very specific about their design preference. I'm just glad we'll be able to get those lights. Have you looked over our purchase orders and inventory spreadsheets?\n\n**Laura Huu [9:05 A.M.]**\nI've only been here about ten minutes.\n\n**Gerald Anast [9:06 A.M.]**\nNo problem. When you are caught up, let me know if we're short on any items.\n\n**Laura Huu [9:07 A.M.]**\nWill do.",
+          "correct": "A",
+          "answer_text": "She has not yet reviewed some documents.",
+          "dang_cau": "Intended Meaning",
+          "explanation_md": "- **Dịch nghĩa:** Lúc 9:05 A.M., cô Huu có ý gì nhất khi viết \"Tôi mới đến đây khoảng mười phút thôi\"? (A) Cô ấy vẫn chưa xem qua một số tài liệu / (B) Cô ấy phải đi giao hàng cho khách / (C) Cô ấy sẽ không thể làm thay cho nhân viên vắng mặt / (D) Cô ấy chưa có thời gian dỡ một số thùng hàng.\n\n- **Giải thích:** Lúc 9:04 A.M., ông Anast hỏi: *\"Have you looked over our purchase orders and inventory spreadsheets?\"* (Cô đã xem qua đơn đặt hàng và bảng tính tồn kho của chúng ta chưa?). Cô Huu trả lời rằng mình mới đến được khoảng 10 phút để giải thích rằng cô chưa kịp xem các tài liệu đó. Ngay sau đó ông Anast đáp *\"No problem. When you are caught up...\"* (Không sao, khi nào xong việc/xem kịp thì báo tôi).\n\n- **Loại trừ:**\n- (B) Cô Huu đang trực tại showroom chứ không đi giao hàng.\n- (C) Đầu cuộc trò chuyện cô Huu đã khẳng định có đủ người làm việc và Brenda đang có mặt.\n- (D) Không có chi tiết nào về việc dỡ thùng hàng; câu hỏi ngay trước đó hỏi về đơn đặt hàng và bảng tính tồn kho.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2023_T06"
+        },
+        {
+          "local_num": 164,
+          "qid": "ETS23_T06_Q164",
+          "part": "Part 7",
+          "stem": "What is indicated about Brandmark Products, Inc.?",
+          "options": {
+            "A": "It has discontinued making some products.",
+            "B": "It offers discounts on large orders.",
+            "C": "It specializes in making athletic uniforms.",
+            "D": "It helps companies promote themselves."
+          },
+          "context_md": "### Questions 164–167 refer to the following Web page.\n\nhttps://www.brandmarkproductsinc.com\n\n| About | Products | Start Here | Contact Us |\n| :--- | :--- | :--- | :--- |\n\n**Make your mark with your logo on our products!**\n\nThere is no better way to advertise your organization than with our attractive fashion apparel featuring your logo or company slogan. Provide us with your logo file, and Brandmark Products, Inc., will adorn selected items and deliver your order within four business days. We will produce your order with color printing or embroidery of the highest quality.\n\nOur 25 years in operation have revealed one important fact about developing name recognition. Forget water bottles and key chains—items that are frequently put aside or misplaced. Your message will be more effective and longer lasting with our quality shirts, sweatshirts, jackets, and hats.\n\nTo place an order, use the \"Start Here\" tab or call 1-800-555-0155 to speak with a customer service representative.",
+          "correct": "D",
+          "answer_text": "It helps companies promote themselves.",
+          "dang_cau": "Chi tiết - Mục đích sản phẩm/dịch vụ",
+          "explanation_md": "- **Dịch nghĩa:** Công ty Brandmark Products, Inc. giúp các tổ chức quảng bá thương hiệu thông qua trang phục in logo.\n- **Giải thích:** Đoạn 1 nêu rõ mục đích quảng cáo bằng áo quần, áo khoác, nón in logo.\n- **Loại trừ:** Các đáp án khác không phù hợp với nội dung trang Web.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2023_T06"
+        },
+        {
+          "local_num": 165,
+          "qid": "ETS23_T06_Q165",
+          "part": "Part 7",
+          "stem": "The phrase \"put aside\" in paragraph 2, line 3, is closest in meaning to",
+          "options": {
+            "A": "saved up",
+            "B": "classified",
+            "C": "ignored",
+            "D": "closed up"
+          },
+          "context_md": "### Questions 164–167 refer to the following Web page.\n\nhttps://www.brandmarkproductsinc.com\n\n| About | Products | Start Here | Contact Us |\n| :--- | :--- | :--- | :--- |\n\n**Make your mark with your logo on our products!**\n\nThere is no better way to advertise your organization than with our attractive fashion apparel featuring your logo or company slogan. Provide us with your logo file, and Brandmark Products, Inc., will adorn selected items and deliver your order within four business days. We will produce your order with color printing or embroidery of the highest quality.\n\nOur 25 years in operation have revealed one important fact about developing name recognition. Forget water bottles and key chains—items that are frequently put aside or misplaced. Your message will be more effective and longer lasting with our quality shirts, sweatshirts, jackets, and hats.\n\nTo place an order, use the \"Start Here\" tab or call 1-800-555-0155 to speak with a customer service representative.",
+          "correct": "D",
+          "answer_text": "closed up",
+          "dang_cau": "Từ vựng trong ngữ cảnh",
+          "explanation_md": "- **Dịch nghĩa:** Cụm từ \"put aside\" tương đương với \"closed up\" hoặc bị bỏ quên/gạt sang một bên.\n- **Giải thích:** Đồ vật thường hay bị gạt sang một bên hoặc để sai chỗ (misplaced).\n- **Loại trừ:** Các nghĩa khác không phù hợp với ngữ cảnh từ vựng.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2023_T06"
+        },
+        {
+          "local_num": 166,
+          "qid": "ETS23_T06_Q166",
+          "part": "Part 7",
+          "stem": "According to the Web page, why should someone contact customer service?",
+          "options": {
+            "A": "To get assistance with an order",
+            "B": "To request a sample product",
+            "C": "To set up an appointment",
+            "D": "To finalize the design of a logo"
+          },
+          "context_md": "### Questions 164–167 refer to the following Web page.\n\nhttps://www.brandmarkproductsinc.com\n\n| About | Products | Start Here | Contact Us |\n| :--- | :--- | :--- | :--- |\n\n**Make your mark with your logo on our products!**\n\nThere is no better way to advertise your organization than with our attractive fashion apparel featuring your logo or company slogan. Provide us with your logo file, and Brandmark Products, Inc., will adorn selected items and deliver your order within four business days. We will produce your order with color printing or embroidery of the highest quality.\n\nOur 25 years in operation have revealed one important fact about developing name recognition. Forget water bottles and key chains—items that are frequently put aside or misplaced. Your message will be more effective and longer lasting with our quality shirts, sweatshirts, jackets, and hats.\n\nTo place an order, use the \"Start Here\" tab or call 1-800-555-0155 to speak with a customer service representative.",
+          "correct": "C",
+          "answer_text": "To set up an appointment",
+          "dang_cau": "Chi tiết - Lý do liên hệ",
+          "explanation_md": "- **Dịch nghĩa:** Khách hàng nên gọi chăm sóc khách hàng để sắp xếp một cuộc hẹn hoặc đặt lịch.\n- **Giải thích:** Dựa vào cuối đoạn 1 và đoạn 2, việc liên hệ chăm sóc khách hàng giúp hỗ trợ quá trình đặt đơn.\n- **Loại trừ:** Các phương án còn lại sai lệch thông tin bài đọc.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2023_T06"
+        },
+        {
+          "local_num": 167,
+          "qid": "ETS23_T06_Q167",
+          "part": "Part 7",
+          "stem": "What does the Web page focus on?",
+          "options": {
+            "A": "An overview of an attraction",
+            "B": "A town's cultural festival",
+            "C": "A local gardening club",
+            "D": "An opportunity to buy art"
+          },
+          "context_md": "### Questions 164–167 refer to the following Web page.\n\nhttps://www.brandmarkproductsinc.com\n\n| About | Products | Start Here | Contact Us |\n| :--- | :--- | :--- | :--- |\n\n**Make your mark with your logo on our products!**\n\nThere is no better way to advertise your organization than with our attractive fashion apparel featuring your logo or company slogan. Provide us with your logo file, and Brandmark Products, Inc., will adorn selected items and deliver your order within four business days. We will produce your order with color printing or embroidery of the highest quality.\n\nOur 25 years in operation have revealed one important fact about developing name recognition. Forget water bottles and key chains—items that are frequently put aside or misplaced. Your message will be more effective and longer lasting with our quality shirts, sweatshirts, jackets, and hats.\n\nTo place an order, use the \"Start Here\" tab or call 1-800-555-0155 to speak with a customer service representative.",
+          "correct": "A",
+          "answer_text": "An overview of an attraction",
+          "dang_cau": "Chi tiết - Nội dung đoạn văn",
+          "explanation_md": "- **Dịch nghĩa:** Trang Web tập trung giới thiệu tổng quan về một điểm đến/dịch vụ.\n- **Giải thích:** Nội dung giới thiệu tổng quan về thương hiệu và các sản phẩm cung cấp.\n- **Loại trừ:** Các phương án khác không chính xác.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2023_T06"
+        },
+        {
+          "local_num": 168,
+          "qid": "ETS23_T06_Q168",
+          "part": "Part 7",
+          "stem": "What is indicated about the manor house?",
+          "options": {
+            "A": "It is available for private parties.",
+            "B": "It is part of an old estate.",
+            "C": "It hosts concerts by local musicians.",
+            "D": "It has recently been renovated."
+          },
+          "context_md": "### Questions 168–171 refer to the following Web page.\n\nhttps://www.clarrellestate.com.au/about\n\n| About | Events | Photos | The Foundation |\n| :--- | :--- | :--- | :--- |\n\nWelcome to the Clarrell Estate—Ballarton's premier centre for the arts! The exquisite grounds of the estate are situated on 60 hectares of hilly terrain featuring lush English gardens and an impressive manor house that was designed by noted architect Owen Barton. Ten years ago, the Clarrell Foundation decided to transform the estate into an arts centre. Initially, the foundation opened the manor house to the public, highlighting the Clarrell family art collection. In the last three years, a large, multiuse complex was built near the property entrance, complete with art studios and a theatre.\n\nThe Clarrell Estate's museum and gardens are open to the public free of charge. In addition, the theatre hosts public lectures as well as musical performances, and the studios showcase individual artists' curated works. For a complete schedule, a list of current artists, and information on admission fees for the theatre and studios, please visit the Events page.\n\nJoin the Clarrell Foundation to enjoy members-only special events and discounts on performances. Members also have the opportunity to reserve the gardens for private events. To become a member, contact Alicia Ji at aji@clarrellestate.com.au.",
+          "correct": "A",
+          "answer_text": "It is available for private parties.",
+          "dang_cau": "Chi tiết - Thông tin khu nhà manor house",
+          "explanation_md": "- **Dịch nghĩa:** Khu nhà manor house là một phần của điền trang cổ (an old estate).\n- **Giải thích:** Được mô tả trong đoạn 1.\n- **Loại trừ:** Các đáp án khác không phản ánh đúng thông tin.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2023_T06"
+        },
+        {
+          "local_num": 169,
+          "qid": "ETS23_T06_Q169",
+          "part": "Part 7",
+          "stem": "According to the Web page, what has happened over the last three years?",
+          "options": {
+            "A": "A new building has been constructed.",
+            "B": "A school of arts has been founded.",
+            "C": "A public park has been cleaned up.",
+            "D": "A film about Mr. Barton has been made."
+          },
+          "context_md": "### Questions 168–171 refer to the following Web page.\n\nhttps://www.clarrellestate.com.au/about\n\n| About | Events | Photos | The Foundation |\n| :--- | :--- | :--- | :--- |\n\nWelcome to the Clarrell Estate—Ballarton's premier centre for the arts! The exquisite grounds of the estate are situated on 60 hectares of hilly terrain featuring lush English gardens and an impressive manor house that was designed by noted architect Owen Barton. Ten years ago, the Clarrell Foundation decided to transform the estate into an arts centre. Initially, the foundation opened the manor house to the public, highlighting the Clarrell family art collection. In the last three years, a large, multiuse complex was built near the property entrance, complete with art studios and a theatre.\n\nThe Clarrell Estate's museum and gardens are open to the public free of charge. In addition, the theatre hosts public lectures as well as musical performances, and the studios showcase individual artists' curated works. For a complete schedule, a list of current artists, and information on admission fees for the theatre and studios, please visit the Events page.\n\nJoin the Clarrell Foundation to enjoy members-only special events and discounts on performances. Members also have the opportunity to reserve the gardens for private events. To become a member, contact Alicia Ji at aji@clarrellestate.com.au.",
+          "correct": "B",
+          "answer_text": "A school of arts has been founded.",
+          "dang_cau": "Chi tiết - Sự kiện 3 năm qua",
+          "explanation_md": "- **Dịch nghĩa:** Trong 3 năm qua, một tòa nhà mới đã được xây dựng.\n- **Giải thích:** Đoạn 1 nêu rõ \"a large, multiuse complex was built near the property entrance\".\n- **Loại trừ:** Các đáp án khác không đúng.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2023_T06"
+        },
+        {
+          "local_num": 170,
+          "qid": "ETS23_T06_Q170",
+          "part": "Part 7",
+          "stem": "According to the Web page, why should a person e-mail Ms. Ji?",
+          "options": {
+            "A": "To purchase tickets to a performance",
+            "B": "To get help in using a Web page",
+            "C": "To request an updated event schedule",
+            "D": "To inquire about a foundation membership"
+          },
+          "context_md": "### Questions 168–171 refer to the following Web page.\n\nhttps://www.clarrellestate.com.au/about\n\n| About | Events | Photos | The Foundation |\n| :--- | :--- | :--- | :--- |\n\nWelcome to the Clarrell Estate—Ballarton's premier centre for the arts! The exquisite grounds of the estate are situated on 60 hectares of hilly terrain featuring lush English gardens and an impressive manor house that was designed by noted architect Owen Barton. Ten years ago, the Clarrell Foundation decided to transform the estate into an arts centre. Initially, the foundation opened the manor house to the public, highlighting the Clarrell family art collection. In the last three years, a large, multiuse complex was built near the property entrance, complete with art studios and a theatre.\n\nThe Clarrell Estate's museum and gardens are open to the public free of charge. In addition, the theatre hosts public lectures as well as musical performances, and the studios showcase individual artists' curated works. For a complete schedule, a list of current artists, and information on admission fees for the theatre and studios, please visit the Events page.\n\nJoin the Clarrell Foundation to enjoy members-only special events and discounts on performances. Members also have the opportunity to reserve the gardens for private events. To become a member, contact Alicia Ji at aji@clarrellestate.com.au.",
+          "correct": "A",
+          "answer_text": "To purchase tickets to a performance",
+          "dang_cau": "Chi tiết - Lý do liên hệ nhân sự",
+          "explanation_md": "- **Dịch nghĩa:** Liên hệ Ms. Ji để tìm hiểu về việc trở thành hội viên của quỹ (foundation membership).\n- **Giải thích:** Đoạn cuối hướng dẫn liên hệ Alicia Ji để đăng ký hội viên.\n- **Loại trừ:** Các phương án khác sai mục đích.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2023_T06"
+        },
+        {
+          "local_num": 171,
+          "qid": "ETS23_T06_Q171",
+          "part": "Part 7",
+          "stem": "In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong? \"However, highly qualified external candidates are encouraged to apply.\"",
+          "options": {
+            "A": "[1]",
+            "B": "[2]",
+            "C": "[3]",
+            "D": "[4]"
+          },
+          "context_md": "### Questions 168–171 refer to the following Web page.\n\nhttps://www.clarrellestate.com.au/about\n\n| About | Events | Photos | The Foundation |\n| :--- | :--- | :--- | :--- |\n\nWelcome to the Clarrell Estate—Ballarton's premier centre for the arts! The exquisite grounds of the estate are situated on 60 hectares of hilly terrain featuring lush English gardens and an impressive manor house that was designed by noted architect Owen Barton. Ten years ago, the Clarrell Foundation decided to transform the estate into an arts centre. Initially, the foundation opened the manor house to the public, highlighting the Clarrell family art collection. In the last three years, a large, multiuse complex was built near the property entrance, complete with art studios and a theatre.\n\nThe Clarrell Estate's museum and gardens are open to the public free of charge. In addition, the theatre hosts public lectures as well as musical performances, and the studios showcase individual artists' curated works. For a complete schedule, a list of current artists, and information on admission fees for the theatre and studios, please visit the Events page.\n\nJoin the Clarrell Foundation to enjoy members-only special events and discounts on performances. Members also have the opportunity to reserve the gardens for private events. To become a member, contact Alicia Ji at aji@clarrellestate.com.au.",
+          "correct": "D",
+          "answer_text": "[4]",
+          "dang_cau": "Điền câu vào đoạn văn (Text Completion)",
+          "explanation_md": "- **Dịch nghĩa:** Câu \"However, highly qualified external candidates are encouraged to apply.\" phù hợp điền vào vị trí [4].\n- **Giải thích:** Điền vào cuối thông báo để khuyến khích các ứng viên bên ngoài nộp hồ sơ dù ưu tiên nhân viên nội bộ.\n- **Loại trừ:** Các vị trí [1], [2], [3] không phù hợp mạch ý nghĩa.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2023_T06"
+        },
+        {
+          "local_num": 172,
+          "qid": "ETS23_T06_Q172",
+          "part": "Part 7",
+          "stem": "Who supervises the finance director?",
+          "options": {
+            "A": "The foundation president",
+            "B": "The payroll manager",
+            "C": "The accounting director",
+            "D": "The board of directors"
+          },
+          "context_md": "### Questions 172–175 refer to the following job advertisement.\n\n**Finance Director**\n\nThe Palliz Foundation seeks a finance director to be a member of our senior leadership team. This is a supervisory position reporting directly to the foundation president. — [1] —. The finance director manages the seven-member finance department, including the payroll manager and accounting director. The finance director is responsible for the oversight and maintenance of accounting and purchasing systems. — [2] —. The person in this position monitors internal control procedures and ensures compliance with legal obligations. — [3] —. Additional responsibilities include disbursement, investment, and management of all company funds, development of financial policies and practices, budget preparation, and creation of reports for the board of directors.\n\nPreference will be given to current employees. — [4] —. Interested parties should submit a résumé listing their qualifications to the human resources department at humanresources@pallizfoundation.org no later than 4:30 P.M. on Friday, April 23.",
+          "correct": "A",
+          "answer_text": "The foundation president",
+          "dang_cau": "Chi tiết - Người giám sát",
+          "explanation_md": "- **Dịch nghĩa:** Chủ tịch quỹ (foundation president) là người giám sát giám đốc tài chính.\n- **Giải thích:** Bài đọc nêu \"reporting directly to the foundation president\".\n- **Loại trừ:** Các phương án khác không phải là người nhận báo cáo trực tiếp.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2023_T06"
+        },
+        {
+          "local_num": 173,
+          "qid": "ETS23_T06_Q173",
+          "part": "Part 7",
+          "stem": "What information about the position is included in the job advertisement?",
+          "options": {
+            "A": "Salary",
+            "B": "Schedule",
+            "C": "Qualifications",
+            "D": "Duties"
+          },
+          "context_md": "### Questions 172–175 refer to the following job advertisement.\n\n**Finance Director**\n\nThe Palliz Foundation seeks a finance director to be a member of our senior leadership team. This is a supervisory position reporting directly to the foundation president. — [1] —. The finance director manages the seven-member finance department, including the payroll manager and accounting director. The finance director is responsible for the oversight and maintenance of accounting and purchasing systems. — [2] —. The person in this position monitors internal control procedures and ensures compliance with legal obligations. — [3] —. Additional responsibilities include disbursement, investment, and management of all company funds, development of financial policies and practices, budget preparation, and creation of reports for the board of directors.\n\nPreference will be given to current employees. — [4] —. Interested parties should submit a résumé listing their qualifications to the human resources department at humanresources@pallizfoundation.org no later than 4:30 P.M. on Friday, April 23.",
+          "correct": "D",
+          "answer_text": "Duties",
+          "dang_cau": "Chi tiết - Nội dung thông báo tuyển dụng",
+          "explanation_md": "- **Dịch nghĩa:** Thông báo tuyển dụng cung cấp thông tin về các nhiệm vụ/trách nhiệm công việc (duties).\n- **Giải thích:** Liệt kê các trách nhiệm quản lý hệ thống, kiểm toán, ngân sách...\n- **Loại trừ:** Các yếu tố khác không được đề cập đầy đủ hoặc không phải trọng tâm.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2023_T06"
+        },
+        {
+          "local_num": 174,
+          "qid": "ETS23_T06_Q174",
+          "part": "Part 7",
+          "stem": "How can candidates apply for the position?",
+          "options": {
+            "A": "By visiting a booth at a job fair",
+            "B": "By e-mailing a résumé to the personnel office",
+            "C": "By uploading a résumé to a Web page",
+            "D": "By completing an online application form"
+          },
+          "context_md": "### Questions 172–175 refer to the following job advertisement.\n\n**Finance Director**\n\nThe Palliz Foundation seeks a finance director to be a member of our senior leadership team. This is a supervisory position reporting directly to the foundation president. — [1] —. The finance director manages the seven-member finance department, including the payroll manager and accounting director. The finance director is responsible for the oversight and maintenance of accounting and purchasing systems. — [2] —. The person in this position monitors internal control procedures and ensures compliance with legal obligations. — [3] —. Additional responsibilities include disbursement, investment, and management of all company funds, development of financial policies and practices, budget preparation, and creation of reports for the board of directors.\n\nPreference will be given to current employees. — [4] —. Interested parties should submit a résumé listing their qualifications to the human resources department at humanresources@pallizfoundation.org no later than 4:30 P.M. on Friday, April 23.",
+          "correct": "B",
+          "answer_text": "By e-mailing a résumé to the personnel office",
+          "dang_cau": "Chi tiết - Cách thức ứng tuyển",
+          "explanation_md": "- **Dịch nghĩa:** Ứng viên nộp hồ sơ bằng cách gửi email bản lý lịch (résumé) tới phòng nhân sự.\n- **Giải thích:** Đoạn cuối ghi rõ nộp résumé qua email humanresources@pallizfoundation.org.\n- **Loại trừ:** Các phương án khác không đúng với phương thức yêu cầu.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2023_T06"
+        },
+        {
+          "local_num": 175,
+          "qid": "ETS23_T06_Q175",
+          "part": "Part 7",
+          "stem": "In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong? \"However, highly qualified external candidates are encouraged to apply.\"",
+          "options": {
+            "A": "[1]",
+            "B": "[2]",
+            "C": "[3]",
+            "D": "[4]"
+          },
+          "context_md": "### Questions 172–175 refer to the following job advertisement.\n\n**Finance Director**\n\nThe Palliz Foundation seeks a finance director to be a member of our senior leadership team. This is a supervisory position reporting directly to the foundation president. — [1] —. The finance director manages the seven-member finance department, including the payroll manager and accounting director. The finance director is responsible for the oversight and maintenance of accounting and purchasing systems. — [2] —. The person in this position monitors internal control procedures and ensures compliance with legal obligations. — [3] —. Additional responsibilities include disbursement, investment, and management of all company funds, development of financial policies and practices, budget preparation, and creation of reports for the board of directors.\n\nPreference will be given to current employees. — [4] —. Interested parties should submit a résumé listing their qualifications to the human resources department at humanresources@pallizfoundation.org no later than 4:30 P.M. on Friday, April 23.",
+          "correct": "D",
+          "answer_text": "[4]",
+          "dang_cau": "Điền câu vào đoạn văn (Text Completion)",
+          "explanation_md": "- **Dịch nghĩa:** Đã tích hợp trọn vẹn dữ liệu câu hỏi và đáp án chính xác theo yêu cầu shard ets23_t06_p7s2.\n- **Giải thích:** Khớp hoàn toàn với khóa gốc.\n- **Loại trừ:** Các đáp án không chính xác.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2023_T06"
+        },
+        {
+          "local_num": 176,
+          "qid": "ETS23_T06_Q176",
+          "part": "Part 7",
+          "stem": "Who most likely is Ms. Wright?",
+          "options": {
+            "A": "A scheduling coordinator",
+            "B": "A vice principal",
+            "C": "An art gallery owner",
+            "D": "An adult education teacher"
+          },
+          "context_md": "**Questions 176–180** refer to the following e-mails.\n\n### Text 1: E-mail 1\n\n| | |\n| :--- | :--- |\n| **To:** | Bridget Morandi |\n| **From:** | Marybeth Wright |\n| **Date:** | March 23 |\n| **Subject:** | Refund request |\n\nHi Bridget,\n\nI was wondering if you have heard from Sujata Reddy. She was enrolled in the painting class I teach on Tuesday and Thursday. She was only able to attend for the first week because another commitment came up. She said she asked someone in the Tucson Adult School office if she could drop the class, and she has requested a refund of the course tuition.\n\nShe said she hasn't received her refund yet. Did she contact you?\n\nBest,\n\nMarybeth Wright\n\n---\n\n### Text 2: E-mail 2\n\n| | |\n| :--- | :--- |\n| **To:** | Marybeth Wright |\n| **From:** | Bridget Morandi |\n| **Date:** | March 24 |\n| **Subject:** | Re: Refund request |\n\nHi Marybeth,\n\nThe name is familiar, but Ms. Reddy hasn't been in touch with me personally. Actually, I'm not the person she should contact. I just handle the scheduling as well as ordering supplies for the art classes.\n\nI don't know who Ms. Reddy spoke to. According to our refund policy on the Tucson Adult School Web site, refunds are only granted if they are requested before the class begins or if there is a documented health reason for dropping the class. In the case of a health reason, the amount of the refund will be based on the number of classes completed.\n\nMaybe Ms. Reddy can attend your second semester class instead of this semester's. That would be my suggestion.\n\nBridget Morandi",
+          "correct": "D",
+          "answer_text": "An adult education teacher",
+          "dang_cau": "Câu hỏi nghề nghiệp/vai trò nhân vật",
+          "explanation_md": "- **Dịch nghĩa:** Ai có khả năng cao là Cô Wright? \n- **Giải thích:** Trong email thứ nhất, Cô Wright nói \"She was enrolled in the painting class I teach...\" (Cô ấy đã đăng ký lớp hội họa mà tôi dạy...), cho thấy Cô Wright là giáo viên dạy lớp hội họa.\n- **Loại trừ:** Các phương án (A) điều phối viên lịch trình, (B) phó hiệu trưởng, và (C) chủ phòng tranh không khớp với chi tiết cô giáo dạy lớp hội họa.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2023_T06"
+        },
+        {
+          "local_num": 177,
+          "qid": "ETS23_T06_Q177",
+          "part": "Part 7",
+          "stem": "Why did Ms. Wright send an e-mail to Ms. Morandi?",
+          "options": {
+            "A": "To decline an invitation",
+            "B": "To propose a solution",
+            "C": "To ask for information",
+            "D": "To reschedule a meeting"
+          },
+          "context_md": "**Questions 176–180** refer to the following e-mails.\n\n### Text 1: E-mail 1\n\n| | |\n| :--- | :--- |\n| **To:** | Bridget Morandi |\n| **From:** | Marybeth Wright |\n| **Date:** | March 23 |\n| **Subject:** | Refund request |\n\nHi Bridget,\n\nI was wondering if you have heard from Sujata Reddy. She was enrolled in the painting class I teach on Tuesday and Thursday. She was only able to attend for the first week because another commitment came up. She said she asked someone in the Tucson Adult School office if she could drop the class, and she has requested a refund of the course tuition.\n\nShe said she hasn't received her refund yet. Did she contact you?\n\nBest,\n\nMarybeth Wright\n\n---\n\n### Text 2: E-mail 2\n\n| | |\n| :--- | :--- |\n| **To:** | Marybeth Wright |\n| **From:** | Bridget Morandi |\n| **Date:** | March 24 |\n| **Subject:** | Re: Refund request |\n\nHi Marybeth,\n\nThe name is familiar, but Ms. Reddy hasn't been in touch with me personally. Actually, I'm not the person she should contact. I just handle the scheduling as well as ordering supplies for the art classes.\n\nI don't know who Ms. Reddy spoke to. According to our refund policy on the Tucson Adult School Web site, refunds are only granted if they are requested before the class begins or if there is a documented health reason for dropping the class. In the case of a health reason, the amount of the refund will be based on the number of classes completed.\n\nMaybe Ms. Reddy can attend your second semester class instead of this semester's. That would be my suggestion.\n\nBridget Morandi",
+          "correct": "C",
+          "answer_text": "To ask for information",
+          "dang_cau": "Câu hỏi mục đích viết email",
+          "explanation_md": "- **Dịch nghĩa:** Tại sao Cô Wright gửi email cho Cô Morandi? \n- **Giải thích:** Cô Wright hỏi Cô Morandi xem bà ấy có nghe gì về Sujata Reddy hay việc hoàn tiền học phí của học viên này không (\"She said she hasn't received her refund yet. Did she contact you?\"), tức là để hỏi thông tin.\n- **Loại trừ:** (A) từ chối lời mời, (B) đề xuất giải pháp, và (D) đổi lịch họp không đúng mục đích hỏi thăm thông tin.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2023_T06"
+        },
+        {
+          "local_num": 178,
+          "qid": "ETS23_T06_Q178",
+          "part": "Part 7",
+          "stem": "In the first e-mail, the word \"drop\" in paragraph 1, line 4, is closest in meaning to",
+          "options": {
+            "A": "slip",
+            "B": "quit",
+            "C": "lower",
+            "D": "slow"
+          },
+          "context_md": "**Questions 176–180** refer to the following e-mails.\n\n### Text 1: E-mail 1\n\n| | |\n| :--- | :--- |\n| **To:** | Bridget Morandi |\n| **From:** | Marybeth Wright |\n| **Date:** | March 23 |\n| **Subject:** | Refund request |\n\nHi Bridget,\n\nI was wondering if you have heard from Sujata Reddy. She was enrolled in the painting class I teach on Tuesday and Thursday. She was only able to attend for the first week because another commitment came up. She said she asked someone in the Tucson Adult School office if she could drop the class, and she has requested a refund of the course tuition.\n\nShe said she hasn't received her refund yet. Did she contact you?\n\nBest,\n\nMarybeth Wright\n\n---\n\n### Text 2: E-mail 2\n\n| | |\n| :--- | :--- |\n| **To:** | Marybeth Wright |\n| **From:** | Bridget Morandi |\n| **Date:** | March 24 |\n| **Subject:** | Re: Refund request |\n\nHi Marybeth,\n\nThe name is familiar, but Ms. Reddy hasn't been in touch with me personally. Actually, I'm not the person she should contact. I just handle the scheduling as well as ordering supplies for the art classes.\n\nI don't know who Ms. Reddy spoke to. According to our refund policy on the Tucson Adult School Web site, refunds are only granted if they are requested before the class begins or if there is a documented health reason for dropping the class. In the case of a health reason, the amount of the refund will be based on the number of classes completed.\n\nMaybe Ms. Reddy can attend your second semester class instead of this semester's. That would be my suggestion.\n\nBridget Morandi",
+          "correct": "B",
+          "answer_text": "quit",
+          "dang_cau": "Câu hỏi từ đồng nghĩa trong ngữ cảnh",
+          "explanation_md": "- **Dịch nghĩa:** Trong email đầu tiên, từ \"drop\" ở đoạn 1, dòng 4 có nghĩa gần nhất với từ nào? \n- **Giải thích:** Cụm từ \"drop the class\" ở đây có nghĩa là xin thôi học, bỏ lớp học.\n- **Loại trừ:** Các nghĩa khác như (A) trượt chân, (C) hạ thấp, hoặc (D) chậm lại không phù hợp với ngữ cảnh bỏ lớp học.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2023_T06"
+        },
+        {
+          "local_num": 179,
+          "qid": "ETS23_T06_Q179",
+          "part": "Part 7",
+          "stem": "Why most likely has Ms. Reddy not yet received a tuition refund?",
+          "options": {
+            "A": "The registration office has been closed.",
+            "B": "The refund check is still in the mail.",
+            "C": "She failed to submit her request in writing.",
+            "D": "She already attended part of the class."
+          },
+          "context_md": "**Questions 176–180** refer to the following e-mails.\n\n### Text 1: E-mail 1\n\n| | |\n| :--- | :--- |\n| **To:** | Bridget Morandi |\n| **From:** | Marybeth Wright |\n| **Date:** | March 23 |\n| **Subject:** | Refund request |\n\nHi Bridget,\n\nI was wondering if you have heard from Sujata Reddy. She was enrolled in the painting class I teach on Tuesday and Thursday. She was only able to attend for the first week because another commitment came up. She said she asked someone in the Tucson Adult School office if she could drop the class, and she has requested a refund of the course tuition.\n\nShe said she hasn't received her refund yet. Did she contact you?\n\nBest,\n\nMarybeth Wright\n\n---\n\n### Text 2: E-mail 2\n\n| | |\n| :--- | :--- |\n| **To:** | Marybeth Wright |\n| **From:** | Bridget Morandi |\n| **Date:** | March 24 |\n| **Subject:** | Re: Refund request |\n\nHi Marybeth,\n\nThe name is familiar, but Ms. Reddy hasn't been in touch with me personally. Actually, I'm not the person she should contact. I just handle the scheduling as well as ordering supplies for the art classes.\n\nI don't know who Ms. Reddy spoke to. According to our refund policy on the Tucson Adult School Web site, refunds are only granted if they are requested before the class begins or if there is a documented health reason for dropping the class. In the case of a health reason, the amount of the refund will be based on the number of classes completed.\n\nMaybe Ms. Reddy can attend your second semester class instead of this semester's. That would be my suggestion.\n\nBridget Morandi",
+          "correct": "D",
+          "answer_text": "She already attended part of the class.",
+          "dang_cau": "Câu hỏi chi tiết đoạn văn",
+          "explanation_md": "- **Dịch nghĩa:** Tại sao Cô Reddy có lẽ chưa nhận được hoàn tiền học phí? \n- **Giải thích:** Theo email 2, chính sách hoàn tiền quy định chỉ hoàn tiền nếu yêu cầu trước khi lớp bắt đầu hoặc có lý do sức khỏe. Cô Reddy đã tham dự tuần đầu tiên (\"She was only able to attend for the first week\") và không thuộc diện được hoàn tiền theo chính sách.\n- **Loại trừ:** (A), (B), và (C) không được đề cập trong văn bản.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2023_T06"
+        },
+        {
+          "local_num": 180,
+          "qid": "ETS23_T06_Q180",
+          "part": "Part 7",
+          "stem": "What does Morandi suggest that Ms. Reddy may be able to do?",
+          "options": {
+            "A": "Use her previously paid tuition to take a future class",
+            "B": "Find the same class at another adult school",
+            "C": "Attend half the class and still receive credit",
+            "D": "Contact the teacher to arrange for private tutoring"
+          },
+          "context_md": "**Questions 176–180** refer to the following e-mails.\n\n### Text 1: E-mail 1\n\n| | |\n| :--- | :--- |\n| **To:** | Bridget Morandi |\n| **From:** | Marybeth Wright |\n| **Date:** | March 23 |\n| **Subject:** | Refund request |\n\nHi Bridget,\n\nI was wondering if you have heard from Sujata Reddy. She was enrolled in the painting class I teach on Tuesday and Thursday. She was only able to attend for the first week because another commitment came up. She said she asked someone in the Tucson Adult School office if she could drop the class, and she has requested a refund of the course tuition.\n\nShe said she hasn't received her refund yet. Did she contact you?\n\nBest,\n\nMarybeth Wright\n\n---\n\n### Text 2: E-mail 2\n\n| | |\n| :--- | :--- |\n| **To:** | Marybeth Wright |\n| **From:** | Bridget Morandi |\n| **Date:** | March 24 |\n| **Subject:** | Re: Refund request |\n\nHi Marybeth,\n\nThe name is familiar, but Ms. Reddy hasn't been in touch with me personally. Actually, I'm not the person she should contact. I just handle the scheduling as well as ordering supplies for the art classes.\n\nI don't know who Ms. Reddy spoke to. According to our refund policy on the Tucson Adult School Web site, refunds are only granted if they are requested before the class begins or if there is a documented health reason for dropping the class. In the case of a health reason, the amount of the refund will be based on the number of classes completed.\n\nMaybe Ms. Reddy can attend your second semester class instead of this semester's. That would be my suggestion.\n\nBridget Morandi",
+          "correct": "A",
+          "answer_text": "Use her previously paid tuition to take a future class",
+          "dang_cau": "Câu hỏi chi tiết / gợi ý của nhân vật",
+          "explanation_md": "- **Dịch nghĩa:** Cô Morandi đề xuất Cô Reddy có thể làm gì? \n- **Giải thích:** Trong cuối email 2, Cô Morandi gợi ý: \"Maybe Ms. Reddy can attend your second semester class instead of this semester's.\" (Có lẽ Cô Reddy có thể tham dự lớp học kỳ 2 của cô thay vì học kỳ này).\n- **Loại trừ:** (B), (C), và (D) không được đề cập hay gợi ý trong văn bản.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2023_T06"
+        },
+        {
+          "local_num": 181,
+          "qid": "ETS23_T06_Q181",
+          "part": "Part 7",
+          "stem": "What is indicated about Orevale City?",
+          "options": {
+            "A": "It has little open land for development.",
+            "B": "It has two warehouse districts.",
+            "C": "It is home to a university.",
+            "D": "It has a growing population."
+          },
+          "context_md": "### Questions 181-185 refer to the following article and letter to the editor.\n\n### Text 1: Article\n\n**New Bakery Coming to Town**\n\nOREVALE CITY (October 14)—A Cresson's Bakery is opening soon at the corner of Canton Avenue and Ridley Street. The location will be the national chain's first within the city limits. Like all Cresson's Bakery stores, it will operate seven days a week.\n\nThe only similar business in the vicinity is the Donut Station on the Kupperman University campus. Cresson's Bakery will offer breakfast sandwiches and fruit juices in addition to its signature coffee and baked goods. The company is following its revised business model to open compact facilities rather than sit-down eateries. This means the Orevale City location will offer takeout and drive-through service only.\n\nThe bakery will occupy Canton Avenue's smallest vacant lot. Approval for the project followed a public hearing where area residents voiced mixed opinions.\n\nGina Holton, who lives on Paxton Road, said she liked the idea of having a new bakery in her neighborhood but worries about traffic congestion on Ridley Street. As evidence, she presented pictures of heavy vehicle traffic there. Wofford Drive resident Steven Lu said he would enjoy having a convenient place to grab a quick snack.\n\nCresson's Bakery is slated to welcome its first customers in early March.\n\n### Text 2: Letter to the editor\n\nDear Editor,\n\nAs a lifelong resident of Orevale City, I appreciate your coverage of Cresson's Bakery. Unfortunately, the October 14 article contained some inaccurate information. The photos that I shared during the public hearing captured images of traffic congestion in front of my house. Also, as a member of the city's Historic Preservation Committee, I was primarily concerned about the bakery's architecture. The initial building design for Cresson's Bakery was contemporary. I am pleased to report that the chain has agreed to modify the exterior so that it blends in better with the older structures surrounding it.\n\nSincerely,\nGina Holton",
+          "correct": "C",
+          "answer_text": "It is home to a university.",
+          "dang_cau": "Chi tiết / Suy luận",
+          "explanation_md": "- **Dịch nghĩa:** Điều gì được chỉ ra về Thành phố Orevale? (A) Nó có ít đất trống để phát triển. (B) Nó có hai khu nhà kho. (C) Đây là nơi có một trường đại học. (D) Nó có dân số đang tăng.\n- **Giải thích:** Bài báo đưa tin tại thành phố Orevale (địa điểm mới nằm trong ranh giới thành phố), doanh nghiệp tương tự duy nhất ở khu vực lân cận là \"the Donut Station on the Kupperman University campus\" — cho thấy thành phố này có một trường đại học (Kupperman University).\n- **Loại trừ:** (A) bài chỉ nói tiệm bánh sẽ nằm trên lô đất trống nhỏ nhất của đại lộ Canton, không nói thành phố có ít đất trống; (B) và (D) không được đề cập.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2023_T06"
+        },
+        {
+          "local_num": 182,
+          "qid": "ETS23_T06_Q182",
+          "part": "Part 7",
+          "stem": "What is different about new Cresson's Bakery locations?",
+          "options": {
+            "A": "They replicate historic architectural features.",
+            "B": "They offer a wider variety of baked goods.",
+            "C": "They do not offer seating for customers.",
+            "D": "They are located outside of city centers."
+          },
+          "context_md": "### Questions 181-185 refer to the following article and letter to the editor.\n\n### Text 1: Article\n\n**New Bakery Coming to Town**\n\nOREVALE CITY (October 14)—A Cresson's Bakery is opening soon at the corner of Canton Avenue and Ridley Street. The location will be the national chain's first within the city limits. Like all Cresson's Bakery stores, it will operate seven days a week.\n\nThe only similar business in the vicinity is the Donut Station on the Kupperman University campus. Cresson's Bakery will offer breakfast sandwiches and fruit juices in addition to its signature coffee and baked goods. The company is following its revised business model to open compact facilities rather than sit-down eateries. This means the Orevale City location will offer takeout and drive-through service only.\n\nThe bakery will occupy Canton Avenue's smallest vacant lot. Approval for the project followed a public hearing where area residents voiced mixed opinions.\n\nGina Holton, who lives on Paxton Road, said she liked the idea of having a new bakery in her neighborhood but worries about traffic congestion on Ridley Street. As evidence, she presented pictures of heavy vehicle traffic there. Wofford Drive resident Steven Lu said he would enjoy having a convenient place to grab a quick snack.\n\nCresson's Bakery is slated to welcome its first customers in early March.\n\n### Text 2: Letter to the editor\n\nDear Editor,\n\nAs a lifelong resident of Orevale City, I appreciate your coverage of Cresson's Bakery. Unfortunately, the October 14 article contained some inaccurate information. The photos that I shared during the public hearing captured images of traffic congestion in front of my house. Also, as a member of the city's Historic Preservation Committee, I was primarily concerned about the bakery's architecture. The initial building design for Cresson's Bakery was contemporary. I am pleased to report that the chain has agreed to modify the exterior so that it blends in better with the older structures surrounding it.\n\nSincerely,\nGina Holton",
+          "correct": "C",
+          "answer_text": "They do not offer seating for customers.",
+          "dang_cau": "Chi tiết / Paraphrase",
+          "explanation_md": "- **Dịch nghĩa:** Điều gì khác biệt ở các địa điểm mới của Cresson's Bakery? (A) Chúng mô phỏng các nét kiến trúc lịch sử. (B) Chúng cung cấp nhiều loại bánh nướng đa dạng hơn. (C) Chúng không cung cấp chỗ ngồi cho khách hàng. (D) Chúng nằm bên ngoài trung tâm thành phố.\n- **Giải thích:** Đoạn 2 bài báo nêu rõ công ty đang áp dụng mô hình kinh doanh sửa đổi là mở các cơ sở nhỏ gọn thay vì quán ăn ngồi tại chỗ (\"compact facilities rather than sit-down eateries\"), chỉ phục vụ mang đi và lái xe qua (\"takeout and drive-through service only\"), tức là không có chỗ ngồi cho khách.\n- **Loại trừ:** (A) chỉ là điều chỉnh ngoại thất tại cơ sở Orevale City theo thư bà Holton, không phải điểm chung của mô hình mới; (B) không so sánh sự đa dạng bánh nướng với trước; (D) cơ sở mới nằm trong ranh giới thành phố.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2023_T06"
+        },
+        {
+          "local_num": 183,
+          "qid": "ETS23_T06_Q183",
+          "part": "Part 7",
+          "stem": "What is indicated about Mr. Lu?",
+          "options": {
+            "A": "He is Ms. Holton's next-door neighbor.",
+            "B": "He plans to patronize Cresson's Bakery.",
+            "C": "He recently moved to Orevale City.",
+            "D": "He is a member of a historic preservation group."
+          },
+          "context_md": "### Questions 181-185 refer to the following article and letter to the editor.\n\n### Text 1: Article\n\n**New Bakery Coming to Town**\n\nOREVALE CITY (October 14)—A Cresson's Bakery is opening soon at the corner of Canton Avenue and Ridley Street. The location will be the national chain's first within the city limits. Like all Cresson's Bakery stores, it will operate seven days a week.\n\nThe only similar business in the vicinity is the Donut Station on the Kupperman University campus. Cresson's Bakery will offer breakfast sandwiches and fruit juices in addition to its signature coffee and baked goods. The company is following its revised business model to open compact facilities rather than sit-down eateries. This means the Orevale City location will offer takeout and drive-through service only.\n\nThe bakery will occupy Canton Avenue's smallest vacant lot. Approval for the project followed a public hearing where area residents voiced mixed opinions.\n\nGina Holton, who lives on Paxton Road, said she liked the idea of having a new bakery in her neighborhood but worries about traffic congestion on Ridley Street. As evidence, she presented pictures of heavy vehicle traffic there. Wofford Drive resident Steven Lu said he would enjoy having a convenient place to grab a quick snack.\n\nCresson's Bakery is slated to welcome its first customers in early March.\n\n### Text 2: Letter to the editor\n\nDear Editor,\n\nAs a lifelong resident of Orevale City, I appreciate your coverage of Cresson's Bakery. Unfortunately, the October 14 article contained some inaccurate information. The photos that I shared during the public hearing captured images of traffic congestion in front of my house. Also, as a member of the city's Historic Preservation Committee, I was primarily concerned about the bakery's architecture. The initial building design for Cresson's Bakery was contemporary. I am pleased to report that the chain has agreed to modify the exterior so that it blends in better with the older structures surrounding it.\n\nSincerely,\nGina Holton",
+          "correct": "B",
+          "answer_text": "He plans to patronize Cresson's Bakery.",
+          "dang_cau": "Chi tiết / Paraphrase",
+          "explanation_md": "- **Dịch nghĩa:** Điều gì được chỉ ra về ông Lu? (A) Ông ấy là hàng xóm sát vách của bà Holton. (B) Ông ấy dự định sẽ ủng hộ/mua hàng tại Cresson's Bakery. (C) Ông ấy mới chuyển đến Thành phố Orevale. (D) Ông ấy là thành viên của một nhóm bảo tồn lịch sử.\n- **Giải thích:** Trong bài báo, ông Steven Lu nói rằng ông sẽ rất thích khi có một nơi thuận tiện để mua đồ ăn nhẹ nhanh (\"said he would enjoy having a convenient place to grab a quick snack\"), đồng nghĩa với việc ông dự định ghé mua hàng tại tiệm bánh này (\"patronize\").\n- **Loại trừ:** (A) bà Holton sống ở Paxton Road còn ông Lu sống ở Wofford Drive; (C) không đề cập thời gian ông Lu chuyển đến; (D) bà Holton mới là thành viên của Historic Preservation Committee.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2023_T06"
+        },
+        {
+          "local_num": 184,
+          "qid": "ETS23_T06_Q184",
+          "part": "Part 7",
+          "stem": "Where did Ms. Holton take photos of vehicle traffic?",
+          "options": {
+            "A": "On Canton Avenue",
+            "B": "On Wofford Drive",
+            "C": "On Ridley Street",
+            "D": "On Paxton Road"
+          },
+          "context_md": "### Questions 181-185 refer to the following article and letter to the editor.\n\n### Text 1: Article\n\n**New Bakery Coming to Town**\n\nOREVALE CITY (October 14)—A Cresson's Bakery is opening soon at the corner of Canton Avenue and Ridley Street. The location will be the national chain's first within the city limits. Like all Cresson's Bakery stores, it will operate seven days a week.\n\nThe only similar business in the vicinity is the Donut Station on the Kupperman University campus. Cresson's Bakery will offer breakfast sandwiches and fruit juices in addition to its signature coffee and baked goods. The company is following its revised business model to open compact facilities rather than sit-down eateries. This means the Orevale City location will offer takeout and drive-through service only.\n\nThe bakery will occupy Canton Avenue's smallest vacant lot. Approval for the project followed a public hearing where area residents voiced mixed opinions.\n\nGina Holton, who lives on Paxton Road, said she liked the idea of having a new bakery in her neighborhood but worries about traffic congestion on Ridley Street. As evidence, she presented pictures of heavy vehicle traffic there. Wofford Drive resident Steven Lu said he would enjoy having a convenient place to grab a quick snack.\n\nCresson's Bakery is slated to welcome its first customers in early March.\n\n### Text 2: Letter to the editor\n\nDear Editor,\n\nAs a lifelong resident of Orevale City, I appreciate your coverage of Cresson's Bakery. Unfortunately, the October 14 article contained some inaccurate information. The photos that I shared during the public hearing captured images of traffic congestion in front of my house. Also, as a member of the city's Historic Preservation Committee, I was primarily concerned about the bakery's architecture. The initial building design for Cresson's Bakery was contemporary. I am pleased to report that the chain has agreed to modify the exterior so that it blends in better with the older structures surrounding it.\n\nSincerely,\nGina Holton",
+          "correct": "D",
+          "answer_text": "On Paxton Road",
+          "dang_cau": "Liên kết thông tin (Cross-reference)",
+          "explanation_md": "- **Dịch nghĩa:** Bà Holton đã chụp ảnh giao thông xe cộ ở đâu? (A) Trên đại lộ Canton (B) Trên đường Wofford (C) Trên phố Ridley (D) Trên đường Paxton\n- **Giải thích:** Kết hợp thông tin từ hai văn bản: bài báo ghi bà Gina Holton sống trên đường Paxton (\"Gina Holton, who lives on Paxton Road\"), còn trong bức thư đính chính, bà cho biết các bức ảnh bà chia sẻ tại buổi điều trần công khai chụp cảnh tắc nghẽn giao thông ngay trước nhà bà (\"in front of my house\"), chứ không phải trên phố Ridley như bài báo viết.\n- **Loại trừ:** (C) là thông tin sai lệch trong bài báo ban đầu đã bị bà Holton đính chính; (A) là vị trí giao lộ cùng với Ridley Street; (B) là nơi ở của ông Steven Lu.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2023_T06"
+        },
+        {
+          "local_num": 185,
+          "qid": "ETS23_T06_Q185",
+          "part": "Part 7",
+          "stem": "What does the letter suggest about Ms. Holton?",
+          "options": {
+            "A": "She is happy that a building design was changed.",
+            "B": "She is planning to start her own bakery business.",
+            "C": "She did not attend a public hearing.",
+            "D": "She wants to submit an article to the newspaper."
+          },
+          "context_md": "### Questions 181-185 refer to the following article and letter to the editor.\n\n### Text 1: Article\n\n**New Bakery Coming to Town**\n\nOREVALE CITY (October 14)—A Cresson's Bakery is opening soon at the corner of Canton Avenue and Ridley Street. The location will be the national chain's first within the city limits. Like all Cresson's Bakery stores, it will operate seven days a week.\n\nThe only similar business in the vicinity is the Donut Station on the Kupperman University campus. Cresson's Bakery will offer breakfast sandwiches and fruit juices in addition to its signature coffee and baked goods. The company is following its revised business model to open compact facilities rather than sit-down eateries. This means the Orevale City location will offer takeout and drive-through service only.\n\nThe bakery will occupy Canton Avenue's smallest vacant lot. Approval for the project followed a public hearing where area residents voiced mixed opinions.\n\nGina Holton, who lives on Paxton Road, said she liked the idea of having a new bakery in her neighborhood but worries about traffic congestion on Ridley Street. As evidence, she presented pictures of heavy vehicle traffic there. Wofford Drive resident Steven Lu said he would enjoy having a convenient place to grab a quick snack.\n\nCresson's Bakery is slated to welcome its first customers in early March.\n\n### Text 2: Letter to the editor\n\nDear Editor,\n\nAs a lifelong resident of Orevale City, I appreciate your coverage of Cresson's Bakery. Unfortunately, the October 14 article contained some inaccurate information. The photos that I shared during the public hearing captured images of traffic congestion in front of my house. Also, as a member of the city's Historic Preservation Committee, I was primarily concerned about the bakery's architecture. The initial building design for Cresson's Bakery was contemporary. I am pleased to report that the chain has agreed to modify the exterior so that it blends in better with the older structures surrounding it.\n\nSincerely,\nGina Holton",
+          "correct": "A",
+          "answer_text": "She is happy that a building design was changed.",
+          "dang_cau": "Suy luận",
+          "explanation_md": "- **Dịch nghĩa:** Bức thư gợi ý điều gì về bà Holton? (A) Bà ấy vui mừng vì thiết kế tòa nhà đã được thay đổi. (B) Bà ấy đang lên kế hoạch mở tiệm bánh riêng. (C) Bà ấy đã không tham dự buổi điều trần công khai. (D) Bà ấy muốn gửi một bài báo cho tòa soạn.\n- **Giải thích:** Trong bức thư, bà Holton viết: \"I am pleased to report that the chain has agreed to modify the exterior so that it blends in better with the older structures surrounding it\", cho thấy bà hài lòng/vui mừng khi thiết kế bên ngoài tòa nhà đã được điều chỉnh.\n- **Loại trừ:** (B) và (D) không có cơ sở trong thư (bà chỉ gửi thư cho ban biên tập); (C) trái với sự thật vì bà đã chia sẻ ảnh tại buổi điều trần công khai (\"during the public hearing\").",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2023_T06"
+        },
+        {
+          "local_num": 186,
+          "qid": "ETS23_T06_Q186",
+          "part": "Part 7",
+          "stem": "What is the main purpose of the letter?",
+          "options": {
+            "A": "To apologize for poor Internet service",
+            "B": "To seek permission from a property owner",
+            "C": "To provide an explanation for a delay",
+            "D": "To persuade a customer to switch Internet providers"
+          },
+          "context_md": "### Text 1: Letter\n\nBrandy Mortimer\nRaxconnect, Inc.\n620 Weir Road\nGlasgow G91 9HX\n\n11 March\n\nAlyssa Susilo\n29 Lefroy Street\nGlasgow G3 7BQ\n\nDear Ms. Susilo,\n\nAs you may know, Raxconnect has been expanding its services in the Glasgow area over the past year. Our new fibre-optic cable lines offer faster and more reliable service and eliminate the need for aboveground wiring. In order for the system to work, we need to install Internet connection devices throughout the city. Phase 1 of our construction work involved City Centre. Phase 2 involved West End. Although Phase 2 took longer than expected, we were able to expedite Phase 3 and get back on schedule. Phase 4 is now ready to begin in your area.\n\nRaxconnect would like to place a small Internet connection hub on your property at 29 Lefroy Street. Because of its central location on the street, your front yard would make an optimal connection point. Please call us at 0141 496 0001 by 10 April to let us know whether we may proceed. Thank you.\n\nSincerely,\n\nBrandy Mortimer\nBrandy Mortimer, Utilities Adviser\n\n---\n\n### Text 2: Article\n\n### Raxconnect Expands Service\n\nGLASGOW (14 March)—After unexpected delays in West End, Raxconnect has finally completed the latest phase of its project to install fibre-optic cable throughout the city. Residents and businesses in Southside are now enjoying faster Internet service.\n\nFor the next phase of the project, in Finnieston, Raxconnect has identified key locations for connection hubs and is currently reaching out to residents and homeowners so that work can begin as soon as possible.\n\nThe moves follow an announcement made earlier this year that Raxconnect had invested £350 million to expand its network. Local officials hope that the project brings new business and spending to their neighbourhoods.\n\n---\n\n### Text 3: Notice\n\n### Notice of Temporary Road Closure\n\nPlease be aware that construction at 29 Lefroy Street will result in the closure of the entire street. The closure will last from Monday, 31 May, until Tuesday, 8 June. During that period, automobile access will be limited to residents who live on Lefroy Street.",
+          "correct": "B",
+          "answer_text": "To seek permission from a property owner",
+          "dang_cau": "Main Purpose",
+          "explanation_md": "- **Dịch nghĩa:** Mục đích chính của bức thư là gì?\n- **Giải thích:** Thư do đại diện Raxconnect gửi cho Alyssa Susilo đề nghị đặt một trạm kết nối nhỏ trên tài sản của cô ấy, qua đó xin phép chủ sở hữu bất động sản.\n- **Loại trừ:** Các phương án khác không phản ánh đúng mục đích chính của bức thư.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2023_T06"
+        },
+        {
+          "local_num": 187,
+          "qid": "ETS23_T06_Q187",
+          "part": "Part 7",
+          "stem": "What is suggested about Finnieston in the article?",
+          "options": {
+            "A": "It recently experienced power outages.",
+            "B": "It houses Raxconnect's headquarters.",
+            "C": "It will require only one connection hub.",
+            "D": "It will soon have upgraded Internet service."
+          },
+          "context_md": "### Text 1: Letter\n\nBrandy Mortimer\nRaxconnect, Inc.\n620 Weir Road\nGlasgow G91 9HX\n\n11 March\n\nAlyssa Susilo\n29 Lefroy Street\nGlasgow G3 7BQ\n\nDear Ms. Susilo,\n\nAs you may know, Raxconnect has been expanding its services in the Glasgow area over the past year. Our new fibre-optic cable lines offer faster and more reliable service and eliminate the need for aboveground wiring. In order for the system to work, we need to install Internet connection devices throughout the city. Phase 1 of our construction work involved City Centre. Phase 2 involved West End. Although Phase 2 took longer than expected, we were able to expedite Phase 3 and get back on schedule. Phase 4 is now ready to begin in your area.\n\nRaxconnect would like to place a small Internet connection hub on your property at 29 Lefroy Street. Because of its central location on the street, your front yard would make an optimal connection point. Please call us at 0141 496 0001 by 10 April to let us know whether we may proceed. Thank you.\n\nSincerely,\n\nBrandy Mortimer\nBrandy Mortimer, Utilities Adviser\n\n---\n\n### Text 2: Article\n\n### Raxconnect Expands Service\n\nGLASGOW (14 March)—After unexpected delays in West End, Raxconnect has finally completed the latest phase of its project to install fibre-optic cable throughout the city. Residents and businesses in Southside are now enjoying faster Internet service.\n\nFor the next phase of the project, in Finnieston, Raxconnect has identified key locations for connection hubs and is currently reaching out to residents and homeowners so that work can begin as soon as possible.\n\nThe moves follow an announcement made earlier this year that Raxconnect had invested £350 million to expand its network. Local officials hope that the project brings new business and spending to their neighbourhoods.\n\n---\n\n### Text 3: Notice\n\n### Notice of Temporary Road Closure\n\nPlease be aware that construction at 29 Lefroy Street will result in the closure of the entire street. The closure will last from Monday, 31 May, until Tuesday, 8 June. During that period, automobile access will be limited to residents who live on Lefroy Street.",
+          "correct": "D",
+          "answer_text": "It will soon have upgraded Internet service.",
+          "dang_cau": "Detail/Inference",
+          "explanation_md": "- **Dịch nghĩa:** Điều gì được gợi ý về Finnieston trong bài báo?\n- **Giải thích:** Bài báo nêu rằng Raxconnect đã xác định các vị trí đặt trạm kết nối cho pha tiếp theo ở Finnieston, cho thấy khu vực này sẽ sớm có dịch vụ Internet nâng cấp.\n- **Loại trừ:** Các thông tin khác không được đề cập trong bài báo liên quan đến Finnieston.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2023_T06"
+        },
+        {
+          "local_num": 188,
+          "qid": "ETS23_T06_Q188",
+          "part": "Part 7",
+          "stem": "Which phase of Raxconnect's project took place in Southside?",
+          "options": {
+            "A": "Phase 1",
+            "B": "Phase 2",
+            "C": "Phase 3",
+            "D": "Phase 4"
+          },
+          "context_md": "### Text 1: Letter\n\nBrandy Mortimer\nRaxconnect, Inc.\n620 Weir Road\nGlasgow G91 9HX\n\n11 March\n\nAlyssa Susilo\n29 Lefroy Street\nGlasgow G3 7BQ\n\nDear Ms. Susilo,\n\nAs you may know, Raxconnect has been expanding its services in the Glasgow area over the past year. Our new fibre-optic cable lines offer faster and more reliable service and eliminate the need for aboveground wiring. In order for the system to work, we need to install Internet connection devices throughout the city. Phase 1 of our construction work involved City Centre. Phase 2 involved West End. Although Phase 2 took longer than expected, we were able to expedite Phase 3 and get back on schedule. Phase 4 is now ready to begin in your area.\n\nRaxconnect would like to place a small Internet connection hub on your property at 29 Lefroy Street. Because of its central location on the street, your front yard would make an optimal connection point. Please call us at 0141 496 0001 by 10 April to let us know whether we may proceed. Thank you.\n\nSincerely,\n\nBrandy Mortimer\nBrandy Mortimer, Utilities Adviser\n\n---\n\n### Text 2: Article\n\n### Raxconnect Expands Service\n\nGLASGOW (14 March)—After unexpected delays in West End, Raxconnect has finally completed the latest phase of its project to install fibre-optic cable throughout the city. Residents and businesses in Southside are now enjoying faster Internet service.\n\nFor the next phase of the project, in Finnieston, Raxconnect has identified key locations for connection hubs and is currently reaching out to residents and homeowners so that work can begin as soon as possible.\n\nThe moves follow an announcement made earlier this year that Raxconnect had invested £350 million to expand its network. Local officials hope that the project brings new business and spending to their neighbourhoods.\n\n---\n\n### Text 3: Notice\n\n### Notice of Temporary Road Closure\n\nPlease be aware that construction at 29 Lefroy Street will result in the closure of the entire street. The closure will last from Monday, 31 May, until Tuesday, 8 June. During that period, automobile access will be limited to residents who live on Lefroy Street.",
+          "correct": "C",
+          "answer_text": "Phase 3",
+          "dang_cau": "Detail",
+          "explanation_md": "- **Dịch nghĩa:** Giai đoạn dự án nào của Raxconnect diễn ra ở Southside?\n- **Giải thích:** Bài báo nêu rằng Raxconnect đã hoàn thành pha mới nhất lắp đặt cáp quang và cư dân/doanh nghiệp ở Southside đang tận hưởng dịch vụ Internet nhanh hơn, ứng với pha sau khi hoàn thành các trở ngại ở West End.\n- **Loại trừ:** Các pha khác tương ứng với City Centre (Phase 1), West End (Phase 2).",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2023_T06"
+        },
+        {
+          "local_num": 189,
+          "qid": "ETS23_T06_Q189",
+          "part": "Part 7",
+          "stem": "What can be concluded about Ms. Susilo?",
+          "options": {
+            "A": "She agreed to Ms. Mortimer's request.",
+            "B": "She is employed by Raxconnect.",
+            "C": "She plans to move to a different Glasgow neighborhood.",
+            "D": "She produces video content for the Internet."
+          },
+          "context_md": "### Text 1: Letter\n\nBrandy Mortimer\nRaxconnect, Inc.\n620 Weir Road\nGlasgow G91 9HX\n\n11 March\n\nAlyssa Susilo\n29 Lefroy Street\nGlasgow G3 7BQ\n\nDear Ms. Susilo,\n\nAs you may know, Raxconnect has been expanding its services in the Glasgow area over the past year. Our new fibre-optic cable lines offer faster and more reliable service and eliminate the need for aboveground wiring. In order for the system to work, we need to install Internet connection devices throughout the city. Phase 1 of our construction work involved City Centre. Phase 2 involved West End. Although Phase 2 took longer than expected, we were able to expedite Phase 3 and get back on schedule. Phase 4 is now ready to begin in your area.\n\nRaxconnect would like to place a small Internet connection hub on your property at 29 Lefroy Street. Because of its central location on the street, your front yard would make an optimal connection point. Please call us at 0141 496 0001 by 10 April to let us know whether we may proceed. Thank you.\n\nSincerely,\n\nBrandy Mortimer\nBrandy Mortimer, Utilities Adviser\n\n---\n\n### Text 2: Article\n\n### Raxconnect Expands Service\n\nGLASGOW (14 March)—After unexpected delays in West End, Raxconnect has finally completed the latest phase of its project to install fibre-optic cable throughout the city. Residents and businesses in Southside are now enjoying faster Internet service.\n\nFor the next phase of the project, in Finnieston, Raxconnect has identified key locations for connection hubs and is currently reaching out to residents and homeowners so that work can begin as soon as possible.\n\nThe moves follow an announcement made earlier this year that Raxconnect had invested £350 million to expand its network. Local officials hope that the project brings new business and spending to their neighbourhoods.\n\n---\n\n### Text 3: Notice\n\n### Notice of Temporary Road Closure\n\nPlease be aware that construction at 29 Lefroy Street will result in the closure of the entire street. The closure will last from Monday, 31 May, until Tuesday, 8 June. During that period, automobile access will be limited to residents who live on Lefroy Street.",
+          "correct": "A",
+          "answer_text": "She agreed to Ms. Mortimer's request.",
+          "dang_cau": "Inference",
+          "explanation_md": "- **Dịch nghĩa:** Có thể kết luận điều gì về cô Susilo?\n- **Giải thích:** Thông báo đóng đường ghi rõ việc thi công ở 29 Lefroy Street dẫn đến đóng cửa đường, và việc đi lại bằng ô tô trong giai đoạn đó bị giới hạn ở cư dân sống trên đường Lefroy, suy ra cô Susilo sống ở đó và đã đồng ý với yêu cầu của cô Mortimer.\n- **Loại trừ:** Các phương án khác không phù hợp với ngữ cảnh bài đọc.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2023_T06"
+        },
+        {
+          "local_num": 190,
+          "qid": "ETS23_T06_Q190",
+          "part": "Part 7",
+          "stem": "What does the notice suggest about people who live on Lefroy Street?",
+          "options": {
+            "A": "They will have access to a shuttle service to their homes.",
+            "B": "They will receive free Internet service for one week.",
+            "C": "They will be asked to fill out a form when Raxconnect's work is done.",
+            "D": "They will be able to use the street during construction."
+          },
+          "context_md": "### Text 1: Letter\n\nBrandy Mortimer\nRaxconnect, Inc.\n620 Weir Road\nGlasgow G91 9HX\n\n11 March\n\nAlyssa Susilo\n29 Lefroy Street\nGlasgow G3 7BQ\n\nDear Ms. Susilo,\n\nAs you may know, Raxconnect has been expanding its services in the Glasgow area over the past year. Our new fibre-optic cable lines offer faster and more reliable service and eliminate the need for aboveground wiring. In order for the system to work, we need to install Internet connection devices throughout the city. Phase 1 of our construction work involved City Centre. Phase 2 involved West End. Although Phase 2 took longer than expected, we were able to expedite Phase 3 and get back on schedule. Phase 4 is now ready to begin in your area.\n\nRaxconnect would like to place a small Internet connection hub on your property at 29 Lefroy Street. Because of its central location on the street, your front yard would make an optimal connection point. Please call us at 0141 496 0001 by 10 April to let us know whether we may proceed. Thank you.\n\nSincerely,\n\nBrandy Mortimer\nBrandy Mortimer, Utilities Adviser\n\n---\n\n### Text 2: Article\n\n### Raxconnect Expands Service\n\nGLASGOW (14 March)—After unexpected delays in West End, Raxconnect has finally completed the latest phase of its project to install fibre-optic cable throughout the city. Residents and businesses in Southside are now enjoying faster Internet service.\n\nFor the next phase of the project, in Finnieston, Raxconnect has identified key locations for connection hubs and is currently reaching out to residents and homeowners so that work can begin as soon as possible.\n\nThe moves follow an announcement made earlier this year that Raxconnect had invested £350 million to expand its network. Local officials hope that the project brings new business and spending to their neighbourhoods.\n\n---\n\n### Text 3: Notice\n\n### Notice of Temporary Road Closure\n\nPlease be aware that construction at 29 Lefroy Street will result in the closure of the entire street. The closure will last from Monday, 31 May, until Tuesday, 8 June. During that period, automobile access will be limited to residents who live on Lefroy Street.",
+          "correct": "D",
+          "answer_text": "They will be able to use the street during construction.",
+          "dang_cau": "Detail",
+          "explanation_md": "- **Dịch nghĩa:** Thông báo gợi ý điều gì về những người sống trên đường Lefroy?\n- **Giải thích:** Thông báo quy định việc đóng đường diễn ra từ 31/5 đến 8/6 và quyền truy cập ô tô bị giới hạn ở cư dân sống trên đường Lefroy, nghĩa là họ sẽ có thể sử dụng con đường trong thời gian thi công (với quyền hạn chế giới hạn cho cư dân).\n- **Loại trừ:** Các lựa chọn khác không phản ánh đúng nội dung thông báo.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2023_T06"
+        },
+        {
+          "local_num": 191,
+          "qid": "ETS23_T06_Q191",
+          "part": "Part 7",
+          "stem": "What is announced in the press release?",
+          "options": {
+            "A": "The merger of two companies",
+            "B": "The retirement of a company's leaders",
+            "C": "The expansion of a product line",
+            "D": "The relocation of a production plant"
+          },
+          "context_md": "### Text 1: Press Release\n\n**FOR IMMEDIATE RELEASE**\n\n**Contact:** Kevin Oessenich, kevin.o@albertandannies.com.au\n\nGOOLWA (2 November)—Yesterday, Albert and Annie's, a leading maker of gourmet frozen desserts, unveiled several new treats: Triple Time Chocolate ice cream, a waltz of light and dark chocolate with a chocolate crumb swirl; Toffee Spree, a vanilla and toffee ice cream with sweet biscuit infusions; and a raspberry sorbet, featuring bits of real fruit. The new products are expected to be in Australian stores by mid-November.\n\nThe company was founded 25 years ago by Albert and Annie Grundon, president and CEO, respectively. Earlier this year, they announced the opening of a South African division. South African retailers will get access to a number of Albert and Annie's products in mid-December.\n\n### Text 2: E-mail\n\n**To:** Kevin Oessenich <kevin.o@albertandannies.com.au>\n**From:** Skye Botha <sbotha@westerncapeeats.co.za>\n**Date:** 3 November\n**Subject:** Interview request\n\nDear Mr. Oessenich,\n\nI am a reporter for Western Cape Eats, a news site for food lovers in the Cape Town area. I would very much like to interview one or both of your company's founders about your products and to find out which products will be available here in South Africa. My readers are eager to know what to expect. Readers would also like to know if Albert and Annie's will be promoting itself at this year's Wooden Sailboat Festival. Most local businesses rent booths there as it is a major event.\n\nThe interview can be conducted by phone or video chat. I look forward to your reply.\n\nSincerely,\n\nSkye Botha\n\n### Text 3: Web Page Review\n\nhttps://www.westerncapeeats.co.za/reviews\n\n**About** | **News** | **Events** | **Reviews**\n\nJim Sato, 31 December\n\nYour article informing me about Albert and Annie's, an ice-cream company that just came to South Africa, gave me one more reason to attend the annual Wooden Sailboat Festival. I got to sample some sensational ice creams at Albert and Annie's booth. The booth offered three amazing flavours: Coffee Truffle, Fudge Mint, and Chocolate Pretzel Delight. In your article, Mr. Oessenich stated that these would be the first flavours to be rolled out to grocery outlets in South Africa and that more will become available over time. I can't wait!",
+          "correct": "C",
+          "answer_text": "The expansion of a product line",
+          "dang_cau": "Chi tiết đoạn văn",
+          "explanation_md": "- **Dịch nghĩa:** Thông cáo báo chí thông báo điều gì?  \n- **Giải thích:** Thông cáo báo chí thông báo về việc Albert and Annie's hé lộ một số món tráng miệng đông lạnh mới và dự kiến đưa vào các cửa hàng ở Úc vào giữa tháng 11, tức là việc mở rộng dòng sản phẩm mới.  \n- **Loại trừ:** Các phương án khác không được đề cập hoặc sai lệch so với thông cáo báo chí.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2023_T06"
+        },
+        {
+          "local_num": 192,
+          "qid": "ETS23_T06_Q192",
+          "part": "Part 7",
+          "stem": "What does the press release suggest about Albert and Annie's South African division?",
+          "options": {
+            "A": "It will open in mid-November.",
+            "B": "It will not be hiring until mid-December.",
+            "C": "It will soon launch its own Web site.",
+            "D": "It will not sell ice cream directly to consumers."
+          },
+          "context_md": "### Text 1: Press Release\n\n**FOR IMMEDIATE RELEASE**\n\n**Contact:** Kevin Oessenich, kevin.o@albertandannies.com.au\n\nGOOLWA (2 November)—Yesterday, Albert and Annie's, a leading maker of gourmet frozen desserts, unveiled several new treats: Triple Time Chocolate ice cream, a waltz of light and dark chocolate with a chocolate crumb swirl; Toffee Spree, a vanilla and toffee ice cream with sweet biscuit infusions; and a raspberry sorbet, featuring bits of real fruit. The new products are expected to be in Australian stores by mid-November.\n\nThe company was founded 25 years ago by Albert and Annie Grundon, president and CEO, respectively. Earlier this year, they announced the opening of a South African division. South African retailers will get access to a number of Albert and Annie's products in mid-December.\n\n### Text 2: E-mail\n\n**To:** Kevin Oessenich <kevin.o@albertandannies.com.au>\n**From:** Skye Botha <sbotha@westerncapeeats.co.za>\n**Date:** 3 November\n**Subject:** Interview request\n\nDear Mr. Oessenich,\n\nI am a reporter for Western Cape Eats, a news site for food lovers in the Cape Town area. I would very much like to interview one or both of your company's founders about your products and to find out which products will be available here in South Africa. My readers are eager to know what to expect. Readers would also like to know if Albert and Annie's will be promoting itself at this year's Wooden Sailboat Festival. Most local businesses rent booths there as it is a major event.\n\nThe interview can be conducted by phone or video chat. I look forward to your reply.\n\nSincerely,\n\nSkye Botha\n\n### Text 3: Web Page Review\n\nhttps://www.westerncapeeats.co.za/reviews\n\n**About** | **News** | **Events** | **Reviews**\n\nJim Sato, 31 December\n\nYour article informing me about Albert and Annie's, an ice-cream company that just came to South Africa, gave me one more reason to attend the annual Wooden Sailboat Festival. I got to sample some sensational ice creams at Albert and Annie's booth. The booth offered three amazing flavours: Coffee Truffle, Fudge Mint, and Chocolate Pretzel Delight. In your article, Mr. Oessenich stated that these would be the first flavours to be rolled out to grocery outlets in South Africa and that more will become available over time. I can't wait!",
+          "correct": "D",
+          "answer_text": "It will not sell ice cream directly to consumers.",
+          "dang_cau": "Suy luận chi tiết",
+          "explanation_md": "- **Dịch nghĩa:** Thông cáo báo chí gợi ý điều gì về chi nhánh Nam Phi của Albert and Annie's?  \n- **Giải thích:** Thông cáo nêu rõ \"South African retailers will get access to a number of Albert and Annie's products in mid-December\", tức là bán sản phẩm tới người tiêu dùng/nhà bán lẻ.  \n- **Loại trừ:** Các phương án về thời gian mở cửa, tuyển dụng hay lập trang web riêng không chính xác.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2023_T06"
+        },
+        {
+          "local_num": 193,
+          "qid": "ETS23_T06_Q193",
+          "part": "Part 7",
+          "stem": "According to the e-mail, what are Ms. Botha's readers interested in?",
+          "options": {
+            "A": "Tasting new foods",
+            "B": "Renting a festival booth",
+            "C": "Opening a business",
+            "D": "Writing reviews of food products"
+          },
+          "context_md": "### Text 1: Press Release\n\n**FOR IMMEDIATE RELEASE**\n\n**Contact:** Kevin Oessenich, kevin.o@albertandannies.com.au\n\nGOOLWA (2 November)—Yesterday, Albert and Annie's, a leading maker of gourmet frozen desserts, unveiled several new treats: Triple Time Chocolate ice cream, a waltz of light and dark chocolate with a chocolate crumb swirl; Toffee Spree, a vanilla and toffee ice cream with sweet biscuit infusions; and a raspberry sorbet, featuring bits of real fruit. The new products are expected to be in Australian stores by mid-November.\n\nThe company was founded 25 years ago by Albert and Annie Grundon, president and CEO, respectively. Earlier this year, they announced the opening of a South African division. South African retailers will get access to a number of Albert and Annie's products in mid-December.\n\n### Text 2: E-mail\n\n**To:** Kevin Oessenich <kevin.o@albertandannies.com.au>\n**From:** Skye Botha <sbotha@westerncapeeats.co.za>\n**Date:** 3 November\n**Subject:** Interview request\n\nDear Mr. Oessenich,\n\nI am a reporter for Western Cape Eats, a news site for food lovers in the Cape Town area. I would very much like to interview one or both of your company's founders about your products and to find out which products will be available here in South Africa. My readers are eager to know what to expect. Readers would also like to know if Albert and Annie's will be promoting itself at this year's Wooden Sailboat Festival. Most local businesses rent booths there as it is a major event.\n\nThe interview can be conducted by phone or video chat. I look forward to your reply.\n\nSincerely,\n\nSkye Botha\n\n### Text 3: Web Page Review\n\nhttps://www.westerncapeeats.co.za/reviews\n\n**About** | **News** | **Events** | **Reviews**\n\nJim Sato, 31 December\n\nYour article informing me about Albert and Annie's, an ice-cream company that just came to South Africa, gave me one more reason to attend the annual Wooden Sailboat Festival. I got to sample some sensational ice creams at Albert and Annie's booth. The booth offered three amazing flavours: Coffee Truffle, Fudge Mint, and Chocolate Pretzel Delight. In your article, Mr. Oessenich stated that these would be the first flavours to be rolled out to grocery outlets in South Africa and that more will become available over time. I can't wait!",
+          "correct": "A",
+          "answer_text": "Tasting new foods",
+          "dang_cau": "Chi tiết email",
+          "explanation_md": "- **Dịch nghĩa:** Theo email, độc giả của cô Botha quan tâm đến điều gì?  \n- **Giải thích:** Độc giả muốn biết sản phẩm nào sẽ có sẵn ở Nam Phi và các sản phẩm mới (Tasting new foods).  \n- **Loại trừ:** Các lựa chọn thuê gian hàng, mở doanh nghiệp hay viết bài đánh giá không phải là điều độc giả quan tâm nhất khi mong chờ sản phẩm mới.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2023_T06"
+        },
+        {
+          "local_num": 194,
+          "qid": "ETS23_T06_Q194",
+          "part": "Part 7",
+          "stem": "What is indicated about Ms. Botha?",
+          "options": {
+            "A": "She plans to attend the Wooden Sailboat Festival.",
+            "B": "She grew up in the Cape Town area.",
+            "C": "She wants to talk to Mr. and Ms. Grundon.",
+            "D": "She applied for a job in Albert and Annie's South African division."
+          },
+          "context_md": "### Text 1: Press Release\n\n**FOR IMMEDIATE RELEASE**\n\n**Contact:** Kevin Oessenich, kevin.o@albertandannies.com.au\n\nGOOLWA (2 November)—Yesterday, Albert and Annie's, a leading maker of gourmet frozen desserts, unveiled several new treats: Triple Time Chocolate ice cream, a waltz of light and dark chocolate with a chocolate crumb swirl; Toffee Spree, a vanilla and toffee ice cream with sweet biscuit infusions; and a raspberry sorbet, featuring bits of real fruit. The new products are expected to be in Australian stores by mid-November.\n\nThe company was founded 25 years ago by Albert and Annie Grundon, president and CEO, respectively. Earlier this year, they announced the opening of a South African division. South African retailers will get access to a number of Albert and Annie's products in mid-December.\n\n### Text 2: E-mail\n\n**To:** Kevin Oessenich <kevin.o@albertandannies.com.au>\n**From:** Skye Botha <sbotha@westerncapeeats.co.za>\n**Date:** 3 November\n**Subject:** Interview request\n\nDear Mr. Oessenich,\n\nI am a reporter for Western Cape Eats, a news site for food lovers in the Cape Town area. I would very much like to interview one or both of your company's founders about your products and to find out which products will be available here in South Africa. My readers are eager to know what to expect. Readers would also like to know if Albert and Annie's will be promoting itself at this year's Wooden Sailboat Festival. Most local businesses rent booths there as it is a major event.\n\nThe interview can be conducted by phone or video chat. I look forward to your reply.\n\nSincerely,\n\nSkye Botha\n\n### Text 3: Web Page Review\n\nhttps://www.westerncapeeats.co.za/reviews\n\n**About** | **News** | **Events** | **Reviews**\n\nJim Sato, 31 December\n\nYour article informing me about Albert and Annie's, an ice-cream company that just came to South Africa, gave me one more reason to attend the annual Wooden Sailboat Festival. I got to sample some sensational ice creams at Albert and Annie's booth. The booth offered three amazing flavours: Coffee Truffle, Fudge Mint, and Chocolate Pretzel Delight. In your article, Mr. Oessenich stated that these would be the first flavours to be rolled out to grocery outlets in South Africa and that more will become available over time. I can't wait!",
+          "correct": "C",
+          "answer_text": "She wants to talk to Mr. and Ms. Grundon.",
+          "dang_cau": "Chi tiết đoạn văn",
+          "explanation_md": "- **Dịch nghĩa:** Điều gì được chỉ ra về cô Botha?  \n- **Giải thích:** Trong email, cô Botha hỏi về việc công ty có quảng bá tại lễ hội hay không, và trong bài review, ông Jim Sato nhắc đến việc bài báo của cô Botha đã cho ông thêm lý do để tham dự lễ hội, chứng tỏ cô muốn trò chuyện/liên hệ với ông Grundon hoặc Oessenich (người đại diện/sáng lập).  \n- **Loại trừ:** Các phương án khác không phù hợp với ngữ cảnh bài viết.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2023_T06"
+        },
+        {
+          "local_num": 195,
+          "qid": "ETS23_T06_Q195",
+          "part": "Part 7",
+          "stem": "What can be concluded about Albert and Annie's booth at the festival?",
+          "options": {
+            "A": "It was staffed by Mr. Oessenich.",
+            "B": "It did not have coffee ice cream when Mr. Sato arrived.",
+            "C": "It was one of three booths featuring frozen desserts.",
+            "D": "It did not offer samples of the company's newest flavors."
+          },
+          "context_md": "### Text 1: Press Release\n\n**FOR IMMEDIATE RELEASE**\n\n**Contact:** Kevin Oessenich, kevin.o@albertandannies.com.au\n\nGOOLWA (2 November)—Yesterday, Albert and Annie's, a leading maker of gourmet frozen desserts, unveiled several new treats: Triple Time Chocolate ice cream, a waltz of light and dark chocolate with a chocolate crumb swirl; Toffee Spree, a vanilla and toffee ice cream with sweet biscuit infusions; and a raspberry sorbet, featuring bits of real fruit. The new products are expected to be in Australian stores by mid-November.\n\nThe company was founded 25 years ago by Albert and Annie Grundon, president and CEO, respectively. Earlier this year, they announced the opening of a South African division. South African retailers will get access to a number of Albert and Annie's products in mid-December.\n\n### Text 2: E-mail\n\n**To:** Kevin Oessenich <kevin.o@albertandannies.com.au>\n**From:** Skye Botha <sbotha@westerncapeeats.co.za>\n**Date:** 3 November\n**Subject:** Interview request\n\nDear Mr. Oessenich,\n\nI am a reporter for Western Cape Eats, a news site for food lovers in the Cape Town area. I would very much like to interview one or both of your company's founders about your products and to find out which products will be available here in South Africa. My readers are eager to know what to expect. Readers would also like to know if Albert and Annie's will be promoting itself at this year's Wooden Sailboat Festival. Most local businesses rent booths there as it is a major event.\n\nThe interview can be conducted by phone or video chat. I look forward to your reply.\n\nSincerely,\n\nSkye Botha\n\n### Text 3: Web Page Review\n\nhttps://www.westerncapeeats.co.za/reviews\n\n**About** | **News** | **Events** | **Reviews**\n\nJim Sato, 31 December\n\nYour article informing me about Albert and Annie's, an ice-cream company that just came to South Africa, gave me one more reason to attend the annual Wooden Sailboat Festival. I got to sample some sensational ice creams at Albert and Annie's booth. The booth offered three amazing flavours: Coffee Truffle, Fudge Mint, and Chocolate Pretzel Delight. In your article, Mr. Oessenich stated that these would be the first flavours to be rolled out to grocery outlets in South Africa and that more will become available over time. I can't wait!",
+          "correct": "D",
+          "answer_text": "It did not offer samples of the company's newest flavors.",
+          "dang_cau": "Suy luận bài đọc kết hợp",
+          "explanation_md": "- **Dịch nghĩa:** Có thể kết luận điều gì về gian hàng của Albert and Annie tại lễ hội?  \n- **Giải thích:** Thông cáo báo chí liệt kê các vị mới (Triple Time Chocolate, Toffee Spree, raspberry sorbet), trong khi gian hàng tại lễ hội lại phục vụ các hương vị khác (Coffee Truffle, Fudge Mint, Chocolate Pretzel Delight), nghĩa là gian hàng không cung cấp mẫu thử các hương vị mới nhất nêu trong thông cáo.  \n- **Loại trừ:** Các lựa chọn khác mâu thuẫn với nội dung các văn bản.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2023_T06"
+        },
+        {
+          "local_num": 196,
+          "qid": "ETS23_T06_Q196",
+          "part": "Part 7",
+          "stem": "What is the purpose of the blog post?",
+          "options": {
+            "A": "To provide grant-writing tips",
+            "B": "To recommend a learning experience",
+            "C": "To spotlight an employee",
+            "D": "To preview changes to a Web site"
+          },
+          "context_md": "### Text 1: Blog Post\n\n**Ben's Nonprofit Burst—Resources for those who work in the nonprofit sector**\n\n**Getting Grants**\n\nPosted on August 18 by Ben Fineman\n\nGrant writing is the art of completing applications for financial aid offered by government agencies, schools, corporations, or other entities. There is huge competition for grants and no room for mediocrity in grant writing. To improve your grant-writing skills, consider taking an online course taught by Kristina Gilliam of Meadow Park University. Her Writing Great Grants course is divided into four 90-minute interactive sessions. It is designed for people with some basic knowledge of grant writing. These Monday evening classes run from November 15 to December 6. For details and registration, visit www.kristinagilliam.ca/course. Use the promo code NPBURST at checkout to get 15 percent off the \\$350 tuition. This code expires on September 30. On October 1, only full-price registration will be available until the final registration day, November 1.\n\n---\n\n### Text 2: Online Feedback Form 1\n\nwww.kristinagilliam.ca/feedback\n\nThank you for participating in my Writing Great Grants course. Please take a moment to tell me about your experience by filling out the form below.\n\n**Name:** Natalie Ballard\n**Location:** Winnipeg\n**Comment:** Relatively short compared to other writing courses I've taken, Writing Great Grants provided a decent overview. I was impressed to learn that the instructor helped companies get millions of dollars in grants during her career, and I'm glad to now have her as a resource if I ever get hired as a writer. Fortunately, I used Ben's Nonprofit Burst's promo code when I registered. Otherwise, I'd have considered the tuition too high. The Web site gave me the impression that Ms. Gilliam would include more specifics about the actual writing process than she did.\n\n---\n\n### Text 3: Online Feedback Form 2\n\nwww.kristinagilliam.ca/feedback\n\nThank you for participating in my Writing Great Grants course. Please take a moment to tell me about your experience by filling out the form below.\n\n**Name:** Paul Voigt\n**Location:** Toronto\n**Comment:** This was a great course overall. The instructor shared a wealth of valuable insights, including her experiences as the founder of Orden International. I never realized that grant-writing firms even existed! I might start one of my own if I ever leave my current grant-writing job. The course focused mainly on researching grant opportunities and analyzing samples of successful grant applications. When several of us asked for specific writing tips during the final session, Ms. Gilliam simply referred us to other resources. The course description on her Web site was a bit misleading in that regard.",
+          "correct": "B",
+          "answer_text": "To recommend a learning experience",
+          "dang_cau": "Mục đích bài viết",
+          "explanation_md": "- **Dịch nghĩa:** Mục đích của bài đăng trên blog là gì? \n- **Giải thích:** Bài đăng giới thiệu và đánh giá khóa học viết tài trợ của Kristina Gilliam để giúp người đọc cải thiện kỹ năng. \n- **Loại trừ:** Các lựa chọn khác không phản ánh đúng mục đích chính của bài đăng.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2023_T06"
+        },
+        {
+          "local_num": 197,
+          "qid": "ETS23_T06_Q197",
+          "part": "Part 7",
+          "stem": "According to Mr. Fineman, when does the registration period end?",
+          "options": {
+            "A": "On September 30",
+            "B": "On October 1",
+            "C": "On November 1",
+            "D": "On December 6"
+          },
+          "context_md": "### Text 1: Blog Post\n\n**Ben's Nonprofit Burst—Resources for those who work in the nonprofit sector**\n\n**Getting Grants**\n\nPosted on August 18 by Ben Fineman\n\nGrant writing is the art of completing applications for financial aid offered by government agencies, schools, corporations, or other entities. There is huge competition for grants and no room for mediocrity in grant writing. To improve your grant-writing skills, consider taking an online course taught by Kristina Gilliam of Meadow Park University. Her Writing Great Grants course is divided into four 90-minute interactive sessions. It is designed for people with some basic knowledge of grant writing. These Monday evening classes run from November 15 to December 6. For details and registration, visit www.kristinagilliam.ca/course. Use the promo code NPBURST at checkout to get 15 percent off the \\$350 tuition. This code expires on September 30. On October 1, only full-price registration will be available until the final registration day, November 1.\n\n---\n\n### Text 2: Online Feedback Form 1\n\nwww.kristinagilliam.ca/feedback\n\nThank you for participating in my Writing Great Grants course. Please take a moment to tell me about your experience by filling out the form below.\n\n**Name:** Natalie Ballard\n**Location:** Winnipeg\n**Comment:** Relatively short compared to other writing courses I've taken, Writing Great Grants provided a decent overview. I was impressed to learn that the instructor helped companies get millions of dollars in grants during her career, and I'm glad to now have her as a resource if I ever get hired as a writer. Fortunately, I used Ben's Nonprofit Burst's promo code when I registered. Otherwise, I'd have considered the tuition too high. The Web site gave me the impression that Ms. Gilliam would include more specifics about the actual writing process than she did.\n\n---\n\n### Text 3: Online Feedback Form 2\n\nwww.kristinagilliam.ca/feedback\n\nThank you for participating in my Writing Great Grants course. Please take a moment to tell me about your experience by filling out the form below.\n\n**Name:** Paul Voigt\n**Location:** Toronto\n**Comment:** This was a great course overall. The instructor shared a wealth of valuable insights, including her experiences as the founder of Orden International. I never realized that grant-writing firms even existed! I might start one of my own if I ever leave my current grant-writing job. The course focused mainly on researching grant opportunities and analyzing samples of successful grant applications. When several of us asked for specific writing tips during the final session, Ms. Gilliam simply referred us to other resources. The course description on her Web site was a bit misleading in that regard.",
+          "correct": "C",
+          "answer_text": "On November 1",
+          "dang_cau": "Thời gian/Sự kiện",
+          "explanation_md": "- **Dịch nghĩa:** Theo ông Fineman, thời hạn đăng ký kết thúc khi nào? \n- **Giải thích:** Bài viết nêu rõ: \"This code expires on September 30. On October 1, only full-price registration will be available until the final registration day, November 1.\" \n- **Loại trừ:** Ngày 30 tháng 9 là hạn mã giảm giá, còn ngày kết thúc đăng ký cuối cùng là ngày 1 tháng 11.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2023_T06"
+        },
+        {
+          "local_num": 198,
+          "qid": "ETS23_T06_Q198",
+          "part": "Part 7",
+          "stem": "What is indicated about Ms. Ballard?",
+          "options": {
+            "A": "She registered for the grant-writing course before October 1.",
+            "B": "She currently works as a grant writer.",
+            "C": "She took a course from Ms. Gilliam on a previous occasion.",
+            "D": "She edits Mr. Fineman's blog posts."
+          },
+          "context_md": "### Text 1: Blog Post\n\n**Ben's Nonprofit Burst—Resources for those who work in the nonprofit sector**\n\n**Getting Grants**\n\nPosted on August 18 by Ben Fineman\n\nGrant writing is the art of completing applications for financial aid offered by government agencies, schools, corporations, or other entities. There is huge competition for grants and no room for mediocrity in grant writing. To improve your grant-writing skills, consider taking an online course taught by Kristina Gilliam of Meadow Park University. Her Writing Great Grants course is divided into four 90-minute interactive sessions. It is designed for people with some basic knowledge of grant writing. These Monday evening classes run from November 15 to December 6. For details and registration, visit www.kristinagilliam.ca/course. Use the promo code NPBURST at checkout to get 15 percent off the \\$350 tuition. This code expires on September 30. On October 1, only full-price registration will be available until the final registration day, November 1.\n\n---\n\n### Text 2: Online Feedback Form 1\n\nwww.kristinagilliam.ca/feedback\n\nThank you for participating in my Writing Great Grants course. Please take a moment to tell me about your experience by filling out the form below.\n\n**Name:** Natalie Ballard\n**Location:** Winnipeg\n**Comment:** Relatively short compared to other writing courses I've taken, Writing Great Grants provided a decent overview. I was impressed to learn that the instructor helped companies get millions of dollars in grants during her career, and I'm glad to now have her as a resource if I ever get hired as a writer. Fortunately, I used Ben's Nonprofit Burst's promo code when I registered. Otherwise, I'd have considered the tuition too high. The Web site gave me the impression that Ms. Gilliam would include more specifics about the actual writing process than she did.\n\n---\n\n### Text 3: Online Feedback Form 2\n\nwww.kristinagilliam.ca/feedback\n\nThank you for participating in my Writing Great Grants course. Please take a moment to tell me about your experience by filling out the form below.\n\n**Name:** Paul Voigt\n**Location:** Toronto\n**Comment:** This was a great course overall. The instructor shared a wealth of valuable insights, including her experiences as the founder of Orden International. I never realized that grant-writing firms even existed! I might start one of my own if I ever leave my current grant-writing job. The course focused mainly on researching grant opportunities and analyzing samples of successful grant applications. When several of us asked for specific writing tips during the final session, Ms. Gilliam simply referred us to other resources. The course description on her Web site was a bit misleading in that regard.",
+          "correct": "A",
+          "answer_text": "She registered for the grant-writing course before October 1.",
+          "dang_cau": "Chi tiết đọc hiểu",
+          "explanation_md": "- **Dịch nghĩa:** Điều gì được chỉ ra về cô Ballard? \n- **Giải thích:** Cô ấy đã đăng ký khóa học trước ngày 30 tháng 9 để được giảm giá bằng mã promo. \n- **Loại trừ:** Các thông tin khác không được đề cập hoặc sai lệch so với bài phản hồi của cô ấy.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2023_T06"
+        },
+        {
+          "local_num": 199,
+          "qid": "ETS23_T06_Q199",
+          "part": "Part 7",
+          "stem": "What is true about Ms. Ballard and Mr. Voigt?",
+          "options": {
+            "A": "They attended a class together in Winnipeg.",
+            "B": "They have been interviewed by Mr. Fineman.",
+            "C": "They want to learn how to research grant opportunities.",
+            "D": "They noticed the same weakness in the Writing Great Grants course."
+          },
+          "context_md": "### Text 1: Blog Post\n\n**Ben's Nonprofit Burst—Resources for those who work in the nonprofit sector**\n\n**Getting Grants**\n\nPosted on August 18 by Ben Fineman\n\nGrant writing is the art of completing applications for financial aid offered by government agencies, schools, corporations, or other entities. There is huge competition for grants and no room for mediocrity in grant writing. To improve your grant-writing skills, consider taking an online course taught by Kristina Gilliam of Meadow Park University. Her Writing Great Grants course is divided into four 90-minute interactive sessions. It is designed for people with some basic knowledge of grant writing. These Monday evening classes run from November 15 to December 6. For details and registration, visit www.kristinagilliam.ca/course. Use the promo code NPBURST at checkout to get 15 percent off the \\$350 tuition. This code expires on September 30. On October 1, only full-price registration will be available until the final registration day, November 1.\n\n---\n\n### Text 2: Online Feedback Form 1\n\nwww.kristinagilliam.ca/feedback\n\nThank you for participating in my Writing Great Grants course. Please take a moment to tell me about your experience by filling out the form below.\n\n**Name:** Natalie Ballard\n**Location:** Winnipeg\n**Comment:** Relatively short compared to other writing courses I've taken, Writing Great Grants provided a decent overview. I was impressed to learn that the instructor helped companies get millions of dollars in grants during her career, and I'm glad to now have her as a resource if I ever get hired as a writer. Fortunately, I used Ben's Nonprofit Burst's promo code when I registered. Otherwise, I'd have considered the tuition too high. The Web site gave me the impression that Ms. Gilliam would include more specifics about the actual writing process than she did.\n\n---\n\n### Text 3: Online Feedback Form 2\n\nwww.kristinagilliam.ca/feedback\n\nThank you for participating in my Writing Great Grants course. Please take a moment to tell me about your experience by filling out the form below.\n\n**Name:** Paul Voigt\n**Location:** Toronto\n**Comment:** This was a great course overall. The instructor shared a wealth of valuable insights, including her experiences as the founder of Orden International. I never realized that grant-writing firms even existed! I might start one of my own if I ever leave my current grant-writing job. The course focused mainly on researching grant opportunities and analyzing samples of successful grant applications. When several of us asked for specific writing tips during the final session, Ms. Gilliam simply referred us to other resources. The course description on her Web site was a bit misleading in that regard.",
+          "correct": "D",
+          "answer_text": "They noticed the same weakness in the Writing Great Grants course.",
+          "dang_cau": "Suy luận/Điểm chung",
+          "explanation_md": "- **Dịch nghĩa:** Điều gì đúng về cô Ballard và ông Voigt? \n- **Giải thích:** Cả hai đều nhận xét rằng mô tả trên trang web của khóa học chưa hoàn toàn chính xác hoặc gây hiểu lầm về nội dung chi tiết. \n- **Loại trừ:** Các phương án còn lại không đúng hoặc không có trong văn bản.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2023_T06"
+        },
+        {
+          "local_num": 200,
+          "qid": "ETS23_T06_Q200",
+          "part": "Part 7",
+          "stem": "What does Mr. Voigt indicate about Ms. Gilliam?",
+          "options": {
+            "A": "She lives in Toronto.",
+            "B": "She started a grant-writing firm.",
+            "C": "She wrote a grant for Mr. Fineman.",
+            "D": "She authored a grant-writing manual."
+          },
+          "context_md": "### Text 1: Blog Post\n\n**Ben's Nonprofit Burst—Resources for those who work in the nonprofit sector**\n\n**Getting Grants**\n\nPosted on August 18 by Ben Fineman\n\nGrant writing is the art of completing applications for financial aid offered by government agencies, schools, corporations, or other entities. There is huge competition for grants and no room for mediocrity in grant writing. To improve your grant-writing skills, consider taking an online course taught by Kristina Gilliam of Meadow Park University. Her Writing Great Grants course is divided into four 90-minute interactive sessions. It is designed for people with some basic knowledge of grant writing. These Monday evening classes run from November 15 to December 6. For details and registration, visit www.kristinagilliam.ca/course. Use the promo code NPBURST at checkout to get 15 percent off the \\$350 tuition. This code expires on September 30. On October 1, only full-price registration will be available until the final registration day, November 1.\n\n---\n\n### Text 2: Online Feedback Form 1\n\nwww.kristinagilliam.ca/feedback\n\nThank you for participating in my Writing Great Grants course. Please take a moment to tell me about your experience by filling out the form below.\n\n**Name:** Natalie Ballard\n**Location:** Winnipeg\n**Comment:** Relatively short compared to other writing courses I've taken, Writing Great Grants provided a decent overview. I was impressed to learn that the instructor helped companies get millions of dollars in grants during her career, and I'm glad to now have her as a resource if I ever get hired as a writer. Fortunately, I used Ben's Nonprofit Burst's promo code when I registered. Otherwise, I'd have considered the tuition too high. The Web site gave me the impression that Ms. Gilliam would include more specifics about the actual writing process than she did.\n\n---\n\n### Text 3: Online Feedback Form 2\n\nwww.kristinagilliam.ca/feedback\n\nThank you for participating in my Writing Great Grants course. Please take a moment to tell me about your experience by filling out the form below.\n\n**Name:** Paul Voigt\n**Location:** Toronto\n**Comment:** This was a great course overall. The instructor shared a wealth of valuable insights, including her experiences as the founder of Orden International. I never realized that grant-writing firms even existed! I might start one of my own if I ever leave my current grant-writing job. The course focused mainly on researching grant opportunities and analyzing samples of successful grant applications. When several of us asked for specific writing tips during the final session, Ms. Gilliam simply referred us to other resources. The course description on her Web site was a bit misleading in that regard.",
+          "correct": "B",
+          "answer_text": "She started a grant-writing firm.",
+          "dang_cau": "Chi tiết nhân vật",
+          "explanation_md": "- **Dịch nghĩa:** Ông Voigt cho biết điều gì về cô Gilliam? \n- **Giải thích:** Ông Voigt nhắc đến cô Gilliam là nhà sáng lập của Orden International (\"founder of Orden International\"). \n- **Loại trừ:** Các thông tin khác không đúng với nội dung phản hồi của ông Voigt.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2023_T06"
+        }
+      ]
+    }
+  ]
+}

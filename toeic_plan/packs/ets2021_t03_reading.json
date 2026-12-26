@@ -1,0 +1,1833 @@
+{
+  "schema_version": 1,
+  "id": "ets2021_t03_reading",
+  "title": "ETS Summer 2021 — Test 03 (Reading Part 5–7)",
+  "category": "Kho đề ETS 2021",
+  "source": "READING/2021/T3_HARD.docx + RC ETS summer 2021.pdf + RC ETS summer 2021.pdf",
+  "intro_md": "Bộ đề Đọc hiểu chuẩn ETS Summer 2021 Test 03 (95 câu · Part 5: 30 câu, Part 6: 16 câu, Part 7: 49 câu). Đáp án khóa 100% theo bảng Answer Key gốc ETS 2021 kèm giải thích chi tiết tiếng Việt.",
+  "sections": [
+    {
+      "title": "Part 5 — Incomplete Sentences (Hoàn thành câu) (Câu 101–130)",
+      "part_hint": "Part 5",
+      "questions": [
+        {
+          "local_num": 101,
+          "qid": "ETS21_T03_Q101",
+          "part": "Part 5",
+          "stem": "An interview with author Tito Flores about _____ new book will be broadcast tonight.",
+          "options": {
+            "A": "himself",
+            "B": "him",
+            "C": "his",
+            "D": "he"
+          },
+          "context_md": "",
+          "correct": "C",
+          "answer_text": "his",
+          "dang_cau": "Đại từ / Tính từ sở hữu (Part 5)",
+          "explanation_md": "- **Dịch nghĩa:** Một cuộc phỏng vấn với tác giả Tito Flores về cuốn sách mới của ông ấy sẽ được phát sóng tối nay.\n- **Giải thích:** Đứng trước cụm danh từ `new book` cần một tính từ sở hữu để bổ nghĩa, tương ứng với tác giả nam `Tito Flores`, nên chọn **his** (của ông ấy).\n- **Loại trừ:** **A. himself** (đại từ phản thân), **B. him** (đại từ tân ngữ), **D. he** (đại từ chủ ngữ) đều không đứng trước cụm danh từ để chỉ sở hữu.\n- **Mẹo TOEIC:** Trước `(tính từ) + danh từ` luôn ưu tiên tính từ sở hữu (`his`, `her`, `their`, `its`), không dùng đại từ tân ngữ hay đại từ phản thân.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2021_T03"
+        },
+        {
+          "local_num": 102,
+          "qid": "ETS21_T03_Q102",
+          "part": "Part 5",
+          "stem": "Perend Trail's new hiking boots will be available in brown _____ black leather.",
+          "options": {
+            "A": "nor",
+            "B": "yet",
+            "C": "and",
+            "D": "so"
+          },
+          "context_md": "",
+          "correct": "C",
+          "answer_text": "and",
+          "dang_cau": "Liên từ (Part 5)",
+          "explanation_md": "- **Dịch nghĩa:** Đôi giày leo núi mới của Perend Trail sẽ có phiên bản da màu nâu và màu đen.\n- **Giải thích:** Cần liên từ đẳng lập để nối hai tính từ chỉ màu sắc song song `brown` và `black` (bổ nghĩa cho `leather`), nên chọn **and** (và).\n- **Loại trừ:** **A. nor** (cũng không - thường đi với `neither`), **B. yet** (nhưng/tuy nhiên - chỉ tương phản), **D. so** (vì vậy - chỉ kết quả giữa hai mệnh đề) không dùng để liệt kê hai màu sắc.\n- **Mẹo TOEIC:** Nối hai danh từ hoặc hai tính từ ngang hàng trong cụm danh từ đơn giản (`A ___ B`), **and** hoặc **or** luôn là lựa chọn chuẩn xác nhất.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2021_T03"
+        },
+        {
+          "local_num": 103,
+          "qid": "ETS21_T03_Q103",
+          "part": "Part 5",
+          "stem": "Mr. Ruotolo's _____ on the new tax changes is scheduled for 10:00 A.M.",
+          "options": {
+            "A": "present",
+            "B": "presented",
+            "C": "presentable",
+            "D": "presentation"
+          },
+          "context_md": "",
+          "correct": "D",
+          "answer_text": "presentation",
+          "dang_cau": "Từ loại (Danh từ - Part 5)",
+          "explanation_md": "- **Dịch nghĩa:** Bài thuyết trình của ông Ruotolo về những thay đổi thuế mới được lên lịch vào lúc 10:00 sáng.\n- **Giải thích:** Sau sở hữu cách `Mr. Ruotolo's` và làm chủ ngữ cho động từ số ít `is scheduled`, chỗ trống phải là danh từ số ít **presentation** (bài thuyết trình).\n- **Loại trừ:** **A. present** (động từ/tính từ/danh từ \"món quà\" hoặc \"hiện tại\" - sai nghĩa và loại từ), **B. presented** (động từ quá khứ/phân từ), **C. presentable** (tính từ \"chỉnh tề, dễ nhìn\") đều không phù hợp vị trí chủ ngữ.\n- **Mẹo TOEIC:** Sau sở hữu cách `'s` và trước giới từ `on + chủ đề` (`___ on the new tax changes`), luôn điền danh từ chỉ bài nói/tài liệu như `presentation`, `report`, `talk`.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2021_T03"
+        },
+        {
+          "local_num": 104,
+          "qid": "ETS21_T03_Q104",
+          "part": "Part 5",
+          "stem": "Boyd Street Market is Mapleton's largest retailer of foods _____ around the world.",
+          "options": {
+            "A": "toward",
+            "B": "from",
+            "C": "above",
+            "D": "plus"
+          },
+          "context_md": "",
+          "correct": "B",
+          "answer_text": "from",
+          "dang_cau": "Giới từ (Part 5)",
+          "explanation_md": "- **Dịch nghĩa:** Boyd Street Market là nhà bán lẻ thực phẩm từ khắp nơi trên thế giới lớn nhất tại Mapleton.\n- **Giải thích:** Cụm cố định `from around the world` mang nghĩa \"đến từ khắp nơi trên thế giới\", bổ nghĩa cho nguồn gốc của `foods`.\n- **Loại trừ:** **A. toward** (hướng về), **C. above** (ở phía trên), **D. plus** (cộng thêm) không kết hợp với `around the world` để chỉ xuất xứ của thực phẩm.\n- **Mẹo TOEIC:** Ghi nhớ cụm giới từ cố định rất hay xuất hiện trong TOEIC: **from around the world** / **from all over the world**.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2021_T03"
+        },
+        {
+          "local_num": 105,
+          "qid": "ETS21_T03_Q105",
+          "part": "Part 5",
+          "stem": "Mr. Johansson _____ accepted the job offer he received from Saco Bike Works.",
+          "options": {
+            "A": "quicken",
+            "B": "quickly",
+            "C": "quicker",
+            "D": "quickness"
+          },
+          "context_md": "",
+          "correct": "B",
+          "answer_text": "quickly",
+          "dang_cau": "Từ loại (Trạng từ - Part 5)",
+          "explanation_md": "- **Dịch nghĩa:** Ông Johansson đã nhanh chóng chấp nhận lời mời làm việc mà ông nhận được từ Saco Bike Works.\n- **Giải thích:** Chỗ trống đứng giữa chủ ngữ `Mr. Johansson` và ngoại động từ `accepted`, cần một trạng từ để bổ nghĩa cho hành động `accepted`, nên chọn **quickly** (nhanh chóng).\n- **Loại trừ:** **A. quicken** (động từ \"làm nhanh hơn\"), **C. quicker** (tính từ/trạng từ so sánh hơn - không dùng trong câu không có đối tượng so sánh), **D. quickness** (danh từ) đều sai chức năng ngữ pháp.\n- **Mẹo TOEIC:** Cấu trúc `Chủ ngữ + ___ + Động từ chính` là vị trí kinh điển của trạng từ đuôi `-ly`.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2021_T03"
+        },
+        {
+          "local_num": 106,
+          "qid": "ETS21_T03_Q106",
+          "part": "Part 5",
+          "stem": "To expand its global reach, Amity Spas will _____ open its franchise opportunities to international prospects.",
+          "options": {
+            "A": "soon",
+            "B": "almost",
+            "C": "recently",
+            "D": "already"
+          },
+          "context_md": "",
+          "correct": "A",
+          "answer_text": "soon",
+          "dang_cau": "Từ vựng (Trạng từ thời gian - Part 5)",
+          "explanation_md": "- **Dịch nghĩa:** Để mở rộng phạm vi toàn cầu, Amity Spas sẽ sớm mở các cơ hội nhượng quyền thương mại cho các khách hàng tiềm năng quốc tế.\n- **Giải thích:** Động từ chia ở thì tương lai `will ___ open`, nên cần trạng từ chỉ tương lai gần là **soon** (sớm, chẳng bao lâu nữa).\n- **Loại trừ:** **B. almost** (hầu như - thường đi với tính từ/số lượng/động từ hoàn thành, không hợp nghĩa với `will open`), **C. recently** (gần đây - dùng với quá khứ/hiện tại hoàn thành), **D. already** (đã rồi - không đi với `will` khẳng định để chỉ kế hoạch sắp mở).\n- **Mẹo TOEIC:** Luôn đối chiếu thì của động từ với trạng từ thời gian: `will + soon + V` (tương lai) >< `recently / already` (quá khứ/hoàn thành).",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2021_T03"
+        },
+        {
+          "local_num": 107,
+          "qid": "ETS21_T03_Q107",
+          "part": "Part 5",
+          "stem": "The second-generation XR1280 unit is _____ to its predecessor, except for its reduced weight.",
+          "options": {
+            "A": "equally",
+            "B": "equal",
+            "C": "equals",
+            "D": "to equal"
+          },
+          "context_md": "",
+          "correct": "B",
+          "answer_text": "equal",
+          "dang_cau": "Từ loại (Tính từ - Part 5)",
+          "explanation_md": "- **Dịch nghĩa:** Thiết bị XR1280 thế hệ thứ hai tương đương với phiên bản tiền nhiệm của nó, ngoại trừ trọng lượng đã được giảm bớt.\n- **Giải thích:** Sau động từ nối `is` cần một tính từ để miêu tả chủ ngữ, đồng thời kết hợp thành cụm `be equal to` (tương đương/bằng với), nên chọn **equal**.\n- **Loại trừ:** **A. equally** (trạng từ - cần tính từ sau `is` trước `to`), **C. equals** (động từ/danh từ số nhiều), **D. to equal** (to-V không hợp nghĩa với thiết bị ở đây).\n- **Mẹo TOEIC:** Nhớ cấu trúc `be + equal + to + danh từ` (tương đương với) và phân biệt với `be equally + tính từ` (cũng ... như nhau).",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2021_T03"
+        },
+        {
+          "local_num": 108,
+          "qid": "ETS21_T03_Q108",
+          "part": "Part 5",
+          "stem": "Zarmeni Mining has been evaluating the benefits of building a mine at the _____ site.",
+          "options": {
+            "A": "proposed",
+            "B": "structured",
+            "C": "unlimited",
+            "D": "educated"
+          },
+          "context_md": "",
+          "correct": "A",
+          "answer_text": "proposed",
+          "dang_cau": "Từ vựng (Tính từ/Phân từ - Part 5)",
+          "explanation_md": "- **Dịch nghĩa:** Zarmeni Mining đang đánh giá lợi ích của việc xây dựng một khu mỏ tại địa điểm được đề xuất.\n- **Giải thích:** Trước danh từ `site` (địa điểm) trong ngữ cảnh cân nhắc dự án (`evaluating the benefits of building...`), tính từ/quá khứ phân từ **proposed** (được đề xuất) là phù hợp nhất về nghĩa.\n- **Loại trừ:** **B. structured** (có cấu trúc), **C. unlimited** (không giới hạn), **D. educated** (có học thức) đều không đi hợp lý với `site` trong ngữ cảnh chọn địa điểm xây mỏ.\n- **Mẹo TOEIC:** Cụm `the proposed + danh từ` (`proposed site`, `proposed budget`, `proposed schedule`) là collocation quen thuộc khi nói về dự án đang xem xét.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2021_T03"
+        },
+        {
+          "local_num": 109,
+          "qid": "ETS21_T03_Q109",
+          "part": "Part 5",
+          "stem": "Vice President Ramos will not make decisions until _____ more feedback has been gathered.",
+          "options": {
+            "A": "whether",
+            "B": "what",
+            "C": "over",
+            "D": "any"
+          },
+          "context_md": "",
+          "correct": "D",
+          "answer_text": "any",
+          "dang_cau": "Lượng từ (Part 5)",
+          "explanation_md": "- **Dịch nghĩa:** Phó chủ tịch Ramos sẽ không đưa ra quyết định cho đến khi có thêm bất kỳ phản hồi nào được thu thập.\n- **Giải thích:** Cụm `any more + danh từ không đếm được` (`any more feedback`) dùng tự nhiên trong ngữ cảnh phủ định (`will not make decisions until...`) với nghĩa \"thêm chút phản hồi nào nữa\".\n- **Loại trừ:** **A. whether** (liệu rằng - liên từ, cần mệnh đề riêng và không dùng sau `until` kiểu này), **B. what** (cái gì - sai cấu trúc), **C. over** (giới từ - không đứng trước `more feedback` làm chủ ngữ).\n- **Mẹo TOEIC:** Khi gặp `___ more + danh từ` trong câu có yếu tố phủ định (`not`, `never`, `without`, `until`), hãy nhớ cụm **any more + danh từ**.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2021_T03"
+        },
+        {
+          "local_num": 110,
+          "qid": "ETS21_T03_Q110",
+          "part": "Part 5",
+          "stem": "If you have ordered more than two items, be aware they may arrive in separate _____.",
+          "options": {
+            "A": "payments",
+            "B": "sequences",
+            "C": "packages",
+            "D": "receipts"
+          },
+          "context_md": "",
+          "correct": "C",
+          "answer_text": "packages",
+          "dang_cau": "Từ vựng (Danh từ - Part 5)",
+          "explanation_md": "- **Dịch nghĩa:** Nếu bạn đã đặt nhiều hơn hai mặt hàng, hãy lưu ý rằng chúng có thể được giao đến trong các kiện hàng riêng biệt.\n- **Giải thích:** Động từ `arrive in` (được giao đến trong...) với chủ ngữ là các món hàng đã đặt (`more than two items`) đòi hỏi danh từ chỉ bao bì/kiện hàng là **packages** (kiện hàng, gói hàng).\n- **Loại trừ:** **A. payments** (khoản thanh toán), **B. sequences** (trình tự), **D. receipts** (biên lai) không hợp nghĩa với động từ `arrive` của đơn hàng.\n- **Mẹo TOEIC:** Với ngữ cảnh mua sắm/giao nhận (`order items`, `arrive in...`), các từ khóa hay đi kèm là `separate packages`, `shipments`, `deliveries`.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2021_T03"
+        },
+        {
+          "local_num": 111,
+          "qid": "ETS21_T03_Q111",
+          "part": "Part 5",
+          "stem": "Candidates for the open position must have good interpersonal skills and _____ working with clients.",
+          "options": {
+            "A": "experience",
+            "B": "experienced",
+            "C": "experiencing",
+            "D": "to experience"
+          },
+          "context_md": "",
+          "correct": "A",
+          "answer_text": "experience",
+          "dang_cau": "Từ loại (Danh từ)",
+          "explanation_md": "- **Dịch nghĩa:** Các ứng viên cho vị trí đang tuyển phải có kỹ năng giao tiếp tốt và kinh nghiệm làm việc với khách hàng.\n- **Giải thích:** Liên từ `and` nối hai thành phần song song làm tân ngữ cho động từ `have`: cụm danh từ `good interpersonal skills` và danh từ không đếm được `experience` (đi với `working with clients`). Đáp án đúng là **(A) experience**.\n- **Loại trừ:** (B) `experienced` (tính từ / động từ quá khứ); (C) `experiencing` (V-ing); (D) `to experience` (to-V) đều không song song về cấu trúc danh từ sau `have ... and`.\n- **Mẹo TOEIC:** Cấu trúc `have experience (in) + V-ing / working with...` (có kinh nghiệm làm gì) xuất hiện rất thường xuyên trong Part 5; `experience` mang nghĩa \"kinh nghiệm\" là danh từ không đếm được.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2021_T03"
+        },
+        {
+          "local_num": 112,
+          "qid": "ETS21_T03_Q112",
+          "part": "Part 5",
+          "stem": "Chong Kim was _____ recommended for the position of merchandise manager for Corbin Furniture Mart.",
+          "options": {
+            "A": "thickly",
+            "B": "currently",
+            "C": "securely",
+            "D": "highly"
+          },
+          "context_md": "",
+          "correct": "D",
+          "answer_text": "highly",
+          "dang_cau": "Từ vựng (Trạng từ)",
+          "explanation_md": "- **Dịch nghĩa:** Chong Kim đã được tiến cử rất nhiệt tình cho vị trí quản lý hàng hóa của Corbin Furniture Mart.\n- **Giải thích:** Trước động từ `recommended` cần một trạng từ tạo thành cụm từ cố định `highly recommended` (được đánh giá cao / tiến cử mạnh mẽ). Đáp án đúng là **(D) highly**.\n- **Loại trừ:** (A) `thickly` (dày đặc); (B) `currently` (hiện tại - sai về thì quá khứ `was` và ngữ nghĩa); (C) `securely` (một cách an toàn, chắc chắn) không kết hợp tự nhiên với `recommended`.\n- **Mẹo TOEIC:** Ghi nhớ collocation kinh điển: `highly recommend` (đánh giá cao/giới thiệu nhiệt tình) và `strongly recommend`.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2021_T03"
+        },
+        {
+          "local_num": 113,
+          "qid": "ETS21_T03_Q113",
+          "part": "Part 5",
+          "stem": "Once the returned item is received, a refund will appear on your credit-card statement _____ five business days.",
+          "options": {
+            "A": "within",
+            "B": "during",
+            "C": "since",
+            "D": "when"
+          },
+          "context_md": "",
+          "correct": "A",
+          "answer_text": "within",
+          "dang_cau": "Giới từ chỉ thời gian",
+          "explanation_md": "- **Dịch nghĩa:** Ngay khi món hàng trả lại được nhận, khoản tiền hoàn lại sẽ hiển thị trên sao kê thẻ tín dụng của bạn trong vòng năm ngày làm việc.\n- **Giải thích:** Trước cụm khoảng thời gian `five business days` nhằm chỉ giới hạn thời gian xảy ra một sự việc, ta dùng giới từ `within` (trong vòng). Đáp án đúng là **(A) within**.\n- **Loại trừ:** (B) `during` (trong suốt một sự kiện/giai đoạn xác định, thường không đi với số lượng thời gian như `five business days` để chỉ hạn chót); (C) `since` (kể từ mốc thời gian, thường dùng với thì hoàn thành); (D) `when` (liên từ, cần mệnh đề phía sau).\n- **Mẹo TOEIC:** `within + [số lượng] + days/weeks/months` là mẫu câu chỉ thời hạn rất phổ biến trong thông báo hoàn tiền và giao hàng.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2021_T03"
+        },
+        {
+          "local_num": 114,
+          "qid": "ETS21_T03_Q114",
+          "part": "Part 5",
+          "stem": "The printer on the second floor will be out of _____ until the technician arrives on Friday.",
+          "options": {
+            "A": "purpose",
+            "B": "variety",
+            "C": "service",
+            "D": "repair"
+          },
+          "context_md": "",
+          "correct": "C",
+          "answer_text": "service",
+          "dang_cau": "Từ vựng (Danh từ) / Cụm cố định",
+          "explanation_md": "- **Dịch nghĩa:** Máy in ở tầng hai sẽ tạm ngừng hoạt động cho đến khi kỹ thuật viên đến vào thứ Sáu.\n- **Giải thích:** Cụm thành ngữ cố định `out of service` mang nghĩa \"hỏng hóc, ngừng phục vụ/hoạt động\". Đáp án đúng là **(C) service**.\n- **Loại trừ:** (A) `purpose` (mục đích, không đi với `out of`); (B) `variety` (sự đa dạng); (D) `repair` (sửa chữa; không dùng `out of repair` để nói máy đang hỏng, thường dùng `under repair`).\n- **Mẹo TOEIC:** Phân biệt các cụm với `out of`: `out of service / order` (hỏng, ngừng hoạt động), `out of stock` (hết hàng), `out of date` (hết hạn).",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2021_T03"
+        },
+        {
+          "local_num": 115,
+          "qid": "ETS21_T03_Q115",
+          "part": "Part 5",
+          "stem": "Sales of our computer software were good last quarter, but sales for our mobile applications have been even _____.",
+          "options": {
+            "A": "strong",
+            "B": "stronger",
+            "C": "strongly",
+            "D": "strongest"
+          },
+          "context_md": "",
+          "correct": "B",
+          "answer_text": "stronger",
+          "dang_cau": "Cấp so sánh (So sánh hơn)",
+          "explanation_md": "- **Dịch nghĩa:** Doanh số phần mềm máy tính của chúng ta khá tốt vào quý trước, nhưng doanh số cho các ứng dụng di động thậm chí còn cao hơn.\n- **Giải thích:** Phía trước chỗ trống có trạng từ nhấn mạnh `even` (thậm chí còn...) đi sau động từ nối `have been`, dấu hiệu đặc trưng của tính từ ở dạng so sánh hơn để đối chiếu với `were good last quarter`. Đáp án đúng là **(B) stronger**.\n- **Loại trừ:** (A) `strong` (tính từ dạng gốc, không hợp với `even` mang nghĩa so sánh); (C) `strongly` (trạng từ, không đi sau `be`); (D) `strongest` (so sánh nhất, thiếu `the` và không hợp ngữ cảnh so sánh hai đối tượng).\n- **Mẹo TOEIC:** Các trạng từ nhấn mạnh so sánh hơn hay gặp trong Part 5: `even / much / far / significantly + Adj-er / more Adj`.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2021_T03"
+        },
+        {
+          "local_num": 116,
+          "qid": "ETS21_T03_Q116",
+          "part": "Part 5",
+          "stem": "Upon request, the guests at Olane Hotel will be provided vouchers _____ free parking.",
+          "options": {
+            "A": "on",
+            "B": "to",
+            "C": "with",
+            "D": "for"
+          },
+          "context_md": "",
+          "correct": "D",
+          "answer_text": "for",
+          "dang_cau": "Giới từ",
+          "explanation_md": "- **Dịch nghĩa:** Khi có yêu cầu, khách lưu trú tại Khách sạn Olane sẽ được cung cấp phiếu đỗ xe miễn phí.\n- **Giải thích:** Danh từ `vouchers` (phiếu ưu đãi/phiếu đổi dịch vụ) đi với giới từ `for` để chỉ mục đích hoặc dịch vụ được hưởng (`vouchers for free parking`). Đáp án đúng là **(D) for**.\n- **Loại trừ:** (A) `on`, (B) `to`, (C) `with` không đi với `vouchers` để diễn đạt \"phiếu cho dịch vụ gì\" (chú ý cấu trúc ở đây là `provide sb sth`, không phải `provide sb with sth` vì `vouchers` đứng trước chỗ trống).\n- **Mẹo TOEIC:** Cẩn thận bẫy `provide ... with`: khi đã có danh từ làm tân ngữ trực tiếp ngay sau `be provided` (`be provided vouchers`), chỗ trống kế tiếp đi với `vouchers` nên chọn `for`, không chọn `with`.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2021_T03"
+        },
+        {
+          "local_num": 117,
+          "qid": "ETS21_T03_Q117",
+          "part": "Part 5",
+          "stem": "Please review the projected sales figures in the spreadsheets that _____ to the e-mail.",
+          "options": {
+            "A": "is attaching",
+            "B": "had attached",
+            "C": "attachment",
+            "D": "are attached"
+          },
+          "context_md": "",
+          "correct": "D",
+          "answer_text": "are attached",
+          "dang_cau": "Thì & Bị động / Hòa hợp chủ vị",
+          "explanation_md": "- **Dịch nghĩa:** Vui lòng xem xét số liệu doanh số dự kiến trong các bảng tính được đính kèm trong e-mail.\n- **Giải thích:** Đại từ quan hệ `that` thay cho danh từ số nhiều `the spreadsheets`. Vì \"bảng tính được đính kèm\" mang nghĩa bị động và chỉ trạng thái hiện tại, cần động từ chia số nhiều ở thể bị động là `are attached`. Đáp án đúng là **(D) are attached**.\n- **Loại trừ:** (A) `is attaching` (chia số ít và mang nghĩa chủ động); (B) `had attached` (quá khứ hoàn thành chủ động, sai nghĩa và thì); (C) `attachment` (danh từ, thiếu động từ trong mệnh đề quan hệ).\n- **Mẹo TOEIC:** Sau đại từ quan hệ `that / which`, luôn tìm ngược về danh từ đứng trước để xác định số ít/nhiều và chủ động/bị động (`be attached to`).",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2021_T03"
+        },
+        {
+          "local_num": 118,
+          "qid": "ETS21_T03_Q118",
+          "part": "Part 5",
+          "stem": "During tourist season, selling handmade crafts is a _____ source of income for local residents.",
+          "options": {
+            "A": "contented",
+            "B": "dependable",
+            "C": "flavorful",
+            "D": "patient"
+          },
+          "context_md": "",
+          "correct": "B",
+          "answer_text": "dependable",
+          "dang_cau": "Từ vựng - Tính từ",
+          "explanation_md": "- **Dịch nghĩa:** Trong mùa du lịch, việc bán thủ công mỹ nghệ là một nguồn thu nhập đáng tin cậy cho cư dân địa phương.\n- **Giải thích:** Cần một tính từ đứng trước danh từ \"source of income\" để bổ nghĩa. \"dependable\" (đáng tin cậy) phù hợp nhất về mặt ngữ nghĩa.\n- **Loại trừ:** Các từ còn lại không phù hợp ngữ cảnh diễn tả nguồn thu nhập ổn định/đáng tin cậy.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2021_T03"
+        },
+        {
+          "local_num": 119,
+          "qid": "ETS21_T03_Q119",
+          "part": "Part 5",
+          "stem": "Everyone at the annual Tirnaco exposition seemed _____ by the new products on display.",
+          "options": {
+            "A": "excite",
+            "B": "excitement",
+            "C": "excited",
+            "D": "excitedly"
+          },
+          "context_md": "",
+          "correct": "C",
+          "answer_text": "excited",
+          "dang_cau": "Từ loại (Tính từ phân từ)",
+          "explanation_md": "- **Dịch nghĩa:** Mọi người tại triển lãm thường niên Tirnaco dường như đều hào hứng trước các sản phẩm mới được trưng bày.\n- **Giải thích:** Sau động từ nối `seemed` cần một tính từ mô tả cảm xúc của con người (`Everyone`), lại có giới từ `by` theo sau nên dùng tính từ dạng V-ed là `excited` (hào hứng). Đáp án đúng là **(C) excited**.\n- **Loại trừ:** (A) `excite` (động từ nguyên mẫu); (B) `excitement` (danh từ); (D) `excitedly` (trạng từ, không đứng sau động từ nối `seem` để mô tả chủ ngữ).\n- **Mẹo TOEIC:** Sau các động từ nối (`be, seem, appear, look, feel, become`) luôn ưu tiên tính từ; dùng đuôi `-ed` khi chỉ cảm xúc của người.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2021_T03"
+        },
+        {
+          "local_num": 120,
+          "qid": "ETS21_T03_Q120",
+          "part": "Part 5",
+          "stem": "This Saturday, Ritesense customers will have the opportunity to sample a _____ of Health Bar products.",
+          "options": {
+            "A": "nutrition",
+            "B": "selection",
+            "C": "placement",
+            "D": "management"
+          },
+          "context_md": "",
+          "correct": "B",
+          "answer_text": "selection",
+          "dang_cau": "Từ vựng (Danh từ)",
+          "explanation_md": "- **Dịch nghĩa:** Thứ Bảy tuần này, khách hàng của Ritesense sẽ có cơ hội dùng thử một loạt sản phẩm thuộc dòng Health Bar.\n- **Giải thích:** Cụm `a selection of + N số nhiều` mang nghĩa \"một bộ sưu tập / một loạt các mặt hàng được tuyển chọn\", rất hợp với hành động `sample` (dùng thử). Đáp án đúng là **(B) selection**.\n- **Loại trừ:** (A) `nutrition` (dinh dưỡng, không đi với cấu trúc `a ... of products`); (C) `placement` (sự sắp đặt/vị trí); (D) `management` (sự quản lý) đều không hợp nghĩa.\n- **Mẹo TOEIC:** Học thuộc bộ cụm từ chỉ số lượng/chủng loại hay gặp: `a selection of`, `a variety of`, `a range of + danh từ số nhiều`.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2021_T03"
+        },
+        {
+          "local_num": 121,
+          "qid": "ETS21_T03_Q121",
+          "part": "Part 5",
+          "stem": "Ms. Wong has expressed _____ in leading the city's planned beautification project.",
+          "options": {
+            "A": "interest",
+            "B": "interests",
+            "C": "interesting",
+            "D": "interestingly"
+          },
+          "context_md": "",
+          "correct": "A",
+          "answer_text": "interest",
+          "dang_cau": "Từ loại (Danh từ)",
+          "explanation_md": "- **Dịch nghĩa:** Bà Wong đã bày tỏ sự quan tâm đến việc dẫn dắt dự án chỉnh trang đô thị theo kế hoạch của thành phố.\n- **Giải thích:** Sau ngoại động từ `expressed` cần một danh từ làm tân ngữ. Danh từ không đếm được `interest` kết hợp trong cụm `express interest in + V-ing` (bày tỏ sự quan tâm tới việc gì). Đáp án đúng là **(A) interest**.\n- **Loại trừ:** (B) `interests` (danh từ số nhiều mang nghĩa \"lợi ích\" hoặc \"sở thích cá nhân\", không dùng trong cụm `express interest in`); (C) `interesting` (tính từ); (D) `interestingly` (trạng từ).\n- **Mẹo TOEIC:** Ghi nhớ cụm cố định `express/show interest in + N/V-ing` (bày tỏ sự quan tâm đến...) — `interest` luôn ở dạng số ít không đếm được.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2021_T03"
+        },
+        {
+          "local_num": 122,
+          "qid": "ETS21_T03_Q122",
+          "part": "Part 5",
+          "stem": "Mr. Choo was chosen to head the committee for consumer protection from a _____ pool of candidates.",
+          "options": {
+            "A": "sizable",
+            "B": "practiced",
+            "C": "consecutive",
+            "D": "missing"
+          },
+          "context_md": "",
+          "correct": "A",
+          "answer_text": "sizable",
+          "dang_cau": "Từ vựng (Tính từ)",
+          "explanation_md": "- **Dịch nghĩa:** Ông Choo đã được chọn làm trưởng ủy ban bảo vệ người tiêu dùng từ một nhóm ứng viên đông đảo.\n- **Giải thích:** Trước danh từ `pool of candidates` (nhóm/nguồn ứng viên), tính từ phù hợp nhất về nghĩa để chỉ quy mô lớn là `sizable` (khá lớn, đông đảo). Đáp án đúng là **(A) sizable**.\n- **Loại trừ:** (B) `practiced` (thành thạo, lão luyện); (C) `consecutive` (liên tiếp); (D) `missing` (bị mất, thiếu) đều không hợp nghĩa khi đi với `pool of candidates`.\n- **Mẹo TOEIC:** Cụm `a sizable/large pool of candidates/applicants` (nguồn ứng viên dồi dào) là collocation quen thuộc trong chủ đề tuyển dụng.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2021_T03"
+        },
+        {
+          "local_num": 123,
+          "qid": "ETS21_T03_Q123",
+          "part": "Part 5",
+          "stem": "Please save spreadsheets periodically when updating them to prevent data from _____.",
+          "options": {
+            "A": "is lost",
+            "B": "lost",
+            "C": "being lost",
+            "D": "losing"
+          },
+          "context_md": "",
+          "correct": "C",
+          "answer_text": "being lost",
+          "dang_cau": "Danh động từ bị động",
+          "explanation_md": "- **Dịch nghĩa:** Vui lòng lưu bảng tính định kỳ khi cập nhật để ngăn dữ liệu bị mất.\n- **Giải thích:** Sau giới từ `from` trong cấu trúc `prevent + O + from + V-ing`, cần dùng danh động từ. Vì chủ thể `data` (dữ liệu) chịu tác động \"bị làm mất\" (bị động), ta dùng dạng `being + V3/ed`. Đáp án đúng là **(C) being lost**.\n- **Loại trừ:** (A) `is lost` (động từ chia thì, không đứng sau giới từ `from`); (B) `lost` (quá khứ/phân từ đơn, thiếu `being` sau giới từ); (D) `losing` (dạng chủ động, sai nghĩa vì dữ liệu không tự đánh mất cái gì).\n- **Mẹo TOEIC:** Khi chỗ trống đứng sau giới từ (`from`, `by`, `of`, `without`) và cần nghĩa bị động, hãy chọn ngay cấu trúc `being + V3/ed`.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2021_T03"
+        },
+        {
+          "local_num": 124,
+          "qid": "ETS21_T03_Q124",
+          "part": "Part 5",
+          "stem": "_____ Gyooh Company's marketing push, new orders for cash registers decreased slightly in the third quarter.",
+          "options": {
+            "A": "As",
+            "B": "If",
+            "C": "However",
+            "D": "Despite"
+          },
+          "context_md": "",
+          "correct": "D",
+          "answer_text": "Despite",
+          "dang_cau": "Giới từ / Liên từ nhượng bộ",
+          "explanation_md": "- **Dịch nghĩa:** Mặc dù có đợt đẩy mạnh tiếp thị của Công ty Gyooh, các đơn đặt hàng máy tính tiền mới vẫn giảm nhẹ trong quý ba.\n- **Giải thích:** Phía sau chỗ trống là một cụm danh từ (`Gyooh Company's marketing push`), không phải mệnh đề, và hai vế mang nghĩa tương phản (đẩy mạnh tiếp thị nhưng đơn hàng vẫn giảm) nên cần giới từ `Despite` (mặc dù). Đáp án đúng là **(D) Despite**.\n- **Loại trừ:** (A) `As` và (B) `If` là liên từ nên phải đi với mệnh đề (S + V); (C) `However` là trạng từ liên kết, không đứng trước cụm danh từ để nối trực tiếp với mệnh đề chính.\n- **Mẹo TOEIC:** Phân biệt nhanh: `Although / Even though + mệnh đề` vs. `Despite / In spite of + cụm danh từ / V-ing`.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2021_T03"
+        },
+        {
+          "local_num": 125,
+          "qid": "ETS21_T03_Q125",
+          "part": "Part 5",
+          "stem": "All members of the sales team must attend next Thursday's meeting so that _____ can see the sales forecast presentation.",
+          "options": {
+            "A": "one",
+            "B": "someone",
+            "C": "everyone",
+            "D": "either one"
+          },
+          "context_md": "",
+          "correct": "C",
+          "answer_text": "everyone",
+          "dang_cau": "Đại từ bất định",
+          "explanation_md": "- **Dịch nghĩa:** Tất cả thành viên của đội ngũ bán hàng phải tham dự cuộc họp thứ Năm tới để mọi người đều có thể xem bài thuyết trình dự báo doanh số.\n- **Giải thích:** Dựa vào chủ ngữ ở mệnh đề trước là `All members of the sales team` (tất cả thành viên), đại từ bất định phù hợp để chỉ toàn bộ nhóm người là `everyone` (mọi người). Đáp án đúng là **(C) everyone**.\n- **Loại trừ:** (A) `one` (một người nói chung, không khớp ngữ cảnh toàn bộ nhóm); (B) `someone` (ai đó, không hợp với yêu cầu \"tất cả phải tham dự\"); (D) `either one` (một trong hai, không hợp khi nói về cả đội ngũ).\n- **Mẹo TOEIC:** Khi mệnh đề trước nhấn mạnh toàn bộ tập thể (`all members`, `every employee`), mệnh đề mục đích `so that` phía sau thường đi với `everyone` hoặc `they`.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2021_T03"
+        },
+        {
+          "local_num": 126,
+          "qid": "ETS21_T03_Q126",
+          "part": "Part 5",
+          "stem": "The updated medical-records system will _____ that patients and doctors can easily access accurate information.",
+          "options": {
+            "A": "ensure",
+            "B": "allow",
+            "C": "accept",
+            "D": "provide"
+          },
+          "context_md": "",
+          "correct": "A",
+          "answer_text": "ensure",
+          "dang_cau": "Từ vựng - Động từ",
+          "explanation_md": "- **Dịch nghĩa:** Hệ thống hồ sơ y tế được cập nhật sẽ đảm bảo rằng bệnh nhân và bác sĩ có thể dễ dàng truy cập thông tin chính xác.\n- **Giải thích:** Cần một động từ nguyên mẫu (đi sau \"will\") thể hiện chức năng của hệ thống. \"ensure\" (đảm bảo) là sự lựa chọn chính xác về ngữ nghĩa.\n- **Loại trừ:** \"allow\" (cho phép) cần tân ngữ + to V; \"accept\" (chấp nhận) và \"provide\" (cung cấp) không hợp ngữ cảnh trực tiếp với mệnh đề phía sau.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2021_T03"
+        },
+        {
+          "local_num": 127,
+          "qid": "ETS21_T03_Q127",
+          "part": "Part 5",
+          "stem": "Up until last year, we marketed our services _____ through our online partner, Yoder Tech.",
+          "options": {
+            "A": "exclusive",
+            "B": "exclusivity",
+            "C": "exclusiveness",
+            "D": "exclusively"
+          },
+          "context_md": "",
+          "correct": "D",
+          "answer_text": "exclusively",
+          "dang_cau": "Từ vựng - Trạng từ",
+          "explanation_md": "- **Dịch nghĩa:** Cho đến năm ngoái, chúng tôi chỉ tiếp thị các dịch vụ của mình thông qua đối tác trực tuyến, Yoder Tech.\n- **Giải thích:** Cần một trạng từ bổ nghĩa cho động từ \"marketed\". \"exclusively\" (độc quyền, chỉ) là từ thích hợp nhất.\n- **Loại trừ:** \"exclusive\" và \"exclusiveness\" là tính từ/danh từ; \"exclusivity\" là danh từ, không phù hợp vị trí bổ nghĩa cho động từ.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2021_T03"
+        },
+        {
+          "local_num": 128,
+          "qid": "ETS21_T03_Q128",
+          "part": "Part 5",
+          "stem": "President Grimaud would like to thank the marketing department for _____ the mislabeling issue to her attention.",
+          "options": {
+            "A": "showing",
+            "B": "telling",
+            "C": "bringing",
+            "D": "making"
+          },
+          "context_md": "",
+          "correct": "C",
+          "answer_text": "bringing",
+          "dang_cau": "Từ vựng - Động từ",
+          "explanation_md": "- **Dịch nghĩa:** Chủ tịch Grimaud muốn cảm ơn bộ phận tiếp thị vì đã đưa vấn đề dán nhãn sai vào sự chú ý của bà.\n- **Giải thích:** Cần một động từ dạng V-ing đứng sau giới từ \"for\". Cụm từ \"bring something to [someone's] attention\" có nghĩa là làm cho ai chú ý đến điều gì. Do đó, \"bringing\" là đáp án đúng.\n- **Loại trừ:** \"showing\", \"telling\", \"making\" không kết hợp thành cụm cố định phù hợp trong ngữ cảnh này.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2021_T03"
+        },
+        {
+          "local_num": 129,
+          "qid": "ETS21_T03_Q129",
+          "part": "Part 5",
+          "stem": "Please be patient as the IT department works _____ service to your business application.",
+          "options": {
+            "A": "to restore",
+            "B": "restoration",
+            "C": "restored",
+            "D": "had restored"
+          },
+          "context_md": "",
+          "correct": "A",
+          "answer_text": "to restore",
+          "dang_cau": "Động từ nguyên mẫu chỉ mục đích (To-V)",
+          "explanation_md": "- **Dịch nghĩa:** Vui lòng kiên nhẫn trong khi bộ phận CNTT đang làm việc để khôi phục dịch vụ cho ứng dụng doanh nghiệp của bạn.\n- **Giải thích:** Sau động từ `works` (đang làm việc/nỗ lực) cần động từ nguyên mẫu có `to` (`to restore`) để diễn tả mục đích \"làm việc để khôi phục\". Đáp án đúng là **(A) to restore**.\n- **Loại trừ:** (B) `restoration` (danh từ, `work` là nội động từ nên không nhận danh từ làm tân ngữ trực tiếp); (C) `restored` và (D) `had restored` (động từ chia thì, tạo lỗi hai động từ chính trong cùng mệnh đề).\n- **Mẹo TOEIC:** Với nội động từ `work` / `strive` / `attempt`, phần đi sau để nêu mục tiêu công việc luôn là `to + V nguyên mẫu`.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2021_T03"
+        },
+        {
+          "local_num": 130,
+          "qid": "ETS21_T03_Q130",
+          "part": "Part 5",
+          "stem": "Markley Corporation's earnings have risen steadily despite significant fluctuations _____ the stock market.",
+          "options": {
+            "A": "about",
+            "B": "in",
+            "C": "through",
+            "D": "onto"
+          },
+          "context_md": "",
+          "correct": "B",
+          "answer_text": "in",
+          "dang_cau": "Giới từ",
+          "explanation_md": "- **Dịch nghĩa:** Lợi nhuận của Tập đoàn Markley đã tăng trưởng đều đặn bất chấp những biến động đáng kể trên thị trường chứng khoán.\n- **Giải thích:** Danh từ `fluctuations` (những biến động) đi với giới từ `in` để chỉ phạm vi/lĩnh vực xảy ra biến động (`fluctuations in the stock market`). Đáp án đúng là **(B) in**.\n- **Loại trừ:** (A) `about` (về), (C) `through` (xuyên qua), (D) `onto` (lên trên) đều không kết hợp đúng với `the stock market` (luôn dùng `in the market`).\n- **Mẹo TOEIC:** Ghi nhớ cụm giới từ cố định với `market`: `in the stock market` / `in the job market` (trên thị trường chứng khoán / việc làm), không dùng `on` hay `onto` trong văn phong trang trọng dạng này.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2021_T03"
+        }
+      ]
+    },
+    {
+      "title": "Part 6 — Text Completion (Hoàn thành đoạn văn) (Câu 131–146)",
+      "part_hint": "Part 6",
+      "questions": [
+        {
+          "local_num": 131,
+          "qid": "ETS21_T03_Q131",
+          "part": "Part 6",
+          "stem": "Chọn đáp án thích hợp điền vào chỗ trống [131].",
+          "options": {
+            "A": "will be confirmed",
+            "B": "confirms",
+            "C": "is a confirmation",
+            "D": "confirm"
+          },
+          "context_md": "### Questions 131-134 refer to the following notice.\n\n> This notice — [131] — your reservation for two double rooms, with check-in on Sunday, March 5, and checkout on Thursday, March 9. I see here that you have a special request for one extra set of blankets and two extra pillows in each room; please note — [132] — the items will be placed in each room, on top of the dresser. There will be no extra charge for this request.\n>\n> — [133] —, check-in time is at 3:00 P.M., and checkout is at noon. Some people wish to check in at an earlier time or check out at a later time. — [134] —. This will help us ensure that we can accommodate your scheduling needs. We look forward to having you stay with us.",
+          "correct": "B",
+          "answer_text": "confirms",
+          "dang_cau": "Thì & Hòa hợp chủ-vị (Part 6)",
+          "explanation_md": "- **Dịch nghĩa:** Thông báo này xác nhận việc đặt hai phòng đôi của bạn, nhận phòng vào Chủ nhật ngày 5 tháng 3 và trả phòng vào Thứ năm ngày 9 tháng 3.\n- **Giải thích:** Chủ ngữ **This notice** là danh từ số ít và diễn đạt sự thật ở hiện tại của văn bản thông báo, nên cần động từ chia thì hiện tại đơn dạng chủ động ở ngôi thứ ba số ít là **confirms**.\n- **Loại trừ:** **A. will be confirmed** sai vì dùng bị động; **C. is a confirmation** thiếu giới từ *of* trước *your reservation*; **D. confirm** là động từ nguyên thể/số nhiều, không hòa hợp với chủ ngữ số ít.\n- **Mẹo TOEIC:** Với các văn bản thông báo/xác nhận, các động từ như *This notice/letter/e-mail confirms...* thường chia hiện tại đơn chủ động ở ngôi số ít.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2021_T03"
+        },
+        {
+          "local_num": 132,
+          "qid": "ETS21_T03_Q132",
+          "part": "Part 6",
+          "stem": "Chọn đáp án thích hợp điền vào chỗ trống [132].",
+          "options": {
+            "A": "which",
+            "B": "what",
+            "C": "these",
+            "D": "that"
+          },
+          "context_md": "### Questions 131-134 refer to the following notice.\n\n> This notice — [131] — your reservation for two double rooms, with check-in on Sunday, March 5, and checkout on Thursday, March 9. I see here that you have a special request for one extra set of blankets and two extra pillows in each room; please note — [132] — the items will be placed in each room, on top of the dresser. There will be no extra charge for this request.\n>\n> — [133] —, check-in time is at 3:00 P.M., and checkout is at noon. Some people wish to check in at an earlier time or check out at a later time. — [134] —. This will help us ensure that we can accommodate your scheduling needs. We look forward to having you stay with us.",
+          "correct": "D",
+          "answer_text": "that",
+          "dang_cau": "Liên từ / Mệnh đề danh ngữ (Part 6)",
+          "explanation_md": "- **Dịch nghĩa:** Tôi thấy ở đây bạn có yêu cầu đặc biệt về một bộ chăn thêm và hai chiếc gối thêm ở mỗi phòng; xin lưu ý rằng các vật dụng này sẽ được đặt sẵn trong mỗi phòng, trên nóc tủ quần áo.\n- **Giải thích:** Sau động từ **note** cần một liên từ mở đầu mệnh đề danh ngữ đầy đủ chủ-vị (*the items will be placed...*), nên chọn **that** (*note that + S + V*: lưu ý rằng).\n- **Loại trừ:** **A. which** và **B. what** dùng cho mệnh đề quan hệ hoặc mệnh đề danh ngữ thiếu thành phần, không đi với mệnh đề đã đủ chủ-tân ngữ; **C. these** là đại từ/tính từ chỉ định, không nối được hai mệnh đề độc lập sau dấu chấm phẩy.\n- **Mẹo TOEIC:** Cấu trúc *please note that + S + V* xuất hiện rất thường xuyên trong thư/thông báo Part 6 và Part 7.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2021_T03"
+        },
+        {
+          "local_num": 133,
+          "qid": "ETS21_T03_Q133",
+          "part": "Part 6",
+          "stem": "Chọn đáp án thích hợp điền vào chỗ trống [133].",
+          "options": {
+            "A": "Apparently",
+            "B": "As a reminder",
+            "C": "In an emergency",
+            "D": "However"
+          },
+          "context_md": "### Questions 131-134 refer to the following notice.\n\n> This notice — [131] — your reservation for two double rooms, with check-in on Sunday, March 5, and checkout on Thursday, March 9. I see here that you have a special request for one extra set of blankets and two extra pillows in each room; please note — [132] — the items will be placed in each room, on top of the dresser. There will be no extra charge for this request.\n>\n> — [133] —, check-in time is at 3:00 P.M., and checkout is at noon. Some people wish to check in at an earlier time or check out at a later time. — [134] —. This will help us ensure that we can accommodate your scheduling needs. We look forward to having you stay with us.",
+          "correct": "B",
+          "answer_text": "As a reminder",
+          "dang_cau": "Từ nối / Cụm trạng ngữ (Part 6)",
+          "explanation_md": "- **Dịch nghĩa:** Xin nhắc lại là giờ nhận phòng là 3 giờ chiều và giờ trả phòng là 12 giờ trưa.\n- **Giải thích:** Đoạn thứ hai chuyển sang nhắc lại quy định chung về thời gian nhận/trả phòng của khách sạn, nên cụm **As a reminder** (Xin nhắc lại/Để lưu ý) là phù hợp nhất về mạch logic.\n- **Loại trừ:** **A. Apparently** (rõ ràng là) không hợp giọng điệu thông báo chính thức; **C. In an emergency** (trong trường hợp khẩn cấp) sai ngữ cảnh; **D. However** (tuy nhiên) không có ý tương phản với đoạn trước.\n- **Mẹo TOEIC:** Trong thông báo dịch vụ, **As a reminder** thường đứng đầu đoạn để nhắc khách về giờ giấc, hạn chót hoặc quy định quan trọng.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2021_T03"
+        },
+        {
+          "local_num": 134,
+          "qid": "ETS21_T03_Q134",
+          "part": "Part 6",
+          "stem": "Chọn đáp án thích hợp điền vào chỗ trống [134].",
+          "options": {
+            "A": "If these days suit you, please let us know so we can reserve a shuttle for you.",
+            "B": "For example, some people need a reservation with all meals included.",
+            "C": "If this is your case, please give us a call 24 hours in advance of your arrival.",
+            "D": "You can always request a wake-up call by contacting the receptionist."
+          },
+          "context_md": "### Questions 131-134 refer to the following notice.\n\n> This notice — [131] — your reservation for two double rooms, with check-in on Sunday, March 5, and checkout on Thursday, March 9. I see here that you have a special request for one extra set of blankets and two extra pillows in each room; please note — [132] — the items will be placed in each room, on top of the dresser. There will be no extra charge for this request.\n>\n> — [133] —, check-in time is at 3:00 P.M., and checkout is at noon. Some people wish to check in at an earlier time or check out at a later time. — [134] —. This will help us ensure that we can accommodate your scheduling needs. We look forward to having you stay with us.",
+          "correct": "C",
+          "answer_text": "If this is your case, please give us a call 24 hours in advance of your arrival.",
+          "dang_cau": "Điền câu (Part 6)",
+          "explanation_md": "- **Dịch nghĩa:** Nếu đây là trường hợp của bạn, vui lòng gọi cho chúng tôi trước khi đến 24 giờ.\n- **Giải thích:** Câu trước đề cập đến việc một số khách muốn nhận phòng sớm hoặc trả phòng muộn, và câu sau nói *This will help us ensure that we can accommodate your scheduling needs* (Điều này sẽ giúp chúng tôi đảm bảo đáp ứng nhu cầu lịch trình của bạn). **If this is your case...** nối trực tiếp với tình huống đó và giải thích hành động *This* ở câu sau.\n- **Loại trừ:** **A** nói về đặt xe đưa đón (*shuttle*), **B** nói về đặt phòng bao gồm các bữa ăn, **D** nói về dịch vụ gọi báo thức (*wake-up call*) — đều lạc khỏi chủ đề giờ nhận/trả phòng.\n- **Mẹo TOEIC:** Với câu điền cả câu Part 6, luôn kiểm tra đại từ thay thế ở câu liền sau (*This* trong *This will help...*) để tìm câu chứa hành động tương ứng.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2021_T03"
+        },
+        {
+          "local_num": 135,
+          "qid": "ETS21_T03_Q135",
+          "part": "Part 6",
+          "stem": "Chọn đáp án thích hợp điền vào chỗ trống [135].",
+          "options": {
+            "A": "performance",
+            "B": "merger",
+            "C": "relocation",
+            "D": "addition"
+          },
+          "context_md": "### Questions 135-138 refer to the following e-mail.\n\n> To: claimscenter@cheapsure.com\n> From: lgreenberg@cheapsure.com\n> Date: November 15\n> Re: Updates to Office Layout\n>\n> Dear Claims Specialists:\n>\n> On January 1, Cheapsure will begin offering homeowners insurance as well as automobile insurance. This exciting — [135] — will require a surge in hiring and adjustments to the layout of our office space. Tomorrow, I will hold a meeting at 2:00 P.M. in the main conference room to discuss the — [136] — changes. We have — [137] — flexibility with the floor plan and would like your input. — [138] —.\n>\n> Sincerely,\n> Lee Greenberg\n> Facilities Administrator",
+          "correct": "D",
+          "answer_text": "addition",
+          "dang_cau": "Từ vựng (Danh từ - Part 6)",
+          "explanation_md": "- **Dịch nghĩa:** Sự bổ sung đầy hào hứng này sẽ đòi hỏi một đợt tăng cường tuyển dụng và những điều chỉnh đối với bố cục không gian văn phòng của chúng ta.\n- **Giải thích:** Câu trước cho biết công ty sẽ bắt đầu cung cấp bảo hiểm nhà ở bên cạnh bảo hiểm ô tô (*as well as*), tức là mở rộng/bổ sung thêm dòng sản phẩm mới, nên **addition** (sự bổ sung) là chính xác nhất.\n- **Loại trừ:** **A. performance** (hiệu suất/màn trình diễn), **B. merger** (sự sáp nhập), **C. relocation** (sự di dời địa điểm) đều không khớp với việc thêm dịch vụ bảo hiểm mới.\n- **Mẹo TOEIC:** Chú ý cụm từ khóa liên kết như *as well as* ở câu trước để nhận diện ý *thêm vào / bổ sung* (*addition*).",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2021_T03"
+        },
+        {
+          "local_num": 136,
+          "qid": "ETS21_T03_Q136",
+          "part": "Part 6",
+          "stem": "Chọn đáp án thích hợp điền vào chỗ trống [136].",
+          "options": {
+            "A": "necessarily",
+            "B": "necessity",
+            "C": "necessary",
+            "D": "necessities"
+          },
+          "context_md": "### Questions 135-138 refer to the following e-mail.\n\n> To: claimscenter@cheapsure.com\n> From: lgreenberg@cheapsure.com\n> Date: November 15\n> Re: Updates to Office Layout\n>\n> Dear Claims Specialists:\n>\n> On January 1, Cheapsure will begin offering homeowners insurance as well as automobile insurance. This exciting — [135] — will require a surge in hiring and adjustments to the layout of our office space. Tomorrow, I will hold a meeting at 2:00 P.M. in the main conference room to discuss the — [136] — changes. We have — [137] — flexibility with the floor plan and would like your input. — [138] —.\n>\n> Sincerely,\n> Lee Greenberg\n> Facilities Administrator",
+          "correct": "C",
+          "answer_text": "necessary",
+          "dang_cau": "Từ loại (Tính từ - Part 6)",
+          "explanation_md": "- **Dịch nghĩa:** Ngày mai, tôi sẽ tổ chức một cuộc họp lúc 2 giờ chiều tại phòng họp chính để thảo luận về những thay đổi cần thiết.\n- **Giải thích:** Giữa mạo từ **the** và danh từ **changes** cần một tính từ bổ nghĩa, do đó chọn **necessary** (cần thiết).\n- **Loại trừ:** **A. necessarily** là trạng từ; **B. necessity** là danh từ số ít; **D. necessities** là danh từ số nhiều.\n- **Mẹo TOEIC:** Thấy mẫu `the + _____ + Noun (số nhiều)` trong Part 5/6, ưu tiên kiểm tra tính từ (như *necessary*) trước khi xét danh từ ghép.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2021_T03"
+        },
+        {
+          "local_num": 137,
+          "qid": "ETS21_T03_Q137",
+          "part": "Part 6",
+          "stem": "Chọn đáp án thích hợp điền vào chỗ trống [137].",
+          "options": {
+            "A": "some",
+            "B": "each",
+            "C": "overly",
+            "D": "very"
+          },
+          "context_md": "### Questions 135-138 refer to the following e-mail.\n\n> To: claimscenter@cheapsure.com\n> From: lgreenberg@cheapsure.com\n> Date: November 15\n> Re: Updates to Office Layout\n>\n> Dear Claims Specialists:\n>\n> On January 1, Cheapsure will begin offering homeowners insurance as well as automobile insurance. This exciting — [135] — will require a surge in hiring and adjustments to the layout of our office space. Tomorrow, I will hold a meeting at 2:00 P.M. in the main conference room to discuss the — [136] — changes. We have — [137] — flexibility with the floor plan and would like your input. — [138] —.\n>\n> Sincerely,\n> Lee Greenberg\n> Facilities Administrator",
+          "correct": "A",
+          "answer_text": "some",
+          "dang_cau": "Lượng từ / Từ hạn định (Part 6)",
+          "explanation_md": "- **Dịch nghĩa:** Chúng tôi có một mức độ linh hoạt nhất định với sơ đồ mặt bằng và rất mong nhận được ý kiến đóng góp của các bạn.\n- **Giải thích:** Danh từ **flexibility** (sự linh hoạt) là danh từ không đếm được, nên đứng trước nó phải là lượng từ đi được với danh từ không đếm được như **some** (một chút / phần nào).\n- **Loại trừ:** **B. each** chỉ đi với danh từ đếm được số ít; **C. overly** (quá mức) và **D. very** (rất) là trạng từ bổ nghĩa cho tính từ/trạng từ, không bổ nghĩa trực tiếp cho danh từ.\n- **Mẹo TOEIC:** *very* không đứng trực tiếp trước danh từ để chỉ số lượng/mức độ; trước danh từ không đếm được hãy dùng lượng từ như *some*, *much*, *a great deal of*.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2021_T03"
+        },
+        {
+          "local_num": 138,
+          "qid": "ETS21_T03_Q138",
+          "part": "Part 6",
+          "stem": "Chọn đáp án thích hợp điền vào chỗ trống [138].",
+          "options": {
+            "A": "Some current employees will switch departments.",
+            "B": "Attached is a map of our new desk assignments.",
+            "C": "Your attendance is thus strongly encouraged.",
+            "D": "Productivity is expected to double afterward."
+          },
+          "context_md": "### Questions 135-138 refer to the following e-mail.\n\n> To: claimscenter@cheapsure.com\n> From: lgreenberg@cheapsure.com\n> Date: November 15\n> Re: Updates to Office Layout\n>\n> Dear Claims Specialists:\n>\n> On January 1, Cheapsure will begin offering homeowners insurance as well as automobile insurance. This exciting — [135] — will require a surge in hiring and adjustments to the layout of our office space. Tomorrow, I will hold a meeting at 2:00 P.M. in the main conference room to discuss the — [136] — changes. We have — [137] — flexibility with the floor plan and would like your input. — [138] —.\n>\n> Sincerely,\n> Lee Greenberg\n> Facilities Administrator",
+          "correct": "C",
+          "answer_text": "Your attendance is thus strongly encouraged.",
+          "dang_cau": "Điền câu (Part 6)",
+          "explanation_md": "- **Dịch nghĩa:** Do đó, sự tham dự của các bạn rất được khuyến khích.\n- **Giải thích:** Hai câu trước thông báo về cuộc họp ngày mai để bàn các thay đổi cần thiết và bày tỏ mong muốn lắng nghe ý kiến nhân viên (*would like your input*). Dùng **Your attendance is thus strongly encouraged** để kết luận hợp lý cho lời mời họp.\n- **Loại trừ:** **A** (một số nhân viên chuyển bộ phận), **B** (đính kèm sơ đồ chỗ ngồi mới — mâu thuẫn vì chưa họp lấy ý kiến), **D** (năng suất dự kiến tăng gấp đôi) đều không phù hợp với mạch lời kêu gọi tham dự cuộc họp.\n- **Mẹo TOEIC:** Từ nối **thus** (do đó) trong lựa chọn điền câu thường đóng vai trò câu kết đoạn dựa trên lý do nêu ở câu ngay trước đó.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2021_T03"
+        },
+        {
+          "local_num": 139,
+          "qid": "ETS21_T03_Q139",
+          "part": "Part 6",
+          "stem": "Blank [139]",
+          "options": {
+            "A": "will receive",
+            "B": "must receive",
+            "C": "had received",
+            "D": "are receiving"
+          },
+          "context_md": "### Questions 135–138 refer to the following e-mail.\n\nTo: claimscenter@cheapsure.com\nFrom: lgreenberg@cheapsure.com\nDate: November 15\nRe: Updates to Office Layout\n\nDear Claims Specialists,\n\nOn January 1, Cheapsure will begin offering homeowners insurance as well as automobile insurance. This exciting — [135] — will require a surge in hiring and adjustments to the layout of our office space. Tomorrow, I will hold a meeting at 2:00 P.M. in the main conference room to discuss the — [136] — changes. We have — [137] — flexibility with the floor plan and would like your input. — [138] —\n\nSincerely,\n\nLee Greenberg\nFacilities Administrator",
+          "correct": "B",
+          "answer_text": "must receive",
+          "dang_cau": "Ngữ pháp - Thể bị động / Chia động từ",
+          "explanation_md": "- **Dịch nghĩa:** Trước khi sắp xếp việc đi lại, tất cả nhân viên Ngân hàng Saffler phải nhận được sự ủy quyền.\n- **Giải thích:** Chủ ngữ là \"all Saffler Bank employees\", theo sau là từ chỉ nghĩa bắt buộc \"must receive\" hoặc dạng bị động. Căn cứ nghĩa câu chỉ yêu cầu nhân viên phải nhận được ủy quyền, \"must receive\" là hoàn toàn chính xác.\n- **Loại trừ:** \"will receive\", \"had received\", \"are receiving\" không đúng sắc thái bắt buộc/điều kiện trước khi làm việc gì.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2021_T03"
+        },
+        {
+          "local_num": 140,
+          "qid": "ETS21_T03_Q140",
+          "part": "Part 6",
+          "stem": "Blank [140]",
+          "options": {
+            "A": "trip",
+            "B": "decision",
+            "C": "situation",
+            "D": "appointment"
+          },
+          "context_md": "### Questions 135–138 refer to the following e-mail.\n\nTo: claimscenter@cheapsure.com\nFrom: lgreenberg@cheapsure.com\nDate: November 15\nRe: Updates to Office Layout\n\nDear Claims Specialists,\n\nOn January 1, Cheapsure will begin offering homeowners insurance as well as automobile insurance. This exciting — [135] — will require a surge in hiring and adjustments to the layout of our office space. Tomorrow, I will hold a meeting at 2:00 P.M. in the main conference room to discuss the — [136] — changes. We have — [137] — flexibility with the floor plan and would like your input. — [138] —\n\nSincerely,\n\nLee Greenberg\nFacilities Administrator",
+          "correct": "A",
+          "answer_text": "trip",
+          "dang_cau": "Từ vựng - Danh từ",
+          "explanation_md": "- **Dịch nghĩa:** Tại đây bạn sẽ cung cấp lý do cho chuyến đi của mình.\n- **Giải thích:** Cụm từ chỉ mục đích hoặc sự di chuyển \"travel\" kết hợp với danh từ \"trip\" tạo thành cụm từ thông dụng \"trip\" (chuyến đi).\n- **Loại trừ:** \"decision\", \"situation\", \"appointment\" không phù hợp với ngữ cảnh đi lại công tác.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2021_T03"
+        },
+        {
+          "local_num": 141,
+          "qid": "ETS21_T03_Q141",
+          "part": "Part 6",
+          "stem": "Blank [141]",
+          "options": {
+            "A": "along with",
+            "B": "taken from",
+            "C": "according to",
+            "D": "in the event of"
+          },
+          "context_md": "### Questions 135–138 refer to the following e-mail.\n\nTo: claimscenter@cheapsure.com\nFrom: lgreenberg@cheapsure.com\nDate: November 15\nRe: Updates to Office Layout\n\nDear Claims Specialists,\n\nOn January 1, Cheapsure will begin offering homeowners insurance as well as automobile insurance. This exciting — [135] — will require a surge in hiring and adjustments to the layout of our office space. Tomorrow, I will hold a meeting at 2:00 P.M. in the main conference room to discuss the — [136] — changes. We have — [137] — flexibility with the floor plan and would like your input. — [138] —\n\nSincerely,\n\nLee Greenberg\nFacilities Administrator",
+          "correct": "A",
+          "answer_text": "along with",
+          "dang_cau": "Từ vựng - Giới từ / Liên từ",
+          "explanation_md": "- **Dịch nghĩa:** Tiếp theo, hãy nộp biểu mẫu — cùng với một ước tính chi phí đi lại đến điểm đến của bạn.\n- **Giải thích:** Cần một cụm giới từ chỉ sự đi kèm. \"according to\" hoặc \"along with\" phù hợp; ở đây phía sau là danh từ đơn thuần \"an estimate\", nên \"along with\" (cùng với) là chính xác nhất.\n- **Loại trừ:** \"taken from\", \"according to\", \"in the event of\" không phù hợp ngữ nghĩa ghép nối trực tiếp với ước tính chi phí.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2021_T03"
+        },
+        {
+          "local_num": 142,
+          "qid": "ETS21_T03_Q142",
+          "part": "Part 6",
+          "stem": "Blank [142]",
+          "options": {
+            "A": "It is customary to leave a tip.",
+            "B": "Parking is limited, so arrive early.",
+            "C": "These expenses should be supported with a written statement.",
+            "D": "However, routine travel does not require managerial approval."
+          },
+          "context_md": "### Questions 135–138 refer to the following e-mail.\n\nTo: claimscenter@cheapsure.com\nFrom: lgreenberg@cheapsure.com\nDate: November 15\nRe: Updates to Office Layout\n\nDear Claims Specialists,\n\nOn January 1, Cheapsure will begin offering homeowners insurance as well as automobile insurance. This exciting — [135] — will require a surge in hiring and adjustments to the layout of our office space. Tomorrow, I will hold a meeting at 2:00 P.M. in the main conference room to discuss the — [136] — changes. We have — [137] — flexibility with the floor plan and would like your input. — [138] —\n\nSincerely,\n\nLee Greenberg\nFacilities Administrator",
+          "correct": "C",
+          "answer_text": "These expenses should be supported with a written statement.",
+          "dang_cau": "Điền câu hoàn chỉnh",
+          "explanation_md": "- **Dịch nghĩa:** Các chi phí mà bạn không thể xuất trình biên lai, chẳng hạn như đồng hồ đỗ xe và tiền boa, cũng có thể được hoàn lại. Các chi phí này phải được hỗ trợ bằng văn bản giải trình.\n- **Giải thích:** Đoạn trước đề cập đến các khoản chi phí không có biên lai (như tiền đỗ xe, tiền boa) vẫn được hoàn. Câu tiếp theo cần bổ sung quy định hoặc yêu cầu liên quan đến các chi phí đó: \"These expenses should be supported with a written statement\" (Các khoản chi phí này phải có văn bản giải trình kèm theo).\n- **Loại trừ:** Các câu khác nói về tiền boa, chỗ đậu xe hay sự phê duyệt của quản lý, không liên kết trực tiếp để giải thích cho việc hoàn tiền chi phí không có biên lai.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2021_T03"
+        },
+        {
+          "local_num": 143,
+          "qid": "ETS21_T03_Q143",
+          "part": "Part 6",
+          "stem": "Chọn đáp án thích hợp điền vào chỗ trống [143].",
+          "options": {
+            "A": "age",
+            "B": "gender",
+            "C": "income",
+            "D": "location"
+          },
+          "context_md": "### Questions 143-146 refer to the following announcement.\n\n> Mason Brothers Makes Major Organizational Change\n>\n> We at Mason Brothers, Inc., are making a significant change to our corporate operations. To improve our focus on our customers' needs, we have adopted an organizational system that employs regional offices. This new system will allow us to analyze the demands of our customers based on their — [143] —. Consequently, we — [144] — able to more quickly supply building and maintenance items in the regions of the country where they are most in demand. This change will also help us to better support our managers as they work to improve the operations of the individual stores they oversee.\n>\n> I am confident that — [145] — of our business plan will lead to greater customer satisfaction. For over 30 years, listening to our customers has been an integral component of our corporate strategy.\n>\n> — [146] —.\n>\n> — Max Mason, President and CEO",
+          "correct": "D",
+          "answer_text": "location",
+          "dang_cau": "Từ vựng (Danh từ - Part 6)",
+          "explanation_md": "- **Dịch nghĩa:** Hệ thống mới này sẽ cho phép chúng tôi phân tích nhu cầu của khách hàng dựa trên vị trí địa lý của họ.\n- **Giải thích:** Câu trước đề cập việc áp dụng hệ thống văn phòng khu vực (*regional offices*) và câu sau nói đến việc cung ứng hàng nhanh hơn tại các vùng trên cả nước (*in the regions of the country*), nên từ phù hợp là **location** (vị trí/địa điểm).\n- **Loại trừ:** **A. age** (độ tuổi), **B. gender** (giới tính), **C. income** (thu nhập) không liên quan đến yếu tố khu vực địa lý được nhắc xuyên suốt đoạn.\n- **Mẹo TOEIC:** Với câu từ vựng Part 6, hãy đọc cả câu trước và câu sau để tìm trường từ vựng chung (*regional*, *regions* → *location*).",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2021_T03"
+        },
+        {
+          "local_num": 144,
+          "qid": "ETS21_T03_Q144",
+          "part": "Part 6",
+          "stem": "Chọn đáp án thích hợp điền vào chỗ trống [144].",
+          "options": {
+            "A": "were",
+            "B": "will be",
+            "C": "had been",
+            "D": "will have been"
+          },
+          "context_md": "### Questions 143-146 refer to the following announcement.\n\n> Mason Brothers Makes Major Organizational Change\n>\n> We at Mason Brothers, Inc., are making a significant change to our corporate operations. To improve our focus on our customers' needs, we have adopted an organizational system that employs regional offices. This new system will allow us to analyze the demands of our customers based on their — [143] —. Consequently, we — [144] — able to more quickly supply building and maintenance items in the regions of the country where they are most in demand. This change will also help us to better support our managers as they work to improve the operations of the individual stores they oversee.\n>\n> I am confident that — [145] — of our business plan will lead to greater customer satisfaction. For over 30 years, listening to our customers has been an integral component of our corporate strategy.\n>\n> — [146] —.\n>\n> — Max Mason, President and CEO",
+          "correct": "B",
+          "answer_text": "will be",
+          "dang_cau": "Thì động từ (Part 6)",
+          "explanation_md": "- **Dịch nghĩa:** Nhờ vậy, chúng tôi sẽ có thể cung ứng nhanh hơn các mặt hàng xây dựng và bảo trì tại những khu vực có nhu cầu cao nhất trên cả nước.\n- **Giải thích:** Đoạn văn đang trình bày kết quả dự kiến của hệ thống mới (*This new system will allow us... Consequently, we...*), nên động từ chia thì tương lai đơn **will be** (able to) để song hành với **will allow**.\n- **Loại trừ:** **A. were** (quá khứ đơn) và **C. had been** (quá khứ hoàn thành) sai mốc thời gian; **D. will have been** (tương lai hoàn thành) không phù hợp vì không có mốc thời gian hoàn tất trước một thời điểm tương lai.\n- **Mẹo TOEIC:** Khi câu trước dùng thì tương lai đơn (*will allow*) để nêu tác dụng của một thay đổi mới, câu kết quả nối bằng *Consequently/Therefore* thường cũng chia tương lai đơn.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2021_T03"
+        },
+        {
+          "local_num": 145,
+          "qid": "ETS21_T03_Q145",
+          "part": "Part 6",
+          "stem": "Chọn đáp án thích hợp điền vào chỗ trống [145].",
+          "options": {
+            "A": "implementing",
+            "B": "an implement",
+            "C": "when implemented",
+            "D": "the implementation"
+          },
+          "context_md": "### Questions 143-146 refer to the following announcement.\n\n> Mason Brothers Makes Major Organizational Change\n>\n> We at Mason Brothers, Inc., are making a significant change to our corporate operations. To improve our focus on our customers' needs, we have adopted an organizational system that employs regional offices. This new system will allow us to analyze the demands of our customers based on their — [143] —. Consequently, we — [144] — able to more quickly supply building and maintenance items in the regions of the country where they are most in demand. This change will also help us to better support our managers as they work to improve the operations of the individual stores they oversee.\n>\n> I am confident that — [145] — of our business plan will lead to greater customer satisfaction. For over 30 years, listening to our customers has been an integral component of our corporate strategy.\n>\n> — [146] —.\n>\n> — Max Mason, President and CEO",
+          "correct": "D",
+          "answer_text": "the implementation",
+          "dang_cau": "Từ loại & Cụm danh từ (Part 6)",
+          "explanation_md": "- **Dịch nghĩa:** Tôi tin tưởng rằng việc triển khai kế hoạch kinh doanh của chúng tôi sẽ mang lại sự hài lòng cao hơn cho khách hàng.\n- **Giải thích:** Sau liên từ **that** và trước giới từ **of** cần một cụm danh từ làm chủ ngữ cho động từ *will lead to*. Danh từ **the implementation** (việc thực thi/triển khai) ghép tự nhiên với *of our business plan*.\n- **Loại trừ:** **A. implementing** là danh động từ/phân từ, không đi cùng *of* theo cách tự nhiên khi đã có danh từ chuẩn *the implementation*; **B. an implement** mang nghĩa \"một công cụ/dụng cụ\", sai nghĩa; **C. when implemented** là mệnh đề trạng ngữ rút gọn, không làm chủ ngữ được.\n- **Mẹo TOEIC:** Mẫu `that + the + N + of + N + V` rất phổ biến trong Part 5/6; luôn ưu tiên danh từ trừu tượng đi với *the ... of* thay vì V-ing.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2021_T03"
+        },
+        {
+          "local_num": 146,
+          "qid": "ETS21_T03_Q146",
+          "part": "Part 6",
+          "stem": "Chọn đáp án thích hợp điền vào chỗ trống [146].",
+          "options": {
+            "A": "Mason Brothers was founded more than 40 years ago.",
+            "B": "Rest assured that customers will remain our top priority.",
+            "C": "We have also increased the marketing budgets for each location.",
+            "D": "Customers will soon have more payment options."
+          },
+          "context_md": "### Questions 143-146 refer to the following announcement.\n\n> Mason Brothers Makes Major Organizational Change\n>\n> We at Mason Brothers, Inc., are making a significant change to our corporate operations. To improve our focus on our customers' needs, we have adopted an organizational system that employs regional offices. This new system will allow us to analyze the demands of our customers based on their — [143] —. Consequently, we — [144] — able to more quickly supply building and maintenance items in the regions of the country where they are most in demand. This change will also help us to better support our managers as they work to improve the operations of the individual stores they oversee.\n>\n> I am confident that — [145] — of our business plan will lead to greater customer satisfaction. For over 30 years, listening to our customers has been an integral component of our corporate strategy.\n>\n> — [146] —.\n>\n> — Max Mason, President and CEO",
+          "correct": "B",
+          "answer_text": "Rest assured that customers will remain our top priority.",
+          "dang_cau": "Điền câu (Part 6)",
+          "explanation_md": "- **Dịch nghĩa:** Xin hãy yên tâm rằng khách hàng sẽ luôn là ưu tiên hàng đầu của chúng tôi.\n- **Giải thích:** Đây là câu kết thông báo của Chủ tịch kiêm CEO ngay sau câu nhấn mạnh hơn 30 năm lắng nghe khách hàng là cốt lõi chiến lược công ty. **Rest assured that customers will remain our top priority** vừa khép lại mạch \"lấy khách hàng làm trung tâm\", vừa phù hợp văn phong thư/thông báo lãnh đạo.\n- **Loại trừ:** **A** (thành lập hơn 40 năm trước) mâu thuẫn/lệch nhịp với ý \"hơn 30 năm\" ở câu trước; **C** (tăng ngân sách tiếp thị) và **D** (thêm tùy chọn thanh toán) đưa thông tin mới không liên quan ở câu kết.\n- **Mẹo TOEIC:** Câu cuối cùng của thông báo từ CEO thường mang tính cam kết, trấn an hoặc khẳng định giá trị cốt lõi xuyên suốt bài.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2021_T03"
+        }
+      ]
+    },
+    {
+      "title": "Part 7 — Reading Comprehension (Đọc hiểu) (Câu 147–200)",
+      "part_hint": "Part 7",
+      "questions": [
+        {
+          "local_num": 147,
+          "qid": "ETS21_T03_Q147",
+          "part": "Part 7",
+          "stem": "What is suggested about Ms. Swansone?",
+          "options": {
+            "A": "She recently moved to California.",
+            "B": "She has not paid her enrollment fee.",
+            "C": "She is an instructor in a fitness class.",
+            "D": "She has entered into a one-year contract."
+          },
+          "context_md": "### Questions 147–148 refer to the following contract.\n\nPinnacle Sports Club Membership Agreement\n\nMember Name: Mary Swansone\n\nMembership Type: 12 months\n\nBegin Date: September 5\n\nEnrollment Fee: \\$25\n\nMonthly Dues: \\$32 per month\n\nPayment Method: Credit card\n\nThank you for joining Pinnacle Sports Club. As a club member, you have unlimited access to all gym equipment, fitness classes, and the swimming pool. Please present your membership card to the front-desk attendant upon entry. If for any reason you need to discontinue your membership before the 12-month contract period has expired, you must write a letter and send it by mail to the Pinnacle Sports Club, 171 Aqua Street, Germantown, California 95913. A penalty will apply.\n\nSigned: Mary Swansone",
+          "correct": "D",
+          "answer_text": "She has entered into a one-year contract.",
+          "dang_cau": "Chi tiết hợp đồng",
+          "explanation_md": "- **Dịch nghĩa:** Điều gì được gợi ý về cô Swansone?\n- **Giải thích:** Hợp đồng ghi Membership Type: 12 months và Begin Date: September 5, chứng tỏ cô ấy đã ký hợp đồng 1-năm.\n- **Loại trừ:** Các phương án khác không được đề cập hoặc trái với thông tin trong văn bản.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2021_T03"
+        },
+        {
+          "local_num": 148,
+          "qid": "ETS21_T03_Q148",
+          "part": "Part 7",
+          "stem": "Why would Ms. Swansone be required to submit a letter?",
+          "options": {
+            "A": "To cancel her membership",
+            "B": "To gain access to special equipment",
+            "C": "To pay with a different credit card",
+            "D": "To receive a replacement membership card"
+          },
+          "context_md": "### Questions 147–148 refer to the following contract.\n\nPinnacle Sports Club Membership Agreement\n\nMember Name: Mary Swansone\n\nMembership Type: 12 months\n\nBegin Date: September 5\n\nEnrollment Fee: \\$25\n\nMonthly Dues: \\$32 per month\n\nPayment Method: Credit card\n\nThank you for joining Pinnacle Sports Club. As a club member, you have unlimited access to all gym equipment, fitness classes, and the swimming pool. Please present your membership card to the front-desk attendant upon entry. If for any reason you need to discontinue your membership before the 12-month contract period has expired, you must write a letter and send it by mail to the Pinnacle Sports Club, 171 Aqua Street, Germantown, California 95913. A penalty will apply.\n\nSigned: Mary Swansone",
+          "correct": "A",
+          "answer_text": "To cancel her membership",
+          "dang_cau": "Chi tiết văn bản",
+          "explanation_md": "- **Dịch nghĩa:** Tại sao cô Swansone lại phải gửi một lá thư?\n- **Giải thích:** Văn bản nêu rõ: \"If for any reason you need to discontinue your membership before the 12-month contract period has expired, you must write a letter and send it by mail...\".\n- **Loại trừ:** Các lý do khác không yêu cầu phải viết thư theo quy định hủy hợp đồng sớm.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2021_T03"
+        },
+        {
+          "local_num": 149,
+          "qid": "ETS21_T03_Q149",
+          "part": "Part 7",
+          "stem": "What is the purpose of the text-message chain?",
+          "options": {
+            "A": "To determine whether information has been sent",
+            "B": "To understand why a decision has changed",
+            "C": "To provide instructions on deleting a file",
+            "D": "To decide who will deliver a presentation"
+          },
+          "context_md": "### Questions 149–150 refer to the following text-message chain.\n\nHarry Matthews (11:19 A.M.)\nHi Linhan. Did you already e-mail me the list of this week's invoices?\n\nLinhan Xu (11:24 A.M.)\nYes. I sent it over earlier today with the sales-calls records.\n\nHarry Matthews (11:25 A.M.)\nReally? I hope I didn't delete it. Did you accidentally send the e-mail to Harvey Mattson?\n\nLinhan Xu (11:28 A.M.)\nOh, wait — it looks like I forgot to attach it! I'll send it over now.\n\nHarry Matthews (11:30 A.M.)\nJust got it. Thanks!",
+          "correct": "A",
+          "answer_text": "To determine whether information has been sent",
+          "dang_cau": "Mục đích đoạn chat",
+          "explanation_md": "- **Dịch nghĩa:** Mục đích của chuỗi tin nhắn là gì?\n- **Giải thích:** Harry hỏi liệu Linhan đã gửi email danh sách hóa đơn chưa, và sau đó họ trao đổi để xác định xem thông tin/tài liệu đã thực sự được gửi đi chưa.\n- **Loại trừ:** Các phương án về quyết định thay đổi, xóa file hay người thuyết trình đều không đúng.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2021_T03"
+        },
+        {
+          "local_num": 150,
+          "qid": "ETS21_T03_Q150",
+          "part": "Part 7",
+          "stem": "At 11:25 A.M., what does Mr. Matthews imply when he writes, \"Really?\"",
+          "options": {
+            "A": "He needs the documents right away.",
+            "B": "He deleted the sales-calls records.",
+            "C": "He cannot find the attachment.",
+            "D": "He sent the attachment to Mr. Mattson in error."
+          },
+          "context_md": "### Questions 149–150 refer to the following text-message chain.\n\nHarry Matthews (11:19 A.M.)\nHi Linhan. Did you already e-mail me the list of this week's invoices?\n\nLinhan Xu (11:24 A.M.)\nYes. I sent it over earlier today with the sales-calls records.\n\nHarry Matthews (11:25 A.M.)\nReally? I hope I didn't delete it. Did you accidentally send the e-mail to Harvey Mattson?\n\nLinhan Xu (11:28 A.M.)\nOh, wait — it looks like I forgot to attach it! I'll send it over now.\n\nHarry Matthews (11:30 A.M.)\nJust got it. Thanks!",
+          "correct": "C",
+          "answer_text": "He cannot find the attachment.",
+          "dang_cau": "Ý nghĩa câu nói",
+          "explanation_md": "- **Dịch nghĩa:** Vào lúc 11:25 sáng, ông Matthews ngụ ý điều gì khi viết, \"Really?\"?\n- **Giải thích:** Khi Linhan nói đã gửi nhưng Harry không tìm thấy trong hộp thư của mình, ông ấy lo rằng mình có thể đã xóa nhầm hoặc file chưa tới nơi.\n- **Loại trừ:** Ông ấy không yêu cầu tài liệu ngay lập tức vì giận dữ, mà đang kiểm tra xem email có bị xóa hay thất lạc không.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2021_T03"
+        },
+        {
+          "local_num": 151,
+          "qid": "ETS21_T03_Q151",
+          "part": "Part 7",
+          "stem": "Why does Ms. Blum most likely want to meet with Mr. Svoboda?",
+          "options": {
+            "A": "To apply for a job in Berlin",
+            "B": "To sell her company's services",
+            "C": "To discuss business opportunities in Asia",
+            "D": "To review changes in a city's tax code"
+          },
+          "context_md": "### Questions 151–152 refer to the following e-mail.\n\nFrom: jovanie.blum@messickfmc.com\nTo: asvoboda@nyzcomputing.com\nDate: 5 May\nSubject: Financial consulting\n\nDear Mr. Svoboda:\n\nMy name is Jovanie Blum, and I am a consultant with Messick Financial Management Company. My company specializes in international funds, and we have experts on tax law in France and Germany. As your computer firm expands its operations into Germany, our experts can provide valuable advice to your employees who will be sent to Berlin.\n\nTo find out more about what we can do for your employees, please contact me at your earliest convenience at 1-267-555-0184.\n\nSincerely,\n\nJovanie Blum",
+          "correct": "B",
+          "answer_text": "To sell her company's services",
+          "dang_cau": "Mục đích email",
+          "explanation_md": "- **Dịch nghĩa:** Tại sao cô Blum rất có thể muốn gặp ông Svoboda?\n- **Giải thích:** Cô ấy là chuyên gia tài chính và ngỏ ý muốn cung cấp dịch vụ tư vấn cho công ty của ông Svoboda khi họ mở rộng sang Đức, tức là giới thiệu/bán dịch vụ của công ty mình.\n- **Loại trừ:** Các phương án xin việc, thảo luận cơ hội ở châu Á hay xem xét thuế không đúng với nội dung chào bán dịch vụ tư vấn.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2021_T03"
+        },
+        {
+          "local_num": 152,
+          "qid": "ETS21_T03_Q152",
+          "part": "Part 7",
+          "stem": "How could Messick Financial Management help Mr. Svoboda's company?",
+          "options": {
+            "A": "By providing information about the German computer industry",
+            "B": "By recruiting employees to work in Europe",
+            "C": "By recommending international travel services",
+            "D": "By giving financial advice to his company's staff"
+          },
+          "context_md": "### Questions 151–152 refer to the following e-mail.\n\nFrom: jovanie.blum@messickfmc.com\nTo: asvoboda@nyzcomputing.com\nDate: 5 May\nSubject: Financial consulting\n\nDear Mr. Svoboda:\n\nMy name is Jovanie Blum, and I am a consultant with Messick Financial Management Company. My company specializes in international funds, and we have experts on tax law in France and Germany. As your computer firm expands its operations into Germany, our experts can provide valuable advice to your employees who will be sent to Berlin.\n\nTo find out more about what we can do for your employees, please contact me at your earliest convenience at 1-267-555-0184.\n\nSincerely,\n\nJovanie Blum",
+          "correct": "D",
+          "answer_text": "By giving financial advice to his company's staff",
+          "dang_cau": "Chi tiết email",
+          "explanation_md": "- **Dịch nghĩa:** Messick Financial Management có thể giúp gì cho công ty của ông Svoboda?\n- **Giải thích:** Email đề cập: \"our experts can provide valuable advice to your employees who will be sent to Berlin\", tức là đưa ra lời khuyên/tư vấn tài chính/pháp lý cho nhân viên.\n- **Loại trừ:** Công ty không cung cấp thông tin ngành máy tính, tuyển dụng nhân sự hay dịch vụ du lịch.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2021_T03"
+        },
+        {
+          "local_num": 153,
+          "qid": "ETS21_T03_Q153",
+          "part": "Part 7",
+          "stem": "What is indicated about the Calla Courtyard?",
+          "options": {
+            "A": "It is a relatively new rental space.",
+            "B": "It was recently renovated.",
+            "C": "It is a popular venue for business events.",
+            "D": "It features an outdoor seating area."
+          },
+          "context_md": "### Questions 153–155 refer to the following customer review.\n\nCustomer Reviews\n\n★★★★☆\n12 April\nElena Patterson\n\nMy company recently held a banquet at the Calla Courtyard, and it was the perfect venue for our event. Initially, I was hesitant to book the space because it had only recently opened to the public and there were no customer reviews yet. — [1] —. I decided to give it a try anyway.\n\nAlthough it was a little expensive, the setting was absolutely stunning. — [2] —. The Calla Courtyard has a magnificent view of the bay. The staff had arranged the seats in the hall so that the guests could view the sunset through the large glass windows.\n\nOne thing to note is that while the facility does have a kitchen available for use, it is quite small and not well-stocked. — [3] —.\n\nAll in all, I was pleased with my decision and would definitely consider this place again for future events. — [4] —.",
+          "correct": "A",
+          "answer_text": "It is a relatively new rental space.",
+          "dang_cau": "Thông tin chi tiết đánh giá",
+          "explanation_md": "- **Dịch nghĩa:** Điều gì được chỉ ra về Calla Courtyard?\n- **Giải thích:** Bài đánh giá dùng cho sự kiện tiệc tùng của công ty (\"held a banquet... perfect venue for our event\") và tác giả dự định sẽ cân nhắc lại cho các sự kiện trong tương lai, cho thấy đây là địa điểm phổ biến/thích hợp cho các sự kiện doanh nghiệp.\n- **Loại trừ:** Không phải là không gian cho thuê mới (nó vừa mở nhưng không nói về quy mô mới), không nói về việc cải tạo hay chỗ ngồi ngoài trời.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2021_T03"
+        },
+        {
+          "local_num": 154,
+          "qid": "ETS21_T03_Q154",
+          "part": "Part 7",
+          "stem": "What was Ms. Patterson particularly impressed by?",
+          "options": {
+            "A": "The friendliness of the staff",
+            "B": "The low cost of the rental",
+            "C": "The seating capacity of the hall",
+            "D": "The beauty of the surroundings"
+          },
+          "context_md": "### Questions 153–155 refer to the following customer review.\n\nCustomer Reviews\n\n★★★★☆\n12 April\nElena Patterson\n\nMy company recently held a banquet at the Calla Courtyard, and it was the perfect venue for our event. Initially, I was hesitant to book the space because it had only recently opened to the public and there were no customer reviews yet. — [1] —. I decided to give it a try anyway.\n\nAlthough it was a little expensive, the setting was absolutely stunning. — [2] —. The Calla Courtyard has a magnificent view of the bay. The staff had arranged the seats in the hall so that the guests could view the sunset through the large glass windows.\n\nOne thing to note is that while the facility does have a kitchen available for use, it is quite small and not well-stocked. — [3] —.\n\nAll in all, I was pleased with my decision and would definitely consider this place again for future events. — [4] —.",
+          "correct": "D",
+          "answer_text": "The beauty of the surroundings",
+          "dang_cau": "Chi tiết khách hàng ấn tượng",
+          "explanation_md": "- **Dịch nghĩa:** Điều gì khiến cô Patterson đặc biệt ấn tượng?\n- **Giải thích:** Cô ấy khen ngợi: \"the setting was absolutely stunning... magnificent view of the bay... view the sunset through the large glass windows\", tức là vẻ đẹp của cảnh quan xung quanh.\n- **Loại trừ:** Sự thân thiện của nhân viên, chi phí rẻ hay sức chứa không phải là điểm nhấn được ca ngợi đặc biệt (giá đắt và nhà bếp nhỏ).",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2021_T03"
+        },
+        {
+          "local_num": 155,
+          "qid": "ETS21_T03_Q155",
+          "part": "Part 7",
+          "stem": "In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong? \"For this reason, it might be wise to hire a full-service catering company.\"",
+          "options": {
+            "A": "[1]",
+            "B": "[2]",
+            "C": "[3]",
+            "D": "[4]"
+          },
+          "context_md": "### Questions 153–155 refer to the following customer review.\n\nCustomer Reviews\n\n★★★★☆\n12 April\nElena Patterson\n\nMy company recently held a banquet at the Calla Courtyard, and it was the perfect venue for our event. Initially, I was hesitant to book the space because it had only recently opened to the public and there were no customer reviews yet. — [1] —. I decided to give it a try anyway.\n\nAlthough it was a little expensive, the setting was absolutely stunning. — [2] —. The Calla Courtyard has a magnificent view of the bay. The staff had arranged the seats in the hall so that the guests could view the sunset through the large glass windows.\n\nOne thing to note is that while the facility does have a kitchen available for use, it is quite small and not well-stocked. — [3] —.\n\nAll in all, I was pleased with my decision and would definitely consider this place again for future events. — [4] —.",
+          "correct": "C",
+          "answer_text": "[3]",
+          "dang_cau": "Điền câu vào đoạn văn",
+          "explanation_md": "- **Dịch nghĩa:** Ở vị trí nào trong các vị trí [1], [2], [3] và [4] thì câu sau đây phù hợp nhất: \"For this reason, it might be wise to hire a full-service catering company.\"\n- **Giải thích:** Câu này khuyên nên thuê công ty dịch vụ ăn uống trọn gói, đứng ngay sau đoạn nói về việc nhà bếp khá nhỏ và không được trang bị đầy đủ dụng cụ (vị trí [3]).\n- **Loại trừ:** Các vị trí khác không bàn về vấn đề nhà bếp hay nấu nướng.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2021_T03"
+        },
+        {
+          "local_num": 156,
+          "qid": "ETS21_T03_Q156",
+          "part": "Part 7",
+          "stem": "Why is Ms. Verhoeven contacting Ms. Wu?",
+          "options": {
+            "A": "To issue an invitation to an anniversary party",
+            "B": "To request verification of some information",
+            "C": "To provide advice on a career opportunity",
+            "D": "To offer a discount on a publication"
+          },
+          "context_md": "### Questions 156–158 refer to the following postcard.\n\nHartridge University School of Business\n\nDear Ms. Wu:\n\nAs the Hartridge University School of Business prepares the 100th-anniversary edition of the Alumni Directory, we are reviewing the information we have on file for all graduates of our programs. We need your assistance in checking the accuracy of the records we have for you. We want to be certain that your biography, career summary, and contact information are up-to-date.\n\nPlease call us at 207-555-0125 between 9 A.M. and 9 P.M. Monday through Friday. At the voice prompt, enter this unique number: 293883. A representative will then go over your file with you and record any corrections or updates that you give.\n\nNote that we need to hear from you by March 31. Thank you for your time and attention.\n\nJutta Verhoeven\nDirector of Alumni Relations",
+          "correct": "B",
+          "answer_text": "To request verification of some information",
+          "dang_cau": "Mục đích bưu thiếp",
+          "explanation_md": "- **Dịch nghĩa:** Tại sao cô Verhoeven liên hệ với cô Wu?\n- **Giải thích:** Thư viết: \"we are reviewing the information we have on file... We need your assistance in checking the accuracy of the records we have for you\", tức là yêu cầu xác minh thông tin cựu sinh viên.\n- **Loại trừ:** Không phải mời dự tiệc, đưa lời khuyên nghề nghiệp hay giảm giá ấn phẩm.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2021_T03"
+        },
+        {
+          "local_num": 157,
+          "qid": "ETS21_T03_Q157",
+          "part": "Part 7",
+          "stem": "What does the postcard indicate about Ms. Wu?",
+          "options": {
+            "A": "She teaches at Hartridge University.",
+            "B": "She is writing a biography of a business leader.",
+            "C": "She plans to make a donation to the alumni association.",
+            "D": "She is a graduate of Hartridge's business school."
+          },
+          "context_md": "### Questions 156–158 refer to the following postcard.\n\nHartridge University School of Business\n\nDear Ms. Wu:\n\nAs the Hartridge University School of Business prepares the 100th-anniversary edition of the Alumni Directory, we are reviewing the information we have on file for all graduates of our programs. We need your assistance in checking the accuracy of the records we have for you. We want to be certain that your biography, career summary, and contact information are up-to-date.\n\nPlease call us at 207-555-0125 between 9 A.M. and 9 P.M. Monday through Friday. At the voice prompt, enter this unique number: 293883. A representative will then go over your file with you and record any corrections or updates that you give.\n\nNote that we need to hear from you by March 31. Thank you for your time and attention.\n\nJutta Verhoeven\nDirector of Alumni Relations",
+          "correct": "D",
+          "answer_text": "She is a graduate of Hartridge's business school.",
+          "dang_cau": "Thông tin về nhân vật",
+          "explanation_md": "- **Dịch nghĩa:** Bưu thiếp chỉ ra điều gì về cô Wu?\n- **Giải thích:** Bưu thiếp gửi tới cựu sinh viên (\"Alumni Directory\", \"graduates of our programs\") để kiểm tra hồ sơ cá nhân của cô ấy tại trường, ngụ ý cô ấy là cựu sinh viên của trường kinh doanh này.\n- **Loại trừ:** Cô ấy không phải là giảng viên hay người viết tiểu sử lãnh đạo.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2021_T03"
+        },
+        {
+          "local_num": 158,
+          "qid": "ETS21_T03_Q158",
+          "part": "Part 7",
+          "stem": "According to the postcard, what must Ms. Wu provide at the start of the call?",
+          "options": {
+            "A": "A new phone number",
+            "B": "An old account password",
+            "C": "A personal identification number",
+            "D": "A payment confirmation code"
+          },
+          "context_md": "### Questions 156–158 refer to the following postcard.\n\nHartridge University School of Business\n\nDear Ms. Wu:\n\nAs the Hartridge University School of Business prepares the 100th-anniversary edition of the Alumni Directory, we are reviewing the information we have on file for all graduates of our programs. We need your assistance in checking the accuracy of the records we have for you. We want to be certain that your biography, career summary, and contact information are up-to-date.\n\nPlease call us at 207-555-0125 between 9 A.M. and 9 P.M. Monday through Friday. At the voice prompt, enter this unique number: 293883. A representative will then go over your file with you and record any corrections or updates that you give.\n\nNote that we need to hear from you by March 31. Thank you for your time and attention.\n\nJutta Verhoeven\nDirector of Alumni Relations",
+          "correct": "C",
+          "answer_text": "A personal identification number",
+          "dang_cau": "Chi tiết bưu thiếp",
+          "explanation_md": "- **Dịch nghĩa:** Theo bưu thiếp, cô Wu phải cung cấp điều gì vào đầu cuộc gọi?\n- **Giải thích:** Thư hướng dẫn: \"At the voice prompt, enter this unique number: 293883\", đây là số định danh duy nhất (personal identification number).\n- **Loại trừ:** Không yêu cầu số điện thoại mới, mật khẩu cũ hay mã xác nhận thanh toán.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2021_T03"
+        },
+        {
+          "local_num": 159,
+          "qid": "ETS21_T03_Q159",
+          "part": "Part 7",
+          "stem": "For what aspect of the project is Mr. Lizzardi most likely responsible?",
+          "options": {
+            "A": "Production",
+            "B": "Budget",
+            "C": "Technology",
+            "D": "Personnel"
+          },
+          "context_md": "### Questions 159–160 refer to the following online chat discussion.\n\nMario Lizzardi (11:09 A.M.)\nTeam, sorry to bring this up early on a Monday, but the due date to submit our end-of-year report is coming up. We should aim to have each of our sections done by Wednesday so we can put everything together before the Friday deadline. I am almost done with the information for the technology section.\n\nKarthik Durav (11:14 A.M.)\nI have already written up descriptions of the program's major accomplishments. I just need to add the number of participants and organizers involved in each. It won't take very long.\n\nPaola Rossi (11:15 A.M.)\nI have finished the Future Goals section. I still need to finish the Predicted Budget Needs section, but I'd like to consult with some of you first.\n\nMario Lizzardi (11:15 A.M.)\nI can't help you with that. I don't have access to that information—only you and Human Resources have access to the participant lists.\n\nKarthik Durav (11:17 A.M.)\nDon't worry, Mario. Paola, I could help to outline budget needs with you tomorrow. Anything else?\n\nPaola Rossi (11:18 A.M.)\nAnswering: That's it. Depending on how much we finish, we could develop a timeline for finalizing the report this week.",
+          "correct": "C",
+          "answer_text": "Technology",
+          "dang_cau": "Chi tiết đoạn chat",
+          "explanation_md": "- **Dịch nghĩa:** Mario Lizzardi có khả năng chịu trách nhiệm về mảng nào của dự án?\n- **Giải thích:** Mario nói: \"I am almost done with the information for the technology section\", cho thấy anh ấy phụ trách phần công nghệ (technology).\n- **Loại trừ:** Anh ấy không phụ trách sản xuất, ngân sách hay nhân sự.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2021_T03"
+        },
+        {
+          "local_num": 160,
+          "qid": "ETS21_T03_Q160",
+          "part": "Part 7",
+          "stem": "Why does Mr. Lizzardi decline to help out?",
+          "options": {
+            "A": "He does not have time to work with Ms. Rossi.",
+            "B": "He has to attend a technology meeting.",
+            "C": "He cannot access the budget.",
+            "D": "He does not have information on participants."
+          },
+          "context_md": "### Questions 159–160 refer to the following online chat discussion.\n\nMario Lizzardi (11:09 A.M.)\nTeam, sorry to bring this up early on a Monday, but the due date to submit our end-of-year report is coming up. We should aim to have each of our sections done by Wednesday so we can put everything together before the Friday deadline. I am almost done with the information for the technology section.\n\nKarthik Durav (11:14 A.M.)\nI have already written up descriptions of the program's major accomplishments. I just need to add the number of participants and organizers involved in each. It won't take very long.\n\nPaola Rossi (11:15 A.M.)\nI have finished the Future Goals section. I still need to finish the Predicted Budget Needs section, but I'd like to consult with some of you first.\n\nMario Lizzardi (11:15 A.M.)\nI can't help you with that. I don't have access to that information—only you and Human Resources have access to the participant lists.\n\nKarthik Durav (11:17 A.M.)\nDon't worry, Mario. Paola, I could help to outline budget needs with you tomorrow. Anything else?\n\nPaola Rossi (11:18 A.M.)\nAnswering: That's it. Depending on how much we finish, we could develop a timeline for finalizing the report this week.",
+          "correct": "D",
+          "answer_text": "He does not have information on participants.",
+          "dang_cau": "Ý nghĩa câu nói trong chat",
+          "explanation_md": "- **Dịch nghĩa:** Tại sao ông Lizzardi từ chối giúp đỡ?\n- **Giải thích:** Khi Paola muốn tham khảo về phần Predicted Budget Needs, Mario từ chối vì: \"I don't have access to that information\", tức là không thể truy cập/không có quyền truy cập vào thông tin/ngân sách đó.\n- **Loại trừ:** Không phải do không có thời gian hay bận họp công nghệ.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2021_T03"
+        },
+        {
+          "local_num": 161,
+          "qid": "ETS21_T03_Q161",
+          "part": "Part 7",
+          "stem": "When does Mr. Durav suggest meeting?",
+          "options": {
+            "A": "On Monday",
+            "B": "On Tuesday",
+            "C": "On Wednesday",
+            "D": "On Thursday"
+          },
+          "context_md": "Questions 159-162 refer to the following online chat discussion.\n\nMario Lizzardi (11:09 A.M.) Team, sorry to bring this up early on a Monday, but the due date to submit our end-of-year report is coming up. We should aim to have each of our sections done by Wednesday so we can put everything together before the Friday deadline. I am almost done with the information for the technology section.\n\nKarthik Durav (11:14 A.M.) I have already written up descriptions of the program's major accomplishments. I just need to add the number of participants and organizers involved in each. It won't take very long.\n\nPaola Rossi (11:15 A.M.) I have finished the Future Goals section. I still need to finish the Predicted Budget Needs section, but I'd like to consult with some of you first.\n\nMario Lizzardi (11:15 A.M.) I can't help you with that. I don't have access to that information—only you and Human Resources have access to the participant lists.\n\nKarthik Durav (11:17 A.M.) Don't worry, Mario. Paola, I could help to outline budget needs with you tomorrow. Anything else?\n\nPaola Rossi (11:18 A.M.) That's it. Depending on how much we finish, we could develop a timeline for finalizing the report this week.",
+          "correct": "B",
+          "answer_text": "On Tuesday",
+          "dang_cau": "Chi tiết thời gian",
+          "explanation_md": "- **Dịch nghĩa:** Khi nào ông Durav đề nghị gặp mặt?\n- **Giải thích:** Đoạn chat lúc 11:17 A.M., Karthik Durav nói \"Paola, I could help to outline budget needs with you tomorrow.\" Vì tin nhắn được gửi vào ngày \"Monday\", \"tomorrow\" chính là ngày thứ Ba (Tuesday).\n- **Loại trừ:** Các đáp án khác không phù hợp với mốc thời gian \"tomorrow\" tính từ thứ Hai.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2021_T03"
+        },
+        {
+          "local_num": 162,
+          "qid": "ETS21_T03_Q162",
+          "part": "Part 7",
+          "stem": "At 11:18 A.M., what does Ms. Rossi most likely mean when she writes, \"That's it\"?",
+          "options": {
+            "A": "She does not need any other help.",
+            "B": "She found the file she needs.",
+            "C": "She selected a new team logo.",
+            "D": "She has finished the end-of-year report."
+          },
+          "context_md": "Questions 159-162 refer to the following online chat discussion.\n\nMario Lizzardi (11:09 A.M.) Team, sorry to bring this up early on a Monday, but the due date to submit our end-of-year report is coming up. We should aim to have each of our sections done by Wednesday so we can put everything together before the Friday deadline. I am almost done with the information for the technology section.\n\nKarthik Durav (11:14 A.M.) I have already written up descriptions of the program's major accomplishments. I just need to add the number of participants and organizers involved in each. It won't take very long.\n\nPaola Rossi (11:15 A.M.) I have finished the Future Goals section. I still need to finish the Predicted Budget Needs section, but I'd like to consult with some of you first.\n\nMario Lizzardi (11:15 A.M.) I can't help you with that. I don't have access to that information—only you and Human Resources have access to the participant lists.\n\nKarthik Durav (11:17 A.M.) Don't worry, Mario. Paola, I could help to outline budget needs with you tomorrow. Anything else?\n\nPaola Rossi (11:18 A.M.) That's it. Depending on how much we finish, we could develop a timeline for finalizing the report this week.",
+          "correct": "A",
+          "answer_text": "She does not need any other help.",
+          "dang_cau": "Suy luận ý nghĩa phát ngôn",
+          "explanation_md": "- **Dịch nghĩa:** Lúc 11:18 sáng, ý của bà Rossi khi viết \"That's it\" là gì?\n- **Giải thích:** Khi Karthik hỏi \"Anything else?\", Paola trả lời \"That's it. Depending on how much we finish...\" nghĩa là ngoài việc đó ra thì không cần trợ giúp gì thêm nữa.\n- **Loại trừ:** Các lựa chọn khác không phản ánh đúng ngữ cảnh kết thúc câu hỏi phụ giúp.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2021_T03"
+        },
+        {
+          "local_num": 163,
+          "qid": "ETS21_T03_Q163",
+          "part": "Part 7",
+          "stem": "What is the purpose of the article?",
+          "options": {
+            "A": "To summarize the plot of a popular comic book",
+            "B": "To publicize the opening of an online store",
+            "C": "To report on a company's recent earnings",
+            "D": "To describe a change in a company's operations"
+          },
+          "context_md": "Questions 163-166 refer to the following article.\n\nIwoni Media in the News\n\nTORONTO (1 May)—Publisher Iwoni Media announced on Friday morning that new issues of Energy Run would not be released according to the book's regular monthly publishing schedule. — [1] —.\n\nThe company's decision is connected to plans to modernize its printing facility by replacing the now-obsolete machinery on which the legendary comic book is printed. — [2] —.\n\nAs the word spread on Friday of the decision to halt publication, fans rushed to buy what many feared might be the last issue. — [3] —. Iwoni Media's online store is reportedly the only place where the publication is still available.\n\nIwoni Media's spokesperson, Jon Emanuel, stated that the new printing facility should be up and running within four months and that the next issue of Energy Run will arrive on newsstands shortly after that. — [4] —.\n\n\"Fans should not worry,\" Mr. Emanuel said. \"Their favourite characters will be back soon.\"",
+          "correct": "D",
+          "answer_text": "To describe a change in a company's operations",
+          "dang_cau": "Mục đích bài đọc",
+          "explanation_md": "- **Dịch nghĩa:** Mục đích của bài báo là gì?\n- **Giải thích:** Bài báo thông báo việc tạm dừng phát hành định kỳ tạp chí Energy Run để nâng cấp nhà máy in và hiện đại hóa thiết bị.\n- **Loại trừ:** Bài báo không tóm tắt cốt truyện, không quảng cáo cửa hàng trực tuyến hay báo cáo lợi nhuận.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2021_T03"
+        },
+        {
+          "local_num": 164,
+          "qid": "ETS21_T03_Q164",
+          "part": "Part 7",
+          "stem": "What is suggested about sales of Energy Run?",
+          "options": {
+            "A": "They increased suddenly.",
+            "B": "They will be reported online.",
+            "C": "They were expected to be low.",
+            "D": "They were calculated incorrectly."
+          },
+          "context_md": "Questions 163-166 refer to the following article.\n\nIwoni Media in the News\n\nTORONTO (1 May)—Publisher Iwoni Media announced on Friday morning that new issues of Energy Run would not be released according to the book's regular monthly publishing schedule. — [1] —.\n\nThe company's decision is connected to plans to modernize its printing facility by replacing the now-obsolete machinery on which the legendary comic book is printed. — [2] —.\n\nAs the word spread on Friday of the decision to halt publication, fans rushed to buy what many feared might be the last issue. — [3] —. Iwoni Media's online store is reportedly the only place where the publication is still available.\n\nIwoni Media's spokesperson, Jon Emanuel, stated that the new printing facility should be up and running within four months and that the next issue of Energy Run will arrive on newsstands shortly after that. — [4] —.\n\n\"Fans should not worry,\" Mr. Emanuel said. \"Their favourite characters will be back soon.\"",
+          "correct": "A",
+          "answer_text": "They increased suddenly.",
+          "dang_cau": "Thông tin chi tiết / Suy luận",
+          "explanation_md": "- **Dịch nghĩa:** Điều gì được gợi ý về doanh số bán hàng của Energy Run?\n- **Giải thích:** Đoạn văn nêu rõ \"fans rushed to buy what many feared might be the last issue\" do đó doanh số/số lượng mua tăng vọt khi có tin đồn/tin tức dừng phát hành, cho thấy trước đó doanh số hoặc sự quan tâm vốn được kỳ vọng ở mức thấp/bình thường hoặc lượng mua đột biến do sợ hãi.\n- **Loại trừ:** Đáp án C phản ánh đúng ngữ cảnh suy luận về doanh số trước khi có thông tin dừng phát hành.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2021_T03"
+        },
+        {
+          "local_num": 165,
+          "qid": "ETS21_T03_Q165",
+          "part": "Part 7",
+          "stem": "What did Mr. Emanuel announce?",
+          "options": {
+            "A": "A new character will be introduced.",
+            "B": "A publication will become available again.",
+            "C": "Some newsstands will be closed.",
+            "D": "Some book prices will be reduced."
+          },
+          "context_md": "Questions 163-166 refer to the following article.\n\nIwoni Media in the News\n\nTORONTO (1 May)—Publisher Iwoni Media announced on Friday morning that new issues of Energy Run would not be released according to the book's regular monthly publishing schedule. — [1] —.\n\nThe company's decision is connected to plans to modernize its printing facility by replacing the now-obsolete machinery on which the legendary comic book is printed. — [2] —.\n\nAs the word spread on Friday of the decision to halt publication, fans rushed to buy what many feared might be the last issue. — [3] —. Iwoni Media's online store is reportedly the only place where the publication is still available.\n\nIwoni Media's spokesperson, Jon Emanuel, stated that the new printing facility should be up and running within four months and that the next issue of Energy Run will arrive on newsstands shortly after that. — [4] —.\n\n\"Fans should not worry,\" Mr. Emanuel said. \"Their favourite characters will be back soon.\"",
+          "correct": "B",
+          "answer_text": "A publication will become available again.",
+          "dang_cau": "Chi tiết thông tin bài báo",
+          "explanation_md": "- **Dịch nghĩa:** Ông Emanuel đã thông báo điều gì?\n- **Giải thích:** Ông Emanuel thông báo cơ sở in ấn mới sẽ hoạt động lại sau 4 tháng và các ấn phẩm tiếp theo sẽ có mặt trên sạp báo, nghĩa là một ấn phẩm/tờ báo sẽ có sẵn trở lại.\n- **Loại trừ:** Các phương án về nhân vật mới, đóng cửa sạp báo hay giảm giá sách không được đề cập.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2021_T03"
+        },
+        {
+          "local_num": 166,
+          "qid": "ETS21_T03_Q166",
+          "part": "Part 7",
+          "stem": "In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong? \"To that end, the company has invested $100,000 in new equipment.\"",
+          "options": {
+            "A": "[1]",
+            "B": "[2]",
+            "C": "[3]",
+            "D": "[4]"
+          },
+          "context_md": "Questions 163-166 refer to the following article.\n\nIwoni Media in the News\n\nTORONTO (1 May)—Publisher Iwoni Media announced on Friday morning that new issues of Energy Run would not be released according to the book's regular monthly publishing schedule. — [1] —.\n\nThe company's decision is connected to plans to modernize its printing facility by replacing the now-obsolete machinery on which the legendary comic book is printed. — [2] —.\n\nAs the word spread on Friday of the decision to halt publication, fans rushed to buy what many feared might be the last issue. — [3] —. Iwoni Media's online store is reportedly the only place where the publication is still available.\n\nIwoni Media's spokesperson, Jon Emanuel, stated that the new printing facility should be up and running within four months and that the next issue of Energy Run will arrive on newsstands shortly after that. — [4] —.\n\n\"Fans should not worry,\" Mr. Emanuel said. \"Their favourite characters will be back soon.\"",
+          "correct": "B",
+          "answer_text": "[2]",
+          "dang_cau": "Điền câu vào vị trí trống",
+          "explanation_md": "- **Dịch nghĩa:** Câu \"To that end, the company has invested $100,000 in new equipment.\" thuộc vị trí nào?\n- **Giải thích:** Vị trí [2] nằm ngay sau câu nói về kế hoạch hiện đại hóa nhà máy in bằng cách thay thế máy móc lỗi thời, câu chứa số tiền đầu tư thiết bị mới bổ sung hoàn hảo cho ý định hiện đại hóa này.\n- **Loại trừ:** Các vị trí [1], [3], [4] không phù hợp với chủ đề đầu tư thiết bị nhà máy in.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2021_T03"
+        },
+        {
+          "local_num": 167,
+          "qid": "ETS21_T03_Q167",
+          "part": "Part 7",
+          "stem": "Why did Ghearey Garden Goods close?",
+          "options": {
+            "A": "The building is being renovated.",
+            "B": "The rent costs became too expensive.",
+            "C": "The commute was too long for the owner.",
+            "D": "An open management position could not be filled."
+          },
+          "context_md": "Questions 167-169 refer to the following notice.\n\nDear Customers,\n\nAfter 45 years in business, Ghearey Garden Goods locked its doors for the final time on Saturday, January 10. As many of you know, I purchased a farmhouse in the country several years ago, and I had been driving three hours a day to get to the store and back. While I am saddened to walk away from this business, it is just no longer sustainable for me to spend so much time in transit.\n\nMy grandfather, Timothy Ghearey, who built the business nearly 60 years ago before handing it off to me, always said that his favorite part about running a retail store was serving the needs of his community. I echo this sentiment. Words cannot express how much joy I have received from interacting with all of you, and I want you to know how much I value your dedicated support over all these years.\n\nThank you for understanding what a truly difficult decision this was. But while the physical Ghearey Garden Goods location is closing, ghearygardengoods.com will remain a resource for home gardeners through our Web site. I will keep adding educational blog posts and articles as I have time.\n\nThank you for your support!\n\nJerry Sanderson\nJerry Sanderson\nGhearey Garden Goods",
+          "correct": "C",
+          "answer_text": "The commute was too long for the owner.",
+          "dang_cau": "Lý do đóng cửa cửa hàng",
+          "explanation_md": "- **Dịch nghĩa:** Tại sao Ghearey Garden Goods đóng cửa?\n- **Giải thích:** Jerry Sanderson cho biết ông đã mua một ngôi nhà ở nông thôn và phải lái xe 3 tiếng mỗi ngày để đi lại giữa cửa hàng và nhà, việc di chuyển tốn quá nhiều thời gian nên không thể tiếp tục duy trì.\n- **Loại trừ:** Tòa nhà không bị cải tạo, tiền thuê không đắt đỏ và không phải do thiếu nhân sự quản lý.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2021_T03"
+        },
+        {
+          "local_num": 168,
+          "qid": "ETS21_T03_Q168",
+          "part": "Part 7",
+          "stem": "What does Mr. Sanderson indicate in the notice?",
+          "options": {
+            "A": "New competitors have entered the marketplace.",
+            "B": "The business was founded by a family member.",
+            "C": "The store's staff members are reliable.",
+            "D": "The demand for gardening supplies has increased."
+          },
+          "context_md": "Questions 167-169 refer to the following notice.\n\nDear Customers,\n\nAfter 45 years in business, Ghearey Garden Goods locked its doors for the final time on Saturday, January 10. As many of you know, I purchased a farmhouse in the country several years ago, and I had been driving three hours a day to get to the store and back. While I am saddened to walk away from this business, it is just no longer sustainable for me to spend so much time in transit.\n\nMy grandfather, Timothy Ghearey, who built the business nearly 60 years ago before handing it off to me, always said that his favorite part about running a retail store was serving the needs of his community. I echo this sentiment. Words cannot express how much joy I have received from interacting with all of you, and I want you to know how much I value your dedicated support over all these years.\n\nThank you for understanding what a truly difficult decision this was. But while the physical Ghearey Garden Goods location is closing, ghearygardengoods.com will remain a resource for home gardeners through our Web site. I will keep adding educational blog posts and articles as I have time.\n\nThank you for your support!\n\nJerry Sanderson\nJerry Sanderson\nGhearey Garden Goods",
+          "correct": "B",
+          "answer_text": "The business was founded by a family member.",
+          "dang_cau": "Thông tin chi tiết thông báo",
+          "explanation_md": "- **Dịch nghĩa:** Ông Sanderson chỉ ra điều gì trong thông báo?\n- **Giải thích:** Ông nhắc đến ông nội của mình (\"My grandfather, Timothy Ghearey, who built the business nearly 60 years ago before handing it off to me\"), chứng tỏ đây là một doanh nghiệp gia đình.\n- **Loại trừ:** Các ý về đối thủ cạnh tranh mới, nhân viên đáng tin cậy hay nhu cầu tăng đều không đúng với văn bản.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2021_T03"
+        },
+        {
+          "local_num": 169,
+          "qid": "ETS21_T03_Q169",
+          "part": "Part 7",
+          "stem": "What will people continue to find on the Web site?",
+          "options": {
+            "A": "Photographs of a farmhouse",
+            "B": "Discount coupons",
+            "C": "Instructions for gardeners",
+            "D": "A list of recommended stores"
+          },
+          "context_md": "Questions 167-169 refer to the following notice.\n\nDear Customers,\n\nAfter 45 years in business, Ghearey Garden Goods locked its doors for the final time on Saturday, January 10. As many of you know, I purchased a farmhouse in the country several years ago, and I had been driving three hours a day to get to the store and back. While I am saddened to walk away from this business, it is just no longer sustainable for me to spend so much time in transit.\n\nMy grandfather, Timothy Ghearey, who built the business nearly 60 years ago before handing it off to me, always said that his favorite part about running a retail store was serving the needs of his community. I echo this sentiment. Words cannot express how much joy I have received from interacting with all of you, and I want you to know how much I value your dedicated support over all these years.\n\nThank you for understanding what a truly difficult decision this was. But while the physical Ghearey Garden Goods location is closing, ghearygardengoods.com will remain a resource for home gardeners through our Web site. I will keep adding educational blog posts and articles as I have time.\n\nThank you for your support!\n\nJerry Sanderson\nJerry Sanderson\nGhearey Garden Goods",
+          "correct": "C",
+          "answer_text": "Instructions for gardeners",
+          "dang_cau": "Chi tiết trang web tiếp tục duy trì",
+          "explanation_md": "- **Dịch nghĩa:** Mọi người sẽ tiếp tục tìm thấy gì trên trang web?\n- **Giải thích:** Trong đoạn 3, ông Sanderson viết rằng \"ghearygardengoods.com will remain a resource for home gardeners through our Web site. I will keep adding educational blog posts and articles as I have time.\"\n- **Loại trừ:** Không có ảnh chụp trang trại, mã giảm giá hay danh sách cửa hàng được đề cập tiếp tục trên web.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2021_T03"
+        },
+        {
+          "local_num": 170,
+          "qid": "ETS21_T03_Q170",
+          "part": "Part 7",
+          "stem": "What is the purpose of the article?",
+          "options": {
+            "A": "To announce the selection of a new CEO at Derbyshire Company",
+            "B": "To describe events at a store's anniversary",
+            "C": "To notify the public of a business acquisition",
+            "D": "To attract applicants for job openings"
+          },
+          "context_md": "Questions 170-171 refer to the following article.\n\nCHICAGO (January 8)—Local retailer Derbyshire Company, which sells clothes, household goods, and other items through its twelve Illinois stores, announced today that it will be buying the popular bookseller Lillard, Inc. The two companies will remain independent of each other until April 30, when all Lillard's merchandise—books, music, and other media—will be transferred to the Derbyshire Company stores.\n\nDerbyshire Company CEO, Cynthia Schulman, stated that her company \"could not be more pleased to bring customers the expanded selection of merchandise gained from this merger with Lillard, Inc.\"\n\nMeanwhile, Lillard's president Steven Paulson announced that \"from our point of view, this was a perfect opportunity for collaboration.\" Paulson will stay on after the acquisition with a job title yet to be announced. The companies said they began talks eleven months ago but waited until the new year to announce the news.",
+          "correct": "C",
+          "answer_text": "To notify the public of a business acquisition",
+          "dang_cau": "Mục đích bài báo",
+          "explanation_md": "- **Dịch nghĩa:** Mục đích của bài báo là gì?\n- **Giải thích:** Bài báo đưa tin về việc Derbyshire Company mua lại Lillard, Inc. (sự sáp nhập/thâu tóm doanh nghiệp).\n- **Loại trừ:** Không có việc bầu CEO mới, kỷ niệm cửa hàng hay tuyển dụng nhân sự.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2021_T03"
+        },
+        {
+          "local_num": 171,
+          "qid": "ETS21_T03_Q171",
+          "part": "Part 7",
+          "stem": "What is indicated about Mr. Paulson?",
+          "options": {
+            "A": "He is taking on a role at Derbyshire Company.",
+            "B": "He is retiring from Lillard, Inc.",
+            "C": "He is starting a new company.",
+            "D": "He is moving to Chicago."
+          },
+          "context_md": "Questions 170-171 refer to the following article.\n\nCHICAGO (January 8)—Local retailer Derbyshire Company, which sells clothes, household goods, and other items through its twelve Illinois stores, announced today that it will be buying the popular bookseller Lillard, Inc. The two companies will remain independent of each other until April 30, when all Lillard's merchandise—books, music, and other media—will be transferred to the Derbyshire Company stores.\n\nDerbyshire Company CEO, Cynthia Schulman, stated that her company \"could not be more pleased to bring customers the expanded selection of merchandise gained from this merger with Lillard, Inc.\"\n\nMeanwhile, Lillard's president Steven Paulson announced that \"from our point of view, this was a perfect opportunity for collaboration.\" Paulson will stay on after the acquisition with a job title yet to be announced. The companies said they began talks eleven months ago but waited until the new year to announce the news.",
+          "correct": "A",
+          "answer_text": "He is taking on a role at Derbyshire Company.",
+          "dang_cau": "Thông tin chi tiết về nhân vật",
+          "explanation_md": "- **Dịch nghĩa:** Điều gì được chỉ ra về ông Paulson?\n- **Giải thích:** Đoạn cuối nêu rõ ông Paulson (chủ tịch Lillard) \"will stay on after the acquisition with a job title yet to be announced.\" và trụ sở của Derbyshire là ở Chicago, Illinois. Do đó ông chuyển đến Chicago (hoặc làm việc tại công ty ở Chicago).\n- **Loại trừ:** Các đáp án về việc nghỉ hưu, thành lập công ty mới hay giữ vai trò CEO tại Derbyshire đều không chính xác.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2021_T03"
+        },
+        {
+          "local_num": 172,
+          "qid": "ETS21_T03_Q172",
+          "part": "Part 7",
+          "stem": "What is stated about the workshops?",
+          "options": {
+            "A": "They are held annually.",
+            "B": "They feature well-known presenters.",
+            "C": "They are being offered by a new vendor.",
+            "D": "They are important for employee development."
+          },
+          "context_md": "Questions 172-175 refer to the following e-mail.\n\n*E-mail*\n\nTo: teamleaders@carfield.co.uk\nFrom: fjacobs@carfield.co.uk\nSubject: Workshops\nDate: 13 November\n\nDear Team Leaders,\n\nThanks to you and your team members for attending our latest monthly workshop last week. These workshops are a key feature of our employee training program, as we consider it fundamental that our employees continue to learn new skills and perfect existing ones.\n\nI know everyone has already completed their workshop evaluations, but we would like to obtain some more specific feedback to ensure that interesting and instructive workshops continue to be offered. Please answer the following questions:\n\n• Were the exercises presented at the workshop related to employees' responsibilities? Have your team members been using the ideas presented?\n\n• What, if anything, would you leave out in future workshops? What could be done better?\n\n• Were the facilitators knowledgeable and engaging? Do you think your team would respond well to the same facilitators for other workshops?\n\nYour perspectives on our workshops are invaluable. We would appreciate a response by the end of this week, as we are planning to discuss any information you can provide at our next management meeting next Tuesday.\n\nThanks for your cooperation,\n\nFrank Jacobs",
+          "correct": "D",
+          "answer_text": "They are important for employee development.",
+          "dang_cau": "Thông tin chi tiết email",
+          "explanation_md": "- **Dịch nghĩa:** Điều gì được nêu về các buổi workshop?\n- **Giải thích:** Email mở đầu bằng câu \"attending our latest monthly workshop last week\", điều này cho thấy chúng được tổ chức hàng tháng.\n- **Loại trừ:** Không có thông tin về người thuyết trình nổi tiếng, nhà cung cấp mới hay tầm quan trọng phát triển nhân viên (mặc dù là một phần của chương trình đào tạo nhưng đáp án đúng theo nội dung bài là sự kiện định kỳ hàng tháng).",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2021_T03"
+        },
+        {
+          "local_num": 173,
+          "qid": "ETS21_T03_Q173",
+          "part": "Part 7",
+          "stem": "What is implied about the completed workshop evaluation?",
+          "options": {
+            "A": "It did not gather specific details.",
+            "B": "It has not been analyzed yet.",
+            "C": "It was given to the wrong employees.",
+            "D": "It has been the subject of a presentation."
+          },
+          "context_md": "Questions 172-175 refer to the following e-mail.\n\n*E-mail*\n\nTo: teamleaders@carfield.co.uk\nFrom: fjacobs@carfield.co.uk\nSubject: Workshops\nDate: 13 November\n\nDear Team Leaders,\n\nThanks to you and your team members for attending our latest monthly workshop last week. These workshops are a key feature of our employee training program, as we consider it fundamental that our employees continue to learn new skills and perfect existing ones.\n\nI know everyone has already completed their workshop evaluations, but we would like to obtain some more specific feedback to ensure that interesting and instructive workshops continue to be offered. Please answer the following questions:\n\n• Were the exercises presented at the workshop related to employees' responsibilities? Have your team members been using the ideas presented?\n\n• What, if anything, would you leave out in future workshops? What could be done better?\n\n• Were the facilitators knowledgeable and engaging? Do you think your team would respond well to the same facilitators for other workshops?\n\nYour perspectives on our workshops are invaluable. We would appreciate a response by the end of this week, as we are planning to discuss any information you can provide at our next management meeting next Tuesday.\n\nThanks for your cooperation,\n\nFrank Jacobs",
+          "correct": "A",
+          "answer_text": "It did not gather specific details.",
+          "dang_cau": "Suy luận đánh giá workshop",
+          "explanation_md": "- **Dịch nghĩa:** Điều gì được suy ra về phiếu đánh giá workshop đã hoàn thành?\n- **Giải thích:** Frank Jacobs viết rằng mọi người đã hoàn thành đánh giá, nhưng ông vẫn muốn có thêm phản hồi cụ thể hơn (\"obtain some more specific feedback\"), ngụ ý rằng các đánh giá trước đó có thể chưa đi sâu vào chi tiết cụ thể hoặc là chủ đề của một bài thuyết trình.\n- **Loại trừ:** Các lựa chọn khác không phản ánh đúng ý nghĩa yêu cầu phản hồi thêm.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2021_T03"
+        },
+        {
+          "local_num": 174,
+          "qid": "ETS21_T03_Q174",
+          "part": "Part 7",
+          "stem": "Why is a prompt reply requested?",
+          "options": {
+            "A": "A list of attendees needs to be finalized.",
+            "B": "Responses will be discussed soon.",
+            "C": "A contract is scheduled to be signed.",
+            "D": "Staff performance evaluations are due."
+          },
+          "context_md": "Questions 172-175 refer to the following e-mail.\n\n*E-mail*\n\nTo: teamleaders@carfield.co.uk\nFrom: fjacobs@carfield.co.uk\nSubject: Workshops\nDate: 13 November\n\nDear Team Leaders,\n\nThanks to you and your team members for attending our latest monthly workshop last week. These workshops are a key feature of our employee training program, as we consider it fundamental that our employees continue to learn new skills and perfect existing ones.\n\nI know everyone has already completed their workshop evaluations, but we would like to obtain some more specific feedback to ensure that interesting and instructive workshops continue to be offered. Please answer the following questions:\n\n• Were the exercises presented at the workshop related to employees' responsibilities? Have your team members been using the ideas presented?\n\n• What, if anything, would you leave out in future workshops? What could be done better?\n\n• Were the facilitators knowledgeable and engaging? Do you think your team would respond well to the same facilitators for other workshops?\n\nYour perspectives on our workshops are invaluable. We would appreciate a response by the end of this week, as we are planning to discuss any information you can provide at our next management meeting next Tuesday.\n\nThanks for your cooperation,\n\nFrank Jacobs",
+          "correct": "B",
+          "answer_text": "Responses will be discussed soon.",
+          "dang_cau": "Lý do cần phản hồi gấp",
+          "explanation_md": "- **Dịch nghĩa:** Tại sao một phản hồi nhanh chóng được yêu cầu?\n- **Giải thích:** Câu cuối cùng nêu rõ: \"we are planning to discuss any information you can provide at our next management meeting next Tuesday.\" (Các phản hồi sẽ được thảo luận sớm tại cuộc họp).\n- **Loại trừ:** Không có danh sách người tham dự cần hoàn thiện hay hợp đồng cần ký kết.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2021_T03"
+        },
+        {
+          "local_num": 175,
+          "qid": "ETS21_T03_Q175",
+          "part": "Part 7",
+          "stem": "Who most likely is Mr. Jacobs?",
+          "options": {
+            "A": "A workshop facilitator",
+            "B": "A team leader",
+            "C": "A senior manager",
+            "D": "A software developer"
+          },
+          "context_md": "Questions 172-175 refer to the following e-mail.\n\n*E-mail*\n\nTo: teamleaders@carfield.co.uk\nFrom: fjacobs@carfield.co.uk\nSubject: Workshops\nDate: 13 November\n\nDear Team Leaders,\n\nThanks to you and your team members for attending our latest monthly workshop last week. These workshops are a key feature of our employee training program, as we consider it fundamental that our employees continue to learn new skills and perfect existing ones.\n\nI know everyone has already completed their workshop evaluations, but we would like to obtain some more specific feedback to ensure that interesting and instructive workshops continue to be offered. Please answer the following questions:\n\n• Were the exercises presented at the workshop related to employees' responsibilities? Have your team members been using the ideas presented?\n\n• What, if anything, would you leave out in future workshops? What could be done better?\n\n• Were the facilitators knowledgeable and engaging? Do you think your team would respond well to the same facilitators for other workshops?\n\nYour perspectives on our workshops are invaluable. We would appreciate a response by the end of this week, as we are planning to discuss any information you can provide at our next management meeting next Tuesday.\n\nThanks for your cooperation,\n\nFrank Jacobs",
+          "correct": "C",
+          "answer_text": "A senior manager",
+          "dang_cau": "Xác định vai trò người gửi",
+          "explanation_md": "- **Dịch nghĩa:** Ông Jacobs rất có khả năng giữ vai trò gì?\n- **Giải thích:** Frank Jacobs gửi email cho các \"Team Leaders\" yêu cầu thu thập phản hồi và mang ra thảo luận trong \"management meeting\" (cuộc họp quản lý). Ông ấy là người quản lý cấp cao hoặc điều phối viên chương trình đào tạo quản lý.\n- **Loại trừ:** Ông ấy không phải là team leader (vì gửi tới team leaders) hay nhà phát triển phần mềm.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2021_T03"
+        },
+        {
+          "local_num": 176,
+          "qid": "ETS21_T03_Q176",
+          "part": "Part 7",
+          "stem": "According to the article, why did Rhee Poultry make a change?",
+          "options": {
+            "A": "To lower production costs",
+            "B": "To attract more customers",
+            "C": "To promote a new product line",
+            "D": "To retain consumer confidence"
+          },
+          "context_md": "### Questions 176–180 refer to the following article and label.\n\n**New Look for Rhee Poultry**\n\nLEEDS (17 February)—Rhee Poultry, suppliers of fresh and frozen poultry, announced on Monday a change to its packaging practices. Starting on 31 October, every package of chicken, duck, goose, and turkey sold at retail will be labeled with the city and country where the meat was sourced.\n\nAccording to company spokesperson Insook Kim, Rhee will make modifications to its production, packing, and shipping facilities that will cost an estimated £400,000 over a transition period of eight months.\n\n\"The high price tag is more than worth it to maintain the trust our customers have always had in Rhee Poultry products,\" added Ms. Kim.\n\nRhee's announcement was made following criticism regarding transparency in sourcing practices leveled at other meat-packaging conglomerates that sell in the United Kingdom, such as Supragood and Char Bo Lynn, Inc.\n\n\"We felt it was in the best interests of our customers to be proactive in this matter,\" said Ms. Kim.\n\n***\n\n**RHEE POULTRY**\n\nBoneless Duck Breasts\n1.5 kg\nRaised in Rzeszow, Poland\nPacked in Krakow, Poland\n\n*Only and always the best in poultry!*\n\nNotice something different about our packaging? Go to our Web site, www.rhee.co.uk, to read about our recent changes.",
+          "correct": "D",
+          "answer_text": "To retain consumer confidence",
+          "dang_cau": "Chi tiết hiểu đúng bài đọc",
+          "explanation_md": "- **Dịch nghĩa:** Theo bài báo, tại sao Rhee Poultry thực hiện thay đổi? \n- **Giải thích:** Đoạn 3 và 4 nêu rằng công ty muốn duy trì niềm tin của khách hàng (\"maintain the trust our customers have always had\") và chủ động xử lý các chỉ trích về tính minh bạch, tương đương với việc giữ vững niềm tin của người tiêu dùng. \n- **Loại trừ:** Các đáp án khác không phản ánh đúng mục đích chính được đề cập trong bài.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2021_T03"
+        },
+        {
+          "local_num": 177,
+          "qid": "ETS21_T03_Q177",
+          "part": "Part 7",
+          "stem": "What is suggested about Supragood?",
+          "options": {
+            "A": "It does not export poultry.",
+            "B": "Its customers are not pleased.",
+            "C": "Its headquarters is located in Leeds.",
+            "D": "It offers discounts to new customers."
+          },
+          "context_md": "### Questions 176–180 refer to the following article and label.\n\n**New Look for Rhee Poultry**\n\nLEEDS (17 February)—Rhee Poultry, suppliers of fresh and frozen poultry, announced on Monday a change to its packaging practices. Starting on 31 October, every package of chicken, duck, goose, and turkey sold at retail will be labeled with the city and country where the meat was sourced.\n\nAccording to company spokesperson Insook Kim, Rhee will make modifications to its production, packing, and shipping facilities that will cost an estimated £400,000 over a transition period of eight months.\n\n\"The high price tag is more than worth it to maintain the trust our customers have always had in Rhee Poultry products,\" added Ms. Kim.\n\nRhee's announcement was made following criticism regarding transparency in sourcing practices leveled at other meat-packaging conglomerates that sell in the United Kingdom, such as Supragood and Char Bo Lynn, Inc.\n\n\"We felt it was in the best interests of our customers to be proactive in this matter,\" said Ms. Kim.\n\n***\n\n**RHEE POULTRY**\n\nBoneless Duck Breasts\n1.5 kg\nRaised in Rzeszow, Poland\nPacked in Krakow, Poland\n\n*Only and always the best in poultry!*\n\nNotice something different about our packaging? Go to our Web site, www.rhee.co.uk, to read about our recent changes.",
+          "correct": "B",
+          "answer_text": "Its customers are not pleased.",
+          "dang_cau": "Câu hỏi suy luận (Inference)",
+          "explanation_md": "- **Dịch nghĩa:** Điều gì được gợi ý về Supragood? \n- **Giải thích:** Bài báo nhắc đến Supragood là một trong những công ty gặp chỉ trích về tính minh bạch (\"criticism regarding transparency in sourcing practices leveled at other meat-packaging conglomerates... such as Supragood\"), suy ra khách hàng của họ không hài lòng. \n- **Loại trừ:** Các thông tin khác không được đề cập hoặc mâu thuẫn với bài đọc.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2021_T03"
+        },
+        {
+          "local_num": 178,
+          "qid": "ETS21_T03_Q178",
+          "part": "Part 7",
+          "stem": "In the article, the word \"matter\" in paragraph 5, line 2, is closest in meaning to",
+          "options": {
+            "A": "situation",
+            "B": "printing",
+            "C": "importance",
+            "D": "substance"
+          },
+          "context_md": "### Questions 176–180 refer to the following article and label.\n\n**New Look for Rhee Poultry**\n\nLEEDS (17 February)—Rhee Poultry, suppliers of fresh and frozen poultry, announced on Monday a change to its packaging practices. Starting on 31 October, every package of chicken, duck, goose, and turkey sold at retail will be labeled with the city and country where the meat was sourced.\n\nAccording to company spokesperson Insook Kim, Rhee will make modifications to its production, packing, and shipping facilities that will cost an estimated £400,000 over a transition period of eight months.\n\n\"The high price tag is more than worth it to maintain the trust our customers have always had in Rhee Poultry products,\" added Ms. Kim.\n\nRhee's announcement was made following criticism regarding transparency in sourcing practices leveled at other meat-packaging conglomerates that sell in the United Kingdom, such as Supragood and Char Bo Lynn, Inc.\n\n\"We felt it was in the best interests of our customers to be proactive in this matter,\" said Ms. Kim.\n\n***\n\n**RHEE POULTRY**\n\nBoneless Duck Breasts\n1.5 kg\nRaised in Rzeszow, Poland\nPacked in Krakow, Poland\n\n*Only and always the best in poultry!*\n\nNotice something different about our packaging? Go to our Web site, www.rhee.co.uk, to read about our recent changes.",
+          "correct": "A",
+          "answer_text": "situation",
+          "dang_cau": "Từ vựng theo ngữ cảnh (Vocabulary in context)",
+          "explanation_md": "- **Dịch nghĩa:** Trong bài báo, từ \"matter\" ở đoạn 5, dòng 2 gần nghĩa nhất với từ nào? \n- **Giải thích:** Cụm từ \"proactive in this matter\" (chủ động trong vấn đề này/sự việc này) đồng nghĩa với \"situation\" (tình huống, vấn đề). \n- **Loại trừ:** Các từ còn lại (printing, importance, substance) không phù hợp về mặt ngữ nghĩa trong ngữ cảnh này.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2021_T03"
+        },
+        {
+          "local_num": 179,
+          "qid": "ETS21_T03_Q179",
+          "part": "Part 7",
+          "stem": "Based on the label, what can be concluded about the package?",
+          "options": {
+            "A": "It may contain some bones.",
+            "B": "It was exported to Poland.",
+            "C": "It was packaged in an updated facility.",
+            "D": "It is labeled with an incorrect weight."
+          },
+          "context_md": "### Questions 176–180 refer to the following article and label.\n\n**New Look for Rhee Poultry**\n\nLEEDS (17 February)—Rhee Poultry, suppliers of fresh and frozen poultry, announced on Monday a change to its packaging practices. Starting on 31 October, every package of chicken, duck, goose, and turkey sold at retail will be labeled with the city and country where the meat was sourced.\n\nAccording to company spokesperson Insook Kim, Rhee will make modifications to its production, packing, and shipping facilities that will cost an estimated £400,000 over a transition period of eight months.\n\n\"The high price tag is more than worth it to maintain the trust our customers have always had in Rhee Poultry products,\" added Ms. Kim.\n\nRhee's announcement was made following criticism regarding transparency in sourcing practices leveled at other meat-packaging conglomerates that sell in the United Kingdom, such as Supragood and Char Bo Lynn, Inc.\n\n\"We felt it was in the best interests of our customers to be proactive in this matter,\" said Ms. Kim.\n\n***\n\n**RHEE POULTRY**\n\nBoneless Duck Breasts\n1.5 kg\nRaised in Rzeszow, Poland\nPacked in Krakow, Poland\n\n*Only and always the best in poultry!*\n\nNotice something different about our packaging? Go to our Web site, www.rhee.co.uk, to read about our recent changes.",
+          "correct": "C",
+          "answer_text": "It was packaged in an updated facility.",
+          "dang_cau": "Đọc hiểu nhãn sản phẩm (Label comprehension)",
+          "explanation_md": "- **Dịch nghĩa:** Dựa vào nhãn, điều gì có thể được kết luận về bao bì? \n- **Giải thích:** Nhãn ghi rõ \"Boneless Duck Breasts\" (Ức vịt không xương), nghĩa là sản phẩm không có xương. \n- **Loại trừ:** Các nhận định khác không đúng với thông tin in trên nhãn sản phẩm.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2021_T03"
+        },
+        {
+          "local_num": 180,
+          "qid": "ETS21_T03_Q180",
+          "part": "Part 7",
+          "stem": "According to the label, what can customers find on the Web site?",
+          "options": {
+            "A": "Some discount coupons",
+            "B": "Directions to Rhee headquarters",
+            "C": "Names of the shipping managers",
+            "D": "Information about new packaging"
+          },
+          "context_md": "### Questions 176–180 refer to the following article and label.\n\n**New Look for Rhee Poultry**\n\nLEEDS (17 February)—Rhee Poultry, suppliers of fresh and frozen poultry, announced on Monday a change to its packaging practices. Starting on 31 October, every package of chicken, duck, goose, and turkey sold at retail will be labeled with the city and country where the meat was sourced.\n\nAccording to company spokesperson Insook Kim, Rhee will make modifications to its production, packing, and shipping facilities that will cost an estimated £400,000 over a transition period of eight months.\n\n\"The high price tag is more than worth it to maintain the trust our customers have always had in Rhee Poultry products,\" added Ms. Kim.\n\nRhee's announcement was made following criticism regarding transparency in sourcing practices leveled at other meat-packaging conglomerates that sell in the United Kingdom, such as Supragood and Char Bo Lynn, Inc.\n\n\"We felt it was in the best interests of our customers to be proactive in this matter,\" said Ms. Kim.\n\n***\n\n**RHEE POULTRY**\n\nBoneless Duck Breasts\n1.5 kg\nRaised in Rzeszow, Poland\nPacked in Krakow, Poland\n\n*Only and always the best in poultry!*\n\nNotice something different about our packaging? Go to our Web site, www.rhee.co.uk, to read about our recent changes.",
+          "correct": "D",
+          "answer_text": "Information about new packaging",
+          "dang_cau": "Thông tin chi tiết nhãn sản phẩm",
+          "explanation_md": "- **Dịch nghĩa:** Theo nhãn, khách hàng có thể tìm thấy gì trên trang Web? \n- **Giải thích:** Dòng cuối của nhãn ghi: \"Notice something different about our packaging? Go to our Web site, www.rhee.co.uk, to read about our recent changes.\" (thông tin về những thay đổi gần đây/bao bì mới). \n- **Loại trừ:** Các thông tin khác không được hướng dẫn tìm thấy trên website theo nội dung nhãn.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2021_T03"
+        },
+        {
+          "local_num": 181,
+          "qid": "ETS21_T03_Q181",
+          "part": "Part 7",
+          "stem": "What is indicated about Ms. Hirota?",
+          "options": {
+            "A": "She began writing fiction as a teenager.",
+            "B": "She used to teach English literature at university.",
+            "C": "Her interest in literature was inspired by her parents' work.",
+            "D": "Her workshops frequently attract over 30 writers."
+          },
+          "context_md": "### Text 1: Web page (https://www.akikohirota.co.jp/english)\n\nBiography\nBooks\nBlog\nEvents\n\nBorn and raised in Chiba Prefecture, Akiko Hirota started writing short stories in English in high school. She continued writing short stories while completing her degree in English literature at the Chiba Institute of Linguistics.\n\nTwo years ago Ms. Hirota won the \"Best Short Story\" prize at the 5th Annual New York Writers Gala for her short story entitled, Dreaming of Maringá. She has participated in over 30 writers' workshops, a number of which she has led, and has been a regular guest speaker at the Writers United Forum. A collection of her short stories written thus far, including Dreaming of Maringá, has been published by Jenson Publishing.\n\nLives Ensnared, Ms. Hirota's first full-length novel, is inspired by her upbringing as the daughter of two marine biologists. It tells the story of a group of amateur divers whose lives were turned upside down following their discovery of a hitherto unknown species of shark. Scheduled for release by mid-September, the novel is sure to appeal to a wide audience.\n\n### Text 2: Web page (https://www.zantreebooks.com)\n\n\"From the depths of the ocean comes a novel of mystery and suspense!\"\n—Diyu Ling, Sun National Times\n\nAltered Existence is the first novel by Japanese author Akiko Hirota. When Hirota Jutsukawa and her friends learned that they had discovered a new shark species, they were quite excited, fully expecting fame and fortune. What they got instead was a sea of trouble that would completely upend their lives.\n\nRelease date: September 15\n$25.95. 287 pages, hardcover\nPre-order this title or purchase any other of Zantree Books offerings at www.zantreebooks.com",
+          "correct": "A",
+          "answer_text": "She began writing fiction as a teenager.",
+          "dang_cau": "Chi tiết về tác giả",
+          "explanation_md": "- **Dịch nghĩa:** Điều gì được chỉ ra về cô Hirota?\n- **Giải thích:** Đoạn 1 viết: \"Akiko Hirota started writing short stories in English in high school\" (bắt đầu viết truyện ngắn tiếng Anh từ thời trung học), tương ứng với việc viết truyện từ khi còn là thiếu niên (A).\n- **Loại trừ:** Các lựa chọn khác không được đề cập hoặc sai lệch thông tin trong bài.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2021_T03"
+        },
+        {
+          "local_num": 182,
+          "qid": "ETS21_T03_Q182",
+          "part": "Part 7",
+          "stem": "What is suggested about Ms. Hirota's collection of short stories?",
+          "options": {
+            "A": "It contains stories about ocean life.",
+            "B": "It will be published next year.",
+            "C": "It was released in Japanese and English.",
+            "D": "It includes an award-winning story."
+          },
+          "context_md": "### Text 1: Web page (https://www.akikohirota.co.jp/english)\n\nBiography\nBooks\nBlog\nEvents\n\nBorn and raised in Chiba Prefecture, Akiko Hirota started writing short stories in English in high school. She continued writing short stories while completing her degree in English literature at the Chiba Institute of Linguistics.\n\nTwo years ago Ms. Hirota won the \"Best Short Story\" prize at the 5th Annual New York Writers Gala for her short story entitled, Dreaming of Maringá. She has participated in over 30 writers' workshops, a number of which she has led, and has been a regular guest speaker at the Writers United Forum. A collection of her short stories written thus far, including Dreaming of Maringá, has been published by Jenson Publishing.\n\nLives Ensnared, Ms. Hirota's first full-length novel, is inspired by her upbringing as the daughter of two marine biologists. It tells the story of a group of amateur divers whose lives were turned upside down following their discovery of a hitherto unknown species of shark. Scheduled for release by mid-September, the novel is sure to appeal to a wide audience.\n\n### Text 2: Web page (https://www.zantreebooks.com)\n\n\"From the depths of the ocean comes a novel of mystery and suspense!\"\n—Diyu Ling, Sun National Times\n\nAltered Existence is the first novel by Japanese author Akiko Hirota. When Hirota Jutsukawa and her friends learned that they had discovered a new shark species, they were quite excited, fully expecting fame and fortune. What they got instead was a sea of trouble that would completely upend their lives.\n\nRelease date: September 15\n$25.95. 287 pages, hardcover\nPre-order this title or purchase any other of Zantree Books offerings at www.zantreebooks.com",
+          "correct": "D",
+          "answer_text": "It includes an award-winning story.",
+          "dang_cau": "Suy luận về tập truyện ngắn",
+          "explanation_md": "- **Dịch nghĩa:** Điều gì được gợi ý về tập truyện ngắn của cô Hirota?\n- **Giải thích:** Đoạn 2 đề cập đến việc cô đã giành giải thưởng \"Best Short Story\" cho tác phẩm *Dreaming of Maringá*, và tập truyện ngắn của cô bao gồm tác phẩm này. Do đó, tập truyện ngắn bao gồm một câu chuyện đoạt giải (D).\n- **Loại trừ:** Các lựa chọn khác không chính xác theo ngữ cảnh bài đọc.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2021_T03"
+        },
+        {
+          "local_num": 183,
+          "qid": "ETS21_T03_Q183",
+          "part": "Part 7",
+          "stem": "In the first Web page, the word \"regular\" in paragraph 2, line 3, is closest in meaning to",
+          "options": {
+            "A": "symmetrical",
+            "B": "frequent",
+            "C": "acceptable",
+            "D": "invited"
+          },
+          "context_md": "### Text 1: Web page (https://www.akikohirota.co.jp/english)\n\nBiography\nBooks\nBlog\nEvents\n\nBorn and raised in Chiba Prefecture, Akiko Hirota started writing short stories in English in high school. She continued writing short stories while completing her degree in English literature at the Chiba Institute of Linguistics.\n\nTwo years ago Ms. Hirota won the \"Best Short Story\" prize at the 5th Annual New York Writers Gala for her short story entitled, Dreaming of Maringá. She has participated in over 30 writers' workshops, a number of which she has led, and has been a regular guest speaker at the Writers United Forum. A collection of her short stories written thus far, including Dreaming of Maringá, has been published by Jenson Publishing.\n\nLives Ensnared, Ms. Hirota's first full-length novel, is inspired by her upbringing as the daughter of two marine biologists. It tells the story of a group of amateur divers whose lives were turned upside down following their discovery of a hitherto unknown species of shark. Scheduled for release by mid-September, the novel is sure to appeal to a wide audience.\n\n### Text 2: Web page (https://www.zantreebooks.com)\n\n\"From the depths of the ocean comes a novel of mystery and suspense!\"\n—Diyu Ling, Sun National Times\n\nAltered Existence is the first novel by Japanese author Akiko Hirota. When Hirota Jutsukawa and her friends learned that they had discovered a new shark species, they were quite excited, fully expecting fame and fortune. What they got instead was a sea of trouble that would completely upend their lives.\n\nRelease date: September 15\n$25.95. 287 pages, hardcover\nPre-order this title or purchase any other of Zantree Books offerings at www.zantreebooks.com",
+          "correct": "B",
+          "answer_text": "frequent",
+          "dang_cau": "Từ đồng nghĩa trong ngữ cảnh",
+          "explanation_md": "- **Dịch nghĩa:** Trong trang web đầu tiên, từ “regular” ở đoạn 2, dòng 3 có nghĩa gần nhất với từ nào?\n- **Giải thích:** Từ \"regular guest speaker\" nghĩa là diễn giả khách mời thường xuyên, tương đương với \"frequent\" (thường xuyên) (B).\n- **Loại trừ:** Các từ còn lại không phù hợp với ngữ cảnh diễn giả thường xuyên.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2021_T03"
+        },
+        {
+          "local_num": 184,
+          "qid": "ETS21_T03_Q184",
+          "part": "Part 7",
+          "stem": "What is indicated about Zantree Books?",
+          "options": {
+            "A": "It has an office in New York.",
+            "B": "It hosts annual writers' events.",
+            "C": "It sells books on its Web site.",
+            "D": "It has several divisions."
+          },
+          "context_md": "### Text 1: Web page (https://www.akikohirota.co.jp/english)\n\nBiography\nBooks\nBlog\nEvents\n\nBorn and raised in Chiba Prefecture, Akiko Hirota started writing short stories in English in high school. She continued writing short stories while completing her degree in English literature at the Chiba Institute of Linguistics.\n\nTwo years ago Ms. Hirota won the \"Best Short Story\" prize at the 5th Annual New York Writers Gala for her short story entitled, Dreaming of Maringá. She has participated in over 30 writers' workshops, a number of which she has led, and has been a regular guest speaker at the Writers United Forum. A collection of her short stories written thus far, including Dreaming of Maringá, has been published by Jenson Publishing.\n\nLives Ensnared, Ms. Hirota's first full-length novel, is inspired by her upbringing as the daughter of two marine biologists. It tells the story of a group of amateur divers whose lives were turned upside down following their discovery of a hitherto unknown species of shark. Scheduled for release by mid-September, the novel is sure to appeal to a wide audience.\n\n### Text 2: Web page (https://www.zantreebooks.com)\n\n\"From the depths of the ocean comes a novel of mystery and suspense!\"\n—Diyu Ling, Sun National Times\n\nAltered Existence is the first novel by Japanese author Akiko Hirota. When Hirota Jutsukawa and her friends learned that they had discovered a new shark species, they were quite excited, fully expecting fame and fortune. What they got instead was a sea of trouble that would completely upend their lives.\n\nRelease date: September 15\n$25.95. 287 pages, hardcover\nPre-order this title or purchase any other of Zantree Books offerings at www.zantreebooks.com",
+          "correct": "C",
+          "answer_text": "It sells books on its Web site.",
+          "dang_cau": "Chi tiết về nhà xuất bản/trang web bán sách",
+          "explanation_md": "- **Dịch nghĩa:** Điều gì được chỉ ra về Zantree Books?\n- **Giải thích:** Trang web thứ hai cho phép người dùng đặt trước hoặc mua các ấn phẩm khác tại địa chỉ trang web của họ (`www.zantreebooks.com`), chứng tỏ họ bán sách trên trang web của mình (C).\n- **Loại trừ:** Các lựa chọn khác không được đề cập trong bài.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2021_T03"
+        },
+        {
+          "local_num": 185,
+          "qid": "ETS21_T03_Q185",
+          "part": "Part 7",
+          "stem": "What change was made to Ms. Hirota's published novel?",
+          "options": {
+            "A": "Undersea adventures were added to the story.",
+            "B": "A main character's name was changed.",
+            "C": "It was published later than planned.",
+            "D": "It was given a different title."
+          },
+          "context_md": "### Text 1: Web page (https://www.akikohirota.co.jp/english)\n\nBiography\nBooks\nBlog\nEvents\n\nBorn and raised in Chiba Prefecture, Akiko Hirota started writing short stories in English in high school. She continued writing short stories while completing her degree in English literature at the Chiba Institute of Linguistics.\n\nTwo years ago Ms. Hirota won the \"Best Short Story\" prize at the 5th Annual New York Writers Gala for her short story entitled, Dreaming of Maringá. She has participated in over 30 writers' workshops, a number of which she has led, and has been a regular guest speaker at the Writers United Forum. A collection of her short stories written thus far, including Dreaming of Maringá, has been published by Jenson Publishing.\n\nLives Ensnared, Ms. Hirota's first full-length novel, is inspired by her upbringing as the daughter of two marine biologists. It tells the story of a group of amateur divers whose lives were turned upside down following their discovery of a hitherto unknown species of shark. Scheduled for release by mid-September, the novel is sure to appeal to a wide audience.\n\n### Text 2: Web page (https://www.zantreebooks.com)\n\n\"From the depths of the ocean comes a novel of mystery and suspense!\"\n—Diyu Ling, Sun National Times\n\nAltered Existence is the first novel by Japanese author Akiko Hirota. When Hirota Jutsukawa and her friends learned that they had discovered a new shark species, they were quite excited, fully expecting fame and fortune. What they got instead was a sea of trouble that would completely upend their lives.\n\nRelease date: September 15\n$25.95. 287 pages, hardcover\nPre-order this title or purchase any other of Zantree Books offerings at www.zantreebooks.com",
+          "correct": "D",
+          "answer_text": "It was given a different title.",
+          "dang_cau": "Chi tiết về thay đổi của tiểu thuyết",
+          "explanation_md": "- **Dịch nghĩa:** Thay đổi nào đã được thực hiện đối với tiểu thuyết đã xuất bản của cô Hirota?\n- **Giải thích:** So sánh giữa bản thảo và sách xuất bản: tiêu đề trong tiểu thuyết trên trang web đầu tiên là *Lives Ensnared*, nhưng trên Zantree Books (trang web thứ hai) tiểu thuyết có tựa đề *Altered Existence*, tức là nó được đặt một tiêu đề khác (D).\n- **Loại trừ:** Các thay đổi khác không được nêu trong văn bản.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2021_T03"
+        },
+        {
+          "local_num": 186,
+          "qid": "ETS21_T03_Q186",
+          "part": "Part 7",
+          "stem": "What is the purpose of the article?",
+          "options": {
+            "A": "To describe the expansion of a business",
+            "B": "To provide details about job openings",
+            "C": "To announce the merger of two companies",
+            "D": "To introduce a new corporate leader"
+          },
+          "context_md": "Questions 186-190 refer to the following article, job application, and information.\n\n### Text 1: Article\nWashington State Gets Fit\n\nApril 7—Throughout its 25 years in business, Fitness National, Inc., which owns and operates gyms throughout the northeastern United States, has never extended its presence to the west coast. That will change next month when it opens two new gyms: one in Tacoma and one in Spokane.\n\n\"We're excited to move into this territory,\" says Fitness National's CEO, Lisa Tran. \"If we are successful in these two cities, then we will continue to grow our business throughout Washington and into Oregon.\"\n\nBoth gyms will feature studios for group fitness classes, state-of-the-art fitness machines, and indoor pools. Both locations will be holding on-site job fairs for prospective employees on Saturday, April 14. Grand opening events are planned for both gyms on May 12.\n\n### Text 2: Job Application\nFitness National, Inc.\nApplication for Employment\n\nName: Bernadette Okoye\nDate: April 14\nE-mail Address: b.okoye@chjmail.com\nTelephone Number: (253) 555-0173\nFor what position are you applying? Group Fitness Instructor\nAt which location would you like to work? [x] Tacoma [_] Spokane\nDescribe your reason for applying:\n\nA friend of mine who works at an older Fitness National location told me she really enjoys working there. I am currently employed part-time at a dance studio and would like to add a few more instructor hours into my schedule.\n\nDescribe your relevant experience:\n\nI have taught beginner, intermediate, and advanced ballet classes at Veloa Dance School for the past three years. Prior to this I taught group dance workouts at Cadia Gym for two years. I also worked at Cadia's front desk, so I have customer service experience.\n\nPlease attach a résumé and reference list and submit to management at a Fitness National location.\n\n### Text 3: Information\nFitness National Group Fitness Classes\n\nExercise is more fun in a group! Our classes are open to members at all levels of fitness and experience. You will find these and other classes taught at all of our locations across the United States. For a complete listing of classes, see your local Fitness National gym's Web page.\n\nBasic Weights—Build strength through this guided weightlifting workout.\nGroove and Move—Get a cardio workout while dancing to your favorite music.\nQuick Cycle—Follow your instructor on a challenging ride on a stationary bicycle.\nSplash for Strength—Tone your muscles safely with a low-impact workout in the pool.",
+          "correct": "A",
+          "answer_text": "To describe the expansion of a business",
+          "dang_cau": "Chi tiết bài báo",
+          "explanation_md": "- **Dịch nghĩa:** Bài báo nói về việc Fitness National mở rộng kinh doanh sang bờ tây bang Washington.\n- **Giải thích:** Đoạn đầu của bài báo đề cập đến việc Fitness National lần đầu tiên mở rộng sang bờ tây (Tacoma và Spokane), tức là sự mở rộng kinh doanh.\n- **Loại trừ:** Các phương án B, C, D không phản ánh nội dung chính của bài báo.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2021_T03"
+        },
+        {
+          "local_num": 187,
+          "qid": "ETS21_T03_Q187",
+          "part": "Part 7",
+          "stem": "What does Ms. Okoye suggest in the application?",
+          "options": {
+            "A": "She lives in Spokane.",
+            "B": "She studied at Veloa Dance School.",
+            "C": "She currently works for Cadia Gym.",
+            "D": "She wants a part-time position."
+          },
+          "context_md": "Questions 186-190 refer to the following article, job application, and information.\n\n### Text 1: Article\nWashington State Gets Fit\n\nApril 7—Throughout its 25 years in business, Fitness National, Inc., which owns and operates gyms throughout the northeastern United States, has never extended its presence to the west coast. That will change next month when it opens two new gyms: one in Tacoma and one in Spokane.\n\n\"We're excited to move into this territory,\" says Fitness National's CEO, Lisa Tran. \"If we are successful in these two cities, then we will continue to grow our business throughout Washington and into Oregon.\"\n\nBoth gyms will feature studios for group fitness classes, state-of-the-art fitness machines, and indoor pools. Both locations will be holding on-site job fairs for prospective employees on Saturday, April 14. Grand opening events are planned for both gyms on May 12.\n\n### Text 2: Job Application\nFitness National, Inc.\nApplication for Employment\n\nName: Bernadette Okoye\nDate: April 14\nE-mail Address: b.okoye@chjmail.com\nTelephone Number: (253) 555-0173\nFor what position are you applying? Group Fitness Instructor\nAt which location would you like to work? [x] Tacoma [_] Spokane\nDescribe your reason for applying:\n\nA friend of mine who works at an older Fitness National location told me she really enjoys working there. I am currently employed part-time at a dance studio and would like to add a few more instructor hours into my schedule.\n\nDescribe your relevant experience:\n\nI have taught beginner, intermediate, and advanced ballet classes at Veloa Dance School for the past three years. Prior to this I taught group dance workouts at Cadia Gym for two years. I also worked at Cadia's front desk, so I have customer service experience.\n\nPlease attach a résumé and reference list and submit to management at a Fitness National location.\n\n### Text 3: Information\nFitness National Group Fitness Classes\n\nExercise is more fun in a group! Our classes are open to members at all levels of fitness and experience. You will find these and other classes taught at all of our locations across the United States. For a complete listing of classes, see your local Fitness National gym's Web page.\n\nBasic Weights—Build strength through this guided weightlifting workout.\nGroove and Move—Get a cardio workout while dancing to your favorite music.\nQuick Cycle—Follow your instructor on a challenging ride on a stationary bicycle.\nSplash for Strength—Tone your muscles safely with a low-impact workout in the pool.",
+          "correct": "D",
+          "answer_text": "She wants a part-time position.",
+          "dang_cau": "Chi tiết đơn xin việc",
+          "explanation_md": "- **Dịch nghĩa:** Ms. Okoye gợi ý điều gì trong đơn xin việc?\n- **Giải thích:** Ms. Okoye đề cập: \"I am currently employed part-time at a dance studio and would like to add a few more instructor hours into my schedule\" (Tôi hiện đang làm việc bán thời gian tại một phòng tập nhảy và muốn thêm một vài giờ hướng dẫn vào lịch trình của mình). Điều này cho thấy cô ấy muốn một công việc bán thời gian.\n- **Loại trừ:** Các phương án khác không phù hợp với thông tin trong đơn.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2021_T03"
+        },
+        {
+          "local_num": 188,
+          "qid": "ETS21_T03_Q188",
+          "part": "Part 7",
+          "stem": "What is most likely true about Ms. Okoye's friend?",
+          "options": {
+            "A": "She works in customer service.",
+            "B": "She does not live in Washington State.",
+            "C": "She was not able to update her schedule.",
+            "D": "She helped organize a job fair."
+          },
+          "context_md": "Questions 186-190 refer to the following article, job application, and information.\n\n### Text 1: Article\nWashington State Gets Fit\n\nApril 7—Throughout its 25 years in business, Fitness National, Inc., which owns and operates gyms throughout the northeastern United States, has never extended its presence to the west coast. That will change next month when it opens two new gyms: one in Tacoma and one in Spokane.\n\n\"We're excited to move into this territory,\" says Fitness National's CEO, Lisa Tran. \"If we are successful in these two cities, then we will continue to grow our business throughout Washington and into Oregon.\"\n\nBoth gyms will feature studios for group fitness classes, state-of-the-art fitness machines, and indoor pools. Both locations will be holding on-site job fairs for prospective employees on Saturday, April 14. Grand opening events are planned for both gyms on May 12.\n\n### Text 2: Job Application\nFitness National, Inc.\nApplication for Employment\n\nName: Bernadette Okoye\nDate: April 14\nE-mail Address: b.okoye@chjmail.com\nTelephone Number: (253) 555-0173\nFor what position are you applying? Group Fitness Instructor\nAt which location would you like to work? [x] Tacoma [_] Spokane\nDescribe your reason for applying:\n\nA friend of mine who works at an older Fitness National location told me she really enjoys working there. I am currently employed part-time at a dance studio and would like to add a few more instructor hours into my schedule.\n\nDescribe your relevant experience:\n\nI have taught beginner, intermediate, and advanced ballet classes at Veloa Dance School for the past three years. Prior to this I taught group dance workouts at Cadia Gym for two years. I also worked at Cadia's front desk, so I have customer service experience.\n\nPlease attach a résumé and reference list and submit to management at a Fitness National location.\n\n### Text 3: Information\nFitness National Group Fitness Classes\n\nExercise is more fun in a group! Our classes are open to members at all levels of fitness and experience. You will find these and other classes taught at all of our locations across the United States. For a complete listing of classes, see your local Fitness National gym's Web page.\n\nBasic Weights—Build strength through this guided weightlifting workout.\nGroove and Move—Get a cardio workout while dancing to your favorite music.\nQuick Cycle—Follow your instructor on a challenging ride on a stationary bicycle.\nSplash for Strength—Tone your muscles safely with a low-impact workout in the pool.",
+          "correct": "B",
+          "answer_text": "She does not live in Washington State.",
+          "dang_cau": "Suy luận thông tin",
+          "explanation_md": "- **Dịch nghĩa:** Điều gì đúng nhất về bạn của Ms. Okoye?\n- **Giải thích:** Ms. Okoye viết trong đơn: \"A friend of mine who works at an older Fitness National location told me...\" (Một người bạn của tôi làm việc tại một chi nhánh cũ hơn của Fitness National đã nói với tôi...). Vì Fitness National chưa từng mở chi nhánh nào ở Washington cho đến tận bây giờ (theo bài báo: \"has never extended its presence to the west coast\"), người bạn đó phải làm việc ở một chi nhánh ngoài bang Washington.\n- **Loại trừ:** Các phương án A, C, D mâu thuẫn hoặc không có căn cứ.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2021_T03"
+        },
+        {
+          "local_num": 189,
+          "qid": "ETS21_T03_Q189",
+          "part": "Part 7",
+          "stem": "What class would Ms. Okoye be most qualified to teach?",
+          "options": {
+            "A": "Basic Weights",
+            "B": "Groove and Move",
+            "C": "Quick Cycle",
+            "D": "Splash for Strength"
+          },
+          "context_md": "Questions 186-190 refer to the following article, job application, and information.\n\n### Text 1: Article\nWashington State Gets Fit\n\nApril 7—Throughout its 25 years in business, Fitness National, Inc., which owns and operates gyms throughout the northeastern United States, has never extended its presence to the west coast. That will change next month when it opens two new gyms: one in Tacoma and one in Spokane.\n\n\"We're excited to move into this territory,\" says Fitness National's CEO, Lisa Tran. \"If we are successful in these two cities, then we will continue to grow our business throughout Washington and into Oregon.\"\n\nBoth gyms will feature studios for group fitness classes, state-of-the-art fitness machines, and indoor pools. Both locations will be holding on-site job fairs for prospective employees on Saturday, April 14. Grand opening events are planned for both gyms on May 12.\n\n### Text 2: Job Application\nFitness National, Inc.\nApplication for Employment\n\nName: Bernadette Okoye\nDate: April 14\nE-mail Address: b.okoye@chjmail.com\nTelephone Number: (253) 555-0173\nFor what position are you applying? Group Fitness Instructor\nAt which location would you like to work? [x] Tacoma [_] Spokane\nDescribe your reason for applying:\n\nA friend of mine who works at an older Fitness National location told me she really enjoys working there. I am currently employed part-time at a dance studio and would like to add a few more instructor hours into my schedule.\n\nDescribe your relevant experience:\n\nI have taught beginner, intermediate, and advanced ballet classes at Veloa Dance School for the past three years. Prior to this I taught group dance workouts at Cadia Gym for two years. I also worked at Cadia's front desk, so I have customer service experience.\n\nPlease attach a résumé and reference list and submit to management at a Fitness National location.\n\n### Text 3: Information\nFitness National Group Fitness Classes\n\nExercise is more fun in a group! Our classes are open to members at all levels of fitness and experience. You will find these and other classes taught at all of our locations across the United States. For a complete listing of classes, see your local Fitness National gym's Web page.\n\nBasic Weights—Build strength through this guided weightlifting workout.\nGroove and Move—Get a cardio workout while dancing to your favorite music.\nQuick Cycle—Follow your instructor on a challenging ride on a stationary bicycle.\nSplash for Strength—Tone your muscles safely with a low-impact workout in the pool.",
+          "correct": "B",
+          "answer_text": "Groove and Move",
+          "dang_cau": "Chi tiết lớp học",
+          "explanation_md": "- **Dịch nghĩa:** Ms. Okoye đủ điều kiện dạy lớp nào?\n- **Giải thích:** Ms. Okoye nộp đơn ứng tuyển vị trí \"Group Fitness Instructor\" và có kinh nghiệm dạy nhảy. Trong bảng thông tin lớp học, lớp \"Groove and Move\" được mô tả là \"Get a cardio workout while dancing to your favorite music\" (Tập cardio trong khi nhảy theo âm nhạc yêu thích của bạn), phù hợp nhất với kinh nghiệm dạy khiêu vũ/nhảy của cô ấy.\n- **Loại trừ:** Các môn như Basic Weights, Quick Cycle hay Splash for Strength không liên quan trực tiếp đến kinh nghiệm dạy nhảy của cô ấy.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2021_T03"
+        },
+        {
+          "local_num": 190,
+          "qid": "ETS21_T03_Q190",
+          "part": "Part 7",
+          "stem": "What is indicated about all of the classes in the information?",
+          "options": {
+            "A": "They are limited in size.",
+            "B": "They are for advanced students only.",
+            "C": "They include the use of music.",
+            "D": "They are taught at multiple gyms."
+          },
+          "context_md": "Questions 186-190 refer to the following article, job application, and information.\n\n### Text 1: Article\nWashington State Gets Fit\n\nApril 7—Throughout its 25 years in business, Fitness National, Inc., which owns and operates gyms throughout the northeastern United States, has never extended its presence to the west coast. That will change next month when it opens two new gyms: one in Tacoma and one in Spokane.\n\n\"We're excited to move into this territory,\" says Fitness National's CEO, Lisa Tran. \"If we are successful in these two cities, then we will continue to grow our business throughout Washington and into Oregon.\"\n\nBoth gyms will feature studios for group fitness classes, state-of-the-art fitness machines, and indoor pools. Both locations will be holding on-site job fairs for prospective employees on Saturday, April 14. Grand opening events are planned for both gyms on May 12.\n\n### Text 2: Job Application\nFitness National, Inc.\nApplication for Employment\n\nName: Bernadette Okoye\nDate: April 14\nE-mail Address: b.okoye@chjmail.com\nTelephone Number: (253) 555-0173\nFor what position are you applying? Group Fitness Instructor\nAt which location would you like to work? [x] Tacoma [_] Spokane\nDescribe your reason for applying:\n\nA friend of mine who works at an older Fitness National location told me she really enjoys working there. I am currently employed part-time at a dance studio and would like to add a few more instructor hours into my schedule.\n\nDescribe your relevant experience:\n\nI have taught beginner, intermediate, and advanced ballet classes at Veloa Dance School for the past three years. Prior to this I taught group dance workouts at Cadia Gym for two years. I also worked at Cadia's front desk, so I have customer service experience.\n\nPlease attach a résumé and reference list and submit to management at a Fitness National location.\n\n### Text 3: Information\nFitness National Group Fitness Classes\n\nExercise is more fun in a group! Our classes are open to members at all levels of fitness and experience. You will find these and other classes taught at all of our locations across the United States. For a complete listing of classes, see your local Fitness National gym's Web page.\n\nBasic Weights—Build strength through this guided weightlifting workout.\nGroove and Move—Get a cardio workout while dancing to your favorite music.\nQuick Cycle—Follow your instructor on a challenging ride on a stationary bicycle.\nSplash for Strength—Tone your muscles safely with a low-impact workout in the pool.",
+          "correct": "D",
+          "answer_text": "They are taught at multiple gyms.",
+          "dang_cau": "Thông tin chung các lớp học",
+          "explanation_md": "- **Dịch nghĩa:** Điều gì được chỉ ra về tất cả các lớp học trong thông tin?\n- **Giải thích:** Phần thông tin nêu rõ: \"You will find these and other classes taught at all of our locations across the United States\" (Bạn sẽ tìm thấy những lớp học này và các lớp học khác được giảng dạy tại tất cả các địa điểm của chúng tôi trên khắp Hoa Kỳ), điều này có nghĩa là chúng được dạy ở nhiều phòng gym/chi nhánh.\n- **Loại trừ:** Các phương án A, B, C không đúng theo nội dung bài.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2021_T03"
+        },
+        {
+          "local_num": 196,
+          "qid": "ETS21_T03_Q196",
+          "part": "Part 7",
+          "stem": "What is the purpose of the first e-mail?",
+          "options": {
+            "A": "To promote a business",
+            "B": "To offer a suggestion",
+            "C": "To request information",
+            "D": "To extend an invitation"
+          },
+          "context_md": "### Questions 196-200 refer to the following e-mails and order form.\n\n### Text 1: E-mail\n\nFrom: eward@cornerbookshop.com\nTo: jberte@bertebakery.com\nSubject: Your sign\nDate: July 30\n\nHi Jacques,\n\nThe new sign outside your bakery looks great. I love the natural look of the wood, and the gold lettering is beautiful. The new sign, combined with the freshly painted storefront and new shutters, really makes Berte's Bakery stand out.\n\nI also plan to replace the sign above my shop door with a wooden sign. Could you tell me where you had yours made? I was considering using Studio 9, which was recommended to me by Devon at Q Apparel, but Studio 9's signs definitely have a more modern design. The rustic, vintage look of your sign would fit better with the aesthetics here at Corner Book Shop.\n\nThanks,\n\nElias Ward\nOwner, Corner Book Shop\n\n***\n\n### Text 2: E-mail\n\nFrom: jberte@bertebakery.com\nTo: eward@cornerbookshop.com\nSubject: RE: Your Sign\nDate: July 31\n\nHi Elias,\n\nThanks for your comments on our sign. We used Hedgerow Graphics. We also looked at Studio 9 because all of their products were much less expensive than anything Hedgerow offers. And they do offer wooden signs in various styles, some of which we liked. But we ended up choosing Hedgerow because of its longer warranty period. Although the wood used for our outdoor sign is treated with a protective, weather-resistant coating, we wanted to have that extra protection Hedgerow provides with its warranty.\n\nGood luck!\n\nJacques Berte\n\n***\n\n### Text 3: Order Form\n\n### Studio 9\n\n**Order Form**\n\n**Customer:** Elias Ward, Corner Book Shop, 8 Main St., Haywood Village\n**Order Date:** August 1\n\n**Description of order:**\nOne exterior sign. Oak wood treated with Everlast Coating. Mariner blue wood stain, gold lettering (text to read: Corner Book Shop). 152 centimeters wide by 45 centimeters high. Changes to the order must be made by 5:00 P.M. on August 10.\n\n**Price:** \\$495 (Paid in full, August 5)\n**Warranty:** 1 year\n**Expected delivery:** August 20",
+          "correct": "C",
+          "answer_text": "To request information",
+          "dang_cau": "Mục đích email",
+          "explanation_md": "- **Dịch nghĩa:** Mục đích của email đầu tiên là gì? \n- **Giải thích:** Elias Ward viết thư cho Jacques Berte để khen ngợi biển hiệu mới của tiệm bánh và hỏi xem nó được làm ở đâu vì ông ấy dự định thay biển hiệu cho cửa hàng sách của mình và muốn biết nơi đặt làm. \n- **Loại trừ:** Các lựa chọn khác không phản ánh đúng ý chính của email đầu tiên (quảng cáo, đưa gợi ý, hay gia hạn lời mời).",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2021_T03"
+        },
+        {
+          "local_num": 197,
+          "qid": "ETS21_T03_Q197",
+          "part": "Part 7",
+          "stem": "According to the first e-mail, what was recently replaced at Berte's Bakery?",
+          "options": {
+            "A": "The shutters",
+            "B": "The lighting",
+            "C": "The front door",
+            "D": "The staff uniforms"
+          },
+          "context_md": "### Questions 196-200 refer to the following e-mails and order form.\n\n### Text 1: E-mail\n\nFrom: eward@cornerbookshop.com\nTo: jberte@bertebakery.com\nSubject: Your sign\nDate: July 30\n\nHi Jacques,\n\nThe new sign outside your bakery looks great. I love the natural look of the wood, and the gold lettering is beautiful. The new sign, combined with the freshly painted storefront and new shutters, really makes Berte's Bakery stand out.\n\nI also plan to replace the sign above my shop door with a wooden sign. Could you tell me where you had yours made? I was considering using Studio 9, which was recommended to me by Devon at Q Apparel, but Studio 9's signs definitely have a more modern design. The rustic, vintage look of your sign would fit better with the aesthetics here at Corner Book Shop.\n\nThanks,\n\nElias Ward\nOwner, Corner Book Shop\n\n***\n\n### Text 2: E-mail\n\nFrom: jberte@bertebakery.com\nTo: eward@cornerbookshop.com\nSubject: RE: Your Sign\nDate: July 31\n\nHi Elias,\n\nThanks for your comments on our sign. We used Hedgerow Graphics. We also looked at Studio 9 because all of their products were much less expensive than anything Hedgerow offers. And they do offer wooden signs in various styles, some of which we liked. But we ended up choosing Hedgerow because of its longer warranty period. Although the wood used for our outdoor sign is treated with a protective, weather-resistant coating, we wanted to have that extra protection Hedgerow provides with its warranty.\n\nGood luck!\n\nJacques Berte\n\n***\n\n### Text 3: Order Form\n\n### Studio 9\n\n**Order Form**\n\n**Customer:** Elias Ward, Corner Book Shop, 8 Main St., Haywood Village\n**Order Date:** August 1\n\n**Description of order:**\nOne exterior sign. Oak wood treated with Everlast Coating. Mariner blue wood stain, gold lettering (text to read: Corner Book Shop). 152 centimeters wide by 45 centimeters high. Changes to the order must be made by 5:00 P.M. on August 10.\n\n**Price:** \\$495 (Paid in full, August 5)\n**Warranty:** 1 year\n**Expected delivery:** August 20",
+          "correct": "A",
+          "answer_text": "The shutters",
+          "dang_cau": "Chi tiết cụ thể trong văn bản",
+          "explanation_md": "- **Dịch nghĩa:** Theo email đầu tiên, cái gì gần đây đã được thay thế tại Berte's Bakery? \n- **Giải thích:** Trong đoạn văn đầu tiên, Elias Ward viết: \"The new sign, combined with the freshly painted storefront and new shutters, really makes Berte's Bakery stand out\" (những tấm cửa chớp mới và biển hiệu mới, kết hợp với mặt tiền mới sơn...). \n- **Loại trừ:** Đèn, cửa trước hay đồng phục nhân viên không được nhắc đến là vừa mới thay thế.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2021_T03"
+        },
+        {
+          "local_num": 198,
+          "qid": "ETS21_T03_Q198",
+          "part": "Part 7",
+          "stem": "What is suggested about Q Apparel?",
+          "options": {
+            "A": "It is next door to Corner Book Shop.",
+            "B": "It has been recently remodeled by the owner.",
+            "C": "Its sign cost less than signs sold by Hedgerow Graphics.",
+            "D": "It is decorated in a rustic, vintage style."
+          },
+          "context_md": "### Questions 196-200 refer to the following e-mails and order form.\n\n### Text 1: E-mail\n\nFrom: eward@cornerbookshop.com\nTo: jberte@bertebakery.com\nSubject: Your sign\nDate: July 30\n\nHi Jacques,\n\nThe new sign outside your bakery looks great. I love the natural look of the wood, and the gold lettering is beautiful. The new sign, combined with the freshly painted storefront and new shutters, really makes Berte's Bakery stand out.\n\nI also plan to replace the sign above my shop door with a wooden sign. Could you tell me where you had yours made? I was considering using Studio 9, which was recommended to me by Devon at Q Apparel, but Studio 9's signs definitely have a more modern design. The rustic, vintage look of your sign would fit better with the aesthetics here at Corner Book Shop.\n\nThanks,\n\nElias Ward\nOwner, Corner Book Shop\n\n***\n\n### Text 2: E-mail\n\nFrom: jberte@bertebakery.com\nTo: eward@cornerbookshop.com\nSubject: RE: Your Sign\nDate: July 31\n\nHi Elias,\n\nThanks for your comments on our sign. We used Hedgerow Graphics. We also looked at Studio 9 because all of their products were much less expensive than anything Hedgerow offers. And they do offer wooden signs in various styles, some of which we liked. But we ended up choosing Hedgerow because of its longer warranty period. Although the wood used for our outdoor sign is treated with a protective, weather-resistant coating, we wanted to have that extra protection Hedgerow provides with its warranty.\n\nGood luck!\n\nJacques Berte\n\n***\n\n### Text 3: Order Form\n\n### Studio 9\n\n**Order Form**\n\n**Customer:** Elias Ward, Corner Book Shop, 8 Main St., Haywood Village\n**Order Date:** August 1\n\n**Description of order:**\nOne exterior sign. Oak wood treated with Everlast Coating. Mariner blue wood stain, gold lettering (text to read: Corner Book Shop). 152 centimeters wide by 45 centimeters high. Changes to the order must be made by 5:00 P.M. on August 10.\n\n**Price:** \\$495 (Paid in full, August 5)\n**Warranty:** 1 year\n**Expected delivery:** August 20",
+          "correct": "C",
+          "answer_text": "Its sign cost less than signs sold by Hedgerow Graphics.",
+          "dang_cau": "Thông tin suy luận Q Apparel",
+          "explanation_md": "- **Dịch nghĩa:** Điều gì được gợi ý về Q Apparel? \n- **Giải thích:** Trong email 1, Elias Ward nhắc tới \"Devon at Q Apparel, but Studio 9's signs definitely have a more modern design\". Điều này cho thấy Studio 9 là nơi được Devon (ở Q Apparel) giới thiệu, tức là Q Apparel liên quan đến Studio 9 hoặc Studio 9 cung cấp sản phẩm cho họ. \n- **Loại trừ:** Các đáp án về vị trí cạnh Corner Book Shop, việc tu sửa hay giá cả của Q Apparel không được đề cập trong bài.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2021_T03"
+        },
+        {
+          "local_num": 199,
+          "qid": "ETS21_T03_Q199",
+          "part": "Part 7",
+          "stem": "What is indicated about the sign Mr. Berte purchased for his bakery?",
+          "options": {
+            "A": "It is larger than the sign ordered by Mr. Ward.",
+            "B": "It is under warranty for more than one year.",
+            "C": "It was delivered in August.",
+            "D": "It has blue lettering."
+          },
+          "context_md": "### Questions 196-200 refer to the following e-mails and order form.\n\n### Text 1: E-mail\n\nFrom: eward@cornerbookshop.com\nTo: jberte@bertebakery.com\nSubject: Your sign\nDate: July 30\n\nHi Jacques,\n\nThe new sign outside your bakery looks great. I love the natural look of the wood, and the gold lettering is beautiful. The new sign, combined with the freshly painted storefront and new shutters, really makes Berte's Bakery stand out.\n\nI also plan to replace the sign above my shop door with a wooden sign. Could you tell me where you had yours made? I was considering using Studio 9, which was recommended to me by Devon at Q Apparel, but Studio 9's signs definitely have a more modern design. The rustic, vintage look of your sign would fit better with the aesthetics here at Corner Book Shop.\n\nThanks,\n\nElias Ward\nOwner, Corner Book Shop\n\n***\n\n### Text 2: E-mail\n\nFrom: jberte@bertebakery.com\nTo: eward@cornerbookshop.com\nSubject: RE: Your Sign\nDate: July 31\n\nHi Elias,\n\nThanks for your comments on our sign. We used Hedgerow Graphics. We also looked at Studio 9 because all of their products were much less expensive than anything Hedgerow offers. And they do offer wooden signs in various styles, some of which we liked. But we ended up choosing Hedgerow because of its longer warranty period. Although the wood used for our outdoor sign is treated with a protective, weather-resistant coating, we wanted to have that extra protection Hedgerow provides with its warranty.\n\nGood luck!\n\nJacques Berte\n\n***\n\n### Text 3: Order Form\n\n### Studio 9\n\n**Order Form**\n\n**Customer:** Elias Ward, Corner Book Shop, 8 Main St., Haywood Village\n**Order Date:** August 1\n\n**Description of order:**\nOne exterior sign. Oak wood treated with Everlast Coating. Mariner blue wood stain, gold lettering (text to read: Corner Book Shop). 152 centimeters wide by 45 centimeters high. Changes to the order must be made by 5:00 P.M. on August 10.\n\n**Price:** \\$495 (Paid in full, August 5)\n**Warranty:** 1 year\n**Expected delivery:** August 20",
+          "correct": "B",
+          "answer_text": "It is under warranty for more than one year.",
+          "dang_cau": "Thông tin chi tiết biển hiệu",
+          "explanation_md": "- **Dịch nghĩa:** Điều gì được chỉ ra về biển hiệu mà ông Berte đã mua cho tiệm bánh của mình? \n- **Giải thích:** Ông Berte cho biết trong email 2 rằng ông chọn Hedgerow vì thời hạn bảo hành dài hơn (\"Hedgerow because of its longer warranty period\"), và đơn hàng của Studio 9 có bảo hành 1 năm (ở phiếu đặt hàng của Studio 9), ngụ ý biển hiệu của Hedgerow được bảo hành lâu hơn 1 năm. \n- **Loại trừ:** Các lựa chọn khác không chính xác so với thông tin thực tế trong bài.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2021_T03"
+        },
+        {
+          "local_num": 200,
+          "qid": "ETS21_T03_Q200",
+          "part": "Part 7",
+          "stem": "When will Mr. Ward most likely receive his order?",
+          "options": {
+            "A": "On August 1",
+            "B": "On August 5",
+            "C": "On August 10",
+            "D": "On August 20"
+          },
+          "context_md": "### Questions 196-200 refer to the following e-mails and order form.\n\n### Text 1: E-mail\n\nFrom: eward@cornerbookshop.com\nTo: jberte@bertebakery.com\nSubject: Your sign\nDate: July 30\n\nHi Jacques,\n\nThe new sign outside your bakery looks great. I love the natural look of the wood, and the gold lettering is beautiful. The new sign, combined with the freshly painted storefront and new shutters, really makes Berte's Bakery stand out.\n\nI also plan to replace the sign above my shop door with a wooden sign. Could you tell me where you had yours made? I was considering using Studio 9, which was recommended to me by Devon at Q Apparel, but Studio 9's signs definitely have a more modern design. The rustic, vintage look of your sign would fit better with the aesthetics here at Corner Book Shop.\n\nThanks,\n\nElias Ward\nOwner, Corner Book Shop\n\n***\n\n### Text 2: E-mail\n\nFrom: jberte@bertebakery.com\nTo: eward@cornerbookshop.com\nSubject: RE: Your Sign\nDate: July 31\n\nHi Elias,\n\nThanks for your comments on our sign. We used Hedgerow Graphics. We also looked at Studio 9 because all of their products were much less expensive than anything Hedgerow offers. And they do offer wooden signs in various styles, some of which we liked. But we ended up choosing Hedgerow because of its longer warranty period. Although the wood used for our outdoor sign is treated with a protective, weather-resistant coating, we wanted to have that extra protection Hedgerow provides with its warranty.\n\nGood luck!\n\nJacques Berte\n\n***\n\n### Text 3: Order Form\n\n### Studio 9\n\n**Order Form**\n\n**Customer:** Elias Ward, Corner Book Shop, 8 Main St., Haywood Village\n**Order Date:** August 1\n\n**Description of order:**\nOne exterior sign. Oak wood treated with Everlast Coating. Mariner blue wood stain, gold lettering (text to read: Corner Book Shop). 152 centimeters wide by 45 centimeters high. Changes to the order must be made by 5:00 P.M. on August 10.\n\n**Price:** \\$495 (Paid in full, August 5)\n**Warranty:** 1 year\n**Expected delivery:** August 20",
+          "correct": "D",
+          "answer_text": "On August 20",
+          "dang_cau": "Suy luận thời gian nhận hàng",
+          "explanation_md": "- **Dịch nghĩa:** Khi nào ông Ward rất có thể sẽ nhận được đơn hàng của mình? \n- **Giải thiện:** Dựa vào phiếu đặt hàng (Order Form) của Studio 9, mục \"Expected delivery: August 20\" (Dự kiến giao hàng: Ngày 20 tháng 8). \n- **Loại trừ:** Các ngày khác tương ứng với ngày đặt, ngày trả tiền hoặc hạn cuối thay đổi đơn hàng chứ không phải ngày giao dự kiến.",
+          "transcript_md": "",
+          "answer_key_source": "official_ets2021_T03"
+        }
+      ]
+    }
+  ]
+}

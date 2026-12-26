@@ -1,0 +1,744 @@
+{
+  "schema_version": 1,
+  "id": "ets2024_t07_reading",
+  "title": "ETS 2024 — Test 07 (Reading Part 5–6)",
+  "category": "Kho đề ETS 2024",
+  "source": "READING/2024/PART5/T7/READING_PART 5.docx, READING/2024/PART6/T7/READING_PART6.7.docx",
+  "intro_md": "Bộ câu hỏi chuẩn ETS (38 câu · Part 5: 30 câu, Part 6: 8 câu). Đáp án đã được đối chiếu 100% với khóa gốc và kiểm định độc lập 2 tầng kèm giải thích chi tiết tiếng Việt.",
+  "sections": [
+    {
+      "title": "Part 5 — Incomplete Sentences (Hoàn thành câu) (Câu 101–130)",
+      "part_hint": "Part 5",
+      "questions": [
+        {
+          "local_num": 101,
+          "qid": "ETS24_T07_Q101",
+          "part": "Part 5",
+          "stem": "Passengers must keep _____ boarding passes and luggage with them at all times.",
+          "options": {
+            "A": "their",
+            "B": "his",
+            "C": "my",
+            "D": "our"
+          },
+          "context_md": "",
+          "correct": "A",
+          "answer_text": "their",
+          "dang_cau": "Đại từ / Tính từ sở hữu",
+          "explanation_md": "- **Dịch nghĩa:** Hành khách phải luôn giữ thẻ lên máy bay và hành lý của họ bên mình mọi lúc.\n- **Giải thích:** Trước cụm danh từ `boarding passes and luggage` cần tính từ sở hữu quy chiếu về chủ ngữ số nhiều `Passengers` (và tương ứng với đại từ `them` ở cuối câu), nên chọn `their`.\n- **Loại trừ:** B (`his` - số ít, chỉ nam giới), C (`my` - của tôi) và D (`our` - của chúng tôi) đều không khớp ngôi và số với `Passengers`.\n- **Mẹo TOEIC:** Khi gặp chỗ trống trước danh từ với 4 đáp án đều là tính từ sở hữu, kiểm tra ngay chủ ngữ câu và đại từ đi kèm (`Passengers ... them` → `their`).",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 102,
+          "qid": "ETS24_T07_Q102",
+          "part": "Part 5",
+          "stem": "The company’s policy allows business travel by _____ train and airplane.",
+          "options": {
+            "A": "both",
+            "B": "either",
+            "C": "further",
+            "D": "hardly"
+          },
+          "context_md": "",
+          "correct": "A",
+          "answer_text": "both",
+          "dang_cau": "Liên từ tương quan",
+          "explanation_md": "- **Dịch nghĩa:** Chính sách của công ty cho phép đi công tác bằng cả tàu hỏa và máy bay.\n- **Giải thích:** Sau chỗ trống có cặp danh từ nối bằng `and` (`train and airplane`), nên cần `both` để tạo cấu trúc liên từ tương quan `both A and B` (cả A lẫn B).\n- **Loại trừ:** B (`either` đi với `or`), C (`further` - thêm nữa/xa hơn) và D (`hardly` - hầu như không) không kết hợp với `... and ...` trong ngữ cảnh này.\n- **Mẹo TOEIC:** Gặp cấu trúc `_____ A and B` trong Part 5, ưu tiên kiểm tra `both` đầu tiên.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 103,
+          "qid": "ETS24_T07_Q103",
+          "part": "Part 5",
+          "stem": "The production technicians are _____ for maintaining our factory equipment.",
+          "options": {
+            "A": "responsibly",
+            "B": "responsible",
+            "C": "responsibility",
+            "D": "responsibilities"
+          },
+          "context_md": "",
+          "correct": "B",
+          "answer_text": "responsible",
+          "dang_cau": "Từ loại (Tính từ)",
+          "explanation_md": "- **Dịch nghĩa:** Các kỹ thuật viên sản xuất chịu trách nhiệm bảo trì thiết bị nhà máy của chúng tôi.\n- **Giải thích:** Sau động từ to-be `are` và trước giới từ `for` cần một tính từ bổ nghĩa cho chủ ngữ `technicians`, tạo thành cụm `be responsible for + V-ing` (chịu trách nhiệm làm gì).\n- **Loại trừ:** A (`responsibly` - trạng từ), C (`responsibility` - danh từ số ít) và D (`responsibilities` - danh từ số nhiều) không đúng ngữ pháp khi đi với `be ... for`.\n- **Mẹo TOEIC:** Thuộc ngay cụm `be responsible for` (chịu trách nhiệm cho/làm gì) để chọn đáp án trong 3 giây.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 104,
+          "qid": "ETS24_T07_Q104",
+          "part": "Part 5",
+          "stem": "The team found Ms. Dietrich’s advice on managing office staff to be especially _____.",
+          "options": {
+            "A": "helpful",
+            "B": "thankful",
+            "C": "regular",
+            "D": "extra"
+          },
+          "context_md": "",
+          "correct": "A",
+          "answer_text": "helpful",
+          "dang_cau": "Từ vựng (Tính từ)",
+          "explanation_md": "- **Dịch nghĩa:** Nhóm nhận thấy lời khuyên của bà Dietrich về việc quản lý nhân viên văn phòng đặc biệt hữu ích.\n- **Giải thích:** Cấu trúc `find + O + to be + adj` (nhận thấy cái gì như thế nào); danh từ `advice` (lời khuyên) thường được mô tả bằng tính từ `helpful` (hữu ích).\n- **Loại trừ:** B (`thankful` - biết ơn, dùng cho người), C (`regular` - đều đặn) và D (`extra` - thêm) không phù hợp để đánh giá chất lượng lời khuyên.\n- **Mẹo TOEIC:** Collocation quen thuộc: `helpful/useful/valuable advice` (lời khuyên hữu ích/giá trị).",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 105,
+          "qid": "ETS24_T07_Q105",
+          "part": "Part 5",
+          "stem": "The film crew _____ in Namibia earlier this week to prepare for the promotional tourism campaign.",
+          "options": {
+            "A": "to arrive",
+            "B": "having arrived",
+            "C": "arrived",
+            "D": "arriving"
+          },
+          "context_md": "",
+          "correct": "C",
+          "answer_text": "arrived",
+          "dang_cau": "Thì động từ (Quá khứ đơn)",
+          "explanation_md": "- **Dịch nghĩa:** Đoàn làm phim đã đến Namibia vào đầu tuần này để chuẩn bị cho chiến dịch quảng bá du lịch.\n- **Giải thích:** Câu thiếu động từ chính chia thì sau chủ ngữ `The film crew`; cụm trạng ngữ chỉ thời gian đã qua `earlier this week` (đầu tuần này) đòi hỏi thì quá khứ đơn `arrived`.\n- **Loại trừ:** A (`to arrive` - to-V), B (`having arrived` - phân từ hoàn thành) và D (`arriving` - V-ing) đều là dạng động từ không chia thì, làm câu thiếu động từ chính.\n- **Mẹo TOEIC:** Luôn kiểm tra xem câu đã có động từ chính chia thì chưa trước khi chọn; dấu hiệu `earlier this week / earlier today` thường đi với quá khứ đơn.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 106,
+          "qid": "ETS24_T07_Q106",
+          "part": "Part 5",
+          "stem": "The committee expects to be finished with the negotiations _____ 4:00 P.M.",
+          "options": {
+            "A": "over",
+            "B": "until",
+            "C": "on",
+            "D": "by"
+          },
+          "context_md": "",
+          "correct": "D",
+          "answer_text": "by",
+          "dang_cau": "Giới từ chỉ thời gian",
+          "explanation_md": "- **Dịch nghĩa:** Ủy ban dự kiến sẽ hoàn thành các cuộc đàm phán trước 4:00 chiều.\n- **Giải thích:** Động từ `be finished` diễn tả hành động hoàn tất tại một thời điểm hạn chót (deadline), nên dùng giới từ `by` (`by 4:00 P.M.` = chậm nhất là/trước 4 giờ chiều).\n- **Loại trừ:** A (`over` - hơn/trong suốt), B (`until` - cho đến khi, đi với hành động kéo dài liên tục, không đi với `finish`) và C (`on` - dùng cho ngày/thứ) đều sai ngữ nghĩa/cách dùng.\n- **Mẹo TOEIC:** Phân biệt kinh điển: `by + mốc thời gian` (hạn chót hoàn thành: `finish/complete/submit by`) ≠ `until + mốc thời gian` (kéo dài liên tục đến lúc đó: `stay/wait/continue until`).",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 107,
+          "qid": "ETS24_T07_Q107",
+          "part": "Part 5",
+          "stem": "United Medical Board is an _____ panel of physicians that makes recommendations for hospital improvements.",
+          "options": {
+            "A": "expertise",
+            "B": "expert",
+            "C": "expertness",
+            "D": "expertly"
+          },
+          "context_md": "",
+          "correct": "B",
+          "answer_text": "expert",
+          "dang_cau": "Từ loại (Tính từ / Danh từ bổ nghĩa)",
+          "explanation_md": "- **Dịch nghĩa:** United Medical Board là một hội đồng chuyên gia gồm các bác sĩ đưa ra các khuyến nghị nhằm cải thiện bệnh viện.\n- **Giải thích:** Giữa mạo từ `an` và danh từ `panel` (hội đồng) cần một từ bổ nghĩa (tính từ hoặc danh từ đóng vai trò định ngữ); `expert` (mang tính chuyên gia / chuyên môn cao) tạo thành cụm `an expert panel` (một hội đồng chuyên gia).\n- **Loại trừ:** A (`expertise` - chuyên môn, danh từ trừu tượng) và C (`expertness` - sự thành thạo) không dùng để bổ nghĩa trực tiếp cho `panel`; D (`expertly` - trạng từ) không đứng giữa mạo từ và danh từ để bổ nghĩa cho danh từ.\n- **Mẹo TOEIC:** Lưu ý `expert` vừa là danh từ (chuyên gia) vừa là tính từ (chuyên môn, lành nghề), đứng trước danh từ chỉ người/nhóm người rất phổ biến (`expert advice`, `expert panel`).",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 108,
+          "qid": "ETS24_T07_Q108",
+          "part": "Part 5",
+          "stem": "Digital payments are _____ accepted at all Southern Coach bus stations.",
+          "options": {
+            "A": "tightly",
+            "B": "far",
+            "C": "after",
+            "D": "now"
+          },
+          "context_md": "",
+          "correct": "D",
+          "answer_text": "now",
+          "dang_cau": "Từ vựng (Trạng từ)",
+          "explanation_md": "- **Dịch nghĩa:** Thanh toán kỹ thuật số hiện đã được chấp nhận tại tất cả các trạm xe buýt Southern Coach.\n- **Giải thích:** Giữa trợ động từ `are` và phân từ `accepted` cần một trạng từ bổ nghĩa; `now` (hiện nay, bây giờ) hợp nghĩa thông báo sự cập nhật dịch vụ đang áp dụng.\n- **Loại trừ:** A (`tightly` - chặt chẽ) không đi với `accepted`; B (`far` - xa) và C (`after` - sau đó) không phù hợp về vị trí và ngữ nghĩa.\n- **Mẹo TOEIC:** Các trạng từ chỉ thời gian ngắn như `now`, `currently`, `already`, `recently` rất hay đứng giữa `be + V3/ed`.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 109,
+          "qid": "ETS24_T07_Q109",
+          "part": "Part 5",
+          "stem": "The fund-raising event for the library was successful, _____ the author’s reading was canceled.",
+          "options": {
+            "A": "seldom",
+            "B": "though",
+            "C": "rarely",
+            "D": "secondly"
+          },
+          "context_md": "",
+          "correct": "B",
+          "answer_text": "though",
+          "dang_cau": "Liên từ (Nhượng bộ)",
+          "explanation_md": "- **Dịch nghĩa:** Sự kiện gây quỹ cho thư viện đã thành công, mặc dù buổi đọc sách của tác giả đã bị hủy.\n- **Giải thích:** Hai mệnh đề độc lập (`The fund-raising event... was successful` và `the author’s reading was canceled`) có ý nghĩa tương phản nhau, nên cần liên từ `though` (mặc dù) để nối.\n- **Loại trừ:** A (`seldom` - hiếm khi), C (`rarely` - hiếm khi) và D (`secondly` - thứ hai là) đều là trạng từ, không thể nối hai mệnh đề hoàn chỉnh.\n- **Mẹo TOEIC:** Khi thấy hai mệnh đề đầy đủ S-V ngăn cách bằng dấu phẩy và chỗ trống, đáp án bắt buộc phải là liên từ (chứ không thể là trạng từ).",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 110,
+          "qid": "ETS24_T07_Q110",
+          "part": "Part 5",
+          "stem": "To _____ the status of your delivery, select the Track Order option in the drop-down menu.",
+          "options": {
+            "A": "place",
+            "B": "want",
+            "C": "check",
+            "D": "look"
+          },
+          "context_md": "",
+          "correct": "C",
+          "answer_text": "check",
+          "dang_cau": "Từ vựng (Động từ)",
+          "explanation_md": "- **Dịch nghĩa:** Để kiểm tra tình trạng giao hàng của bạn, hãy chọn tùy chọn Theo dõi Đơn hàng trong menu thả xuống.\n- **Giải thích:** Sau `To` cần động từ nguyên mẫu kết hợp hợp nghĩa với tân ngữ `the status of your delivery` (tình trạng giao hàng), tức `check` (kiểm tra).\n- **Loại trừ:** A (`place` - đặt, thường đi với `an order`), B (`want` - muốn) và D (`look` - nhìn, là nội động từ nên thiếu giới từ `at` nếu muốn có tân ngữ) đều sai.\n- **Mẹo TOEIC:** Cụm động từ - danh từ chuẩn thương mại: `check the status` (kiểm tra tình trạng) và `place an order` (đặt hàng).",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 111,
+          "qid": "ETS24_T07_Q111",
+          "part": "Part 5",
+          "stem": "Our project-based mentoring approach enables executives with limited time _____ junior staff.",
+          "options": {
+            "A": "to counsel",
+            "B": "should counsel",
+            "C": "counseling",
+            "D": "counseled"
+          },
+          "context_md": "",
+          "correct": "A",
+          "answer_text": "to counsel",
+          "dang_cau": "Cấu trúc động từ (To-V)",
+          "explanation_md": "- **Dịch nghĩa:** Phương pháp cố vấn dựa trên dự án của chúng tôi cho phép các giám đốc điều hành có ít thời gian cố vấn cho nhân viên cấp dưới.\n- **Giải thích:** Động từ `enable` đi theo cấu trúc cố định `enable + O + to V` (cho phép/tạo điều kiện cho ai làm gì); ở đây `executives with limited time` là tân ngữ, nên theo sau phải là `to counsel`.\n- **Loại trừ:** B (`should counsel` - thiếu chủ ngữ mệnh đề), C (`counseling` - V-ing) và D (`counseled` - V-ed) không đúng mẫu câu của `enable`.\n- **Mẹo TOEIC:** Ghi nhớ nhóm động từ đi với `O + to V` tần suất cao trong TOEIC: `enable / allow / permit / encourage / require + O + to V`.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 112,
+          "qid": "ETS24_T07_Q112",
+          "part": "Part 5",
+          "stem": "Mr. Yerkes is updating our quarterly sales _____ after receiving the final report from the Boston office.",
+          "options": {
+            "A": "measures",
+            "B": "grounds",
+            "C": "instructions",
+            "D": "figures"
+          },
+          "context_md": "",
+          "correct": "D",
+          "answer_text": "figures",
+          "dang_cau": "Từ vựng (Danh từ)",
+          "explanation_md": "- **Dịch nghĩa:** Ông Yerkes đang cập nhật số liệu bán hàng hàng quý của chúng tôi sau khi nhận được báo cáo cuối cùng từ văn phòng Boston.\n- **Giải thích:** Danh từ `figures` trong ngữ cảnh kinh doanh mang nghĩa \"các con số, số liệu\", ghép thành cụm quen thuộc `sales figures` (số liệu bán hàng / doanh số).\n- **Loại trừ:** A (`measures` - biện pháp/đơn vị đo), B (`grounds` - khuôn viên/lý do) và C (`instructions` - hướng dẫn) không tạo thành cụm hợp nghĩa với `updating our quarterly sales...`.\n- **Mẹo TOEIC:** Chú ý nghĩa thứ hai của `figures` trong TOEIC Business: luôn ưu tiên nghĩa \"số liệu, con số thống kê\" (`sales figures`, `budget figures`).",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 113,
+          "qid": "ETS24_T07_Q113",
+          "part": "Part 5",
+          "stem": "_____ up your desk with beautiful paper products from Norimi Stationery.",
+          "options": {
+            "A": "Brightens",
+            "B": "Brighten",
+            "C": "Brightened",
+            "D": "Brightening"
+          },
+          "context_md": "",
+          "correct": "B",
+          "answer_text": "Brighten",
+          "dang_cau": "Câu mệnh lệnh (Động từ nguyên mẫu)",
+          "explanation_md": "- **Dịch nghĩa:** Hãy làm bừng sáng bàn làm việc của bạn với các sản phẩm giấy đẹp từ Norimi Stationery.\n- **Giải thích:** Câu không có chủ ngữ và mang tính chất kêu gọi quảng cáo, nên đây là câu mệnh lệnh, bắt buộc mở đầu bằng động từ nguyên mẫu không `to`: `Brighten` (`brighten up` = làm bừng sáng, làm tươi mới).\n- **Loại trừ:** A (`Brightens` - chia ngôi 3 số ít), C (`Brightened` - quá khứ) và D (`Brightening` - V-ing, nếu làm chủ ngữ thì câu thiếu động từ chính) đều sai cấu trúc câu mệnh lệnh.\n- **Mẹo TOEIC:** Nếu câu quảng cáo ngắn thiếu chủ ngữ và kết thúc bằng dấu chấm mà không có động từ chính phía sau, hãy chọn ngay động từ nguyên mẫu đứng đầu câu (mệnh lệnh thức).",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 114,
+          "qid": "ETS24_T07_Q114",
+          "part": "Part 5",
+          "stem": "Ultiltemp, an application that allows users to _____ room temperature remotely, is currently available only in Asia.",
+          "options": {
+            "A": "control",
+            "B": "impose",
+            "C": "announce",
+            "D": "encourage"
+          },
+          "context_md": "",
+          "correct": "A",
+          "answer_text": "control",
+          "dang_cau": "Từ vựng (Động từ)",
+          "explanation_md": "- **Dịch nghĩa:** Ultiltemp, một ứng dụng cho phép người dùng điều chỉnh nhiệt độ phòng từ xa, hiện chỉ có sẵn ở châu Á.\n- **Giải thích:** Tân ngữ `room temperature` (nhiệt độ phòng) kết hợp hợp nghĩa nhất với động từ `control` (điều chỉnh, kiểm soát) khi nói về ứng dụng điều khiển từ xa.\n- **Loại trừ:** B (`impose` - áp đặt), C (`announce` - thông báo) và D (`encourage` - khuyến khích) không đi với `room temperature`.\n- **Mẹo TOEIC:** Đọc nhanh động từ + tân ngữ (`_____ room temperature remotely`) và liên kết với tên ứng dụng (`Ultiltemp` - temp = temperature) để chọn nghĩa ngay lập tức.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 115,
+          "qid": "ETS24_T07_Q115",
+          "part": "Part 5",
+          "stem": "_____ the cost of travel, the cost of attending the conference is reasonable.",
+          "options": {
+            "A": "Along",
+            "B": "Even if",
+            "C": "Aside from",
+            "D": "Because"
+          },
+          "context_md": "",
+          "correct": "C",
+          "answer_text": "Aside from",
+          "dang_cau": "Giới từ / Liên từ",
+          "explanation_md": "- **Dịch nghĩa:** Ngoài chi phí đi lại, chi phí tham dự hội nghị là khá hợp lý.\n- **Giải thích:** Sau chỗ trống là cụm danh từ `the cost of travel`, nên cần một giới từ (hoặc cụm giới từ) mang nghĩa \"ngoài ... ra\". `Aside from` đáp ứng đúng cả ngữ pháp và ngữ nghĩa.\n- **Loại trừ:** `Along` không đứng một mình với nghĩa \"ngoài ra\" (cần `along with`); `Even if` (thậm chí nếu) và `Because` (bởi vì) là liên từ phải đi kèm mệnh đề, không đứng trước cụm danh từ.\n- **Mẹo TOEIC:** Phân biệt giới từ (+ danh từ/V-ing) và liên từ (+ S + V): `Aside from + N` = ngoài N ra; `Because of + N` khác với `Because + mệnh đề`.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 116,
+          "qid": "ETS24_T07_Q116",
+          "part": "Part 5",
+          "stem": "Customers are _____ anticipating the latest model pickup truck from Askio Automobiles.",
+          "options": {
+            "A": "eagerly",
+            "B": "sharply",
+            "C": "voluntarily",
+            "D": "rapidly"
+          },
+          "context_md": "",
+          "correct": "A",
+          "answer_text": "eagerly",
+          "dang_cau": "Từ vựng (Trạng từ)",
+          "explanation_md": "- **Dịch nghĩa:** Khách hàng đang háo hức mong đợi mẫu xe bán tải mới nhất từ Askio Automobiles.\n- **Giải thích:** Cần một trạng từ bổ nghĩa cho động từ `anticipating` (mong đợi). `eagerly` (một cách háo hức, hăm hở) kết hợp tự nhiên nhất với động từ chỉ sự kỳ vọng.\n- **Loại trừ:** `sharply` (mạnh, đột ngột — thường dùng với tăng/giảm), `voluntarily` (tự nguyện), `rapidly` (nhanh chóng) đều không hợp nghĩa với hành động mong đợi.\n- **Mẹo TOEIC:** Ghi nhớ cụm cố định (collocation) hay gặp trong đề: `eagerly anticipate` (háo hức chờ đợi).",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 117,
+          "qid": "ETS24_T07_Q117",
+          "part": "Part 5",
+          "stem": "Once you have Mr. Garcia’s _____, please post the job listing to the usual Web sites.",
+          "options": {
+            "A": "approve",
+            "B": "approves",
+            "C": "approval",
+            "D": "approving"
+          },
+          "context_md": "",
+          "correct": "C",
+          "answer_text": "approval",
+          "dang_cau": "Từ loại (Danh từ)",
+          "explanation_md": "- **Dịch nghĩa:** Ngay khi bạn có được sự chấp thuận của ông Garcia, vui lòng đăng tin tuyển dụng lên các trang web thông thường.\n- **Giải thích:** Đứng sau sở hữu cách `Mr. Garcia’s` và đóng vai trò tân ngữ cho động từ `have` phải là một danh từ. `approval` (sự chấp thuận) là danh từ phù hợp.\n- **Loại trừ:** `approve` (động từ nguyên mẫu) và `approves` (động từ chia ngôi số ít) sai từ loại; `approving` (V-ing/tính từ) không phù hợp bằng danh từ chỉ sự phê duyệt `approval`.\n- **Mẹo TOEIC:** Sau sở hữu cách (`N’s`) hoặc tính từ sở hữu (`my/his/their`), ưu tiên chọn danh từ; đuôi `-al` thường gặp ở một số danh từ xuất phát từ động từ như `approval`, `proposal`, `arrival`.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 118,
+          "qid": "ETS24_T07_Q118",
+          "part": "Part 5",
+          "stem": "Dabby’s Restaurant broadened its customer base by making _____ changes to its menu.",
+          "options": {
+            "A": "extensive",
+            "B": "precious",
+            "C": "commercial",
+            "D": "accurate"
+          },
+          "context_md": "",
+          "correct": "A",
+          "answer_text": "extensive",
+          "dang_cau": "Từ vựng (Tính từ)",
+          "explanation_md": "- **Dịch nghĩa:** Nhà hàng Dabby’s đã mở rộng tệp khách hàng bằng cách thực hiện những thay đổi sâu rộng đối với thực đơn của mình.\n- **Giải thích:** Chỗ trống đứng trước danh từ `changes` (những thay đổi). `extensive` (rộng lớn, sâu rộng, đáng kể) phù hợp nhất với kết quả \"mở rộng tệp khách hàng\".\n- **Loại trừ:** `precious` (quý giá), `commercial` (thuộc thương mại), `accurate` (chính xác) không hợp ngữ cảnh cải tổ thực đơn để thu hút thêm khách.\n- **Mẹo TOEIC:** Học cụm `extensive changes` (những thay đổi sâu rộng/toàn diện) — `extensive` rất hay đi cùng `experience`, `research`, `changes`, `renovation`.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 119,
+          "qid": "ETS24_T07_Q119",
+          "part": "Part 5",
+          "stem": "The redesigned intersection _____ shortens the street-crossing distance for pedestrians, making it safer.",
+          "options": {
+            "A": "effectively",
+            "B": "effects",
+            "C": "effective",
+            "D": "effected"
+          },
+          "context_md": "",
+          "correct": "A",
+          "answer_text": "effectively",
+          "dang_cau": "Từ loại (Trạng từ)",
+          "explanation_md": "- **Dịch nghĩa:** Giao lộ được thiết kế lại giúp rút ngắn một cách hiệu quả khoảng cách băng qua đường cho người đi bộ, khiến việc qua đường an toàn hơn.\n- **Giải thích:** Câu đã có chủ ngữ `The redesigned intersection` và động từ chính `shortens`, nên chỗ trống giữa chủ ngữ và động từ cần một trạng từ để bổ nghĩa cho `shortens` -> chọn `effectively` (một cách hiệu quả).\n- **Loại trừ:** `effects` (danh từ số nhiều/động từ), `effective` (tính từ), `effected` (động từ chia quá khứ/phân từ) đều sai chức năng ngữ pháp tại vị trí bổ nghĩa cho động từ.\n- **Mẹo TOEIC:** Cấu trúc `S + [adv] + V + O`: trạng từ đứng ngay trước động từ thường để nhấn mạnh cách thức hoặc mức độ hành động.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 120,
+          "qid": "ETS24_T07_Q120",
+          "part": "Part 5",
+          "stem": "Workshop attendees are asked to _____ from asking questions until the end of the formal presentation.",
+          "options": {
+            "A": "refrain",
+            "B": "forbid",
+            "C": "retreat",
+            "D": "hesitate"
+          },
+          "context_md": "",
+          "correct": "A",
+          "answer_text": "refrain",
+          "dang_cau": "Từ vựng (Động từ)",
+          "explanation_md": "- **Dịch nghĩa:** Những người tham dự hội thảo được yêu cầu kiềm chế không đặt câu hỏi cho đến khi kết thúc bài thuyết trình chính thức.\n- **Giải thích:** Cấu trúc `refrain from + V-ing` mang nghĩa \"kiềm chế, tránh làm gì\", vừa khớp cả về giới từ `from` lẫn ngữ nghĩa lịch sự trong thông báo hội thảo.\n- **Loại trừ:** `forbid` (cấm — dùng `forbid sb from doing sth` ở chủ động, không dùng `attendees are asked to forbid from...`), `retreat` (rút lui), `hesitate` (do dự — đi với `to V`, không đi với `from V-ing`).\n- **Mẹo TOEIC:** Gặp `_____ from + V-ing` trong ngữ cảnh quy định/thông báo, kiểm tra ngay `refrain from` (tránh/kiềm chế làm gì).",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 121,
+          "qid": "ETS24_T07_Q121",
+          "part": "Part 5",
+          "stem": "The Tamano Foundation accepts grant _____ related to a wide range of scientific research.",
+          "options": {
+            "A": "proposes",
+            "B": "proposed",
+            "C": "proposals",
+            "D": "proposing"
+          },
+          "context_md": "",
+          "correct": "C",
+          "answer_text": "proposals",
+          "dang_cau": "Từ loại (Danh từ)",
+          "explanation_md": "- **Dịch nghĩa:** Quỹ Tamano tiếp nhận các đề xuất tài trợ liên quan đến nhiều lĩnh vực nghiên cứu khoa học.\n- **Giải thích:** Sau ngoại động từ `accepts` cần một cụm danh từ làm tân ngữ. `grant` đóng vai trò danh từ bổ nghĩa tạo thành cụm danh từ ghép `grant proposals` (các đề xuất xin tài trợ).\n- **Loại trừ:** `proposes` (động từ chia số ít), `proposed` (quá khứ/phân từ), `proposing` (V-ing) không tạo thành cụm danh từ ghép chuẩn như `grant proposals`.\n- **Mẹo TOEIC:** Đề TOEIC rất hay kiểm tra cụm danh từ ghép (N + N), ví dụ: `grant proposals`, `job applications`, `budget cuts`. Đuôi `-al` ở `proposal` là danh từ đếm được.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 122,
+          "qid": "ETS24_T07_Q122",
+          "part": "Part 5",
+          "stem": "Gateway Electronics will cancel any orders that have not been picked up _____ five days.",
+          "options": {
+            "A": "about",
+            "B": "during",
+            "C": "within",
+            "D": "from"
+          },
+          "context_md": "",
+          "correct": "C",
+          "answer_text": "within",
+          "dang_cau": "Giới từ chỉ thời gian",
+          "explanation_md": "- **Dịch nghĩa:** Gateway Electronics sẽ hủy bất kỳ đơn hàng nào chưa được nhận trong vòng năm ngày.\n- **Giải thích:** Trước khoảng thời gian `five days` mang nghĩa \"trong vòng, không quá thời hạn 5 ngày\", ta dùng giới từ `within`.\n- **Loại trừ:** `about` (khoảng chừng — không tự nhiên với mốc hủy đơn chính xác), `during` (trong suốt một sự kiện/giai đoạn xác định như `during the meeting`), `from` (từ khi — cần mốc thời gian cụ thể hoặc đi với `to`).\n- **Mẹo TOEIC:** Nhớ rõ quy tắc: `within + khoảng thời gian` (trong vòng bao lâu để hoàn thành/hiệu lực), còn `during + cụm danh từ chỉ sự kiện/thời kỳ`.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 123,
+          "qid": "ETS24_T07_Q123",
+          "part": "Part 5",
+          "stem": "_____ who arrives at the company parking garage after 10:00 A.M. must contact security for an access code.",
+          "options": {
+            "A": "Each",
+            "B": "Those",
+            "C": "Everything",
+            "D": "Anyone"
+          },
+          "context_md": "",
+          "correct": "D",
+          "answer_text": "Anyone",
+          "dang_cau": "Đại từ bất định",
+          "explanation_md": "- **Dịch nghĩa:** Bất kỳ ai đến nhà xe của công ty sau 10:00 sáng đều phải liên hệ với bảo vệ để lấy mã vào cửa.\n- **Giải thích:** Mệnh đề quan hệ phía sau là `who arrives` — đại từ quan hệ `who` chỉ người và động từ `arrives` chia ở ngôi thứ ba số ít, nên chủ ngữ cần một đại từ bất định chỉ người số ít -> `Anyone`.\n- **Loại trừ:** `Each` không đứng trực tiếp trước `who` trong cấu trúc này; `Those` chỉ người số nhiều (phải đi với `arrive`, không phải `arrives`); `Everything` chỉ vật (đi với `that/which`, không đi với `who`).\n- **Mẹo TOEIC:** Gặp `_____ who + V(s/es)`: chọn ngay `Anyone` / `Someone` / `Everyone`; nếu động từ là `V nguyên mẫu` (số nhiều) thì chọn `Those`.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 124,
+          "qid": "ETS24_T07_Q124",
+          "part": "Part 5",
+          "stem": "To get to the conference room, turn left _____ after passing the employee cafeteria.",
+          "options": {
+            "A": "immediately",
+            "B": "recently",
+            "C": "originally",
+            "D": "lately"
+          },
+          "context_md": "",
+          "correct": "A",
+          "answer_text": "immediately",
+          "dang_cau": "Từ vựng (Trạng từ)",
+          "explanation_md": "- **Dịch nghĩa:** Để đến phòng hội nghị, hãy rẽ trái ngay sau khi đi qua căng tin nhân viên.\n- **Giải thích:** Cần một trạng từ bổ nghĩa cho cụm giới từ chỉ thời điểm/thứ tự `after passing...`. `immediately after` (ngay sau khi) chỉ hướng dẫn đường đi chính xác và rõ ràng.\n- **Loại trừ:** `recently` (gần đây), `originally` (ban đầu), `lately` (dạo gần đây) chỉ mốc thời gian trong quá khứ/hiện tại, không dùng trong câu mệnh lệnh chỉ đường.\n- **Mẹo TOEIC:** Cụm cố định hay gặp trong Part 5 & Part 7: `immediately after` (ngay sau khi) và `immediately before` (ngay trước khi).",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 125,
+          "qid": "ETS24_T07_Q125",
+          "part": "Part 5",
+          "stem": "The wellness _____ at Trayer Media Group directly led to greater employee satisfaction with the company.",
+          "options": {
+            "A": "initiate",
+            "B": "initiator",
+            "C": "initiated",
+            "D": "initiative"
+          },
+          "context_md": "",
+          "correct": "D",
+          "answer_text": "initiative",
+          "dang_cau": "Từ loại (Danh từ)",
+          "explanation_md": "- **Dịch nghĩa:** Sáng kiến chăm sóc sức khỏe tại Trayer Media Group đã trực tiếp dẫn đến mức độ hài lòng cao hơn của nhân viên đối với công ty.\n- **Giải thích:** Cụm `The wellness _____` làm chủ ngữ cho động từ chính `led to`, nên chỗ trống phải là một danh từ chỉ chương trình/sáng kiến -> `initiative` (sáng kiến, chương trình).\n- **Loại trừ:** `initiate` (động từ khởi xướng) và `initiated` (động từ quá khứ/tính từ) sai từ loại; `initiator` (người khởi xướng) không hợp nghĩa với `The wellness ...` ở đây.\n- **Mẹo TOEIC:** Lưu ý phân biệt cặp danh từ cùng gốc: `initiative` (sáng kiến/chương trình — vật/ý tưởng) và `initiator` (người khởi xướng — chỉ người); dù đuôi `-ive` thường là tính từ nhưng `initiative` vừa là tính từ vừa là danh từ rất phổ biến trong TOEIC.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 126,
+          "qid": "ETS24_T07_Q126",
+          "part": "Part 5",
+          "stem": "We will keep producing our signature shoe designs _____ there is demand for them.",
+          "options": {
+            "A": "or else",
+            "B": "as long as",
+            "C": "as well as",
+            "D": "in between"
+          },
+          "context_md": "",
+          "correct": "B",
+          "answer_text": "as long as",
+          "dang_cau": "Liên từ / Cụm từ nối",
+          "explanation_md": "- **Dịch nghĩa:** Chúng tôi sẽ tiếp tục sản xuất các mẫu giày đặc trưng của mình miễn là vẫn còn nhu cầu đối với chúng.\n- **Giải thích:** Sau chỗ trống là một mệnh đề hoàn chỉnh `there is demand for them`. `as long as` là liên từ điều kiện mang nghĩa \"miễn là\", nối hai mệnh đề hợp lý về logic.\n- **Loại trừ:** `or else` (nếu không thì — sai nghĩa điều kiện); `as well as` (cũng như là — không nối hai mệnh đề độc lập theo nghĩa điều kiện); `in between` (ở giữa — trạng từ/giới từ, không làm liên từ).\n- **Mẹo TOEIC:** Học thuộc bộ liên từ điều kiện hay ra thi: `as long as` / `provided that` (miễn là) và `unless` (trừ khi).",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 127,
+          "qid": "ETS24_T07_Q127",
+          "part": "Part 5",
+          "stem": "Regular applications of fertilizer improve seedling health and _____ enhance the growth of leafy vegetables.",
+          "options": {
+            "A": "drama",
+            "B": "dramatic",
+            "C": "dramatically",
+            "D": "dramatize"
+          },
+          "context_md": "",
+          "correct": "C",
+          "answer_text": "dramatically",
+          "dang_cau": "Từ loại (Trạng từ)",
+          "explanation_md": "- **Dịch nghĩa:** Việc bón phân định kỳ giúp cải thiện sức khỏe cây con và thúc đẩy đáng kể sự phát triển của các loại rau ăn lá.\n- **Giải thích:** Chỗ trống đứng trước ngoại động từ `enhance` (tăng cường, thúc đẩy), cần một trạng từ bổ nghĩa cho động từ này -> chọn `dramatically` (một cách đáng kể/mạnh mẽ).\n- **Loại trừ:** `drama` (danh từ), `dramatic` (tính từ), `dramatize` (động từ) đều không thể bổ nghĩa trực tiếp cho động từ `enhance`.\n- **Mẹo TOEIC:** Khi thấy cấu trúc `S + V1 ... and [_____] + V2 + O`, chỗ trống trước `V2` thường là trạng từ bổ nghĩa cho `V2`.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 128,
+          "qid": "ETS24_T07_Q128",
+          "part": "Part 5",
+          "stem": "Wantner Manufacturing received this year’s Top Employer Award in _____ of its people-centered workplace environment.",
+          "options": {
+            "A": "service",
+            "B": "accordance",
+            "C": "recognition",
+            "D": "dedication"
+          },
+          "context_md": "",
+          "correct": "C",
+          "answer_text": "recognition",
+          "dang_cau": "Từ vựng (Danh từ / Cụm cố định)",
+          "explanation_md": "- **Dịch nghĩa:** Wantner Manufacturing đã nhận được Giải thưởng Nhà tuyển dụng Hàng đầu năm nay nhằm ghi nhận môi trường làm việc lấy con người làm trung tâm của công ty.\n- **Giải thích:** Cụm giới từ cố định `in recognition of + N` mang nghĩa \"để ghi nhận / vinh danh điều gì\", cực kỳ khớp với ngữ cảnh nhận giải thưởng.\n- **Loại trừ:** `in service of` (để phục vụ), `in accordance with` (phù hợp với — đi với giới từ `with`, không phải `of`), `dedication` (sự cống hiến — dùng `dedication to`).\n- **Mẹo TOEIC:** Ghi nhớ hai cụm hay gây nhiễu cho nhau: `in recognition of` (để ghi nhận) và `in accordance with` (tuân theo/phù hợp với).",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 129,
+          "qid": "ETS24_T07_Q129",
+          "part": "Part 5",
+          "stem": "The editor noted some _____ content and marked the text to be deleted.",
+          "options": {
+            "A": "repetition",
+            "B": "repetitious",
+            "C": "repetitiously",
+            "D": "repetitiousness"
+          },
+          "context_md": "",
+          "correct": "B",
+          "answer_text": "repetitious",
+          "dang_cau": "Từ loại (Tính từ)",
+          "explanation_md": "- **Dịch nghĩa:** Biên tập viên nhận thấy một số nội dung lặp đi lặp lại và đã đánh dấu đoạn văn bản đó để xóa.\n- **Giải thích:** Đứng giữa từ hạn định `some` và danh từ `content` cần một tính từ bổ nghĩa cho `content`. `repetitious` (lặp đi lặp lại, rườm rà) là tính từ phù hợp nhất.\n- **Loại trừ:** `repetition` (danh từ), `repetitiously` (trạng từ), `repetitiousness` (danh từ) đều sai từ loại tại vị trí bổ nghĩa trực tiếp trước danh từ `content`.\n- **Mẹo TOEIC:** Nhận diện nhanh họ từ: `-tion` / `-ness` là danh từ, `-ly` là trạng từ, `-ous` là tính từ (`repetitious`).",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 130,
+          "qid": "ETS24_T07_Q130",
+          "part": "Part 5",
+          "stem": "Bay City Zoo members get _____ access to members-only activities, such as after-hours guided tours.",
+          "options": {
+            "A": "exclusive",
+            "B": "unknown",
+            "C": "creative",
+            "D": "previous"
+          },
+          "context_md": "",
+          "correct": "A",
+          "answer_text": "exclusive",
+          "dang_cau": "Từ vựng (Tính từ)",
+          "explanation_md": "- **Dịch nghĩa:** Hội viên Sở thú Bay City được quyền tham gia độc quyền vào các hoạt động chỉ dành riêng cho hội viên, chẳng hạn như các chuyến tham quan có hướng dẫn sau giờ đóng cửa.\n- **Giải thích:** Cụm phía sau `members-only activities` (hoạt động chỉ dành cho hội viên) gợi ý rõ tính từ `exclusive` (độc quyền, dành riêng).\n- **Loại trừ:** `unknown` (không rõ), `creative` (sáng tạo), `previous` (trước đây) không phù hợp với ngữ cảnh quyền lợi dành riêng cho hội viên.\n- **Mẹo TOEIC:** Collocation kinh điển trong thông báo ưu đãi/hội viên: `exclusive access` (quyền tiếp cận độc quyền) hoặc `exclusive offer` (ưu đãi dành riêng).",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        }
+      ]
+    },
+    {
+      "title": "Part 6 — Text Completion (Hoàn thành đoạn văn) (Câu 135–142)",
+      "part_hint": "Part 6",
+      "questions": [
+        {
+          "local_num": 135,
+          "qid": "ETS24_T07_Q135",
+          "part": "Part 6",
+          "stem": "Chọn đáp án thích hợp điền vào chỗ trống [135].",
+          "options": {
+            "A": "host",
+            "B": "hosted",
+            "C": "is hosting",
+            "D": "has hosted"
+          },
+          "context_md": "### Questions 135-138 refer to the following notice.\n\n> The Oakville Horticulture Club — [135] — a plant sale on Saturday, 9 September. The sale will be held from 9:00 A.M. to 4:00 P.M. at the Oakville Community Centre at 478 Hill Avenue. There will be great deals on hanging baskets, grasses, and herbs. — [136] —. We — [137] — have a delicious selection of fruits and vegetables available for purchase. Enjoy live talks and demonstrations — [138] — the day. For more information, visit the Oakville Horticulture Web site: www.oakvillehorticultureclub.co.uk/events.",
+          "correct": "C",
+          "answer_text": "is hosting",
+          "dang_cau": "Thì & Hòa hợp chủ-vị (Part 6)",
+          "explanation_md": "- **Dịch nghĩa:** Câu lạc bộ Làm vườn Oakville đang tổ chức một buổi bán cây vào thứ Bảy, ngày 9 tháng 9.\n- **Giải thích:** Câu sau dùng thì tương lai `The sale will be held...` cho thấy sự kiện sắp diễn ra, nên câu mở đầu dùng hiện tại tiếp diễn `is hosting` để diễn tả kế hoạch đã lên lịch sẵn trong tương lai gần; đồng thời chủ ngữ `The Oakville Horticulture Club` là số ít nên chia `is hosting`.\n- **Loại trừ:** `host` sai hòa hợp chủ-vị với danh từ số ít; `hosted` (quá khứ đơn) và `has hosted` (hiện tại hoàn thành) mâu thuẫn về mốc thời gian với `will be held` ở câu kế tiếp.\n- **Mẹo TOEIC:** Trong Part 6, luôn đọc câu liền sau để chốt mốc thời gian: thấy `will be held` (sắp diễn ra) thì loại ngay các thì quá khứ/hoàn thành, ưu tiên hiện tại đơn/hiện tại tiếp diễn/tương lai.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 136,
+          "qid": "ETS24_T07_Q136",
+          "part": "Part 6",
+          "stem": "Chọn đáp án thích hợp điền vào chỗ trống [136].",
+          "options": {
+            "A": "Come early to get the best selection.",
+            "B": "Plants help make your home beautiful.",
+            "C": "Join the club for a discount on local garden tours.",
+            "D": "The community center was just renovated."
+          },
+          "context_md": "### Questions 135-138 refer to the following notice.\n\n> The Oakville Horticulture Club — [135] — a plant sale on Saturday, 9 September. The sale will be held from 9:00 A.M. to 4:00 P.M. at the Oakville Community Centre at 478 Hill Avenue. There will be great deals on hanging baskets, grasses, and herbs. — [136] —. We — [137] — have a delicious selection of fruits and vegetables available for purchase. Enjoy live talks and demonstrations — [138] — the day. For more information, visit the Oakville Horticulture Web site: www.oakvillehorticultureclub.co.uk/events.",
+          "correct": "A",
+          "answer_text": "Come early to get the best selection.",
+          "dang_cau": "Điền câu (Part 6)",
+          "explanation_md": "- **Dịch nghĩa:** Hãy đến sớm để có được lựa chọn tốt nhất.\n- **Giải thích:** Câu ngay trước đó quảng bá các ưu đãi hấp dẫn cho giỏ cây treo, cỏ và thảo mộc (`There will be great deals on hanging baskets, grasses, and herbs`). Câu tiếp theo kêu gọi khách hàng đến sớm để chọn được hàng tốt nhất là mạch nối tự nhiên nhất cho một thông báo bán hàng.\n- **Loại trừ:** `Plants help make your home beautiful.` nói chung chung về lợi ích trồng cây, lệch trọng tâm khuyến mãi; `Join the club for a discount on local garden tours.` lạc đề sang tour tham quan vườn; `The community center was just renovated.` không liên kết với câu trước nói về sản phẩm bán.\n- **Mẹo TOEIC:** Với câu điền cả câu trong Part 6 thông báo sự kiện bán hàng, ưu tiên câu kêu gọi hành động (call to action) gắn trực tiếp với hàng hóa/ưu đãi vừa nhắc ở câu trước.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 137,
+          "qid": "ETS24_T07_Q137",
+          "part": "Part 6",
+          "stem": "Chọn đáp án thích hợp điền vào chỗ trống [137].",
+          "options": {
+            "A": "later",
+            "B": "also",
+            "C": "nearly",
+            "D": "merely"
+          },
+          "context_md": "### Questions 135-138 refer to the following notice.\n\n> The Oakville Horticulture Club — [135] — a plant sale on Saturday, 9 September. The sale will be held from 9:00 A.M. to 4:00 P.M. at the Oakville Community Centre at 478 Hill Avenue. There will be great deals on hanging baskets, grasses, and herbs. — [136] —. We — [137] — have a delicious selection of fruits and vegetables available for purchase. Enjoy live talks and demonstrations — [138] — the day. For more information, visit the Oakville Horticulture Web site: www.oakvillehorticultureclub.co.uk/events.",
+          "correct": "B",
+          "answer_text": "also",
+          "dang_cau": "Từ vựng (Trạng từ - Part 6)",
+          "explanation_md": "- **Dịch nghĩa:** Chúng tôi cũng có nhiều loại trái cây và rau củ tươi ngon bày bán.\n- **Giải thích:** Đoạn văn trước đã liệt kê các mặt hàng cây cảnh (`hanging baskets, grasses, and herbs`), nay liệt kê bổ sung thêm trái cây và rau củ, nên trạng từ `also` (cũng) là chính xác nhất.\n- **Loại trừ:** `later` (sau đó), `nearly` (gần như), `merely` (chỉ đơn thuần) không mang nghĩa bổ sung thêm mặt hàng như ngữ cảnh yêu cầu.\n- **Mẹo TOEIC:** Khi thấy hai câu liên tiếp liệt kê hai nhóm sản phẩm/dịch vụ khác nhau cùng có tại sự kiện, `also` hoặc `in addition` thường là đáp án đúng.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 138,
+          "qid": "ETS24_T07_Q138",
+          "part": "Part 6",
+          "stem": "Chọn đáp án thích hợp điền vào chỗ trống [138].",
+          "options": {
+            "A": "within",
+            "B": "forward",
+            "C": "following",
+            "D": "throughout"
+          },
+          "context_md": "### Questions 135-138 refer to the following notice.\n\n> The Oakville Horticulture Club — [135] — a plant sale on Saturday, 9 September. The sale will be held from 9:00 A.M. to 4:00 P.M. at the Oakville Community Centre at 478 Hill Avenue. There will be great deals on hanging baskets, grasses, and herbs. — [136] —. We — [137] — have a delicious selection of fruits and vegetables available for purchase. Enjoy live talks and demonstrations — [138] — the day. For more information, visit the Oakville Horticulture Web site: www.oakvillehorticultureclub.co.uk/events.",
+          "correct": "D",
+          "answer_text": "throughout",
+          "dang_cau": "Giới từ (Part 6)",
+          "explanation_md": "- **Dịch nghĩa:** Hãy tận hưởng các buổi trò chuyện trực tiếp và trình diễn xuyên suốt cả ngày.\n- **Giải thích:** Thông báo nêu thời gian sự kiện kéo dài từ 9:00 sáng đến 4:00 chiều, nên `throughout the day` (suốt cả ngày) diễn đạt chính xác khoảng thời gian hoạt động diễn ra liên tục.\n- **Loại trừ:** `within` (trong vòng — dùng cho hạn chót hoàn thành, không tự nhiên với `the day`); `forward` (về phía trước — không đi trực tiếp trước `the day`); `following` (sau khi — trái nghĩa vì hoạt động diễn ra trong ngày sự kiện, không phải sau ngày đó).\n- **Mẹo TOEIC:** Học cụm `throughout the day / year / event` (xuyên suốt cả ngày/năm/sự kiện) rất hay xuất hiện trong thông báo lịch trình Part 6 và Part 7.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 139,
+          "qid": "ETS24_T07_Q139",
+          "part": "Part 6",
+          "stem": "Chọn đáp án thích hợp điền vào chỗ trống [139].",
+          "options": {
+            "A": "was",
+            "B": "will be",
+            "C": "can be",
+            "D": "has been"
+          },
+          "context_md": "### Questions 139-142 refer to the following letter.\n\n> July 2\n>\n> Dear Mr. Arakaki:\n>\n> I am writing to inform you of scheduled road maintenance on Briggs Avenue. Beginning on July 15, Briggs Avenue — [139] — reduced to one lane from Elm Street to Bay Road. — [140] —. Although your — [141] — is not located in this section of Briggs Avenue, traffic on most of the street will move more slowly than usual while work is being performed. You may — [142] — consider advising your employees to take alternate routes to work during this time. The project is expected to be completed on or before October 22. Thank you for your cooperation and assistance.\n>\n> Sincerely,\n> Amalia Villalobos\n> Director of Transportation\n> Enclosure",
+          "correct": "B",
+          "answer_text": "will be",
+          "dang_cau": "Thì & Bị động (Part 6)",
+          "explanation_md": "- **Dịch nghĩa:** Bắt đầu từ ngày 15 tháng 7, Đại lộ Briggs sẽ bị thu hẹp còn một làn đường từ phố Elm đến đường Bay.\n- **Giải thích:** Lá thư đề ngày 2 tháng 7 và thông báo kế hoạch bảo trì bắt đầu vào ngày 15 tháng 7 (tương lai), chủ ngữ `Briggs Avenue` chịu tác động nên dùng thì tương lai đơn dạng bị động `will be` + V3/ed (`reduced`).\n- **Loại trừ:** `was` (A) chỉ quá khứ; `can be` (C) mang nghĩa khả năng không phù hợp thông báo lịch trình chắc chắn; `has been` (D) là hiện tại hoàn thành không đi với mốc thời gian tương lai `Beginning on July 15`.\n- **Mẹo TOEIC:** Trong Part 6, luôn kiểm tra ngày viết thư ở đầu bài để xác định đúng mốc thời gian (quá khứ, hiện tại hay tương lai) cho động từ.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 140,
+          "qid": "ETS24_T07_Q140",
+          "part": "Part 6",
+          "stem": "Chọn đáp án thích hợp điền vào chỗ trống [140].",
+          "options": {
+            "A": "Briggs Avenue is only two miles away.",
+            "B": "The event will take place on Elm Street.",
+            "C": "Please refer to the enclosed map of the affected area.",
+            "D": "However, all city services will close during this time."
+          },
+          "context_md": "### Questions 139-142 refer to the following letter.\n\n> July 2\n>\n> Dear Mr. Arakaki:\n>\n> I am writing to inform you of scheduled road maintenance on Briggs Avenue. Beginning on July 15, Briggs Avenue — [139] — reduced to one lane from Elm Street to Bay Road. — [140] —. Although your — [141] — is not located in this section of Briggs Avenue, traffic on most of the street will move more slowly than usual while work is being performed. You may — [142] — consider advising your employees to take alternate routes to work during this time. The project is expected to be completed on or before October 22. Thank you for your cooperation and assistance.\n>\n> Sincerely,\n> Amalia Villalobos\n> Director of Transportation\n> Enclosure",
+          "correct": "C",
+          "answer_text": "Please refer to the enclosed map of the affected area.",
+          "dang_cau": "Điền câu (Part 6)",
+          "explanation_md": "- **Dịch nghĩa:** Vui lòng tham khảo bản đồ đính kèm về khu vực bị ảnh hưởng.\n- **Giải thích:** Câu trước đề cập đoạn đường bị thu hẹp từ phố Elm đến đường Bay, và cuối thư có ghi chú `Enclosure` (tài liệu đính kèm), nên câu C liên kết tự nhiên và hợp ngữ cảnh nhất.\n- **Loại trừ:** A (chỉ cách hai dặm) lạc đề vì người nhận ở ngay trên Đại lộ Briggs; B nhắc đến \"sự kiện\" không khớp với nội dung \"bảo trì đường\"; D nói tất cả dịch vụ thành phố sẽ đóng cửa là sai thông tin và mâu thuẫn với câu sau.\n- **Mẹo TOEIC:** Với câu điền cả câu trong thư Part 6, hãy liếc xuống dòng `Enclosure` (đính kèm) ở cuối thư để bắt manh mối cho câu có chứa `enclosed`.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 141,
+          "qid": "ETS24_T07_Q141",
+          "part": "Part 6",
+          "stem": "Chọn đáp án thích hợp điền vào chỗ trống [141].",
+          "options": {
+            "A": "mailbox",
+            "B": "school",
+            "C": "signage",
+            "D": "business"
+          },
+          "context_md": "### Questions 139-142 refer to the following letter.\n\n> July 2\n>\n> Dear Mr. Arakaki:\n>\n> I am writing to inform you of scheduled road maintenance on Briggs Avenue. Beginning on July 15, Briggs Avenue — [139] — reduced to one lane from Elm Street to Bay Road. — [140] —. Although your — [141] — is not located in this section of Briggs Avenue, traffic on most of the street will move more slowly than usual while work is being performed. You may — [142] — consider advising your employees to take alternate routes to work during this time. The project is expected to be completed on or before October 22. Thank you for your cooperation and assistance.\n>\n> Sincerely,\n> Amalia Villalobos\n> Director of Transportation\n> Enclosure",
+          "correct": "D",
+          "answer_text": "business",
+          "dang_cau": "Từ vựng (Danh từ - Part 6)",
+          "explanation_md": "- **Dịch nghĩa:** Mặc dù doanh nghiệp của ông không nằm trong đoạn đường này của Đại lộ Briggs, giao thông trên phần lớn tuyến đường sẽ di chuyển chậm hơn bình thường trong thời gian thi công.\n- **Giải thích:** Câu tiếp theo nhắc đến `your employees` (nhân viên của ông) đi làm, nên danh từ phù hợp nhất chỉ địa điểm/đơn vị của người nhận là `business` (doanh nghiệp/cơ sở kinh doanh).\n- **Loại trừ:** `mailbox` (A - hòm thư) và `signage` (C - biển hiệu) không hợp ngữ cảnh có nhân viên đi làm; `school` (B - trường học) thường gọi người làm việc là `staff/teachers` và không phù hợp bằng `business` trong văn cảnh gửi chung cho doanh nghiệp trên tuyến phố.\n- **Mẹo TOEIC:** Khi chọn danh từ trong Part 6, hãy đọc câu ngay sau chỗ trống để tìm danh từ liên quan (ở đây `your employees` gợi ý cho `your business`).",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 142,
+          "qid": "ETS24_T07_Q142",
+          "part": "Part 6",
+          "stem": "Chọn đáp án thích hợp điền vào chỗ trống [142].",
+          "options": {
+            "A": "fortunately",
+            "B": "instead",
+            "C": "likewise",
+            "D": "therefore"
+          },
+          "context_md": "### Questions 139-142 refer to the following letter.\n\n> July 2\n>\n> Dear Mr. Arakaki:\n>\n> I am writing to inform you of scheduled road maintenance on Briggs Avenue. Beginning on July 15, Briggs Avenue — [139] — reduced to one lane from Elm Street to Bay Road. — [140] —. Although your — [141] — is not located in this section of Briggs Avenue, traffic on most of the street will move more slowly than usual while work is being performed. You may — [142] — consider advising your employees to take alternate routes to work during this time. The project is expected to be completed on or before October 22. Thank you for your cooperation and assistance.\n>\n> Sincerely,\n> Amalia Villalobos\n> Director of Transportation\n> Enclosure",
+          "correct": "D",
+          "answer_text": "therefore",
+          "dang_cau": "Trạng từ liên kết (Part 6)",
+          "explanation_md": "- **Dịch nghĩa:** Do đó, ông có thể cân nhắc khuyên nhân viên của mình đi theo các tuyến đường thay thế đến chỗ làm trong thời gian này.\n- **Giải thích:** Câu trước nêu nguyên nhân (giao thông sẽ chậm hơn bình thường), câu sau nêu hệ quả/khuyến nghị (nên khuyên nhân viên đi đường khác), nên dùng trạng từ chỉ kết quả `therefore` (do đó, vì vậy).\n- **Loại trừ:** `fortunately` (A - may mắn thay) sai sắc thái; `instead` (B - thay vào đó) và `likewise` (C - tương tự như vậy) không thể hiện quan hệ nguyên nhân – kết quả giữa hai câu.\n- **Mẹo TOEIC:** Xác định quan hệ logic giữa 2 câu liền kề (nguyên nhân–kết quả, tương phản, hay bổ sung) trước khi chọn trạng từ liên kết (`therefore`, `however`, `moreover`).",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        }
+      ]
+    }
+  ]
+}

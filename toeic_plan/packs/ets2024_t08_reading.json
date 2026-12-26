@@ -1,0 +1,820 @@
+{
+  "schema_version": 1,
+  "id": "ets2024_t08_reading",
+  "title": "ETS 2024 — Test 08 (Reading Part 5–6)",
+  "category": "Kho đề ETS 2024",
+  "source": "READING/2024/PART5/T8/DE PART 5.docx, READING/2024/PART6/DE PART 6,7.docx",
+  "intro_md": "Bộ câu hỏi chuẩn ETS (42 câu · Part 5: 30 câu, Part 6: 12 câu). Đáp án đã được đối chiếu 100% với khóa gốc và kiểm định độc lập 2 tầng kèm giải thích chi tiết tiếng Việt.",
+  "sections": [
+    {
+      "title": "Part 5 — Incomplete Sentences (Hoàn thành câu) (Câu 101–130)",
+      "part_hint": "Part 5",
+      "questions": [
+        {
+          "local_num": 101,
+          "qid": "ETS24_T08_Q101",
+          "part": "Part 5",
+          "stem": "The order is estimated to arrive _____ November 15.",
+          "options": {
+            "A": "by",
+            "B": "until",
+            "C": "at",
+            "D": "down"
+          },
+          "context_md": "",
+          "correct": "A",
+          "answer_text": "by",
+          "dang_cau": "Giới từ chỉ thời gian (Part 5)",
+          "explanation_md": "- **Dịch nghĩa:** Đơn hàng được ước tính sẽ đến trước hoặc muộn nhất vào ngày 15 tháng 11.\n- **Giải thích:** Giới từ `by` + mốc thời gian diễn tả hạn chót (\"trước / muộn nhất là\"), phù hợp với động từ chỉ hành động xảy ra tại một thời điểm như `arrive`.\n- **Loại trừ:** `until` (B - cho đến khi) chỉ dùng với trạng thái/hành động kéo dài liên tục chứ không đi với `arrive`; `at` (C) dùng cho giờ giấc chứ không dùng cho ngày tháng; `down` (D) sai nghĩa.\n- **Mẹo TOEIC:** Phân biệt `by + ngày/giờ` (hạn chót, dùng với động từ hoàn tất như `arrive, submit, finish`) và `until + ngày/giờ` (kéo dài liên tục đến mốc đó, dùng với `stay, wait, remain`).",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 102,
+          "qid": "ETS24_T08_Q102",
+          "part": "Part 5",
+          "stem": "Please make sure that _____ personal belongings are safely stored out of sight.",
+          "options": {
+            "A": "you",
+            "B": "yourself",
+            "C": "yours",
+            "D": "your"
+          },
+          "context_md": "",
+          "correct": "D",
+          "answer_text": "your",
+          "dang_cau": "Đại từ & Tính từ sở hữu (Part 5)",
+          "explanation_md": "- **Dịch nghĩa:** Vui lòng đảm bảo rằng đồ dùng cá nhân của bạn được cất giữ an toàn ngoài tầm nhìn.\n- **Giải thích:** Trước cụm danh từ `personal belongings` (đồ dùng cá nhân) cần một tính từ sở hữu để bổ nghĩa, do đó chọn `your`.\n- **Loại trừ:** `you` (A) là đại từ nhân xưng chủ ngữ/tân ngữ; `yourself` (B) là đại từ phản thân; `yours` (C) là đại từ sở hữu (không đứng trước danh từ).\n- **Mẹo TOEIC:** Khi chỗ trống đứng ngay trước cụm danh từ (`Adj + N`), chọn tính từ sở hữu (`my, your, his, her, its, our, their`), tránh nhầm với đại từ sở hữu (`yours, mine...`).",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 103,
+          "qid": "ETS24_T08_Q103",
+          "part": "Part 5",
+          "stem": "Be sure to fold all the clothes _____ before placing them in bags for customers.",
+          "options": {
+            "A": "neatly",
+            "B": "deeply",
+            "C": "highly",
+            "D": "surely"
+          },
+          "context_md": "",
+          "correct": "A",
+          "answer_text": "neatly",
+          "dang_cau": "Từ vựng (Trạng từ)",
+          "explanation_md": "- **Dịch nghĩa:** Hãy chắc chắn gấp tất cả quần áo thật gọn gàng trước khi cho vào túi cho khách hàng.\n- **Giải thích:** Trạng từ `neatly` (một cách gọn gàng, ngăn nắp) kết hợp tự nhiên nhất với động từ `fold` (gấp quần áo).\n- **Loại trừ:** `deeply` (B - sâu sắc), `highly` (C - ở mức cao/hết sức), `surely` (D - chắc chắn) đều không hợp nghĩa với hành động gấp quần áo.\n- **Mẹo TOEIC:** Học thuộc các cặp collocation hay gặp trong bán lẻ/dịch vụ như `fold clothes neatly` (gấp quần áo gọn gàng) hoặc `neatly arranged` (sắp xếp ngăn nắp).",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 104,
+          "qid": "ETS24_T08_Q104",
+          "part": "Part 5",
+          "stem": "Visitors should not take _____ while touring the restricted areas of the facility.",
+          "options": {
+            "A": "photographic",
+            "B": "photographing",
+            "C": "photographs",
+            "D": "photographed"
+          },
+          "context_md": "",
+          "correct": "C",
+          "answer_text": "photographs",
+          "dang_cau": "Từ loại (Danh từ)",
+          "explanation_md": "- **Dịch nghĩa:** Khách tham quan không nên chụp ảnh khi đi tham quan các khu vực hạn chế của cơ sở.\n- **Giải thích:** Sau ngoại động từ `take` cần một danh từ làm tân ngữ tạo thành cụm cố định `take photographs` (chụp ảnh).\n- **Loại trừ:** `photographic` (A) là tính từ; `photographing` (B - V-ing) và `photographed` (D - V-ed/V3) không đứng làm tân ngữ trực tiếp trong cụm `take ___`.\n- **Mẹo TOEIC:** Nhớ cụm từ cố định `take photographs / photos / pictures` (chụp ảnh); chú ý danh từ đếm được số ít thường không đứng trơ trụi không mạo từ, nên ở đây phải chọn dạng số nhiều `photographs`.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 105,
+          "qid": "ETS24_T08_Q105",
+          "part": "Part 5",
+          "stem": "The new novel by mystery writer Meredith Delgado will be _____ in bookstores nationwide on July 9.",
+          "options": {
+            "A": "regular",
+            "B": "available",
+            "C": "convenient",
+            "D": "completed"
+          },
+          "context_md": "",
+          "correct": "B",
+          "answer_text": "available",
+          "dang_cau": "Từ vựng (Tính từ)",
+          "explanation_md": "- **Dịch nghĩa:** Cuốn tiểu thuyết mới của nhà văn trinh thám Meredith Delgado sẽ có bán tại các hiệu sách trên toàn quốc vào ngày 9 tháng 7.\n- **Giải thích:** Tính từ `available` (có sẵn, được phát hành/bày bán) khớp ngữ nghĩa với ngữ cảnh sách mới ra mắt tại các hiệu sách.\n- **Loại trừ:** `regular` (A - đều đặn/thông thường), `convenient` (C - thuận tiện), `completed` (D - đã hoàn thành) không phù hợp để nói về sản phẩm mới lên kệ.\n- **Mẹo TOEIC:** Cụm `be available in stores / online` (có bán tại cửa hàng / trực tuyến) là mẫu câu cực kỳ phổ biến trong TOEIC khi thông báo ra mắt sản phẩm mới.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 106,
+          "qid": "ETS24_T08_Q106",
+          "part": "Part 5",
+          "stem": "Cashiers should call for an _____ cashier when more than three customers are in line.",
+          "options": {
+            "A": "addition",
+            "B": "additions",
+            "C": "additional",
+            "D": "additionally"
+          },
+          "context_md": "",
+          "correct": "C",
+          "answer_text": "additional",
+          "dang_cau": "Từ loại (Tính từ)",
+          "explanation_md": "- **Dịch nghĩa:** Nhân viên thu ngân nên gọi thêm một thu ngân nữa khi có hơn ba khách hàng đang xếp hàng.\n- **Giải thích:** Giữa mạo từ `an` và danh từ đếm được số ít `cashier` cần một tính từ bổ nghĩa, nên chọn `additional` (bổ sung, thêm).\n- **Loại trừ:** `addition` (A - danh từ số ít), `additions` (B - danh từ số nhiều), `additionally` (D - trạng từ) đều sai chức năng ngữ pháp tại vị trí bổ nghĩa trực tiếp cho danh từ.\n- **Mẹo TOEIC:** Thấy cấu trúc `a/an + ___ + danh từ`, đáp án hầu như luôn là tính từ; chú ý `additional` bắt đầu bằng nguyên âm nên đi với `an`.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 107,
+          "qid": "ETS24_T08_Q107",
+          "part": "Part 5",
+          "stem": "Nga Ho, currently the sales manager for the southern division, will take on a new _____ within the Trang Media Group in February.",
+          "options": {
+            "A": "view",
+            "B": "access",
+            "C": "role",
+            "D": "session"
+          },
+          "context_md": "",
+          "correct": "C",
+          "answer_text": "role",
+          "dang_cau": "Từ vựng (Danh từ)",
+          "explanation_md": "- **Dịch nghĩa:** Bà Nga Hồ, hiện là giám đốc bán hàng khu vực phía nam, sẽ đảm nhận một vai trò mới trong Tập đoàn Truyền thông Trang vào tháng Hai.\n- **Giải thích:** Cụm `take on a new role` mang nghĩa \"đảm nhận một vai trò / vị trí mới\", phù hợp với thông báo luân chuyển nhân sự.\n- **Loại trừ:** `view` (A - quan điểm/tầm nhìn), `access` (B - quyền truy cập/lối vào), `session` (D - phiên họp/buổi học) đều không ghép nghĩa hợp lý với `take on` trong ngữ cảnh nghề nghiệp.\n- **Mẹo TOEIC:** Ghi nhớ cụm động từ `take on a role / position / responsibility` (đảm nhận vai trò / vị trí / trách nhiệm).",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 108,
+          "qid": "ETS24_T08_Q108",
+          "part": "Part 5",
+          "stem": "To prevent the sauce from scorching while being heated, stir it _____ with a wooden spoon.",
+          "options": {
+            "A": "continues",
+            "B": "continue",
+            "C": "continuously",
+            "D": "continuous"
+          },
+          "context_md": "",
+          "correct": "C",
+          "answer_text": "continuously",
+          "dang_cau": "Từ loại (Trạng từ)",
+          "explanation_md": "- **Dịch nghĩa:** Để tránh nước sốt bị cháy khi đang đun nóng, hãy khuấy liên tục bằng thìa gỗ.\n- **Giải thích:** Cần một trạng từ bổ nghĩa cho động từ `stir` (khuấy) trong câu mệnh lệnh `stir it ___`, do đó chọn `continuously` (một cách liên tục).\n- **Loại trừ:** `continues` (A - động từ chia ngôi 3 số ít), `continue` (B - động từ nguyên mẫu), `continuous` (D - tính từ) không dùng để bổ nghĩa cho động từ thường `stir`.\n- **Mẹo TOEIC:** Với mẫu câu `V + tân ngữ + ___`, vị trí cuối cụm động từ thường cần trạng từ (`-ly`) để bổ nghĩa cho cách thức thực hiện hành động.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 109,
+          "qid": "ETS24_T08_Q109",
+          "part": "Part 5",
+          "stem": "Naito Travel Agency is _____ experienced guides to lead tours in Japan.",
+          "options": {
+            "A": "seeking",
+            "B": "spreading",
+            "C": "working",
+            "D": "focusing"
+          },
+          "context_md": "",
+          "correct": "A",
+          "answer_text": "seeking",
+          "dang_cau": "Từ vựng (Động từ)",
+          "explanation_md": "- **Dịch nghĩa:** Công ty Du lịch Naito đang tìm kiếm những hướng dẫn viên có kinh nghiệm để dẫn tour tại Nhật Bản.\n- **Giải thích:** Động từ `seek` (tìm kiếm, tuyển dụng) có thể theo sau bởi tân ngữ trực tiếp `experienced guides` và hợp nghĩa tuyển dụng.\n- **Loại trừ:** `spreading` (B - lan truyền/rải) sai nghĩa; `working` (C) và `focusing` (D) là nội động từ, không đi trực tiếp với tân ngữ `experienced guides` (thường cần giới từ `with`, `on`).\n- **Mẹo TOEIC:** Trong đề tuyển dụng TOEIC, `seek` (tìm kiếm) là ngoại động từ đi thẳng với tân ngữ (`seek candidates/guides`), đồng nghĩa với `look for`.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 110,
+          "qid": "ETS24_T08_Q110",
+          "part": "Part 5",
+          "stem": "_____ a mineral-rich spring was discovered nearby, Hotel Denzali became a popular tourist destination.",
+          "options": {
+            "A": "That",
+            "B": "After",
+            "C": "How",
+            "D": "Every"
+          },
+          "context_md": "",
+          "correct": "B",
+          "answer_text": "After",
+          "dang_cau": "Liên từ (Part 5)",
+          "explanation_md": "- **Dịch nghĩa:** Sau khi một suối nước khoáng giàu khoáng chất được phát hiện gần đó, Khách sạn Denzali đã trở thành một điểm đến du lịch nổi tiếng.\n- **Giải thích:** Câu có hai mệnh đề đầy đủ; vế đầu nêu sự kiện xảy ra trước (phát hiện suối khoáng), vế sau nêu kết quả theo sau về thời gian (khách sạn trở nên nổi tiếng), nên dùng liên từ `After`.\n- **Loại trừ:** `That` (A) và `How` (C) tạo mệnh đề danh ngữ làm chủ ngữ chứ không nối được 2 mệnh đề độc lập ngăn cách bởi dấu phẩy; `Every` (D) là từ hạn định đứng trước danh từ số ít, không đứng đầu mệnh đề.\n- **Mẹo TOEIC:** Khi thấy cấu trúc `___ + S1 + V1, S2 + V2`, vị trí đầu câu cần một liên từ phụ thuộc (như `After, Before, When, Although, Because`).",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 111,
+          "qid": "ETS24_T08_Q111",
+          "part": "Part 5",
+          "stem": "To save time, download your tickets to your mobile phone _____ arriving at the venue.",
+          "options": {
+            "A": "since",
+            "B": "before",
+            "C": "although",
+            "D": "without"
+          },
+          "context_md": "",
+          "correct": "B",
+          "answer_text": "before",
+          "dang_cau": "Giới từ / Liên từ (Part 5)",
+          "explanation_md": "- **Dịch nghĩa:** Để tiết kiệm thời gian, hãy tải vé về điện thoại di động của bạn trước khi đến địa điểm tổ chức.\n- **Giải thích:** Xét về nghĩa logic (tải vé trước khi tới nơi để tiết kiệm thời gian) và ngữ pháp (`before + V-ing` = `before arriving`), `before` là đáp án duy nhất phù hợp.\n- **Loại trừ:** `since` (A - kể từ khi/bởi vì) và `although` (C - mặc dù) sai nghĩa (và `although` ít dùng thẳng với V-ing trong ngữ cảnh này); `without` (D - mà không) làm ngược nghĩa câu.\n- **Mẹo TOEIC:** `before` và `after` vừa là liên từ vừa là giới từ nên đứng trước `V-ing` rất tự nhiên để rút gọn mệnh đề cùng chủ ngữ.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 112,
+          "qid": "ETS24_T08_Q112",
+          "part": "Part 5",
+          "stem": "Several companies have already _____ bids to paint logos on our delivery trucks.",
+          "options": {
+            "A": "submit",
+            "B": "submission",
+            "C": "submitted",
+            "D": "submitting"
+          },
+          "context_md": "",
+          "correct": "C",
+          "answer_text": "submitted",
+          "dang_cau": "Thì động từ (Part 5)",
+          "explanation_md": "- **Dịch nghĩa:** Một số công ty đã nộp hồ sơ dự thầu để sơn logo lên các xe tải giao hàng của chúng tôi.\n- **Giải thích:** Có trợ động từ `have` và trạng từ `already` của thì hiện tại hoàn thành (`have + V3/ed`), nên chọn quá khứ phân từ `submitted`.\n- **Loại trừ:** `submit` (A - nguyên mẫu), `submission` (B - danh từ), `submitting` (D - V-ing, thiếu `been` nếu là hoàn thành tiếp diễn) đều sai cấu trúc thì hoàn thành.\n- **Mẹo TOEIC:** Khi thấy `have/has (+ already/recently) + ___`, nhớ kiểm tra dạng V3/ed (`have + V3`) hoặc `been + V-ing / V3`. Chú ý gấp đôi phụ âm cuối ở `submitted`.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 113,
+          "qid": "ETS24_T08_Q113",
+          "part": "Part 5",
+          "stem": "The jewel-toned fabrics featured in Norfolk Fashion's spring collection gave the _____ a luxurious look.",
+          "options": {
+            "A": "marks",
+            "B": "portions",
+            "C": "types",
+            "D": "garments"
+          },
+          "context_md": "",
+          "correct": "D",
+          "answer_text": "garments",
+          "dang_cau": "Từ vựng (Danh từ)",
+          "explanation_md": "- **Dịch nghĩa:** Các loại vải tông màu ngọc được giới thiệu trong bộ sưu tập mùa xuân của Norfolk Fashion đã mang lại cho các trang phục vẻ ngoài sang trọng.\n- **Giải thích:** Ngữ cảnh nói về thời trang (`fabrics`, `collection`), nên danh từ `garments` (quần áo, trang phục) hợp nghĩa nhất khi nhận vẻ ngoài sang trọng từ chất liệu vải.\n- **Loại trừ:** `marks` (A - dấu vết/điểm số), `portions` (B - phần/khẩu phần), `types` (C - các loại) không phù hợp về mặt ngữ nghĩa trong lĩnh vực may mặc.\n- **Mẹo TOEIC:** `garment` (trang phục/quần áo) và `apparel` (hàng may mặc) là từ vựng chủ đề thời trang – bán lẻ xuất hiện thường xuyên trong TOEIC.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 114,
+          "qid": "ETS24_T08_Q114",
+          "part": "Part 5",
+          "stem": "Please do not share your resident access code with _____ living in communities other than Arbor Hill Apartments.",
+          "options": {
+            "A": "anyone",
+            "B": "either",
+            "C": "most",
+            "D": "each"
+          },
+          "context_md": "",
+          "correct": "A",
+          "answer_text": "anyone",
+          "dang_cau": "Đại từ bất định (Part 5)",
+          "explanation_md": "- **Dịch nghĩa:** Vui lòng không chia sẻ mã ra vào dành cho cư dân của bạn với bất kỳ ai sống ở các khu dân cư khác ngoài Chung cư Arbor Hill.\n- **Giải thích:** Trong câu phủ định (`do not share ... with ___`), đại từ bất định `anyone` (bất kỳ ai) phù hợp cả về ngữ pháp lẫn ý nghĩa, theo sau là cụm phân từ rút gọn `living in...`.\n- **Loại trừ:** `either` (B - một trong hai) chỉ dùng cho 2 đối tượng; `most` (C - hầu hết) và `each` (D - mỗi) khi dùng làm đại từ không đi trực tiếp với `living` mà không rõ đối tượng thay thế, đồng thời sai nghĩa câu cấm tuyệt đối.\n- **Mẹo TOEIC:** Trong câu phủ định/câu hỏi, dùng `anyone` thay vì `someone`; cấu trúc `anyone + V-ing` là dạng rút gọn của `anyone who lives/is living...`.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 115,
+          "qid": "ETS24_T08_Q115",
+          "part": "Part 5",
+          "stem": "The social media specialist should always be looking for ways to make people more _____ of the Zintaman brand.",
+          "options": {
+            "A": "concise",
+            "B": "aware",
+            "C": "precious",
+            "D": "defined"
+          },
+          "context_md": "",
+          "correct": "B",
+          "answer_text": "aware",
+          "dang_cau": "Từ vựng (Tính từ)",
+          "explanation_md": "- **Dịch nghĩa:** Chuyên gia truyền thông xã hội luôn nên tìm cách giúp mọi người nhận thức rõ hơn về thương hiệu Zintaman.\n- **Giải thích:** Cần tính từ đi với giới từ `of` trong cấu trúc `make + O + aware of` (làm cho ai nhận thức/biết đến điều gì).\n- **Loại trừ:** (A) concise (ngắn gọn, súc tích), (C) precious (quý giá), (D) defined (được định nghĩa) đều không kết hợp với `of` để mang nghĩa phù hợp.\n- **Mẹo TOEIC:** Ghi nhớ cụm cố định `be/become/make (someone) aware of + N` (nhận thức về điều gì) rất hay gặp trong Part 5.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 116,
+          "qid": "ETS24_T08_Q116",
+          "part": "Part 5",
+          "stem": "All Tayton residents _____ their unwanted appliances at the public works facility for a small fee.",
+          "options": {
+            "A": "can discard",
+            "B": "have been discarded",
+            "C": "to be discarding",
+            "D": "discarding"
+          },
+          "context_md": "",
+          "correct": "A",
+          "answer_text": "can discard",
+          "dang_cau": "Động từ (Khuyết thiếu & Bị động)",
+          "explanation_md": "- **Dịch nghĩa:** Tất cả cư dân Tayton có thể vứt bỏ các thiết bị gia dụng không còn dùng tại cơ sở công trình công cộng với một khoản phí nhỏ.\n- **Giải thích:** Câu chưa có động từ chính chia thì sau chủ ngữ `All Tayton residents` và theo sau chỗ trống là tân ngữ `their unwanted appliances`, nên cần động từ chính ở dạng chủ động `can discard`.\n- **Loại trừ:** (B) `have been discarded` là bị động (sai vì có tân ngữ phía sau); (C) `to be discarding` và (D) `discarding` không phải động từ chia thì làm vị ngữ chính.\n- **Mẹo TOEIC:** Thấy danh từ/cụm danh từ đóng vai trò tân ngữ ngay sau chỗ trống, ưu tiên loại phương án bị động (trừ các động từ 2 tân ngữ như give/offer).",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 117,
+          "qid": "ETS24_T08_Q117",
+          "part": "Part 5",
+          "stem": "Following numerous requests from customers, Manila Lunchbox has _____ added vegetarian options to its menu.",
+          "options": {
+            "A": "extremely",
+            "B": "typically",
+            "C": "finally",
+            "D": "closely"
+          },
+          "context_md": "",
+          "correct": "C",
+          "answer_text": "finally",
+          "dang_cau": "Từ vựng (Trạng từ)",
+          "explanation_md": "- **Dịch nghĩa:** Sau nhiều yêu cầu từ khách hàng, Manila Lunchbox cuối cùng đã thêm các lựa chọn ăn chay vào thực đơn của mình.\n- **Giải thích:** Trạng từ `finally` (cuối cùng, sau cùng) phù hợp với ngữ cảnh \"sau rất nhiều yêu cầu từ khách hàng\" ở mệnh đề trước.\n- **Loại trừ:** (A) extremely (cực kỳ - thường bổ nghĩa tính từ/trạng từ), (B) typically (thông thường), (D) closely (chặt chẽ) không hợp nghĩa với việc đáp ứng yêu cầu kéo dài.\n- **Mẹo TOEIC:** Với câu trạng từ chen giữa trợ động từ `has` và phân từ `added`, hãy đọc cụm nguyên nhân/bối cảnh đầu câu để chọn trạng từ chỉ trình tự hoặc kết quả phù hợp.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 118,
+          "qid": "ETS24_T08_Q118",
+          "part": "Part 5",
+          "stem": "Crutchfield Heating and Cooling installs gas, oil, and electric furnaces from the industry's _____ manufacturers.",
+          "options": {
+            "A": "leading",
+            "B": "leader",
+            "C": "leads",
+            "D": "leadership"
+          },
+          "context_md": "",
+          "correct": "A",
+          "answer_text": "leading",
+          "dang_cau": "Từ loại (Tính từ)",
+          "explanation_md": "- **Dịch nghĩa:** Crutchfield Heating and Cooling lắp đặt lò sưởi dùng gas, dầu và điện từ các nhà sản xuất hàng đầu trong ngành.\n- **Giải thích:** Trước danh từ `manufacturers` và sau sở hữu cách `the industry's` cần một tính từ bổ nghĩa; `leading` (hàng đầu) là tính từ phù hợp nhất.\n- **Loại trừ:** (B) `leader` (danh từ - người dẫn đầu), (C) `leads` (động từ chia ngôi 3 / danh từ số nhiều), (D) `leadership` (danh từ - sự lãnh đạo) đều sai từ loại hoặc ghép thành cụm danh từ không tự nhiên.\n- **Mẹo TOEIC:** `leading` vừa là V-ing vừa là tính từ độc lập mang nghĩa \"hàng đầu\" (`leading manufacturer/company/expert`), rất hay xuất hiện trong đề ETS.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 119,
+          "qid": "ETS24_T08_Q119",
+          "part": "Part 5",
+          "stem": "To reduce stress and _____ productivity, Sciallo Corp. offers free lunchtime fitness classes to its employees.",
+          "options": {
+            "A": "distribute",
+            "B": "boost",
+            "C": "sweat",
+            "D": "tone"
+          },
+          "context_md": "",
+          "correct": "B",
+          "answer_text": "boost",
+          "dang_cau": "Từ vựng (Động từ)",
+          "explanation_md": "- **Dịch nghĩa:** Để giảm căng thẳng và tăng năng suất, Sciallo Corp. cung cấp các lớp thể dục miễn phí vào giờ ăn trưa cho nhân viên của mình.\n- **Giải thích:** Chỗ trống song song với `reduce stress` cần động từ nguyên mẫu kết hợp với danh từ `productivity` (năng suất); `boost productivity` là collocation chuẩn nghĩa \"tăng/thúc đẩy năng suất\".\n- **Loại trừ:** (A) distribute (phân phối), (C) sweat (đổ mồ hôi), (D) tone (làm săn chắc/điều chỉnh tông) không đi với `productivity`.\n- **Mẹo TOEIC:** Học thuộc cặp collocation kinh điển: `boost/increase/improve productivity` (tăng năng suất) đối lập với `reduce stress` (giảm căng thẳng).",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 120,
+          "qid": "ETS24_T08_Q120",
+          "part": "Part 5",
+          "stem": "Yoshimi Fashion customers _____ a secure online shopping experience.",
+          "options": {
+            "A": "are guaranteed",
+            "B": "to guarantee",
+            "C": "guaranteeing",
+            "D": "having guaranteed"
+          },
+          "context_md": "",
+          "correct": "A",
+          "answer_text": "are guaranteed",
+          "dang_cau": "Động từ (Thì & Bị động)",
+          "explanation_md": "- **Dịch nghĩa:** Khách hàng của Yoshimi Fashion được đảm bảo trải nghiệm mua sắm trực tuyến an toàn.\n- **Giải thích:** Câu thiếu động từ chính chia thì sau chủ ngữ `Yoshimi Fashion customers`; về nghĩa, khách hàng \"được đảm bảo\" (`are guaranteed` - câu bị động của động từ 2 tân ngữ `guarantee sb sth`) một trải nghiệm an toàn.\n- **Loại trừ:** (B) `to guarantee`, (C) `guaranteeing`, (D) `having guaranteed` đều là dạng phi vị ngữ (non-finite), không thể làm động từ chính của câu.\n- **Mẹo TOEIC:** Động từ 2 tân ngữ (`guarantee/offer/give/award + O1 + O2`) khi chuyển sang bị động vẫn giữ lại một danh từ (`a secure online shopping experience`) ngay phía sau.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 121,
+          "qid": "ETS24_T08_Q121",
+          "part": "Part 5",
+          "stem": "Using last year's record profits, Mr. Shakar was able to invest _____ a new grocery delivery service.",
+          "options": {
+            "A": "about",
+            "B": "near",
+            "C": "in",
+            "D": "of"
+          },
+          "context_md": "",
+          "correct": "C",
+          "answer_text": "in",
+          "dang_cau": "Giới từ",
+          "explanation_md": "- **Dịch nghĩa:** Sử dụng khoản lợi nhuận kỷ lục năm ngoái, ông Shakar đã có thể đầu tư vào một dịch vụ giao hàng tạp hóa mới.\n- **Giải thích:** Động từ `invest` đi với giới từ `in` mang nghĩa \"đầu tư vào (dự án/dịch vụ/công ty)\".\n- **Loại trừ:** (A) about (về), (B) near (gần), (D) of (của) không đi với `invest` để chỉ đối tượng đầu tư.\n- **Mẹo TOEIC:** Nhớ cặp `invest in + N` (đầu tư vào cái gì) và danh từ tương ứng `investment in + N`.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 122,
+          "qid": "ETS24_T08_Q122",
+          "part": "Part 5",
+          "stem": "Central Oregon Power must renew the _____ at least 30 days before the current one expires.",
+          "options": {
+            "A": "contractor",
+            "B": "contract",
+            "C": "contracting",
+            "D": "contracted"
+          },
+          "context_md": "",
+          "correct": "B",
+          "answer_text": "contract",
+          "dang_cau": "Từ loại / Từ vựng (Danh từ)",
+          "explanation_md": "- **Dịch nghĩa:** Central Oregon Power phải gia hạn hợp đồng ít nhất 30 ngày trước khi hợp đồng hiện tại hết hạn.\n- **Giải thích:** Sau mạo từ `the` và động từ `renew` (gia hạn) cần danh từ chỉ vật; vế sau có `the current one expires` (cái hiện tại hết hạn) xác nhận đó là `contract` (hợp đồng).\n- **Loại trừ:** (A) `contractor` (nhà thầu - danh từ chỉ người, không thể \"hết hạn\"), (C) `contracting` (danh động từ/tính từ), (D) `contracted` (quá khứ phân từ/động từ) đều sai nghĩa hoặc từ loại.\n- **Mẹo TOEIC:** Khi phân vân hai danh từ gốc giống nhau (chỉ người vs chỉ vật như `contractor` vs `contract`), kiểm tra động từ đi cùng (`renew`, `expire`) để chọn ngay danh từ chỉ vật.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 123,
+          "qid": "ETS24_T08_Q123",
+          "part": "Part 5",
+          "stem": "Please park on the west side of the building _____ parking spaces closer to the entrance can be used by customers.",
+          "options": {
+            "A": "instead of",
+            "B": "so that",
+            "C": "resulting from",
+            "D": "as if"
+          },
+          "context_md": "",
+          "correct": "B",
+          "answer_text": "so that",
+          "dang_cau": "Liên từ / Giới từ",
+          "explanation_md": "- **Dịch nghĩa:** Vui lòng đỗ xe ở phía tây tòa nhà để các chỗ đỗ xe gần lối vào hơn có thể được dành cho khách hàng sử dụng.\n- **Giải thích:** Theo sau chỗ trống là một mệnh đề hoàn chỉnh (`parking spaces... can be used by customers`) chỉ mục đích, nên cần liên từ `so that` (để mà).\n- **Loại trừ:** (A) `instead of` và (C) `resulting from` là cụm giới từ (chỉ đi với danh từ/V-ing, không theo sau bởi mệnh đề); (D) `as if` (như thể là) sai nghĩa.\n- **Mẹo TOEIC:** Luôn kiểm tra phía sau là cụm danh từ hay mệnh đề có S + V để loại nhanh các giới từ (`instead of`, `resulting from`) khỏi đáp án.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 124,
+          "qid": "ETS24_T08_Q124",
+          "part": "Part 5",
+          "stem": "The report was authored _____ by Chae-Won Sohn in the research department and by Ray Hahm, the head of marketing.",
+          "options": {
+            "A": "joint",
+            "B": "joints",
+            "C": "jointed",
+            "D": "jointly"
+          },
+          "context_md": "",
+          "correct": "D",
+          "answer_text": "jointly",
+          "dang_cau": "Từ loại (Trạng từ)",
+          "explanation_md": "- **Dịch nghĩa:** Báo cáo được biên soạn chung bởi Chae-Won Sohn ở bộ phận nghiên cứu và Ray Hahm, trưởng bộ phận tiếp thị.\n- **Giải thích:** Cần trạng từ bổ nghĩa cho động từ bị động `was authored` (được biên soạn) để diễn tả cách thức thực hiện: `jointly` (cùng nhau, chung).\n- **Loại trừ:** (A) `joint` (tính từ/danh từ), (B) `joints` (danh từ số nhiều/động từ), (C) `jointed` (tính từ - có khớp nối) đều sai từ loại khi bổ nghĩa cho động từ.\n- **Mẹo TOEIC:** Cấu trúc `be + V-ed + Adv` hoặc `be + Adv + V-ed` luôn ưu tiên chọn trạng từ đuôi `-ly`; `jointly` thường đi với `and` phía sau để chỉ 2 bên cùng thực hiện.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 125,
+          "qid": "ETS24_T08_Q125",
+          "part": "Part 5",
+          "stem": "The Teason Resort offers _____ activities for children and adults throughout the day.",
+          "options": {
+            "A": "capable",
+            "B": "dense",
+            "C": "absent",
+            "D": "numerous"
+          },
+          "context_md": "",
+          "correct": "D",
+          "answer_text": "numerous",
+          "dang_cau": "Từ vựng (Tính từ)",
+          "explanation_md": "- **Dịch nghĩa:** Khu nghỉ dưỡng Teason cung cấp nhiều hoạt động cho trẻ em và người lớn suốt cả ngày.\n- **Giải thích:** Trước danh từ số nhiều `activities` cần tính từ chỉ số lượng/tính chất phù hợp; `numerous` (nhiều, vô số) hợp nghĩa nhất.\n- **Loại trừ:** (A) capable (có năng lực - thường dùng cho người + of), (B) dense (dày đặc), (C) absent (vắng mặt) đều không phù hợp để bổ nghĩa cho `activities`.\n- **Mẹo TOEIC:** `numerous + N (số nhiều)` là cách diễn đạt trang trọng thay cho `many` rất phổ biến trong bài thi TOEIC.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 126,
+          "qid": "ETS24_T08_Q126",
+          "part": "Part 5",
+          "stem": "Because the museum receives generous donations, it _____ raises the price of admission tickets.",
+          "options": {
+            "A": "nearly",
+            "B": "likely",
+            "C": "generally",
+            "D": "rarely"
+          },
+          "context_md": "",
+          "correct": "D",
+          "answer_text": "rarely",
+          "dang_cau": "Từ vựng (Trạng từ)",
+          "explanation_md": "- **Dịch nghĩa:** Vì bảo tàng nhận được các khoản quyên góp hào phóng nên họ hiếm khi tăng giá vé vào cửa.\n- **Giải thích:** Mệnh đề nguyên nhân là \"nhận được quyên góp hào phóng\", nên kết quả logic ở mệnh đề chính là \"hiếm khi\" (`rarely`) phải tăng giá vé.\n- **Loại trừ:** (A) nearly (gần như), (B) likely (có khả năng - ít đứng một mình trước động từ thường như `raises`), (C) generally (nhìn chung, thường) đều ngược logic nguyên nhân - kết quả.\n- **Mẹo TOEIC:** Với câu có `Because` ở đầu và chỗ trống trạng từ ở mệnh đề sau, luôn kiểm tra quan hệ nhân quả thuận/nghịch để phân biệt `rarely/seldom` với `generally/usually`.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 127,
+          "qid": "ETS24_T08_Q127",
+          "part": "Part 5",
+          "stem": "Global Data LLC will promote Hae-In Ahn to Chief Financial Officer _____ June 1.",
+          "options": {
+            "A": "effective",
+            "B": "effecting",
+            "C": "effected",
+            "D": "effect"
+          },
+          "context_md": "",
+          "correct": "A",
+          "answer_text": "effective",
+          "dang_cau": "Từ loại / Cụm cố định (Tính từ)",
+          "explanation_md": "- **Dịch nghĩa:** Global Data LLC sẽ thăng chức cho Hae-In Ahn lên Giám đốc Tài chính, có hiệu lực từ ngày 1 tháng 6.\n- **Giải thích:** Cụm cố định `effective + [ngày tháng]` dùng tính từ `effective` đứng trước mốc thời gian để mang nghĩa \"bắt đầu có hiệu lực kể từ ngày...\".\n- **Loại trừ:** (B) `effecting`, (C) `effected`, (D) `effect` (danh từ/động từ) không dùng trong cấu trúc thông báo ngày hiệu lực của quyết định nhân sự/chính sách.\n- **Mẹo TOEIC:** Gặp câu thông báo thăng chức, thay đổi chính sách hoặc giá cả kèm mốc ngày ở cuối câu (`_____ [Date]`), chọn ngay `effective` (hoặc `effective as of`).",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 128,
+          "qid": "ETS24_T08_Q128",
+          "part": "Part 5",
+          "stem": "The upcoming focus group will be an online meeting during _____ each participant can join via a videoconferencing program.",
+          "options": {
+            "A": "through",
+            "B": "there",
+            "C": "which",
+            "D": "who"
+          },
+          "context_md": "",
+          "correct": "C",
+          "answer_text": "which",
+          "dang_cau": "Đại từ quan hệ",
+          "explanation_md": "- **Dịch nghĩa:** Nhóm thảo luận tập trung sắp tới sẽ là một cuộc họp trực tuyến, trong suốt cuộc họp đó mỗi người tham gia có thể kết nối qua chương trình hội nghị truyền hình.\n- **Giải thích:** Sau giới từ `during` cần đại từ quan hệ chỉ vật thay thế cho `an online meeting` để nối hai mệnh đề; cấu trúc `giới từ + which` (`during which`) là đáp án chính xác.\n- **Loại trừ:** (A) `through` (giới từ, không nối mệnh đề và lặp giới từ), (B) `there` (trạng từ, không nối hai mệnh đề mà không có liên từ), (D) `who` (chỉ người, không thay thế cho `meeting`).\n- **Mẹo TOEIC:** Sau giới từ (`in`, `on`, `at`, `during`, `by`, `for`...) chỉ dùng `which` (cho vật) hoặc `whom` (cho người), tuyệt đối không dùng `that` hay `who`.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 129,
+          "qid": "ETS24_T08_Q129",
+          "part": "Part 5",
+          "stem": "Patricia Park developed a proprietary _____ for Sprayeze, an all-organic cleaning compound.",
+          "options": {
+            "A": "menu",
+            "B": "formula",
+            "C": "article",
+            "D": "decision"
+          },
+          "context_md": "",
+          "correct": "B",
+          "answer_text": "formula",
+          "dang_cau": "Từ vựng (Danh từ)",
+          "explanation_md": "- **Dịch nghĩa:** Patricia Park đã phát triển một công thức độc quyền cho Sprayeze, một hợp chất tẩy rửa hoàn toàn hữu cơ.\n- **Giải thích:** Dựa vào cụm đồng vị ngữ `an all-organic cleaning compound` (một hợp chất tẩy rửa hữu cơ), danh từ đi với `proprietary` (độc quyền) hợp nghĩa nhất là `formula` (công thức).\n- **Loại trừ:** (A) menu (thực đơn), (C) article (bài báo/mặt hàng), (D) decision (quyết định) không phù hợp với việc pha chế một hợp chất tẩy rửa.\n- **Mẹo TOEIC:** Cụm `proprietary formula` (công thức độc quyền) là collocation thường gặp trong ngữ cảnh sản phẩm hóa mỹ phẩm, thực phẩm, dược phẩm.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 130,
+          "qid": "ETS24_T08_Q130",
+          "part": "Part 5",
+          "stem": "Rayel Pharmaceutical provides a list of its _____ and their affiliations on its Web site.",
+          "options": {
+            "A": "research",
+            "B": "researching",
+            "C": "researched",
+            "D": "researchers"
+          },
+          "context_md": "",
+          "correct": "D",
+          "answer_text": "researchers",
+          "dang_cau": "Từ loại (Danh từ chỉ người)",
+          "explanation_md": "- **Dịch nghĩa:** Rayel Pharmaceutical cung cấp danh sách các nhà nghiên cứu của mình cùng đơn vị công tác của họ trên trang web.\n- **Giải thích:** Sau tính từ sở hữu `its` và trước cụm `and their affiliations` (và đơn vị công tác của họ - đại từ `their` chỉ người số nhiều) cần một danh từ chỉ người số nhiều là `researchers`.\n- **Loại trừ:** (A) `research` (nghiên cứu - danh từ không đếm được chỉ sự việc), (B) `researching` (V-ing), (C) `researched` (V-ed) đều không phù hợp để ghép với `their affiliations`.\n- **Mẹo TOEIC:** Luôn nhìn các đại từ phía sau (`their`, `his`, `her`, `who`) để nhận biết chỗ trống cần danh từ chỉ người số ít hay số nhiều.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        }
+      ]
+    },
+    {
+      "title": "Part 6 — Text Completion (Hoàn thành đoạn văn) (Câu 131–146)",
+      "part_hint": "Part 6",
+      "questions": [
+        {
+          "local_num": 131,
+          "qid": "ETS24_T08_Q131",
+          "part": "Part 6",
+          "stem": "Chọn đáp án thích hợp điền vào chỗ trống [131].",
+          "options": {
+            "A": "recover",
+            "B": "return",
+            "C": "begin",
+            "D": "finish"
+          },
+          "context_md": "### Questions 131-134 refer to the following e-mail.\n\n> To: mnandy@gmantics.com\n> From: jblaire@blaireaccounting.ca\n> Re: AUTOMATIC REPLY\n> Date: 9 January, 10:34 AM\n>\n> Hello, and thank you for contacting Blaire Accounting. I will be out of the office until 31 January.\n> I will respond to your message when I — [131] —. If you need — [132] — assistance, please contact Susan Lewis, my administrative assistant, at slewis@blaireaccounting.ca. You can — [133] — call her directly at 416-555-0193. — [134] —.\n>\n> Jean Blaire, President",
+          "correct": "B",
+          "answer_text": "return",
+          "dang_cau": "Từ vựng (Động từ - Part 6)",
+          "explanation_md": "- **Dịch nghĩa:** Tôi sẽ phản hồi tin nhắn của bạn khi tôi quay trở lại.\n- **Giải thích:** Câu trước nói rõ người viết sẽ vắng mặt tại văn phòng đến hết ngày 31/1 (`I will be out of the office until 31 January`), nên hành động tiếp theo là sẽ trả lời tin nhắn khi `return` (quay lại làm việc).\n- **Loại trừ:** (A) recover (hồi phục), (C) begin (bắt đầu), (D) finish (hoàn thành) không ăn khớp với ngữ cảnh thư trả lời tự động báo vắng mặt.\n- **Mẹo TOEIC:** Trong e-mail trả lời tự động (`AUTOMATIC REPLY`), các từ khóa quen thuộc luôn xoay quanh `out of the office`, `return`, `assistance`, `contact`.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 132,
+          "qid": "ETS24_T08_Q132",
+          "part": "Part 6",
+          "stem": "Chọn đáp án thích hợp điền vào chỗ trống [132].",
+          "options": {
+            "A": "immediate",
+            "B": "immediately",
+            "C": "immediacy",
+            "D": "immediacies"
+          },
+          "context_md": "### Questions 131-134 refer to the following e-mail.\n\n> To: mnandy@gmantics.com\n> From: jblaire@blaireaccounting.ca\n> Re: AUTOMATIC REPLY\n> Date: 9 January, 10:34 AM\n>\n> Hello, and thank you for contacting Blaire Accounting. I will be out of the office until 31 January.\n> I will respond to your message when I — [131] —. If you need — [132] — assistance, please contact Susan Lewis, my administrative assistant, at slewis@blaireaccounting.ca. You can — [133] — call her directly at 416-555-0193. — [134] —.\n>\n> Jean Blaire, President",
+          "correct": "A",
+          "answer_text": "immediate",
+          "dang_cau": "Từ loại (Tính từ - Part 6)",
+          "explanation_md": "- **Dịch nghĩa:** Nếu bạn cần hỗ trợ ngay lập tức, vui lòng liên hệ với Susan Lewis, trợ lý hành chính của tôi, qua email slewis@blaireaccounting.ca.\n- **Giải thích:** Trước danh từ không đếm được `assistance` (sự hỗ trợ) cần một tính từ bổ nghĩa; `immediate` (ngay lập tức, khẩn cấp) là tính từ chính xác.\n- **Loại trừ:** (B) `immediately` (trạng từ), (C) `immediacy` (danh từ số ít), (D) `immediacies` (danh từ số nhiều) đều sai từ loại khi đứng trước bổ nghĩa trực tiếp cho `assistance`.\n- **Mẹo TOEIC:** Ghi nhớ cụm `immediate assistance` (hỗ trợ ngay lập tức) rất hay xuất hiện trong thông báo và thư điện tử văn phòng.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 133,
+          "qid": "ETS24_T08_Q133",
+          "part": "Part 6",
+          "stem": "Chọn đáp án thích hợp điền vào chỗ trống [133].",
+          "options": {
+            "A": "also",
+            "B": "lightly",
+            "C": "similarly",
+            "D": "again"
+          },
+          "context_md": "### Questions 131-134 refer to the following e-mail.\n\n> To: mnandy@gmantics.com\n> From: jblaire@blaireaccounting.ca\n> Re: AUTOMATIC REPLY\n> Date: 9 January, 10:34 AM\n>\n> Hello, and thank you for contacting Blaire Accounting. I will be out of the office until 31 January.\n> I will respond to your message when I — [131] —. If you need — [132] — assistance, please contact Susan Lewis, my administrative assistant, at slewis@blaireaccounting.ca. You can — [133] — call her directly at 416-555-0193. — [134] —.\n>\n> Jean Blaire, President",
+          "correct": "A",
+          "answer_text": "also",
+          "dang_cau": "Từ vựng (Trạng từ - Part 6)",
+          "explanation_md": "- **Dịch nghĩa:** Bạn cũng có thể gọi trực tiếp cho cô ấy theo số 416-555-0193.\n- **Giải thích:** Câu trước vừa đưa ra cách liên hệ thứ nhất qua email (`slewis@blaireaccounting.ca`), câu này bổ sung thêm cách liên hệ thứ hai qua điện thoại nên dùng trạng từ `also` (cũng).\n- **Loại trừ:** (B) lightly (nhẹ nhàng), (C) similarly (tương tự như vậy - dùng để so sánh sự giống nhau giữa 2 việc/đối tượng), (D) again (một lần nữa) đều sai ngữ cảnh.\n- **Mẹo TOEIC:** Khi hai câu liền nhau liệt kê các phương án thay thế hoặc bổ sung cho cùng một đối tượng (gửi email rồi gọi điện), `also` là lựa chọn tự nhiên nhất.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 134,
+          "qid": "ETS24_T08_Q134",
+          "part": "Part 6",
+          "stem": "Chọn đáp án thích hợp điền vào chỗ trống [134].",
+          "options": {
+            "A": "Ms. Blaire will be back in the office earlier than expected.",
+            "B": "Please come and see us if you ever find yourself in Toronto.",
+            "C": "It is essential to hire a competent payroll and tax accountant.",
+            "D": "Ms. Lewis is in the office on weekdays from 9 A.M. to 5 P.M."
+          },
+          "context_md": "### Questions 131-134 refer to the following e-mail.\n\n> To: mnandy@gmantics.com\n> From: jblaire@blaireaccounting.ca\n> Re: AUTOMATIC REPLY\n> Date: 9 January, 10:34 AM\n>\n> Hello, and thank you for contacting Blaire Accounting. I will be out of the office until 31 January.\n> I will respond to your message when I — [131] —. If you need — [132] — assistance, please contact Susan Lewis, my administrative assistant, at slewis@blaireaccounting.ca. You can — [133] — call her directly at 416-555-0193. — [134] —.\n>\n> Jean Blaire, President",
+          "correct": "D",
+          "answer_text": "Ms. Lewis is in the office on weekdays from 9 A.M. to 5 P.M.",
+          "dang_cau": "Điền câu (Part 6)",
+          "explanation_md": "- **Dịch nghĩa:** Cô Lewis có mặt tại văn phòng vào các ngày trong tuần từ 9 giờ sáng đến 5 giờ chiều.\n- **Giải thích:** Câu liền trước hướng dẫn người nhận có thể gọi điện trực tiếp cho cô Lewis (`call her directly at 416-555-0193`), nên câu tiếp theo cung cấp khung giờ làm việc của cô Lewis để người nhận biết thời điểm gọi điện phù hợp là hoàn toàn hợp lý.\n- **Loại trừ:** (A) sai vì người viết là Jean Blaire đang viết ngôi thứ nhất (`I`), không thể tự gọi mình ở ngôi thứ ba (`Ms. Blaire`); (B) lời mời đến Toronto và (C) lời khuyên thuê kế toán viên đều lạc đề so với thư trả lời tự động báo vắng mặt.\n- **Mẹo TOEIC:** Câu điền cuối đoạn (đặc biệt khi điền câu hoàn chỉnh Part 6) phải liên kết trực tiếp với danh từ/chủ đề của câu ngay trước đó (`Susan Lewis` -> `Ms. Lewis`).",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 139,
+          "qid": "ETS24_T08_Q139",
+          "part": "Part 6",
+          "stem": "Chọn đáp án thích hợp điền vào chỗ trống [139].",
+          "options": {
+            "A": "If not",
+            "B": "After all",
+            "C": "Therefore",
+            "D": "In the meantime"
+          },
+          "context_md": "### Questions 139-142 refer to the following memo.\n\n> To: All Ferrese Hotel Employees\n> From: Sergio Prieto, Hotel Manager\n> Date: Monday, July 4\n> Subject: Global Shipping Partners Conference\n>\n> The Ferrese Hotel will be hosting the Global Shipping Partners Conference next week, from Tuesday to Sunday. — [139] —, management expects to see many more customers in the hotel's restaurants and gift shops. — [140] —. I will be hiring temporary staff to ensure that — [141] — can meet these increased demands. Please take the time to help them learn our — [142] — when they are here. Doing so will ensure that all operations run smoothly while the conference is taking place.",
+          "correct": "C",
+          "answer_text": "Therefore",
+          "dang_cau": "Trạng từ liên kết (Part 6)",
+          "explanation_md": "- **Dịch nghĩa:** Khách sạn Ferrese sẽ đăng cai Hội nghị Đối tác Vận tải Toàn cầu vào tuần tới, từ thứ Ba đến Chủ nhật. Do đó, ban quản lý dự kiến sẽ đón thêm nhiều khách hàng tại các nhà hàng và cửa hàng quà tặng của khách sạn.\n- **Giải thích:** Câu sau nêu kết quả trực tiếp từ việc khách sạn tổ chức hội nghị ở câu trước, nên cần trạng từ liên kết chỉ hệ quả là `Therefore` (do đó, vì vậy).\n- **Loại trừ:** `If not` (nếu không thì), `After all` (rốt cuộc) và `In the meantime` (trong lúc đó) không thể hiện đúng quan hệ nguyên nhân – kết quả giữa hai câu.\n- **Mẹo TOEIC:** Khi câu sau diễn tả hệ quả dự kiến từ sự việc ở câu trước (`expects to see...`), ưu tiên kiểm tra các từ nối chỉ kết quả như `Therefore`, `Consequently`, `As a result`.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 140,
+          "qid": "ETS24_T08_Q140",
+          "part": "Part 6",
+          "stem": "Chọn đáp án thích hợp điền vào chỗ trống [140].",
+          "options": {
+            "A": "Restaurant renovations are almost completed.",
+            "B": "Conference registration forms have been posted online.",
+            "C": "Applications will be reviewed later this week.",
+            "D": "The business center will also be busier than usual."
+          },
+          "context_md": "### Questions 139-142 refer to the following memo.\n\n> To: All Ferrese Hotel Employees\n> From: Sergio Prieto, Hotel Manager\n> Date: Monday, July 4\n> Subject: Global Shipping Partners Conference\n>\n> The Ferrese Hotel will be hosting the Global Shipping Partners Conference next week, from Tuesday to Sunday. — [139] —, management expects to see many more customers in the hotel's restaurants and gift shops. — [140] —. I will be hiring temporary staff to ensure that — [141] — can meet these increased demands. Please take the time to help them learn our — [142] — when they are here. Doing so will ensure that all operations run smoothly while the conference is taking place.",
+          "correct": "D",
+          "answer_text": "The business center will also be busier than usual.",
+          "dang_cau": "Điền câu (Part 6)",
+          "explanation_md": "- **Dịch nghĩa:** Trung tâm dịch vụ doanh nhân cũng sẽ bận rộn hơn bình thường.\n- **Giải thích:** Câu trước đề cập lượng khách tăng tại nhà hàng và cửa hàng quà tặng; câu cần điền bổ sung thêm một khu vực khác cũng đông đúc tương tự (`also be busier than usual`), qua đó liên kết trực tiếp với cụm `these increased demands` ở câu kế tiếp.\n- **Loại trừ:** A (việc sửa sang nhà hàng), B (mẫu đăng ký trực tuyến) và C (việc xét duyệt đơn ứng tuyển) đều lạc mạch nội dung về nhu cầu phục vụ gia tăng tại các bộ phận của khách sạn.\n- **Mẹo TOEIC:** Với dạng điền câu Part 6, luôn đối chiếu câu liền trước và cụm quy chiếu ở câu liền sau (`also`, `these increased demands`) để chọn câu làm cầu nối hợp lý nhất.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 141,
+          "qid": "ETS24_T08_Q141",
+          "part": "Part 6",
+          "stem": "Chọn đáp án thích hợp điền vào chỗ trống [141].",
+          "options": {
+            "A": "it",
+            "B": "we",
+            "C": "both",
+            "D": "something"
+          },
+          "context_md": "### Questions 139-142 refer to the following memo.\n\n> To: All Ferrese Hotel Employees\n> From: Sergio Prieto, Hotel Manager\n> Date: Monday, July 4\n> Subject: Global Shipping Partners Conference\n>\n> The Ferrese Hotel will be hosting the Global Shipping Partners Conference next week, from Tuesday to Sunday. — [139] —, management expects to see many more customers in the hotel's restaurants and gift shops. — [140] —. I will be hiring temporary staff to ensure that — [141] — can meet these increased demands. Please take the time to help them learn our — [142] — when they are here. Doing so will ensure that all operations run smoothly while the conference is taking place.",
+          "correct": "B",
+          "answer_text": "we",
+          "dang_cau": "Đại từ (Part 6)",
+          "explanation_md": "- **Dịch nghĩa:** Tôi sẽ tuyển thêm nhân viên thời vụ để đảm bảo rằng chúng ta có thể đáp ứng những nhu cầu gia tăng này.\n- **Giải thích:** Bản ghi nhớ được gửi cho toàn thể nhân viên khách sạn (`To: All Ferrese Hotel Employees`), nên đại từ nhân xưng ngôi thứ nhất số nhiều `we` (chúng ta – gồm người quản lý và đội ngũ nhân viên) là phù hợp nhất.\n- **Loại trừ:** `it` (số ít, không khớp tập thể nhân viên được kêu gọi phối hợp), `both` (cả hai, không có hai đối tượng cụ thể đứng trước) và `something` (thứ gì đó) đều sai ngữ nghĩa.\n- **Mẹo TOEIC:** Trong memo/email nội bộ gửi toàn công ty (`All Employees`), tác giả thường dùng `we` hoặc `our` để gộp chung tập thể nhân viên.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 142,
+          "qid": "ETS24_T08_Q142",
+          "part": "Part 6",
+          "stem": "Chọn đáp án thích hợp điền vào chỗ trống [142].",
+          "options": {
+            "A": "lines",
+            "B": "steps",
+            "C": "names",
+            "D": "routines"
+          },
+          "context_md": "### Questions 139-142 refer to the following memo.\n\n> To: All Ferrese Hotel Employees\n> From: Sergio Prieto, Hotel Manager\n> Date: Monday, July 4\n> Subject: Global Shipping Partners Conference\n>\n> The Ferrese Hotel will be hosting the Global Shipping Partners Conference next week, from Tuesday to Sunday. — [139] —, management expects to see many more customers in the hotel's restaurants and gift shops. — [140] —. I will be hiring temporary staff to ensure that — [141] — can meet these increased demands. Please take the time to help them learn our — [142] — when they are here. Doing so will ensure that all operations run smoothly while the conference is taking place.",
+          "correct": "D",
+          "answer_text": "routines",
+          "dang_cau": "Từ vựng - Danh từ (Part 6)",
+          "explanation_md": "- **Dịch nghĩa:** Vui lòng dành thời gian giúp họ làm quen với các quy trình làm việc thường ngày của chúng ta khi họ có mặt ở đây.\n- **Giải thích:** Danh từ `routines` (lề lối, quy trình công việc thường nhật) kết hợp tự nhiên với `learn` và liên kết chặt với câu sau về mục tiêu giúp mọi hoạt động vận hành trơn tru (`all operations run smoothly`).\n- **Loại trừ:** `lines` (dòng, hàng), `steps` (bước đi, bậc thang) và `names` (tên gọi) không diễn đạt trọn vẹn việc hướng dẫn nhân viên thời vụ nắm nếp làm việc hằng ngày.\n- **Mẹo TOEIC:** Dựa vào kết quả được nhắc ở câu sau (`all operations run smoothly`) để suy ra danh từ chỉ quy trình/nếp vận hành như `routines` hoặc `procedures`.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 143,
+          "qid": "ETS24_T08_Q143",
+          "part": "Part 6",
+          "stem": "Chọn đáp án thích hợp điền vào chỗ trống [143].",
+          "options": {
+            "A": "construction",
+            "B": "cleaning",
+            "C": "inspection",
+            "D": "purchase"
+          },
+          "context_md": "### Questions 143-146 refer to the following article.\n\n> DALLAS (July 28)—Zura Technology Solutions (ZTS) announced today that it has completed the — [143] — of an office building located at 425 Van Kirk Street here in Dallas. The building, most recently the headquarters of Brickhall Insurance, will serve as ZTS's — [144] — base of operations. The company's relocation from Fort Worth is expected to be complete by the end of the calendar year. — [145] —. \"Our decision to acquire the building reflects ZTS's ongoing commitment to the Dallas area and will enable us to better serve our customers, business partners, and stakeholders,\" said Gloria Rubiosa, ZTS's CEO. \"From our new home in Dallas, we — [146] — to work hard to meet the needs of each and every one of our customers around the world.\"",
+          "correct": "D",
+          "answer_text": "purchase",
+          "dang_cau": "Từ vựng - Danh từ (Part 6)",
+          "explanation_md": "- **Dịch nghĩa:** Hôm nay, Zura Technology Solutions (ZTS) thông báo đã hoàn tất việc mua lại một tòa nhà văn phòng tọa lạc tại số 425 đường Van Kirk ở Dallas.\n- **Giải thích:** Ở nửa sau đoạn văn, CEO công ty nhắc lại quyết định mua tòa nhà qua cụm `Our decision to acquire the building`, nên danh từ tương ứng ở đây là `purchase` (việc mua lại).\n- **Loại trừ:** `construction` (xây dựng), `cleaning` (dọn dẹp) và `inspection` (kiểm tra) không khớp với ngữ cảnh ZTS thâu tóm trụ sở cũ của Brickhall Insurance để dời văn phòng.\n- **Mẹo TOEIC:** Trong Part 6 và Part 7, đáp án đúng thường xuất hiện dưới dạng từ đồng nghĩa với một chi tiết khác trong bài (ở đây là `purchase` ↔ `acquire`).",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 144,
+          "qid": "ETS24_T08_Q144",
+          "part": "Part 6",
+          "stem": "Chọn đáp án thích hợp điền vào chỗ trống [144].",
+          "options": {
+            "A": "voluntary",
+            "B": "primary",
+            "C": "short-term",
+            "D": "occasional"
+          },
+          "context_md": "### Questions 143-146 refer to the following article.\n\n> DALLAS (July 28)—Zura Technology Solutions (ZTS) announced today that it has completed the — [143] — of an office building located at 425 Van Kirk Street here in Dallas. The building, most recently the headquarters of Brickhall Insurance, will serve as ZTS's — [144] — base of operations. The company's relocation from Fort Worth is expected to be complete by the end of the calendar year. — [145] —. \"Our decision to acquire the building reflects ZTS's ongoing commitment to the Dallas area and will enable us to better serve our customers, business partners, and stakeholders,\" said Gloria Rubiosa, ZTS's CEO. \"From our new home in Dallas, we — [146] — to work hard to meet the needs of each and every one of our customers around the world.\"",
+          "correct": "B",
+          "answer_text": "primary",
+          "dang_cau": "Từ vựng - Tính từ (Part 6)",
+          "explanation_md": "- **Dịch nghĩa:** Tòa nhà này, gần đây nhất là trụ sở của Brickhall Insurance, sẽ đóng vai trò là cơ sở hoạt động chính của ZTS.\n- **Giải thích:** Đoạn văn cho biết ZTS chuyển trụ sở từ Fort Worth sang Dallas và gọi tòa nhà này là `our new home in Dallas`, nên tính từ `primary` (chính, chủ yếu) hợp nghĩa nhất.\n- **Loại trừ:** `voluntary` (tự nguyện), `short-term` (ngắn hạn) và `occasional` (thỉnh thoảng) mâu thuẫn với việc công ty mua đứt tòa nhà để làm đại bản doanh mới.\n- **Mẹo TOEIC:** Ghi nhớ cụm danh từ quen thuộc trong văn bản doanh nghiệp: `primary base of operations` (trụ sở/cơ sở hoạt động chính).",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 145,
+          "qid": "ETS24_T08_Q145",
+          "part": "Part 6",
+          "stem": "Chọn đáp án thích hợp điền vào chỗ trống [145].",
+          "options": {
+            "A": "ZTS's leadership team sees the move as strategic.",
+            "B": "For example, it provides a range of services to small businesses.",
+            "C": "There are only a few available sites in the Main Street District.",
+            "D": "Over 15,000 people are employed by ZTS worldwide."
+          },
+          "context_md": "### Questions 143-146 refer to the following article.\n\n> DALLAS (July 28)—Zura Technology Solutions (ZTS) announced today that it has completed the — [143] — of an office building located at 425 Van Kirk Street here in Dallas. The building, most recently the headquarters of Brickhall Insurance, will serve as ZTS's — [144] — base of operations. The company's relocation from Fort Worth is expected to be complete by the end of the calendar year. — [145] —. \"Our decision to acquire the building reflects ZTS's ongoing commitment to the Dallas area and will enable us to better serve our customers, business partners, and stakeholders,\" said Gloria Rubiosa, ZTS's CEO. \"From our new home in Dallas, we — [146] — to work hard to meet the needs of each and every one of our customers around the world.\"",
+          "correct": "A",
+          "answer_text": "ZTS's leadership team sees the move as strategic.",
+          "dang_cau": "Điền câu (Part 6)",
+          "explanation_md": "- **Dịch nghĩa:** Đội ngũ lãnh đạo của ZTS xem việc chuyển địa điểm này là một bước đi chiến lược.\n- **Giải thích:** Câu trước nói về lộ trình chuyển trụ sở (`relocation`), còn câu sau trích lời CEO giải thích tầm nhìn dài hạn của quyết định mua tòa nhà (`ongoing commitment... better serve...`), nên câu A (`sees the move as strategic`) nối mạch ý mượt mà nhất.\n- **Loại trừ:** B (dịch vụ cho doanh nghiệp nhỏ), C (địa điểm trống ở khu Main Street) và D (tổng số nhân viên toàn cầu) đều tách rời chủ đề chuyển trụ sở đang được bàn luận.\n- **Mẹo TOEIC:** Khi ngay sau chỗ trống là lời phát biểu của CEO/ban lãnh đạo, câu đứng trước thường tóm tắt quan điểm của họ để dẫn vào trích dẫn.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 146,
+          "qid": "ETS24_T08_Q146",
+          "part": "Part 6",
+          "stem": "Chọn đáp án thích hợp điền vào chỗ trống [146].",
+          "options": {
+            "A": "continued",
+            "B": "continuing",
+            "C": "would have continued",
+            "D": "will continue"
+          },
+          "context_md": "### Questions 143-146 refer to the following article.\n\n> DALLAS (July 28)—Zura Technology Solutions (ZTS) announced today that it has completed the — [143] — of an office building located at 425 Van Kirk Street here in Dallas. The building, most recently the headquarters of Brickhall Insurance, will serve as ZTS's — [144] — base of operations. The company's relocation from Fort Worth is expected to be complete by the end of the calendar year. — [145] —. \"Our decision to acquire the building reflects ZTS's ongoing commitment to the Dallas area and will enable us to better serve our customers, business partners, and stakeholders,\" said Gloria Rubiosa, ZTS's CEO. \"From our new home in Dallas, we — [146] — to work hard to meet the needs of each and every one of our customers around the world.\"",
+          "correct": "D",
+          "answer_text": "will continue",
+          "dang_cau": "Thì động từ (Part 6)",
+          "explanation_md": "- **Dịch nghĩa:** \"Từ ngôi nhà mới tại Dallas, chúng tôi sẽ tiếp tục làm việc chăm chỉ để đáp ứng nhu cầu của từng khách hàng trên toàn thế giới.\"\n- **Giải thích:** Việc chuyển trụ sở dự kiến hoàn thành vào cuối năm (`by the end of the calendar year`), nên phát biểu về cam kết khi làm việc tại trụ sở mới hướng tới tương lai và cần thì tương lai đơn `will continue`.\n- **Loại trừ:** `continued` (quá khứ đơn) và `would have continued` (điều kiện loại 3 quá khứ) sai mốc thời gian; `continuing` thiếu trợ động từ nên không thể làm động từ chính sau chủ ngữ `we`.\n- **Mẹo TOEIC:** Đối với câu chia thì ở Part 6, luôn kiểm tra bối cảnh thời gian ở các câu trước (`will serve as`, `by the end of the calendar year`).",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,532 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 768 512" width="768" height="512">
+  <defs>
+    <!-- Sky & Sun Atmosphere -->
+    <linearGradient id="skyGrad" x1="0" y1="0" x2="0.15" y2="1">
+      <stop offset="0%" stop-color="#64B2E6"/>
+      <stop offset="48%" stop-color="#A6D9F5"/>
+      <stop offset="82%" stop-color="#DDF0F6"/>
+      <stop offset="100%" stop-color="#FBF4DE"/>
+    </linearGradient>
+    <radialGradient id="sunGlow" cx="0.78" cy="0.14" r="0.52">
+      <stop offset="0%" stop-color="#FFFBE2" stop-opacity="0.92"/>
+      <stop offset="35%" stop-color="#FFF4BA" stop-opacity="0.40"/>
+      <stop offset="100%" stop-color="#FFF4BA" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="sunWash" cx="0.82" cy="0.08" r="0.75">
+      <stop offset="0%" stop-color="#FFF9D6" stop-opacity="0.22"/>
+      <stop offset="55%" stop-color="#FFF9D6" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#FFF9D6" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Distant Hills & Horizon Foliage -->
+    <linearGradient id="farHillGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#8CB898"/>
+      <stop offset="100%" stop-color="#689B75"/>
+    </linearGradient>
+    <linearGradient id="midTreelineGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#639F5D"/>
+      <stop offset="100%" stop-color="#437642"/>
+    </linearGradient>
+
+    <!-- Grass & Meadow -->
+    <linearGradient id="grassGrad" x1="0.3" y1="0" x2="0.5" y2="1">
+      <stop offset="0%" stop-color="#8AC456"/>
+      <stop offset="45%" stop-color="#6DAB43"/>
+      <stop offset="100%" stop-color="#47822E"/>
+    </linearGradient>
+    <radialGradient id="grassSunPatch" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#B8DE6D" stop-opacity="0.58"/>
+      <stop offset="100%" stop-color="#8AC456" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Paved Asphalt Path -->
+    <linearGradient id="asphaltGrad" x1="0.5" y1="0" x2="0.45" y2="1">
+      <stop offset="0%" stop-color="#9CA5AE"/>
+      <stop offset="30%" stop-color="#848D97"/>
+      <stop offset="70%" stop-color="#6C757F"/>
+      <stop offset="100%" stop-color="#58616B"/>
+    </linearGradient>
+    <linearGradient id="curbLeftGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#A8A69C"/>
+      <stop offset="100%" stop-color="#D1CDC2"/>
+    </linearGradient>
+    <linearGradient id="curbRightGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#E0DCD1"/>
+      <stop offset="100%" stop-color="#A8A69C"/>
+    </linearGradient>
+    <radialGradient id="pathSunGlow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#CFD4D9" stop-opacity="0.48"/>
+      <stop offset="100%" stop-color="#9CA5AE" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Tree Trunks & Foliage -->
+    <linearGradient id="trunkGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#463123"/>
+      <stop offset="45%" stop-color="#6C4C36"/>
+      <stop offset="82%" stop-color="#856145"/>
+      <stop offset="100%" stop-color="#523928"/>
+    </linearGradient>
+    <linearGradient id="trunkLeftLitGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#442F20"/>
+      <stop offset="55%" stop-color="#684A34"/>
+      <stop offset="88%" stop-color="#947052"/>
+      <stop offset="100%" stop-color="#76563C"/>
+    </linearGradient>
+    <radialGradient id="leafDark" cx="0.6" cy="0.35" r="0.65">
+      <stop offset="0%" stop-color="#478B3F"/>
+      <stop offset="65%" stop-color="#2D662D"/>
+      <stop offset="100%" stop-color="#1D4921"/>
+    </radialGradient>
+    <radialGradient id="leafMid" cx="0.65" cy="0.3" r="0.65">
+      <stop offset="0%" stop-color="#75BA4C"/>
+      <stop offset="60%" stop-color="#498F3A"/>
+      <stop offset="100%" stop-color="#2D672B"/>
+    </radialGradient>
+    <radialGradient id="leafBright" cx="0.7" cy="0.25" r="0.65">
+      <stop offset="0%" stop-color="#B4DD5F"/>
+      <stop offset="55%" stop-color="#76BB44"/>
+      <stop offset="100%" stop-color="#498D37"/>
+    </radialGradient>
+
+    <!-- Stone Benches -->
+    <linearGradient id="stoneTopGrad" x1="0" y1="0" x2="0.8" y2="1">
+      <stop offset="0%" stop-color="#EDEBE3"/>
+      <stop offset="60%" stop-color="#D7D4CA"/>
+      <stop offset="100%" stop-color="#C2BEB3"/>
+    </linearGradient>
+    <linearGradient id="stoneFrontGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#B9B5AA"/>
+      <stop offset="100%" stop-color="#949086"/>
+    </linearGradient>
+    <linearGradient id="stoneSideGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#8A877D"/>
+      <stop offset="100%" stop-color="#A6A398"/>
+    </linearGradient>
+
+    <!-- Cyclist & Bicycle -->
+    <linearGradient id="jacketGrad" x1="0.2" y1="0" x2="0.8" y2="1">
+      <stop offset="0%" stop-color="#53A0EA"/>
+      <stop offset="45%" stop-color="#256EC2"/>
+      <stop offset="100%" stop-color="#164584"/>
+    </linearGradient>
+    <linearGradient id="jacketSleeveGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#5AA8F0"/>
+      <stop offset="55%" stop-color="#2973C8"/>
+      <stop offset="100%" stop-color="#17498A"/>
+    </linearGradient>
+    <linearGradient id="packGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#505A66"/>
+      <stop offset="60%" stop-color="#353D47"/>
+      <stop offset="100%" stop-color="#21272F"/>
+    </linearGradient>
+    <linearGradient id="helmetGrad" x1="0.3" y1="0" x2="0.7" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="55%" stop-color="#DCE4EC"/>
+      <stop offset="100%" stop-color="#A4B2C1"/>
+    </linearGradient>
+    <linearGradient id="pantsGrad" x1="0" y1="0" x2="1" y2="0.6">
+      <stop offset="0%" stop-color="#3A424D"/>
+      <stop offset="55%" stop-color="#262C35"/>
+      <stop offset="100%" stop-color="#191D24"/>
+    </linearGradient>
+    <linearGradient id="skinGrad" x1="0.2" y1="0" x2="0.8" y2="1">
+      <stop offset="0%" stop-color="#F2C29B"/>
+      <stop offset="65%" stop-color="#DF9F73"/>
+      <stop offset="100%" stop-color="#BF7C52"/>
+    </linearGradient>
+    <linearGradient id="bikeFrameGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#E75C47"/>
+      <stop offset="55%" stop-color="#C93B2B"/>
+      <stop offset="100%" stop-color="#8D2116"/>
+    </linearGradient>
+    <radialGradient id="bikeShadowGrad" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#202A26" stop-opacity="0.45"/>
+      <stop offset="65%" stop-color="#202A26" stop-opacity="0.20"/>
+      <stop offset="100%" stop-color="#202A26" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- 1. SKY & SUNLIGHT -->
+  <rect x="0" y="0" width="768" height="230" fill="url(#skyGrad)"/>
+  <ellipse cx="600" cy="78" rx="350" ry="190" fill="url(#sunGlow)"/>
+  <g fill="#FFFFFF" opacity="0.48">
+    <path d="M150,72 Q175,54 215,58 Q248,46 276,62 Q296,65 288,75 Q220,78 150,72 Z"/>
+    <path d="M425,56 Q452,40 486,46 Q518,38 542,52 Q556,56 544,63 Q482,64 425,56 Z"/>
+  </g>
+
+  <!-- 2. DISTANT PARK HORIZON & SOFT TREELINE -->
+  <path d="M0,185 Q140,162 290,178 Q425,188 560,168 Q680,155 768,174 L768,220 L0,220 Z" fill="url(#farHillGrad)"/>
+  <path d="M0,190 Q24,154 58,158 Q88,136 126,154 Q162,144 192,162 Q232,142 268,162 Q305,152 338,172 Q368,166 385,184 L385,204 L0,204 Z" fill="url(#midTreelineGrad)" opacity="0.88"/>
+  <path d="M466,184 Q492,158 524,162 Q562,138 602,154 Q644,136 686,154 Q728,138 768,158 L768,204 L466,204 Z" fill="url(#midTreelineGrad)" opacity="0.88"/>
+
+  <!-- 3. PARK GRASS GROUND PLANE -->
+  <path d="M0,192 Q210,184 440,192 Q600,184 768,192 L768,512 L0,512 Z" fill="url(#grassGrad)"/>
+  <ellipse cx="180" cy="300" rx="145" ry="50" fill="url(#grassSunPatch)"/>
+  <ellipse cx="595" cy="275" rx="135" ry="42" fill="url(#grassSunPatch)"/>
+  <ellipse cx="640" cy="430" rx="150" ry="65" fill="url(#grassSunPatch)" opacity="0.58"/>
+  <ellipse cx="120" cy="455" rx="140" ry="55" fill="url(#grassSunPatch)" opacity="0.48"/>
+
+  <!-- Subtle grass blade tufts -->
+  <g stroke="#3E7628" stroke-width="1.4" stroke-linecap="round" fill="none" opacity="0.52">
+    <path d="M45,355 l-3,-9 M48,355 l2,-11 M51,355 l5,-8"/>
+    <path d="M235,342 l-2,-8 M238,342 l2,-10 M241,342 l4,-7"/>
+    <path d="M625,382 l-3,-9 M629,382 l1,-11 M633,382 l4,-8"/>
+    <path d="M685,485 l-3,-10 M689,485 l2,-12 M694,485 l5,-9"/>
+    <path d="M88,488 l-3,-10 M92,488 l2,-11 M96,488 l5,-8"/>
+  </g>
+
+  <!-- 4. PAVED ASPHALT PATH GRACEFULLY CURVING INTO DISTANCE -->
+  <!-- Left & right concrete/stone curb edging -->
+  <path d="M446,192 C416,222 372,262 296,326 C222,388 158,448 118,512 L134,512 C173,448 236,388 308,326 C380,263 422,222 449,192 Z" fill="url(#curbLeftGrad)"/>
+  <path d="M458,192 C448,224 468,266 508,328 C550,392 598,452 644,512 L626,512 C580,452 534,392 494,328 C458,266 443,224 455,192 Z" fill="url(#curbRightGrad)"/>
+
+  <!-- Main paved asphalt surface -->
+  <path d="M449,192 C422,222 380,263 308,326 C236,388 173,448 134,512 L626,512 C580,452 534,392 494,328 C458,266 443,224 455,192 Z" fill="url(#asphaltGrad)"/>
+
+  <!-- Sunlit warm patches on asphalt path -->
+  <ellipse cx="436" cy="242" rx="32" ry="11" fill="url(#pathSunGlow)"/>
+  <ellipse cx="394" cy="316" rx="68" ry="21" fill="url(#pathSunGlow)"/>
+  <ellipse cx="360" cy="446" rx="120" ry="38" fill="url(#pathSunGlow)" opacity="0.65"/>
+  <ellipse cx="486" cy="482" rx="92" ry="28" fill="url(#pathSunGlow)" opacity="0.48"/>
+
+  <!-- Subtle asphalt micro-texture -->
+  <g fill="#454D56" opacity="0.22">
+    <circle cx="260" cy="465" r="1.3"/>
+    <circle cx="295" cy="482" r="1.5"/>
+    <circle cx="332" cy="472" r="1.1"/>
+    <circle cx="445" cy="462" r="1.4"/>
+    <circle cx="495" cy="488" r="1.5"/>
+    <circle cx="535" cy="456" r="1.2"/>
+    <circle cx="348" cy="368" r="1.1"/>
+    <circle cx="428" cy="346" r="1.2"/>
+  </g>
+  <g fill="#D8DDE2" opacity="0.18">
+    <circle cx="278" cy="454" r="1.2"/>
+    <circle cx="412" cy="492" r="1.3"/>
+    <circle cx="474" cy="444" r="1.1"/>
+    <circle cx="364" cy="396" r="1.0"/>
+  </g>
+
+  <!-- 5. ORGANIC DAPPLED TREE SHADOWS ON GRASS AND PATH -->
+  <g fill="#1B3025" opacity="0.19">
+    <!-- Left foreground dappled shadow pattern -->
+    <path d="M18,452 C42,434 95,428 148,434 C192,439 224,422 258,430 C286,437 296,456 268,468 C236,481 182,476 144,484 C98,494 34,484 18,452 Z"/>
+    <path d="M262,482 C288,472 332,475 352,488 C362,496 346,508 310,509 C272,510 245,492 262,482 Z"/>
+    <!-- Left midground shadow -->
+    <path d="M150,295 C182,282 248,284 294,296 C328,305 322,320 282,320 C238,320 172,315 150,295 Z"/>
+    <!-- Right foreground dappled shadow pattern -->
+    <path d="M512,418 C545,404 610,398 672,406 C722,413 752,428 738,448 C716,466 642,464 585,456 C532,448 486,432 512,418 Z"/>
+    <path d="M446,438 C468,426 512,430 532,442 C544,450 524,462 490,460 C456,458 432,446 446,438 Z"/>
+    <!-- Right midground & far shadows -->
+    <path d="M442,276 C472,268 532,270 558,280 C574,287 552,296 512,295 C474,294 426,284 442,276 Z"/>
+    <path d="M412,226 C432,221 472,222 490,228 C498,232 478,236 452,235 C426,234 402,230 412,226 Z"/>
+  </g>
+  <!-- Subtle sunlit flecks inside dappled shadows -->
+  <g fill="#B3CE80" opacity="0.24">
+    <ellipse cx="144" cy="452" rx="14" ry="5" transform="rotate(-8 144 452)"/>
+    <ellipse cx="176" cy="464" rx="11" ry="4"/>
+    <ellipse cx="614" cy="426" rx="15" ry="5" transform="rotate(-10 614 426)"/>
+    <ellipse cx="656" cy="436" rx="12" ry="4"/>
+  </g>
+  <g fill="#BAC2C9" opacity="0.24">
+    <ellipse cx="222" cy="450" rx="13" ry="4.5" transform="rotate(-6 222 450)"/>
+    <ellipse cx="256" cy="445" rx="9" ry="3.5"/>
+    <ellipse cx="482" cy="444" rx="12" ry="4" transform="rotate(-8 482 444)"/>
+    <ellipse cx="508" cy="448" rx="9" ry="3.5"/>
+  </g>
+
+  <!-- 6. DISTANT TREES LINING BOTH SIDES OF THE PATH -->
+  <!-- Far Left Trees -->
+  <g id="far-trees-left">
+    <!-- Farthermost left -->
+    <path d="M398,220 L404,220 L402,184 L399,184 Z" fill="url(#trunkLeftLitGrad)"/>
+    <path d="M380,174 C378,158 394,146 404,154 C416,154 422,172 410,184 C396,190 380,186 380,174 Z" fill="url(#leafDark)"/>
+    <path d="M386,168 C386,154 402,148 412,158 C416,168 408,178 396,178 Z" fill="url(#leafMid)"/>
+    <!-- Mid-far left -->
+    <path d="M342,248 L352,248 L349,188 L344,188 Z" fill="url(#trunkLeftLitGrad)"/>
+    <ellipse cx="347" cy="249" rx="14" ry="4" fill="#1F342A" opacity="0.24"/>
+    <path d="M316,174 C312,152 332,134 352,140 C372,138 384,162 372,182 C356,196 322,194 316,174 Z" fill="url(#leafDark)"/>
+    <path d="M326,166 C324,146 344,136 362,146 C374,156 368,176 350,180 C334,182 326,176 326,166 Z" fill="url(#leafMid)"/>
+    <path d="M340,152 C346,140 362,142 368,154 C368,164 354,168 344,164 Z" fill="url(#leafBright)"/>
+    <!-- Mid-far-outer left -->
+    <path d="M284,242 L294,242 L291,178 L286,178 Z" fill="url(#trunkLeftLitGrad)"/>
+    <path d="M254,164 C248,136 274,116 298,124 C322,122 336,152 322,174 C302,192 262,188 254,164 Z" fill="url(#leafDark)"/>
+    <path d="M266,152 C264,130 288,118 310,130 C324,144 316,168 296,172 C276,174 266,166 266,152 Z" fill="url(#leafMid)"/>
+    <path d="M282,138 C290,124 310,126 318,142 C316,154 298,158 286,152 Z" fill="url(#leafBright)"/>
+  </g>
+
+  <!-- Far Right Trees -->
+  <g id="far-trees-right">
+    <!-- Farthermost right -->
+    <path d="M472,220 L478,220 L476,184 L473,184 Z" fill="url(#trunkGrad)"/>
+    <path d="M456,174 C454,158 470,146 480,154 C492,154 498,172 486,184 C472,190 456,186 456,174 Z" fill="url(#leafDark)"/>
+    <path d="M464,166 C464,152 480,148 490,158 C494,168 484,178 474,178 Z" fill="url(#leafMid)"/>
+    <!-- Mid-far right -->
+    <path d="M494,246 L504,246 L501,184 L496,184 Z" fill="url(#trunkGrad)"/>
+    <ellipse cx="499" cy="247" rx="14" ry="4" fill="#1F342A" opacity="0.24"/>
+    <path d="M468,172 C464,148 484,132 504,138 C524,136 536,160 524,180 C508,194 474,192 468,172 Z" fill="url(#leafDark)"/>
+    <path d="M480,162 C478,142 498,132 516,142 C528,154 520,174 502,178 C486,180 480,174 480,162 Z" fill="url(#leafMid)"/>
+    <path d="M494,148 C500,136 516,138 522,150 C522,160 508,164 498,160 Z" fill="url(#leafBright)"/>
+    <!-- Mid-far-outer right -->
+    <path d="M558,236 L568,236 L565,174 L560,174 Z" fill="url(#trunkGrad)"/>
+    <path d="M528,160 C522,134 548,114 572,122 C596,120 610,150 596,172 C576,188 536,184 528,160 Z" fill="url(#leafDark)"/>
+    <path d="M540,148 C538,126 562,114 584,126 C598,140 590,164 570,168 C550,170 540,162 540,148 Z" fill="url(#leafMid)"/>
+    <path d="M556,134 C564,120 584,122 592,138 C590,150 572,154 560,148 Z" fill="url(#leafBright)"/>
+  </g>
+
+  <!-- 7. TWO COMPLETELY EMPTY STONE BENCHES BESIDE THE PATH -->
+  <!-- Stone Bench 2 (Right Midground Grass - completely empty) -->
+  <g id="stone-bench-right">
+    <polygon points="525,332 612,350 582,360 502,340" fill="#1E3524" opacity="0.28"/>
+    <polygon points="536,318 552,322 552,339 536,335" fill="url(#stoneFrontGrad)"/>
+    <polygon points="552,322 560,318 560,335 552,339" fill="url(#stoneSideGrad)"/>
+    <polygon points="588,329 604,333 604,350 588,346" fill="url(#stoneFrontGrad)"/>
+    <polygon points="604,333 611,329 611,346 604,350" fill="url(#stoneSideGrad)"/>
+    <!-- Horizontal carved stone top slab (100% empty) -->
+    <polygon points="528,312 544,304 624,321 609,330" fill="url(#stoneTopGrad)"/>
+    <polygon points="528,312 609,330 609,337 528,319" fill="url(#stoneFrontGrad)"/>
+    <polygon points="609,330 624,321 624,328 609,337" fill="url(#stoneSideGrad)"/>
+    <line x1="528" y1="312" x2="609" y2="330" stroke="#F7F5EE" stroke-width="1.2" opacity="0.8"/>
+  </g>
+
+  <!-- Stone Bench 1 (Left Foreground/Midground Grass - completely empty) -->
+  <g id="stone-bench-left">
+    <polygon points="94,394 198,370 165,388 64,412" fill="#1E3524" opacity="0.30"/>
+    <polygon points="104,370 123,365 123,392 104,397" fill="url(#stoneFrontGrad)"/>
+    <polygon points="96,366 104,370 104,397 96,392" fill="url(#stoneSideGrad)"/>
+    <polygon points="168,354 187,349 187,376 168,381" fill="url(#stoneFrontGrad)"/>
+    <polygon points="160,350 168,354 168,381 160,376" fill="url(#stoneSideGrad)"/>
+    <!-- Horizontal carved stone top slab (100% empty) -->
+    <polygon points="84,361 188,337 204,344 99,369" fill="url(#stoneTopGrad)"/>
+    <polygon points="99,369 204,344 204,353 99,378" fill="url(#stoneFrontGrad)"/>
+    <polygon points="84,361 99,369 99,378 84,370" fill="url(#stoneSideGrad)"/>
+    <line x1="84" y1="361" x2="188" y2="337" stroke="#FAF8F2" stroke-width="1.4" opacity="0.85"/>
+    <line x1="99" y1="369" x2="204" y2="344" stroke="#E8E4D9" stroke-width="1" opacity="0.7"/>
+  </g>
+
+  <!-- 8. MIDGROUND TREES ON BOTH SIDES (ORGANIC LAYERED FOLIAGE) -->
+  <!-- Midground Left Tree -->
+  <g id="mid-tree-left">
+    <ellipse cx="232" cy="296" rx="34" ry="8" fill="#1F342A" opacity="0.24"/>
+    <path d="M236,295 C239,265 241,226 240,178 L254,178 C253,228 256,268 263,295 C254,298 242,298 236,295 Z" fill="url(#trunkLeftLitGrad)"/>
+    <path d="M242,206 L214,168 L222,164 L246,194 Z" fill="url(#trunkLeftLitGrad)"/>
+    <path d="M250,198 L276,164 L282,170 L254,208 Z" fill="url(#trunkLeftLitGrad)"/>
+    <path d="M245,286 Q244,262 246,242 M252,278 Q251,254 252,232" stroke="#3D291C" stroke-width="1.5" fill="none" opacity="0.48"/>
+    <!-- Organic scalloped canopy -->
+    <path d="M174,172 C164,148 184,124 206,120 C214,94 246,84 274,98 C298,94 318,114 316,138 C328,158 314,186 286,190 C268,200 236,198 218,192 C192,196 178,186 174,172 Z" fill="url(#leafDark)"/>
+    <path d="M186,158 C180,136 200,118 220,116 C228,96 258,92 278,106 C298,106 312,126 306,146 C300,164 278,176 254,176 C226,180 194,174 186,158 Z" fill="url(#leafMid)"/>
+    <path d="M214,132 C216,112 240,100 264,108 C286,110 302,128 294,146 C284,160 258,162 238,156 C220,152 212,144 214,132 Z" fill="url(#leafBright)"/>
+    <path d="M244,118 C252,108 270,110 278,122 C276,132 258,136 246,130 Z" fill="#C2E66E" opacity="0.55"/>
+  </g>
+
+  <!-- Midground Right Tree -->
+  <g id="mid-tree-right">
+    <ellipse cx="534" cy="278" rx="36" ry="8" fill="#1F342A" opacity="0.24"/>
+    <path d="M538,278 C542,248 544,210 542,164 L556,164 C555,212 557,250 564,278 C555,281 544,281 538,278 Z" fill="url(#trunkGrad)"/>
+    <path d="M544,194 L518,158 L525,154 L548,184 Z" fill="url(#trunkGrad)"/>
+    <path d="M552,186 L578,154 L584,160 L556,196 Z" fill="url(#trunkGrad)"/>
+    <path d="M547,270 Q546,245 548,224 M554,262 Q553,238 554,216" stroke="#3B271B" stroke-width="1.5" fill="none" opacity="0.48"/>
+    <!-- Organic scalloped canopy -->
+    <path d="M474,160 C464,136 484,112 508,108 C518,82 552,72 580,86 C606,82 624,104 620,128 C632,148 618,176 588,180 C570,190 538,188 520,182 C494,186 478,174 474,160 Z" fill="url(#leafDark)"/>
+    <path d="M488,146 C482,124 502,106 522,104 C532,84 562,80 584,94 C604,94 616,114 610,134 C604,152 582,164 558,164 C530,168 496,162 488,146 Z" fill="url(#leafMid)"/>
+    <path d="M518,120 C520,100 544,88 568,96 C590,98 604,116 596,134 C586,148 560,150 542,144 C524,140 516,132 518,120 Z" fill="url(#leafBright)"/>
+    <path d="M548,106 C556,96 574,98 582,110 C580,120 562,124 550,118 Z" fill="#C2E66E" opacity="0.55"/>
+  </g>
+
+  <!-- 9. HERO SUBJECT: MAN RIDING BICYCLE FORWARD ALONG THE PATH -->
+  <g id="cyclist-and-bicycle">
+    <!-- Ground Cast Shadow on Asphalt -->
+    <ellipse cx="378" cy="436" rx="72" ry="17" transform="rotate(-14 378 436)" fill="url(#bikeShadowGrad)"/>
+    <ellipse cx="336" cy="452" rx="28" ry="8" transform="rotate(-12 336 452)" fill="#1D2623" opacity="0.28"/>
+    <ellipse cx="426" cy="422" rx="24" ry="7" transform="rotate(-12 426 422)" fill="#1D2623" opacity="0.26"/>
+
+    <!-- BICYCLE BACK / FAR ELEMENTS -->
+    <!-- Far (Right) Leg of Rider (behind bike frame) -->
+    <g id="far-leg">
+      <path d="M404,316 Q397,344 394,370" stroke="url(#pantsGrad)" stroke-width="17" stroke-linecap="round" fill="none"/>
+      <path d="M394,370 Q398,396 403,418" stroke="url(#pantsGrad)" stroke-width="13" stroke-linecap="round" fill="none"/>
+      <!-- Sneaker on far lower pedal -->
+      <path d="M412,416 L390,422 C387,424 388,429 393,429 L413,425 C416,423 415,417 412,416 Z" fill="#2B3038"/>
+      <path d="M390,426 L413,423 L413,426 L391,429 Z" fill="#E6E9ED"/>
+      <rect x="394" y="421" width="14" height="4" rx="1.5" fill="#1C2026"/>
+    </g>
+
+    <!-- Far (Right) Arm reaching cleanly from far shoulder to far handlebar grip -->
+    <g id="far-arm">
+      <path d="M377,264 Q358,278 352,291 Q345,300 335,306" stroke="url(#jacketSleeveGrad)" stroke-width="13.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+      <circle cx="337" cy="305" r="4.8" fill="#153E75"/>
+      <!-- Far hand gripping handlebar -->
+      <ellipse cx="333" cy="306" rx="5.5" ry="4.5" fill="url(#skinGrad)"/>
+    </g>
+
+    <!-- REAR WHEEL (centered at 432, 384) -->
+    <g id="rear-wheel">
+      <ellipse cx="432" cy="384" rx="25" ry="38" transform="rotate(8 432 384)" fill="none" stroke="#22262C" stroke-width="6.5"/>
+      <ellipse cx="432" cy="384" rx="21.5" ry="34.5" transform="rotate(8 432 384)" fill="none" stroke="#B4BCC4" stroke-width="2"/>
+      <g stroke="#CFD6DE" stroke-width="1.1" opacity="0.85">
+        <line x1="432" y1="349" x2="432" y2="419"/>
+        <line x1="410" y1="384" x2="454" y2="384"/>
+        <line x1="416" y1="358" x2="448" y2="410"/>
+        <line x1="448" y1="358" x2="416" y2="410"/>
+        <line x1="422" y1="352" x2="442" y2="416"/>
+        <line x1="412" y1="370" x2="452" y2="398"/>
+      </g>
+      <circle cx="432" cy="384" r="4" fill="#636B75"/>
+    </g>
+
+    <!-- FRONT WHEEL (centered at 342, 412) -->
+    <g id="front-wheel">
+      <ellipse cx="342" cy="412" rx="27" ry="41" transform="rotate(8 342 412)" fill="none" stroke="#22262C" stroke-width="7"/>
+      <ellipse cx="342" cy="412" rx="23.5" ry="37.5" transform="rotate(8 342 412)" fill="none" stroke="#BCC4CC" stroke-width="2"/>
+      <g stroke="#D3DAE2" stroke-width="1.1" opacity="0.85">
+        <line x1="342" y1="374" x2="342" y2="450"/>
+        <line x1="318" y1="412" x2="366" y2="412"/>
+        <line x1="324" y1="384" x2="360" y2="440"/>
+        <line x1="360" y1="384" x2="324" y2="440"/>
+        <line x1="331" y1="377" x2="353" y2="447"/>
+        <line x1="320" y1="397" x2="364" y2="427"/>
+      </g>
+      <circle cx="342" cy="412" r="4.2" fill="#636B75"/>
+    </g>
+
+    <!-- BICYCLE FRAME, CHAINRING, HANDLEBARS & SADDLE -->
+    <g id="bike-frame">
+      <line x1="432" y1="384" x2="392" y2="405" stroke="url(#bikeFrameGrad)" stroke-width="3.6" stroke-linecap="round"/>
+      <line x1="432" y1="384" x2="406" y2="336" stroke="url(#bikeFrameGrad)" stroke-width="3.4" stroke-linecap="round"/>
+      <line x1="432" y1="381" x2="392" y2="397" stroke="#3B4047" stroke-width="1.4"/>
+      <line x1="432" y1="387" x2="392" y2="413" stroke="#3B4047" stroke-width="1.4"/>
+
+      <!-- Main Diamond Frame -->
+      <line x1="392" y1="405" x2="406" y2="336" stroke="url(#bikeFrameGrad)" stroke-width="5.2" stroke-linecap="round"/>
+      <line x1="406" y1="336" x2="362" y2="332" stroke="url(#bikeFrameGrad)" stroke-width="5" stroke-linecap="round"/>
+      <line x1="392" y1="405" x2="357" y2="354" stroke="url(#bikeFrameGrad)" stroke-width="5.6" stroke-linecap="round"/>
+      <line x1="362" y1="330" x2="357" y2="356" stroke="#A62A1D" stroke-width="6.5" stroke-linecap="round"/>
+      <!-- Front fork blades -->
+      <path d="M357,354 L342,412" stroke="url(#bikeFrameGrad)" stroke-width="4.4" stroke-linecap="round"/>
+      <path d="M360,352 L345,410" stroke="#9B2519" stroke-width="3.2" stroke-linecap="round" opacity="0.65"/>
+
+      <!-- Seat post & Saddle -->
+      <line x1="406" y1="336" x2="410" y2="320" stroke="#B7BFC7" stroke-width="3.4" stroke-linecap="round"/>
+      <path d="M398,320 C406,317 421,314 426,317 C428,320 422,323 413,323 C404,323 396,322 398,320 Z" fill="#23272E"/>
+
+      <!-- Stem & Handlebars -->
+      <line x1="362" y1="331" x2="357" y2="317" stroke="#A8B0B8" stroke-width="3.8" stroke-linecap="round"/>
+      <line x1="357" y1="317" x2="349" y2="315" stroke="#4D545E" stroke-width="4" stroke-linecap="round"/>
+      <path d="M331,305 Q349,314 367,325" stroke="#626973" stroke-width="3.8" stroke-linecap="round" fill="none"/>
+      <line x1="329" y1="304" x2="338" y2="309" stroke="#22262C" stroke-width="5.5" stroke-linecap="round"/>
+      <line x1="359" y1="320" x2="368" y2="326" stroke="#22262C" stroke-width="5.5" stroke-linecap="round"/>
+
+      <!-- Crankset & Bottom Bracket -->
+      <circle cx="392" cy="405" r="9.5" fill="#464D56" stroke="#9EA7B0" stroke-width="1.8"/>
+      <circle cx="392" cy="405" r="3.5" fill="#D2D8DE"/>
+      <line x1="392" y1="405" x2="401" y2="422" stroke="#5E6670" stroke-width="3.2" stroke-linecap="round"/>
+    </g>
+
+    <!-- RIDER TORSO, BACKPACK, HEAD/HELMET, NEAR LEG & NEAR ARM -->
+    <!-- Small Backpack worn firmly ON his back -->
+    <g id="rider-backpack">
+      <!-- Top carry loop -->
+      <path d="M402,257 C404,251 411,251 412,258" stroke="#252B33" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+      <!-- Main backpack body -->
+      <path d="M398,257 C413,254 427,263 433,278 C438,292 432,306 419,307 L403,299 Z" fill="url(#packGrad)"/>
+      <!-- Outer pocket flap -->
+      <path d="M414,265 C424,268 430,278 431,290 C431,299 425,303 418,302 C413,293 412,278 414,265 Z" fill="#424B57"/>
+      <!-- Warm orange accent zipper seam -->
+      <path d="M417,270 Q426,279 426,296" stroke="#DF803A" stroke-width="2.1" stroke-linecap="round" fill="none"/>
+      <!-- Backpack shoulder strap over his blue windbreaker -->
+      <path d="M399,259 C391,266 389,280 394,296" stroke="#20252C" stroke-width="4.8" stroke-linecap="round" fill="none"/>
+    </g>
+
+    <!-- Rider Torso (Blue Windbreaker Jacket) -->
+    <g id="rider-torso">
+      <path d="M400,316 C396,301 384,285 375,269 C375,259 385,253 398,257 C408,268 417,288 420,311 C415,317 406,319 400,316 Z" fill="url(#jacketGrad)"/>
+      <!-- Windbreaker collar -->
+      <path d="M377,262 C380,253 392,251 397,258 L387,267 Z" fill="#1B559C"/>
+      <!-- Front zipper & wind creases -->
+      <path d="M379,268 Q389,289 398,312" stroke="#133B70" stroke-width="1.6" fill="none" opacity="0.78"/>
+      <path d="M394,277 Q404,283 411,291" stroke="#5EA9F0" stroke-width="1.5" fill="none" opacity="0.55"/>
+      <!-- Jacket hem -->
+      <path d="M398,313 Q409,317 419,310" stroke="#143D74" stroke-width="3" stroke-linecap="round" fill="none"/>
+    </g>
+
+    <!-- Near (Left) Leg sitting on saddle, foot on pedal -->
+    <g id="near-leg">
+      <ellipse cx="410" cy="314" rx="11" ry="8" fill="#232933"/>
+      <path d="M409,315 Q391,334 380,356" stroke="url(#pantsGrad)" stroke-width="19" stroke-linecap="round" fill="none"/>
+      <path d="M406,312 Q390,329 380,348" stroke="#4D5766" stroke-width="4" stroke-linecap="round" fill="none" opacity="0.45"/>
+      <path d="M380,356 Q380,375 384,391" stroke="url(#pantsGrad)" stroke-width="14" stroke-linecap="round" fill="none"/>
+      <!-- Near crank arm -->
+      <line x1="392" y1="405" x2="384" y2="391" stroke="#B7C0C9" stroke-width="3.6" stroke-linecap="round"/>
+      <circle cx="384" cy="391" r="2.2" fill="#262A30"/>
+      <!-- Sneaker firmly on pedal -->
+      <path d="M392,388 L368,393 C364,395 365,400 370,400 L392,397 C395,395 395,389 392,388 Z" fill="#2C323B"/>
+      <path d="M368,398 L393,395 L393,398 L369,401 Z" fill="#EEF1F4"/>
+      <rect x="376" y="395" width="15" height="4" rx="1.5" fill="#1B1F24"/>
+    </g>
+
+    <!-- Near (Left) Arm gripping handlebar -->
+    <g id="near-arm">
+      <path d="M389,267 Q377,286 375,298 Q372,309 366,323" stroke="url(#jacketSleeveGrad)" stroke-width="14.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+      <path d="M388,266 Q379,282 377,294" stroke="#78BCFA" stroke-width="3.2" stroke-linecap="round" fill="none" opacity="0.5"/>
+      <circle cx="367" cy="320" r="5.5" fill="#153E75"/>
+      <!-- Left hand gripping near handlebar -->
+      <ellipse cx="364" cy="324" rx="6" ry="5" fill="url(#skinGrad)"/>
+      <path d="M360,322 Q364,327 368,324" stroke="#A6653E" stroke-width="1.2" fill="none"/>
+    </g>
+
+    <!-- Head & Bicycle Helmet -->
+    <g id="rider-head-helmet">
+      <path d="M378,258 L381,246 L390,250 L387,260 Z" fill="url(#skinGrad)"/>
+      <!-- Crisp 3/4 face silhouette -->
+      <path d="M367,236 C367,229 376,227 385,231 C390,235 390,245 385,250 C380,255 372,255 368,252 C366,250 366,247 366,245 L363,244 L366,240 Z" fill="url(#skinGrad)"/>
+      <!-- Ear -->
+      <ellipse cx="386" cy="242" rx="2.4" ry="3.8" fill="#D49266"/>
+      <!-- Eye, eyebrow & mouth -->
+      <path d="M368,236 L372,236" stroke="#4D3729" stroke-width="1.3" stroke-linecap="round"/>
+      <circle cx="370" cy="239" r="1.25" fill="#2A211B"/>
+      <path d="M367,248 Q370,249 373,248" stroke="#A66444" stroke-width="1.2" stroke-linecap="round" fill="none"/>
+
+      <!-- Bicycle Helmet -->
+      <path d="M361,235 C364,221 384,218 395,229 C397,233 394,238 389,239 C380,234 370,234 361,235 Z" fill="#2B333C"/>
+      <path d="M357,234 C362,217 386,214 397,227 C399,231 395,236 390,237 C382,231 368,231 357,234 Z" fill="url(#helmetGrad)"/>
+      <path d="M364,228 C373,221 386,221 394,228" stroke="#2D8CC4" stroke-width="2.6" stroke-linecap="round" fill="none"/>
+      <ellipse cx="372" cy="224" rx="4.5" ry="1.6" transform="rotate(-14 372 224)" fill="#2F3742"/>
+      <ellipse cx="384" cy="223" rx="4" ry="1.5" transform="rotate(8 384 223)" fill="#2F3742"/>
+      <!-- Y-chin strap -->
+      <path d="M383,236 L383,246 L375,253 M389,236 L383,246" stroke="#252B33" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+    </g>
+  </g>
+
+  <!-- 10. FOREGROUND FRAMING TREES ON BOTH SIDES (ORGANIC CANOPIES) -->
+  <!-- Foreground Left Tree -->
+  <g id="fg-tree-left">
+    <ellipse cx="52" cy="466" rx="58" ry="14" fill="#1B3022" opacity="0.30"/>
+    <path d="M22,468 C32,452 38,425 40,375 C42,315 39,238 35,172 L69,172 C64,242 63,318 67,378 C71,426 78,452 94,468 C74,474 42,474 22,468 Z" fill="url(#trunkLeftLitGrad)"/>
+    <path d="M56,210 L118,132 L130,140 L64,226 Z" fill="url(#trunkLeftLitGrad)"/>
+    <path d="M40,198 L-10,120 L4,114 L48,186 Z" fill="url(#trunkLeftLitGrad)"/>
+    <path d="M45,455 Q48,405 46,355 M55,442 Q53,380 55,318 M50,290 Q49,245 50,205" stroke="#3B2618" stroke-width="2" fill="none" opacity="0.45"/>
+    <!-- Organic scalloped leafy canopy -->
+    <path d="M-25,-15 L185,-15 C208,12 222,46 212,78 C222,102 204,132 174,138 C162,158 134,166 108,162 C92,178 58,182 32,172 C4,178 -25,164 -25,134 Z" fill="url(#leafDark)"/>
+    <path d="M-20,-10 L168,-10 C192,12 204,42 194,72 C202,94 184,122 156,126 C142,144 114,150 90,144 C70,158 34,158 12,146 C-12,148 -20,126 -20,-10 Z" fill="url(#leafMid)"/>
+    <path d="M18,-6 L146,-6 C168,12 182,36 174,62 C180,82 162,104 136,106 C122,122 94,126 72,118 C50,128 18,122 2,104 C-14,82 -8,28 18,-6 Z" fill="url(#leafBright)"/>
+    <path d="M126,56 C142,46 168,52 178,70 C182,88 164,104 142,102 C126,96 116,72 126,56 Z" fill="url(#leafBright)"/>
+    <path d="M62,18 C78,6 108,10 120,26 C124,42 104,54 82,50 C64,46 52,30 62,18 Z" fill="#C2E66E" opacity="0.48"/>
+  </g>
+
+  <!-- Foreground Right Tree -->
+  <g id="fg-tree-right">
+    <ellipse cx="696" cy="448" rx="62" ry="15" fill="#1B3022" opacity="0.30"/>
+    <path d="M666,450 C678,434 684,405 686,355 C688,295 685,220 681,156 L718,156 C712,226 711,298 715,358 C719,406 728,434 745,450 C724,457 686,457 666,450 Z" fill="url(#trunkGrad)"/>
+    <path d="M686,196 L624,118 L636,112 L695,182 Z" fill="url(#trunkGrad)"/>
+    <path d="M708,188 L762,115 L774,122 L716,204 Z" fill="url(#trunkGrad)"/>
+    <path d="M694,436 Q696,385 694,335 M705,425 Q703,365 704,300 M698,275 Q697,230 698,190" stroke="#362216" stroke-width="2" fill="none" opacity="0.45"/>
+    <!-- Organic scalloped leafy canopy -->
+    <path d="M565,118 C536,102 530,62 548,38 C548,12 574,-12 606,-15 L790,-15 L790,150 C768,166 734,170 704,162 C682,174 644,172 620,154 C592,154 570,138 565,118 Z" fill="url(#leafDark)"/>
+    <path d="M578,104 C554,88 552,52 570,30 C574,6 598,-12 630,-12 L788,-12 L788,132 C764,148 730,150 704,142 C682,152 648,148 628,132 C602,130 584,118 578,104 Z" fill="url(#leafMid)"/>
+    <path d="M600,82 C582,66 584,36 604,18 C616,-4 652,-12 686,-4 C716,-12 764,-2 782,24 C786,58 764,96 728,106 C698,116 664,108 642,96 C620,96 608,90 600,82 Z" fill="url(#leafBright)"/>
+    <path d="M668,18 C684,6 716,10 728,28 C730,44 710,54 686,50 C668,44 656,30 668,18 Z" fill="#C4E870" opacity="0.48"/>
+  </g>
+
+  <!-- 11. SOFT WARM ATMOSPHERIC SUNLIGHT WASH FROM UPPER RIGHT -->
+  <rect x="0" y="0" width="768" height="512" fill="url(#sunWash)" pointer-events="none"/>
+</svg>

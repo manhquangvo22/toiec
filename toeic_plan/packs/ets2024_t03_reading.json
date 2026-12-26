@@ -1,0 +1,820 @@
+{
+  "schema_version": 1,
+  "id": "ets2024_t03_reading",
+  "title": "ETS 2024 — Test 03 (Reading Part 5–6)",
+  "category": "Kho đề ETS 2024",
+  "source": "READING/2024/PART5/T3/TEST.docx, READING/2024/PART6/T3/TEST.docx",
+  "intro_md": "Bộ câu hỏi chuẩn ETS (42 câu · Part 5: 30 câu, Part 6: 12 câu). Đáp án đã được đối chiếu 100% với khóa gốc và kiểm định độc lập 2 tầng kèm giải thích chi tiết tiếng Việt.",
+  "sections": [
+    {
+      "title": "Part 5 — Incomplete Sentences (Hoàn thành câu) (Câu 101–130)",
+      "part_hint": "Part 5",
+      "questions": [
+        {
+          "local_num": 101,
+          "qid": "ETS24_T03_Q101",
+          "part": "Part 5",
+          "stem": "_____ your order is being processed, please call customer service with any questions.",
+          "options": {
+            "A": "Still",
+            "B": "Either",
+            "C": "While",
+            "D": "Also"
+          },
+          "context_md": "",
+          "correct": "C",
+          "answer_text": "While",
+          "dang_cau": "Liên từ",
+          "explanation_md": "- **Dịch nghĩa:** Trong khi đơn hàng của bạn đang được xử lý, vui lòng gọi cho bộ phận dịch vụ khách hàng nếu có bất kỳ câu hỏi nào.\n- **Giải thích:** Câu có hai mệnh đề (`your order is being processed` và `please call customer service...`), nên vị trí đầu câu cần một liên từ nối hai mệnh đề. `While` (trong khi) là liên từ hợp nghĩa và đúng ngữ pháp.\n- **Loại trừ:** A (`Still` - trạng từ), B (`Either` - liên từ tương quan đi với `or` hoặc đại từ/hạn định từ), D (`Also` - trạng từ nối) đều không thể nối hai mệnh đề độc lập theo cách này.\n- **Mẹo TOEIC:** Thấy cấu trúc `_____ S + V, S + V` (hoặc mệnh đề mệnh lệnh), ưu tiên tìm liên từ phụ thuộc như `While`, `When`, `If`, `Because`, `Although`.",
+          "transcript_md": "",
+          "answer_key_source": "READING/2024/PART5/T3/DETAILED_EXPLANATION.docx"
+        },
+        {
+          "local_num": 102,
+          "qid": "ETS24_T03_Q102",
+          "part": "Part 5",
+          "stem": "ABC Truck Supplies has the _____ selection of mufflers in the state.",
+          "options": {
+            "A": "natural",
+            "B": "widest",
+            "C": "overall",
+            "D": "positive"
+          },
+          "context_md": "",
+          "correct": "B",
+          "answer_text": "widest",
+          "dang_cau": "Từ vựng & So sánh nhất (Tính từ)",
+          "explanation_md": "- **Dịch nghĩa:** ABC Truck Supplies có bộ sưu tập ống xả đa dạng nhất trong tiểu bang.\n- **Giải thích:** Chỗ trống đứng sau mạo từ `the` và trước danh từ `selection`, cuối câu có phạm vi `in the state` (trong tiểu bang), là dấu hiệu điển hình của so sánh nhất. Tính từ `widest` (rộng nhất / đa dạng nhất) kết hợp tự nhiên với `selection` (`widest selection`).\n- **Loại trừ:** A (tự nhiên), C (tổng thể), D (tích cực) đều là tính từ nguyên cấp và không hợp nghĩa khi kết hợp với `the ... selection ... in the state`.\n- **Mẹo TOEIC:** Cụm `the widest selection (of ...)` (sự lựa chọn đa dạng nhất) là collocation kinh điển trong TOEIC.",
+          "transcript_md": "",
+          "answer_key_source": "READING/2024/PART5/T3/DETAILED_EXPLANATION.docx"
+        },
+        {
+          "local_num": 103,
+          "qid": "ETS24_T03_Q103",
+          "part": "Part 5",
+          "stem": "Sharswood Landscaping has received dozens of five-star _____ for its work.",
+          "options": {
+            "A": "reviews",
+            "B": "reviewer",
+            "C": "reviewed",
+            "D": "reviewing"
+          },
+          "context_md": "",
+          "correct": "A",
+          "answer_text": "reviews",
+          "dang_cau": "Từ loại (Danh từ)",
+          "explanation_md": "- **Dịch nghĩa:** Sharswood Landscaping đã nhận được hàng chục đánh giá năm sao cho công việc của mình.\n- **Giải thích:** Sau cụm lượng từ `dozens of` (hàng chục) và tính từ ghép `five-star`, chỗ trống cần một danh từ đếm được số nhiều chỉ vật được nhận. `reviews` (những bài đánh giá) là danh từ số nhiều phù hợp.\n- **Loại trừ:** B (`reviewer` - người đánh giá, số ít và sai nghĩa), C (`reviewed` - V-ed/P2), D (`reviewing` - V-ing).\n- **Mẹo TOEIC:** Sau `dozens of` / `hundreds of` / `many` / `several` luôn là danh từ đếm được số nhiều.",
+          "transcript_md": "",
+          "answer_key_source": "READING/2024/PART5/T3/DETAILED_EXPLANATION.docx"
+        },
+        {
+          "local_num": 104,
+          "qid": "ETS24_T03_Q104",
+          "part": "Part 5",
+          "stem": "Dr. Cho will visit the Teledarr Lab during the annual open house, since _____ may not have another chance to see it.",
+          "options": {
+            "A": "hers",
+            "B": "she",
+            "C": "her",
+            "D": "herself"
+          },
+          "context_md": "",
+          "correct": "B",
+          "answer_text": "she",
+          "dang_cau": "Đại từ nhân xưng",
+          "explanation_md": "- **Dịch nghĩa:** Tiến sĩ Cho sẽ đến thăm Phòng thí nghiệm Teledarr trong ngày hội mở cửa hàng năm, vì bà có thể không có cơ hội khác để xem nơi này.\n- **Giải thích:** Sau liên từ `since` là một mệnh đề mới, trước cụm động từ `may not have`, nên cần đại từ nhân xưng làm chủ ngữ thay thế cho `Dr. Cho`. `she` phù hợp về ngữ pháp.\n- **Loại trừ:** A (`hers` - đại từ sở hữu), C (`her` - tân ngữ hoặc tính từ sở hữu), D (`herself` - đại từ phản thân) đều không đứng một mình làm chủ ngữ cho động từ `may not have`.\n- **Mẹo TOEIC:** Xác định nhanh vị trí trống trước động từ chia thì (`may not have`) -> chọn đại từ chủ ngữ (`I, you, we, they, he, she, it`).",
+          "transcript_md": "",
+          "answer_key_source": "READING/2024/PART5/T3/DETAILED_EXPLANATION.docx"
+        },
+        {
+          "local_num": 105,
+          "qid": "ETS24_T03_Q105",
+          "part": "Part 5",
+          "stem": "Dorn Department Store decided to _____ its already large selection of housewares.",
+          "options": {
+            "A": "create",
+            "B": "enforce",
+            "C": "apply",
+            "D": "expand"
+          },
+          "context_md": "",
+          "correct": "D",
+          "answer_text": "expand",
+          "dang_cau": "Từ vựng (Động từ)",
+          "explanation_md": "- **Dịch nghĩa:** Cửa hàng Bách hóa Dorn đã quyết định mở rộng danh mục đồ gia dụng vốn đã rất lớn của mình.\n- **Giải thích:** Sau `decided to` cần động từ nguyên mẫu. Cụm `its already large selection of housewares` (danh mục vốn đã lớn) gợi ý hành động mở rộng thêm nữa -> `expand` (mở rộng).\n- **Loại trừ:** A (tạo ra - mâu thuẫn với `already large`, tức là đã có sẵn), B (thực thi/áp đặt), C (áp dụng/nộp đơn) không hợp nghĩa với `selection`.\n- **Mẹo TOEIC:** Các cụm `expand selection / business / operations / product line` xuất hiện rất thường xuyên trong Part 5.",
+          "transcript_md": "",
+          "answer_key_source": "READING/2024/PART5/T3/DETAILED_EXPLANATION.docx"
+        },
+        {
+          "local_num": 106,
+          "qid": "ETS24_T03_Q106",
+          "part": "Part 5",
+          "stem": "We _____ that you bring a portfolio of work samples to the interview.",
+          "options": {
+            "A": "was asking",
+            "B": "having asked",
+            "C": "ask",
+            "D": "asks"
+          },
+          "context_md": "",
+          "correct": "C",
+          "answer_text": "ask",
+          "dang_cau": "Hòa hợp chủ vị & Chia động từ",
+          "explanation_md": "- **Dịch nghĩa:** Chúng tôi yêu cầu bạn mang theo một bộ hồ sơ mẫu công việc đến buổi phỏng vấn.\n- **Giải thích:** Chủ ngữ là ngôi thứ nhất số nhiều `We`, cần một động từ chia thì chính cho câu. `ask` (thì hiện tại đơn) hòa hợp với chủ ngữ số nhiều `We` và phù hợp với cấu trúc giả định `ask that S + V(nguyên mẫu)`.\n- **Loại trừ:** A (`was asking` - động từ số ít, sai hòa hợp với `We`), B (`having asked` - phân từ, không phải động từ chia thì chính), D (`asks` - chia cho ngôi thứ ba số ít).\n- **Mẹo TOEIC:** Luôn kiểm tra hòa hợp chủ ngữ–động từ và loại ngay đáp án chỉ có `V-ing` hoặc `Having V-ed` nếu câu chưa có động từ chính.",
+          "transcript_md": "",
+          "answer_key_source": "READING/2024/PART5/T3/DETAILED_EXPLANATION.docx"
+        },
+        {
+          "local_num": 107,
+          "qid": "ETS24_T03_Q107",
+          "part": "Part 5",
+          "stem": "Members of the Bold Stone Farm Store receive _____ discounts on all purchases.",
+          "options": {
+            "A": "depth",
+            "B": "deepen",
+            "C": "deep",
+            "D": "deeply"
+          },
+          "context_md": "",
+          "correct": "C",
+          "answer_text": "deep",
+          "dang_cau": "Từ loại (Tính từ)",
+          "explanation_md": "- **Dịch nghĩa:** Thành viên của Cửa hàng Nông trại Bold Stone được nhận mức giảm giá sâu cho tất cả các giao dịch mua hàng.\n- **Giải thích:** Chỗ trống đứng sau ngoại động từ `receive` và ngay trước danh từ `discounts`, nên cần một tính từ để bổ nghĩa cho `discounts`. `deep` (sâu, lớn) là tính từ phù hợp (`deep discounts`).\n- **Loại trừ:** A (`depth` - danh từ), B (`deepen` - động từ), D (`deeply` - trạng từ, không bổ nghĩa trực tiếp cho danh từ `discounts`).\n- **Mẹo TOEIC:** `deep discounts` (giảm giá sâu/mạnh) là cụm cố định quen thuộc trong ngữ cảnh bán lẻ và khuyến mãi.",
+          "transcript_md": "",
+          "answer_key_source": "READING/2024/PART5/T3/DETAILED_EXPLANATION.docx"
+        },
+        {
+          "local_num": 108,
+          "qid": "ETS24_T03_Q108",
+          "part": "Part 5",
+          "stem": "If your plans change, please contact us at least 24 hours before the time of your _____.",
+          "options": {
+            "A": "reserved",
+            "B": "reservation",
+            "C": "reservable",
+            "D": "reserve"
+          },
+          "context_md": "",
+          "correct": "B",
+          "answer_text": "reservation",
+          "dang_cau": "Từ loại (Danh từ)",
+          "explanation_md": "- **Dịch nghĩa:** Nếu kế hoạch của bạn thay đổi, vui lòng liên hệ với chúng tôi ít nhất 24 giờ trước thời gian đặt chỗ của bạn.\n- **Giải thích:** Chỗ trống đứng sau tính từ sở hữu `your` và là cuối cụm danh từ, nên bắt buộc điền một danh từ. `reservation` (sự đặt chỗ/đặt lịch) là danh từ đúng ngữ pháp và ngữ nghĩa.\n- **Loại trừ:** A (`reserved` - tính từ/V-ed), C (`reservable` - tính từ), D (`reserve` - động từ; khi làm danh từ thường mang nghĩa \"quỹ dự trữ/khu bảo tồn\", không phải đặt chỗ).\n- **Mẹo TOEIC:** Sau tính từ sở hữu (`my, your, his, her, its, our, their`) luôn kết thúc bằng một danh từ.",
+          "transcript_md": "",
+          "answer_key_source": "READING/2024/PART5/T3/DETAILED_EXPLANATION.docx"
+        },
+        {
+          "local_num": 109,
+          "qid": "ETS24_T03_Q109",
+          "part": "Part 5",
+          "stem": "Hold the tomato seedling gently by the stem in order to avoid harming _____ roots.",
+          "options": {
+            "A": "its",
+            "B": "at",
+            "C": "that",
+            "D": "in"
+          },
+          "context_md": "",
+          "correct": "A",
+          "answer_text": "its",
+          "dang_cau": "Tính từ sở hữu",
+          "explanation_md": "- **Dịch nghĩa:** Hãy giữ nhẹ cây giống cà chua ở phần thân để tránh làm hỏng rễ của nó.\n- **Giải thích:** Chỗ trống đứng trước danh từ `roots` (rễ) để chỉ mối quan hệ sở hữu quy chiếu về danh từ số ít `the tomato seedling` (cây giống cà chua). Do đó cần tính từ sở hữu `its` (của nó).\n- **Loại trừ:** B (`at` - giới từ), C (`that` - đại từ/tính từ chỉ định số ít, không hợp đi trước danh từ số nhiều `roots`), D (`in` - giới từ).\n- **Mẹo TOEIC:** Phân biệt `its` (tính từ sở hữu = của nó) và `it's` (= it is / it has), đồng thời đối chiếu danh từ số ít hay số nhiều phía trước để chọn `its` hay `their`.",
+          "transcript_md": "",
+          "answer_key_source": "READING/2024/PART5/T3/DETAILED_EXPLANATION.docx"
+        },
+        {
+          "local_num": 110,
+          "qid": "ETS24_T03_Q110",
+          "part": "Part 5",
+          "stem": "At the registration table, be sure to collect your name tag _____ entering the conference.",
+          "options": {
+            "A": "very",
+            "B": "often",
+            "C": "always",
+            "D": "before"
+          },
+          "context_md": "",
+          "correct": "D",
+          "answer_text": "before",
+          "dang_cau": "Giới từ / Liên từ",
+          "explanation_md": "- **Dịch nghĩa:** Tại bàn đăng ký, hãy nhớ lấy thẻ tên của bạn trước khi vào hội nghị.\n- **Giải thích:** Chỗ trống đứng trước cụm danh động từ `entering the conference`, cần một giới từ chỉ thời gian phù hợp trình tự hành động: lấy thẻ tên rồi mới vào hội nghị -> `before` (trước khi).\n- **Loại trừ:** A (`very` - trạng từ chỉ mức độ), B (`often` - trạng từ tần suất), C (`always` - trạng từ tần suất) đều không nối được với cụm `V-ing` phía sau.\n- **Mẹo TOEIC:** Trước `V-ing` mà không có dấu phẩy ngăn cách trạng từ thường dùng giới từ chỉ thời gian như `before`, `after`, `upon`, `by`, `without`.",
+          "transcript_md": "",
+          "answer_key_source": "READING/2024/PART5/T3/DETAILED_EXPLANATION.docx"
+        },
+        {
+          "local_num": 111,
+          "qid": "ETS24_T03_Q111",
+          "part": "Part 5",
+          "stem": "Mailama vehicles include an extended _____ to cover engine repairs.",
+          "options": {
+            "A": "record",
+            "B": "operation",
+            "C": "budget",
+            "D": "warranty"
+          },
+          "context_md": "",
+          "correct": "D",
+          "answer_text": "warranty",
+          "dang_cau": "Từ vựng (Danh từ)",
+          "explanation_md": "- **Dịch nghĩa:** Các dòng xe Mailama bao gồm gói bảo hành mở rộng để chi trả cho việc sửa chữa động cơ.\n- **Giải thích:** Chỗ trống đứng sau mạo từ `an` và tính từ `extended`, cần một danh từ phù hợp với mục đích `to cover engine repairs` (chi trả chi phí sửa chữa động cơ). `warranty` (bảo hành) hoàn toàn chính xác.\n- **Loại trừ:** A (hồ sơ/kỷ lục), B (hoạt động/vận hành), C (ngân sách) không hợp nghĩa với việc sửa chữa hỏng hóc cho xe bán ra.\n- **Mẹo TOEIC:** Cụm `extended warranty` (bảo hành mở rộng) đi cùng `cover repairs` là bộ từ vựng rất hay gặp trong bài thi TOEIC.",
+          "transcript_md": "",
+          "answer_key_source": "READING/2024/PART5/T3/DETAILED_EXPLANATION.docx"
+        },
+        {
+          "local_num": 112,
+          "qid": "ETS24_T03_Q112",
+          "part": "Part 5",
+          "stem": "The hotel's new Web site features an _____ collection of high-quality images.",
+          "options": {
+            "A": "absolute",
+            "B": "efficient",
+            "C": "impressive",
+            "D": "undefeated"
+          },
+          "context_md": "",
+          "correct": "C",
+          "answer_text": "impressive",
+          "dang_cau": "Từ vựng (Tính từ)",
+          "explanation_md": "- **Dịch nghĩa:** Trang web mới của khách sạn nổi bật với bộ sưu tập hình ảnh chất lượng cao đầy ấn tượng.\n- **Giải thích:** Chỗ trống đứng sau mạo từ `an` (bắt buộc bắt đầu bằng âm nguyên âm) và trước danh từ `collection`, cần một tính từ khen ngợi bộ sưu tập ảnh chất lượng cao. `impressive` (ấn tượng) hợp cả nghĩa và phát âm sau `an`.\n- **Loại trừ:** A (`absolute` - tuyệt đối), B (`efficient` - hiệu quả, dùng cho quy trình/hệ thống/nhân viên), D (`undefeated` - bất bại, dùng cho thể thao/thi đấu) đều không hợp với `collection of images`.\n- **Mẹo TOEIC:** Thấy mạo từ `an` là gợi ý đầu tiên cho âm nguyên âm, nhưng vẫn phải chọn tính từ hợp collocation với danh từ đứng sau (`impressive collection`).",
+          "transcript_md": "",
+          "answer_key_source": "READING/2024/PART5/T3/DETAILED_EXPLANATION.docx"
+        },
+        {
+          "local_num": 113,
+          "qid": "ETS24_T03_Q113",
+          "part": "Part 5",
+          "stem": "On behalf of everyone at Uniontown Bank, we _____ thank you for your continued patronage.",
+          "options": {
+            "A": "deservedly",
+            "B": "commonly",
+            "C": "sincerely",
+            "D": "perfectly"
+          },
+          "context_md": "",
+          "correct": "C",
+          "answer_text": "sincerely",
+          "dang_cau": "Từ vựng (Trạng từ)",
+          "explanation_md": "- **Dịch nghĩa:** Thay mặt cho toàn thể nhân viên tại Ngân hàng Uniontown, chúng tôi chân thành cảm ơn sự ủng hộ liên tục của quý khách.\n- **Giải thích:** Chỗ trống đứng trước động từ `thank` trong lời cảm ơn trang trọng gửi khách hàng (`continued patronage`), nên trạng từ `sincerely` (một cách chân thành) là lựa chọn tự nhiên và chuẩn mực nhất.\n- **Loại trừ:** A (một cách xứng đáng), B (thông thường/phổ biến), D (một cách hoàn hảo) không đi tự nhiên với `thank you`.\n- **Mẹo TOEIC:** Ghi nhớ cặp từ trang trọng trong thư thương mại: `sincerely thank` và `continued patronage` (sự ủng hộ lâu dài).",
+          "transcript_md": "",
+          "answer_key_source": "READING/2024/PART5/T3/DETAILED_EXPLANATION.docx"
+        },
+        {
+          "local_num": 114,
+          "qid": "ETS24_T03_Q114",
+          "part": "Part 5",
+          "stem": "Fragile equipment must be stored in a secure location so that nothing is _____ damaged.",
+          "options": {
+            "A": "accident",
+            "B": "accidents",
+            "C": "accidental",
+            "D": "accidentally"
+          },
+          "context_md": "",
+          "correct": "D",
+          "answer_text": "accidentally",
+          "dang_cau": "Từ loại (Trạng từ)",
+          "explanation_md": "- **Dịch nghĩa:** Thiết bị dễ vỡ phải được cất giữ ở một nơi an toàn để không có thứ gì bị hư hỏng ngoài ý muốn.\n- **Giải thích:** Chỗ trống nằm giữa trợ động từ `is` và phân từ hai `damaged` trong cấu trúc bị động (`is _____ damaged`), do đó cần một trạng từ để bổ nghĩa cho động từ `damaged`. `accidentally` (một cách tình cờ/ngoài ý muốn) là đáp án đúng.\n- **Loại trừ:** A (`accident` - danh từ số ít), B (`accidents` - danh từ số nhiều), C (`accidental` - tính từ).\n- **Mẹo TOEIC:** Giữa `be` và `V-ed/P2` (hoặc giữa `be` và `V-ing` / `have` và `V-ed`) là vị trí kinh điển của trạng từ (`-ly`).",
+          "transcript_md": "",
+          "answer_key_source": "READING/2024/PART5/T3/DETAILED_EXPLANATION.docx"
+        },
+        {
+          "local_num": 115,
+          "qid": "ETS24_T03_Q115",
+          "part": "Part 5",
+          "stem": "Ms. Sampson will not arrive at the convention _____ after our team's presentation.",
+          "options": {
+            "A": "until",
+            "B": "lately",
+            "C": "from",
+            "D": "when"
+          },
+          "context_md": "",
+          "correct": "A",
+          "answer_text": "until",
+          "dang_cau": "Giới từ",
+          "explanation_md": "- **Dịch nghĩa:** Bà Sampson sẽ không đến hội nghị cho đến tận sau bài thuyết trình của nhóm chúng tôi.\n- **Giải thích:** Câu có cấu trúc phủ định `will not arrive ... _____ after ...`, cần một giới từ chỉ mốc thời gian mà hành động mới bắt đầu xảy ra. `until` (cho đến khi) kết hợp với `not` tạo thành cấu trúc `not ... until` rất chuẩn xác.\n- **Loại trừ:** B (`lately` - trạng từ nghĩa là gần đây, thường dùng với thì hiện tại hoàn thành), C (`from` - không dùng `arrive from after`), D (`when` - liên từ cần theo sau bởi một mệnh đề có `S + V`, không đi trực tiếp trước `after + N`).\n- **Mẹo TOEIC:** Gặp `not + V ... _____ + mốc thời gian / after + N`, nghĩ ngay đến `until`.",
+          "transcript_md": "",
+          "answer_key_source": "READING/2024/PART5/T3/DETAILED_EXPLANATION.docx"
+        },
+        {
+          "local_num": 116,
+          "qid": "ETS24_T03_Q116",
+          "part": "Part 5",
+          "stem": "The community picnic will be held _____ the park behind the Seltzer Public Library.",
+          "options": {
+            "A": "in",
+            "B": "all",
+            "C": "for",
+            "D": "here"
+          },
+          "context_md": "",
+          "correct": "A",
+          "answer_text": "in",
+          "dang_cau": "Giới từ",
+          "explanation_md": "- **Dịch nghĩa:** Buổi dã ngoại cộng đồng sẽ được tổ chức tại công viên phía sau Thư viện Công cộng Seltzer.\n- **Giải thích:** Chỗ trống đứng trước cụm danh từ chỉ địa điểm có không gian bao quanh `the park`, cần một giới từ chỉ nơi chốn. `in` (`in the park` - trong công viên) là giới từ chính xác.\n- **Loại trừ:** B (`all` - từ hạn định, không nối được vị trí sau `be held`), C (`for` - giới từ chỉ mục đích/khoảng thời gian, sai nghĩa địa điểm), D (`here` - trạng từ chỉ nơi chốn, không đứng trước danh từ `the park`).\n- **Mẹo TOEIC:** Với các địa điểm không gian mở có ranh giới như `park`, `garden`, `lobby`, `room`, `city`, dùng giới từ `in`.",
+          "transcript_md": "",
+          "answer_key_source": "READING/2024/PART5/T3/DETAILED_EXPLANATION.docx"
+        },
+        {
+          "local_num": 117,
+          "qid": "ETS24_T03_Q117",
+          "part": "Part 5",
+          "stem": "The new hires _____ for an orientation on May 10 at 9:00 A.M.",
+          "options": {
+            "A": "to be gathering",
+            "B": "will gather",
+            "C": "gathering",
+            "D": "to gather"
+          },
+          "context_md": "",
+          "correct": "B",
+          "answer_text": "will gather",
+          "dang_cau": "Chia động từ / Thì (Part 5)",
+          "explanation_md": "- **Dịch nghĩa:** Các nhân viên mới sẽ tập trung để tham gia buổi định hướng vào lúc 9:00 sáng ngày 10 tháng 5.\n- **Giải thích:** Câu mới có chủ ngữ `The new hires` và chưa có động từ chính chia thì, lại có mốc thời gian trong tương lai (`on May 10 at 9:00 A.M.`), nên cần động từ chia thì tương lai đơn `will gather`.\n- **Loại trừ:** (A) `to be gathering`, (C) `gathering` và (D) `to gather` đều là động từ nguyên mẫu hoặc phân từ, không thể làm động từ chính đứng sau chủ ngữ.\n- **Mẹo TOEIC:** Luôn kiểm tra xem câu đã có động từ chính chia thì hay chưa; nếu thiếu động từ chính, loại ngay các đáp án dạng `V-ing` hoặc `to-V` đứng một mình.",
+          "transcript_md": "",
+          "answer_key_source": "READING/2024/PART5/T3/DETAILED_EXPLANATION.docx"
+        },
+        {
+          "local_num": 118,
+          "qid": "ETS24_T03_Q118",
+          "part": "Part 5",
+          "stem": "When Mr. Young approached the desk, the receptionist _____ offered him a seat in the waiting room.",
+          "options": {
+            "A": "politely",
+            "B": "polite",
+            "C": "politeness",
+            "D": "politest"
+          },
+          "context_md": "",
+          "correct": "A",
+          "answer_text": "politely",
+          "dang_cau": "Từ loại (Trạng từ)",
+          "explanation_md": "- **Dịch nghĩa:** Khi ông Young bước đến quầy, nhân viên lễ tân đã lịch sự mời ông ngồi ở phòng chờ.\n- **Giải thích:** Chỗ trống đứng giữa chủ ngữ `the receptionist` và ngoại động từ `offered`, nên cần một trạng từ (`politely`) để bổ nghĩa cho hành động mời.\n- **Loại trừ:** (B) `polite` là tính từ, (C) `politeness` là danh từ, và (D) `politest` là tính từ so sánh nhất — không bổ nghĩa được cho động từ thường `offered`.\n- **Mẹo TOEIC:** Cấu trúc `S + _____ + V + O` thường điền trạng từ đuôi `-ly` để bổ nghĩa cho động từ chính.",
+          "transcript_md": "",
+          "answer_key_source": "READING/2024/PART5/T3/DETAILED_EXPLANATION.docx"
+        },
+        {
+          "local_num": 119,
+          "qid": "ETS24_T03_Q119",
+          "part": "Part 5",
+          "stem": "Members of the Marvale marketing team claimed that _____ was the best design for the new corporate logo.",
+          "options": {
+            "A": "they",
+            "B": "them",
+            "C": "theirs",
+            "D": "their"
+          },
+          "context_md": "",
+          "correct": "C",
+          "answer_text": "theirs",
+          "dang_cau": "Đại từ (Đại từ sở hữu)",
+          "explanation_md": "- **Dịch nghĩa:** Các thành viên của nhóm tiếp thị Marvale tuyên bố rằng thiết kế của họ là thiết kế tốt nhất cho logo công ty mới.\n- **Giải thích:** Sau liên từ `that`, mệnh đề cần một chủ ngữ đứng trước động từ `was`. Đại từ sở hữu `theirs` (= `their design`) đóng vai trò danh từ số ít làm chủ ngữ.\n- **Loại trừ:** (A) `they` là đại từ nhân xưng chủ ngữ số nhiều (không hòa hợp với `was` và sai nghĩa vì \"họ\" không thể là \"thiết kế\"); (B) `them` là tân ngữ; (D) `their` là tính từ sở hữu, bắt buộc phải có danh từ theo sau.\n- **Mẹo TOEIC:** Khi thấy chỗ trống làm chủ ngữ hoặc tân ngữ mà không có danh từ theo sau và mang nghĩa \"cái của...\", chọn đại từ sở hữu (`mine, yours, his, hers, ours, theirs`).",
+          "transcript_md": "",
+          "answer_key_source": "READING/2024/PART5/T3/DETAILED_EXPLANATION.docx"
+        },
+        {
+          "local_num": 120,
+          "qid": "ETS24_T03_Q120",
+          "part": "Part 5",
+          "stem": "The new Kitsuna video camera is currently on sale for $375, not _____ tax.",
+          "options": {
+            "A": "excepting",
+            "B": "alongside",
+            "C": "within",
+            "D": "including"
+          },
+          "context_md": "",
+          "correct": "D",
+          "answer_text": "including",
+          "dang_cau": "Giới từ (Part 5)",
+          "explanation_md": "- **Dịch nghĩa:** Máy quay video Kitsuna mới hiện đang được bán với giá 375 đô la, chưa bao gồm thuế.\n- **Giải thích:** Cụm `not including + N` mang nghĩa \"không/chưa bao gồm...\", phù hợp với ngữ cảnh báo giá sản phẩm trước thuế.\n- **Loại trừ:** (A) `excepting` (ngoại trừ — không đi sau `not` trong cấu trúc báo giá), (B) `alongside` (cùng với/bên cạnh), và (C) `within` (trong phạm vi) đều không phù hợp về nghĩa.\n- **Mẹo TOEIC:** Ghi nhớ cặp cụm từ quen thuộc trong Part 5 & Part 7 về giá cả: `including tax` (đã gồm thuế) và `not including tax` (chưa gồm thuế).",
+          "transcript_md": "",
+          "answer_key_source": "READING/2024/PART5/T3/DETAILED_EXPLANATION.docx"
+        },
+        {
+          "local_num": 121,
+          "qid": "ETS24_T03_Q121",
+          "part": "Part 5",
+          "stem": "All associates are _____ to follow the standard operating procedures outlined in the handbook.",
+          "options": {
+            "A": "concerned",
+            "B": "tended",
+            "C": "maintained",
+            "D": "expected"
+          },
+          "context_md": "",
+          "correct": "D",
+          "answer_text": "expected",
+          "dang_cau": "Từ vựng (Động từ / Cụm cố định)",
+          "explanation_md": "- **Dịch nghĩa:** Tất cả nhân viên được kỳ vọng sẽ tuân theo các quy trình vận hành tiêu chuẩn được nêu trong sổ tay.\n- **Giải thích:** Cấu trúc bị động `be expected to V` mang nghĩa \"được kỳ vọng / được yêu cầu làm gì\", hoàn toàn khớp với ngữ cảnh quy định nội bộ.\n- **Loại trừ:** (A) `concerned` (lo ngại/liên quan — thường đi với `with/about`), (B) `tended` (có xu hướng — không dùng dạng bị động `be tended to V`), và (C) `maintained` (duy trì — không đi theo cấu trúc `be maintained to V`).\n- **Mẹo TOEIC:** Thuộc lòng cụm `be expected to V` / `be required to V` (được yêu cầu/kỳ vọng làm gì) — xuất hiện rất thường xuyên trong các câu nội quy công ty.",
+          "transcript_md": "",
+          "answer_key_source": "READING/2024/PART5/T3/DETAILED_EXPLANATION.docx"
+        },
+        {
+          "local_num": 122,
+          "qid": "ETS24_T03_Q122",
+          "part": "Part 5",
+          "stem": "This month Framley Publishing House is embarking on its _____ expansion so far.",
+          "options": {
+            "A": "ambitiously",
+            "B": "most ambitiously",
+            "C": "ambition",
+            "D": "most ambitious"
+          },
+          "context_md": "",
+          "correct": "D",
+          "answer_text": "most ambitious",
+          "dang_cau": "Từ loại & So sánh nhất (Tính từ)",
+          "explanation_md": "- **Dịch nghĩa:** Tháng này, Nhà xuất bản Framley đang bắt tay vào đợt mở rộng tham vọng nhất từ trước đến nay của mình.\n- **Giải thích:** Chỗ trống đứng giữa tính từ sở hữu `its` và danh từ `expansion`, đồng thời cuối câu có dấu hiệu so sánh nhất `so far` (từ trước đến nay), nên cần dạng tính từ so sánh nhất `most ambitious`.\n- **Loại trừ:** (A) `ambitiously` và (B) `most ambitiously` là trạng từ, không đứng trực tiếp bổ nghĩa cho danh từ `expansion`; (C) `ambition` là danh từ, không phù hợp tạo cụm với `so far`.\n- **Mẹo TOEIC:** Khi thấy `so far`, `ever`, hoặc `to date` đứng cuối cụm danh từ có từ hạn định (`the / its / one's`), ưu tiên chọn tính từ so sánh nhất (`most + adj` hoặc `adj-est`).",
+          "transcript_md": "",
+          "answer_key_source": "READING/2024/PART5/T3/DETAILED_EXPLANATION.docx"
+        },
+        {
+          "local_num": 123,
+          "qid": "ETS24_T03_Q123",
+          "part": "Part 5",
+          "stem": "After months of collaboration, Matricks Technology's software developers _____ released a top-quality product.",
+          "options": {
+            "A": "profoundly",
+            "B": "overly",
+            "C": "finally",
+            "D": "intensely"
+          },
+          "context_md": "",
+          "correct": "C",
+          "answer_text": "finally",
+          "dang_cau": "Từ vựng (Trạng từ)",
+          "explanation_md": "- **Dịch nghĩa:** Sau nhiều tháng hợp tác, các nhà phát triển phần mềm của Matricks Technology cuối cùng đã phát hành một sản phẩm chất lượng hàng đầu.\n- **Giải thích:** Trạng từ `finally` (cuối cùng) liên kết hợp lý với cụm thời gian mở đầu `After months of collaboration` (sau nhiều tháng hợp tác).\n- **Loại trừ:** (A) `profoundly` (một cách sâu sắc), (B) `overly` (quá mức), và (D) `intensely` (mãnh liệt/căng thẳng) đều không tự nhiên khi bổ nghĩa cho `released a product`.\n- **Mẹo TOEIC:** Khi câu mở đầu bằng `After + khoảng thời gian dài` (After months/years of...), đáp án trạng từ chỉ kết quả thường là `finally` hoặc `eventually`.",
+          "transcript_md": "",
+          "answer_key_source": "READING/2024/PART5/T3/DETAILED_EXPLANATION.docx"
+        },
+        {
+          "local_num": 124,
+          "qid": "ETS24_T03_Q124",
+          "part": "Part 5",
+          "stem": "Tickets are valid for one-time access and do not allow for _____ into the venue.",
+          "options": {
+            "A": "duplication",
+            "B": "reentry",
+            "C": "permission",
+            "D": "turnover"
+          },
+          "context_md": "",
+          "correct": "B",
+          "answer_text": "reentry",
+          "dang_cau": "Từ vựng (Danh từ)",
+          "explanation_md": "- **Dịch nghĩa:** Vé chỉ có giá trị sử dụng một lần và không cho phép vào lại địa điểm tổ chức.\n- **Giải thích:** Vì vé chỉ có giá trị `for one-time access` (vào cổng một lần), vế sau tương ứng là không cho phép `reentry` (việc vào lại) vào địa điểm (`into the venue`).\n- **Loại trừ:** (A) `duplication` (sự sao chép), (C) `permission` (sự cho phép — không đi với `allow for permission into`), và (D) `turnover` (doanh thu / tỷ lệ nghỉ việc) đều sai nghĩa.\n- **Mẹo TOEIC:** Chú ý tiền tố `re-` (làm lại) trong ngữ cảnh vé/sự kiện: `one-time access` luôn đối ứng hoặc đi kèm với `no reentry` (không cho phép vào lại).",
+          "transcript_md": "",
+          "answer_key_source": "READING/2024/PART5/T3/DETAILED_EXPLANATION.docx"
+        },
+        {
+          "local_num": 125,
+          "qid": "ETS24_T03_Q125",
+          "part": "Part 5",
+          "stem": "We hired Okafor Construction to do the renovation _____ it was not the lowest bidder on the project.",
+          "options": {
+            "A": "if only",
+            "B": "alternatively",
+            "C": "whereas",
+            "D": "even though"
+          },
+          "context_md": "",
+          "correct": "D",
+          "answer_text": "even though",
+          "dang_cau": "Liên từ (Part 5)",
+          "explanation_md": "- **Dịch nghĩa:** Chúng tôi đã thuê Okafor Construction thực hiện việc cải tạo mặc dù họ không phải là nhà thầu bỏ giá thấp nhất cho dự án.\n- **Giải thích:** Chỗ trống nối hai mệnh đề mang nghĩa tương phản (vẫn thuê dù không phải giá thấp nhất), nên cần liên từ nhượng bộ `even though` (mặc dù).\n- **Loại trừ:** (A) `if only` (giá mà — câu điều ước), (B) `alternatively` (hoặc là/thay vào đó — trạng từ nối, không nối trực tiếp hai mệnh đề không có dấu chấm/chấm phẩy), và (C) `whereas` (trong khi — dùng để đối chiếu hai đối tượng khác nhau hơn là nhượng bộ nguyên nhân-kết quả nghịch lý).\n- **Mẹo TOEIC:** Phân biệt nhanh liên từ: hai vế trái ngược logic thực tế (làm A dù điều kiện bất lợi B) luôn chọn `although / even though / though`.",
+          "transcript_md": "",
+          "answer_key_source": "READING/2024/PART5/T3/DETAILED_EXPLANATION.docx"
+        },
+        {
+          "local_num": 126,
+          "qid": "ETS24_T03_Q126",
+          "part": "Part 5",
+          "stem": "The first _____ of the training will introduce staff to certain workplace responsibilities.",
+          "options": {
+            "A": "part",
+            "B": "parted",
+            "C": "parting",
+            "D": "partial"
+          },
+          "context_md": "",
+          "correct": "A",
+          "answer_text": "part",
+          "dang_cau": "Từ loại (Danh từ)",
+          "explanation_md": "- **Dịch nghĩa:** Phần đầu tiên của khóa đào tạo sẽ giới thiệu cho nhân viên về một số trách nhiệm tại nơi làm việc.\n- **Giải thích:** Chỗ trống đứng sau mạo từ và số thứ tự `The first` và trước giới từ `of`, nên cần một danh từ làm trung tâm cụm danh từ: `part` (phần).\n- **Loại trừ:** (B) `parted` là động từ quá khứ/phân từ 2; (C) `parting` là danh động từ/tính từ (mang nghĩa chia tay); (D) `partial` là tính từ (một phần/thiên vị).\n- **Mẹo TOEIC:** Cấu trúc `The + số thứ tự (first/second...) + _____ + of` hầu như luôn cần một danh từ đếm được số ít.",
+          "transcript_md": "",
+          "answer_key_source": "READING/2024/PART5/T3/DETAILED_EXPLANATION.docx"
+        },
+        {
+          "local_num": 127,
+          "qid": "ETS24_T03_Q127",
+          "part": "Part 5",
+          "stem": "According to industry _____, Ghira Company plans to relocate its headquarters to Australia.",
+          "options": {
+            "A": "reported",
+            "B": "reportedly",
+            "C": "reporter",
+            "D": "reports"
+          },
+          "context_md": "",
+          "correct": "D",
+          "answer_text": "reports",
+          "dang_cau": "Từ loại (Danh từ)",
+          "explanation_md": "- **Dịch nghĩa:** Theo các báo cáo trong ngành, Công ty Ghira có kế hoạch chuyển trụ sở chính sang Úc.\n- **Giải thích:** Sau giới từ `According to` và danh từ bổ ngữ `industry`, cần một danh từ làm trung tâm cụm danh từ; `reports` (các báo cáo) là danh từ số nhiều không cần mạo từ đi trước, hợp ngữ pháp và ngữ nghĩa.\n- **Loại trừ:** (A) `reported` là động từ/phân từ; (B) `reportedly` là trạng từ; (C) `reporter` là danh từ đếm được số ít (phóng viên), vừa sai nghĩa vừa thiếu mạo từ `a/the`.\n- **Mẹo TOEIC:** Danh từ đếm được số ít (`reporter`) không bao giờ đứng trơ trọi không có mạo từ/từ hạn định; khi không thấy `a/an/the`, ưu tiên chọn danh từ số nhiều (`reports`) hoặc danh từ không đếm được.",
+          "transcript_md": "",
+          "answer_key_source": "READING/2024/PART5/T3/DETAILED_EXPLANATION.docx"
+        },
+        {
+          "local_num": 128,
+          "qid": "ETS24_T03_Q128",
+          "part": "Part 5",
+          "stem": "Next month, the Kneath House will host an exhibition of _____ furniture and clothing from the eighteenth century.",
+          "options": {
+            "A": "authentic",
+            "B": "authentically",
+            "C": "authenticate",
+            "D": "authenticity"
+          },
+          "context_md": "",
+          "correct": "A",
+          "answer_text": "authentic",
+          "dang_cau": "Từ loại (Tính từ)",
+          "explanation_md": "- **Dịch nghĩa:** Tháng tới, Kneath House sẽ tổ chức một cuộc triển lãm đồ nội thất và quần áo đích thực từ thế kỷ mười tám.\n- **Giải thích:** Chỗ trống đứng sau giới từ `of` và ngay trước cặp danh từ `furniture and clothing`, nên cần một tính từ bổ nghĩa cho danh từ: `authentic` (đích thực, nguyên bản).\n- **Loại trừ:** (B) `authentically` là trạng từ; (C) `authenticate` là động từ; (D) `authenticity` là danh từ (không ghép tự nhiên thành danh từ ghép với `furniture and clothing`).\n- **Mẹo TOEIC:** Cấu trúc `of + _____ + N (không đếm được / số nhiều)` thường điền tính từ để miêu tả tính chất cho danh từ phía sau.",
+          "transcript_md": "",
+          "answer_key_source": "READING/2024/PART5/T3/DETAILED_EXPLANATION.docx"
+        },
+        {
+          "local_num": 129,
+          "qid": "ETS24_T03_Q129",
+          "part": "Part 5",
+          "stem": "PKTM's regional managers serve _____ the direction of the vice president.",
+          "options": {
+            "A": "among",
+            "B": "under",
+            "C": "behind",
+            "D": "opposite"
+          },
+          "context_md": "",
+          "correct": "B",
+          "answer_text": "under",
+          "dang_cau": "Giới từ (Part 5)",
+          "explanation_md": "- **Dịch nghĩa:** Các giám đốc khu vực của PKTM làm việc dưới sự chỉ đạo của phó chủ tịch.\n- **Giải thích:** Cụm giới từ cố định `under the direction of` có nghĩa là \"dưới sự chỉ đạo/điều hành của ai đó\".\n- **Loại trừ:** (A) `among` (giữa nhiều đối tượng), (C) `behind` (phía sau), và (D) `opposite` (đối diện) đều không kết hợp với `the direction of` trong ngữ cảnh quản lý.\n- **Mẹo TOEIC:** Ghi nhớ các cụm giới từ `under` quen thuộc trong TOEIC: `under the direction/supervision/leadership of` (dưới sự chỉ đạo/giám sát/lãnh đạo của).",
+          "transcript_md": "",
+          "answer_key_source": "READING/2024/PART5/T3/DETAILED_EXPLANATION.docx"
+        },
+        {
+          "local_num": 130,
+          "qid": "ETS24_T03_Q130",
+          "part": "Part 5",
+          "stem": "_____ a recent surge in demand, Vanita's Catering is hiring four additional servers.",
+          "options": {
+            "A": "Everywhere",
+            "B": "Possibly",
+            "C": "In total",
+            "D": "Owing to"
+          },
+          "context_md": "",
+          "correct": "D",
+          "answer_text": "Owing to",
+          "dang_cau": "Giới từ (Part 5)",
+          "explanation_md": "- **Dịch nghĩa:** Do nhu cầu tăng đột biến gần đây, Vanita's Catering đang thuê thêm bốn nhân viên phục vụ.\n- **Giải thích:** Phía sau chỗ trống là một cụm danh từ (`a recent surge in demand`) chỉ nguyên nhân dẫn đến việc tuyển thêm nhân viên ở vế sau, nên cần cụm giới từ chỉ nguyên nhân `Owing to` (do/bởi vì).\n- **Loại trừ:** (A) `Everywhere`, (B) `Possibly`, và (C) `In total` đều là trạng từ/cụm trạng ngữ, không nối được với cụm danh từ `a recent surge` theo sau.\n- **Mẹo TOEIC:** Khi đầu câu là `_____ + cụm danh từ, S + V` biểu thị quan hệ nguyên nhân – kết quả, hãy tìm ngay các giới từ: `Due to`, `Owing to`, `Because of`.",
+          "transcript_md": "",
+          "answer_key_source": "READING/2024/PART5/T3/DETAILED_EXPLANATION.docx"
+        }
+      ]
+    },
+    {
+      "title": "Part 6 — Text Completion (Hoàn thành đoạn văn) (Câu 131–146)",
+      "part_hint": "Part 6",
+      "questions": [
+        {
+          "local_num": 131,
+          "qid": "ETS24_T03_Q131",
+          "part": "Part 6",
+          "stem": "Chọn đáp án thích hợp điền vào chỗ trống [131].",
+          "options": {
+            "A": "difference",
+            "B": "strategy",
+            "C": "change",
+            "D": "practice"
+          },
+          "context_md": "### Questions 131-134 refer to the following e-mail.\n\n> To: All Staff\n> From: Yoreli Costa\n> Date: February 15\n> Subject: Florence Shawn\n>\n> Hi Everyone,\n>\n> I have news to share about a — [131] — in the human resources department. After nearly twenty years with Cometti Creative, Florence Shawn has decided to retire from the position of director of human resources.\n>\n> Our current senior manager of human resources, Makoto Ichise, will replace Ms. Shawn when she retires. Ms. Shawn — [132] — Mr. Ichise since he joined the company five years ago.\n>\n> Ms. Shawn's — [133] — day will be February 22. A retirement party will be held for her on that day at 4:00 P.M. in the Terey Lobby. — [134] —.\n>\n> Best,\n>\n> Yoreli Costa\n> Director of Operations, Cometti Creative",
+          "correct": "C",
+          "answer_text": "change",
+          "dang_cau": "Từ vựng (Danh từ - Part 6)",
+          "explanation_md": "- **Dịch nghĩa:** Tôi có tin tức cần chia sẻ về một sự thay đổi trong phòng nhân sự.\n- **Giải thích:** Câu ngay sau nêu việc bà Florence Shawn quyết định nghỉ hưu và ông Makoto Ichise sẽ thay thế, tức là có một \"sự thay đổi\" (`change`) về nhân sự trong phòng ban.\n- **Loại trừ:** (A) `difference` (sự khác biệt), (B) `strategy` (chiến lược), và (D) `practice` (thực tiễn/thói quen) không phản ánh nội dung thay đổi lãnh đạo được nêu ở câu tiếp theo.\n- **Mẹo TOEIC:** Với câu điền từ ở đầu đoạn email Part 6, luôn đọc câu kế tiếp vì câu mở đầu thường khái quát nội dung chi tiết ngay sau nó.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 132,
+          "qid": "ETS24_T03_Q132",
+          "part": "Part 6",
+          "stem": "Chọn đáp án thích hợp điền vào chỗ trống [132].",
+          "options": {
+            "A": "mentors",
+            "B": "is mentoring",
+            "C": "will mentor",
+            "D": "has been mentoring"
+          },
+          "context_md": "### Questions 131-134 refer to the following e-mail.\n\n> To: All Staff\n> From: Yoreli Costa\n> Date: February 15\n> Subject: Florence Shawn\n>\n> Hi Everyone,\n>\n> I have news to share about a — [131] — in the human resources department. After nearly twenty years with Cometti Creative, Florence Shawn has decided to retire from the position of director of human resources.\n>\n> Our current senior manager of human resources, Makoto Ichise, will replace Ms. Shawn when she retires. Ms. Shawn — [132] — Mr. Ichise since he joined the company five years ago.\n>\n> Ms. Shawn's — [133] — day will be February 22. A retirement party will be held for her on that day at 4:00 P.M. in the Terey Lobby. — [134] —.\n>\n> Best,\n>\n> Yoreli Costa\n> Director of Operations, Cometti Creative",
+          "correct": "D",
+          "answer_text": "has been mentoring",
+          "dang_cau": "Thì động từ (Part 6)",
+          "explanation_md": "- **Dịch nghĩa:** Bà Shawn đã hướng dẫn ông Ichise kể từ khi ông gia nhập công ty cách đây năm năm.\n- **Giải thích:** Mệnh đề thời gian `since he joined the company five years ago` (kể từ khi ông gia nhập 5 năm trước) chỉ hành động bắt đầu trong quá khứ và kéo dài liên tục đến hiện tại, nên động từ chính phải chia thì hiện tại hoàn thành tiếp diễn `has been mentoring`.\n- **Loại trừ:** (A) `mentors` (hiện tại đơn), (B) `is mentoring` (hiện tại tiếp diễn), và (C) `will mentor` (tương lai đơn) đều không dùng với mốc `since + quá khứ đơn`.\n- **Mẹo TOEIC:** Thấy công thức `S + _____ + since + S + V-ed` là dấu hiệu kinh điển của thì hiện tại hoàn thành (`have/has V3`) hoặc hiện tại hoàn thành tiếp diễn (`have/has been V-ing`).",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 133,
+          "qid": "ETS24_T03_Q133",
+          "part": "Part 6",
+          "stem": "Chọn đáp án thích hợp điền vào chỗ trống [133].",
+          "options": {
+            "A": "last",
+            "B": "original",
+            "C": "flexible",
+            "D": "alternate"
+          },
+          "context_md": "### Questions 131-134 refer to the following e-mail.\n\n> To: All Staff\n> From: Yoreli Costa\n> Date: February 15\n> Subject: Florence Shawn\n>\n> Hi Everyone,\n>\n> I have news to share about a — [131] — in the human resources department. After nearly twenty years with Cometti Creative, Florence Shawn has decided to retire from the position of director of human resources.\n>\n> Our current senior manager of human resources, Makoto Ichise, will replace Ms. Shawn when she retires. Ms. Shawn — [132] — Mr. Ichise since he joined the company five years ago.\n>\n> Ms. Shawn's — [133] — day will be February 22. A retirement party will be held for her on that day at 4:00 P.M. in the Terey Lobby. — [134] —.\n>\n> Best,\n>\n> Yoreli Costa\n> Director of Operations, Cometti Creative",
+          "correct": "A",
+          "answer_text": "last",
+          "dang_cau": "Từ vựng (Tính từ - Part 6)",
+          "explanation_md": "- **Dịch nghĩa:** Ngày làm việc cuối cùng của bà Shawn sẽ là ngày 22 tháng 2.\n- **Giải thích:** Dựa vào ngữ cảnh bà Shawn sắp nghỉ hưu (`retire`) và tiệc chia tay được tổ chức vào ngày 22/2, cụm từ phù hợp nhất là `last day` (ngày làm việc cuối cùng).\n- **Loại trừ:** (B) `original` (ban đầu/gốc), (C) `flexible` (linh hoạt), và (D) `alternate` (luân phiên/thay thế) không phù hợp với ngữ cảnh nghỉ hưu.\n- **Mẹo TOEIC:** Trong email thông báo nghỉ hưu hoặc thôi việc, các cụm từ cốt lõi luôn xoay quanh `last day` (ngày làm việc cuối), `replacement` (người thay thế), và `farewell/retirement party` (tiệc chia tay/nghỉ hưu).",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 134,
+          "qid": "ETS24_T03_Q134",
+          "part": "Part 6",
+          "stem": "Chọn đáp án thích hợp điền vào chỗ trống [134].",
+          "options": {
+            "A": "Cometti Creative will hire a replacement soon.",
+            "B": "We hope that you can all attend to wish her well.",
+            "C": "Ms. Shawn was the first director of human resources at Cometti Creative.",
+            "D": "The first project will be the creation of a talent development program."
+          },
+          "context_md": "### Questions 131-134 refer to the following e-mail.\n\n> To: All Staff\n> From: Yoreli Costa\n> Date: February 15\n> Subject: Florence Shawn\n>\n> Hi Everyone,\n>\n> I have news to share about a — [131] — in the human resources department. After nearly twenty years with Cometti Creative, Florence Shawn has decided to retire from the position of director of human resources.\n>\n> Our current senior manager of human resources, Makoto Ichise, will replace Ms. Shawn when she retires. Ms. Shawn — [132] — Mr. Ichise since he joined the company five years ago.\n>\n> Ms. Shawn's — [133] — day will be February 22. A retirement party will be held for her on that day at 4:00 P.M. in the Terey Lobby. — [134] —.\n>\n> Best,\n>\n> Yoreli Costa\n> Director of Operations, Cometti Creative",
+          "correct": "B",
+          "answer_text": "We hope that you can all attend to wish her well.",
+          "dang_cau": "Điền câu (Part 6)",
+          "explanation_md": "- **Dịch nghĩa:** Một bữa tiệc nghỉ hưu sẽ được tổ chức cho bà vào ngày hôm đó lúc 4:00 chiều tại Sảnh Terey. Chúng tôi hy vọng tất cả mọi người có thể tham dự để chúc những điều tốt đẹp đến bà.\n- **Giải thích:** Câu liền trước vừa thông báo thời gian, địa điểm tổ chức tiệc nghỉ hưu (`A retirement party will be held...`), nên câu kết đoạn tự nhiên nhất là lời mời mọi người tham dự (`attend`) để chúc mừng bà Shawn.\n- **Loại trừ:** (A) mâu thuẫn với đoạn trước (đã chốt ông Ichise thay thế); (C) lạc sang tiểu sử quá khứ; (D) nói về một dự án phát triển nhân tài không liên quan.\n- **Mẹo TOEIC:** Khi điền câu kết đoạn thông báo sự kiện (tiệc, hội thảo), đáp án thường là lời mời tham dự (`We hope you can attend...`) hoặc hướng dẫn đăng ký/RSVP.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 139,
+          "qid": "ETS24_T03_Q139",
+          "part": "Part 6",
+          "stem": "Chọn đáp án thích hợp điền vào chỗ trống [139].",
+          "options": {
+            "A": "presenting",
+            "B": "presents",
+            "C": "presentation",
+            "D": "presented"
+          },
+          "context_md": "### Questions 139-142 refer to the following introduction.\n\n> Welcome to \"Distributing Your Savings.\" This slide — [139] — is the third of a twelve-segment educational series called \"Preparing for Retirement.\" — [140] —. This series provides only — [141] — advice. It should not replace the guidance of your investment planner. The series has been developed as background material to help you ask key questions when — [142] — with your investment planner. We hope you find this information helpful.\n>\n> Swainson-Gray Investments",
+          "correct": "C",
+          "answer_text": "presentation",
+          "dang_cau": "Từ loại (Danh từ - Part 6)",
+          "explanation_md": "- **Dịch nghĩa:** Bài thuyết trình trang chiếu này là phần thứ ba trong chuỗi 12 phần giáo dục có tên \"Chuẩn bị cho hưu trí\".\n- **Giải thích:** Chỗ trống đứng sau `This slide` và ngay trước động từ chia thì `is`, cần một danh từ làm danh từ chính tạo thành cụm danh từ ghép `slide presentation` (bài thuyết trình bằng trang chiếu).\n- **Loại trừ:** (A) `presenting` (V-ing/tính từ), (B) `presents` (động từ chia ngôi số ít — nếu điền vào sẽ dư động từ `is`), và (D) `presented` (V-ed/phân từ) không tạo thành danh từ chính đứng trước `is`.\n- **Mẹo TOEIC:** Nhận diện nhanh danh từ ghép phổ biến trong văn phòng/đào tạo: `slide presentation`, `training session`, `sales report`.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 140,
+          "qid": "ETS24_T03_Q140",
+          "part": "Part 6",
+          "stem": "Chọn đáp án thích hợp điền vào chỗ trống [140].",
+          "options": {
+            "A": "You are encouraged to visit our office for a free portfolio review.",
+            "B": "The series is designed to help you make informed financial decisions.",
+            "C": "Please fill out the paperwork before your appointment.",
+            "D": "Your responses will help us serve you better in the future."
+          },
+          "context_md": "### Questions 139-142 refer to the following introduction.\n\n> Welcome to \"Distributing Your Savings.\" This slide — [139] — is the third of a twelve-segment educational series called \"Preparing for Retirement.\" — [140] —. This series provides only — [141] — advice. It should not replace the guidance of your investment planner. The series has been developed as background material to help you ask key questions when — [142] — with your investment planner. We hope you find this information helpful.\n>\n> Swainson-Gray Investments",
+          "correct": "B",
+          "answer_text": "The series is designed to help you make informed financial decisions.",
+          "dang_cau": "Điền câu (Part 6)",
+          "explanation_md": "- **Dịch nghĩa:** Chuỗi bài giảng này được thiết kế để giúp bạn đưa ra những quyết định tài chính sáng suốt.\n- **Giải thích:** Câu trước vừa giới thiệu chuỗi giáo dục `\"Preparing for Retirement\"`, và câu sau tiếp tục bằng `\"This series provides...\"`, nên câu (B) dùng `\"The series...\"` để giải thích mục đích của chuỗi bài giảng là cầu nối mạch lạc nhất.\n- **Loại trừ:** (A) mời đến văn phòng xem danh mục đầu tư, (C) nhắc điền giấy tờ trước cuộc hẹn, và (D) cảm ơn phản hồi đều lệch mạch giới thiệu nội dung chuỗi tài liệu.\n- **Mẹo TOEIC:** Chú ý phép lặp từ nối giữa các câu liền kề trong Part 6: câu trước có `series`, câu sau dùng `This series` -> câu ở giữa thường cũng xoay quanh `The series`.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 141,
+          "qid": "ETS24_T03_Q141",
+          "part": "Part 6",
+          "stem": "Chọn đáp án thích hợp điền vào chỗ trống [141].",
+          "options": {
+            "A": "regional",
+            "B": "expensive",
+            "C": "supplemental",
+            "D": "playful"
+          },
+          "context_md": "### Questions 139-142 refer to the following introduction.\n\n> Welcome to \"Distributing Your Savings.\" This slide — [139] — is the third of a twelve-segment educational series called \"Preparing for Retirement.\" — [140] —. This series provides only — [141] — advice. It should not replace the guidance of your investment planner. The series has been developed as background material to help you ask key questions when — [142] — with your investment planner. We hope you find this information helpful.\n>\n> Swainson-Gray Investments",
+          "correct": "C",
+          "answer_text": "supplemental",
+          "dang_cau": "Từ vựng (Tính từ - Part 6)",
+          "explanation_md": "- **Dịch nghĩa:** Chuỗi bài giảng này chỉ cung cấp lời khuyên mang tính bổ sung. Nó không nên thay thế sự hướng dẫn của chuyên gia hoạch định đầu tư của bạn.\n- **Giải thích:** Câu sau nhấn mạnh rằng chuỗi bài giảng \"không nên thay thế sự hướng dẫn của chuyên gia\", do đó lời khuyên mà nó cung cấp chỉ mang tính \"bổ sung\" (`supplemental`).\n- **Loại trừ:** (A) `regional` (theo khu vực), (B) `expensive` (đắt đỏ), và (D) `playful` (vui đùa) đều không hợp ngữ cảnh tư vấn tài chính.\n- **Mẹo TOEIC:** Khi câu sau có từ khóa `not replace` (không thay thế), đáp án mô tả cho tài liệu/lời khuyên ở câu trước thường mang nghĩa hỗ trợ, bổ sung (`supplemental`, `additional`, `background`).",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 142,
+          "qid": "ETS24_T03_Q142",
+          "part": "Part 6",
+          "stem": "Chọn đáp án thích hợp điền vào chỗ trống [142].",
+          "options": {
+            "A": "consulting",
+            "B": "prescribing",
+            "C": "listing",
+            "D": "following"
+          },
+          "context_md": "### Questions 139-142 refer to the following introduction.\n\n> Welcome to \"Distributing Your Savings.\" This slide — [139] — is the third of a twelve-segment educational series called \"Preparing for Retirement.\" — [140] —. This series provides only — [141] — advice. It should not replace the guidance of your investment planner. The series has been developed as background material to help you ask key questions when — [142] — with your investment planner. We hope you find this information helpful.\n>\n> Swainson-Gray Investments",
+          "correct": "A",
+          "answer_text": "consulting",
+          "dang_cau": "Từ vựng (Động từ - Part 6)",
+          "explanation_md": "- **Dịch nghĩa:** Chuỗi bài giảng được phát triển như tài liệu nền tảng nhằm giúp bạn đặt những câu hỏi then chốt khi tham vấn với chuyên gia hoạch định đầu tư của mình.\n- **Giải thích:** Động từ `consult with someone` mang nghĩa \"trao đổi / tham vấn với ai đó\" (ở đây rút gọn mệnh đề sau `when` thành `when consulting with...`), phù hợp với việc đặt câu hỏi cho chuyên gia.\n- **Loại trừ:** (B) `prescribing` (kê đơn/quy định), (C) `listing` (liệt kê), và (D) `following` (đi theo/tuân theo) không đi với giới từ `with` theo nghĩa trao đổi chuyên môn.\n- **Mẹo TOEIC:** Ghi nhớ cụm `consult with + chuyên gia / cố vấn` (tham vấn với ai) và cấu trúc rút gọn `when + V-ing` trong Part 5 & Part 6.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 143,
+          "qid": "ETS24_T03_Q143",
+          "part": "Part 6",
+          "stem": "Chọn đáp án thích hợp điền vào chỗ trống [143].",
+          "options": {
+            "A": "I thought it went on longer than was necessary.",
+            "B": "I wish we had been informed about it sooner.",
+            "C": "I would like to make a suggestion on this topic.",
+            "D": "I would be honored to lead a follow-up session."
+          },
+          "context_md": "### Questions 143-146 refer to the following e-mail.\n\n> To: Dana Paulwell\n> From: Silas Laveau\n> Date: August 22\n> Subject: My input\n> Attachment: Article\n>\n> Dear Dr. Paulwell,\n>\n> This message is in response to yesterday's staff meeting, particularly the discussion on how certain aspects of the clinic may affect our work and mission. — [143] —.\n>\n> Currently, the vending machines in the hall outside our waiting room are stocked with sugary and salty products such as soft drinks and chips. As a health care provider, we — [144] — beverages and snacks that show our commitment to wellness. — [145] —, our mission is focused on good health.\n>\n> I have attached an article about actions that medical centers like ours are taking to improve their hospitality stations. I hope you find it — [146] —. It details some easy and cost-effective changes we could consider.\n>\n> Kind regards,\n> Silas Laveau",
+          "correct": "C",
+          "answer_text": "I would like to make a suggestion on this topic.",
+          "dang_cau": "Điền câu (Part 6)",
+          "explanation_md": "- **Dịch nghĩa:** Thư này nhằm phản hồi cuộc họp nhân viên hôm qua, đặc biệt là phần thảo luận về việc một số khía cạnh của phòng khám có thể ảnh hưởng thế nào đến công việc và sứ mệnh của chúng ta. Tôi muốn đưa ra một đề xuất về chủ đề này.\n- **Giải thích:** Câu trước nhắc tới cuộc thảo luận trong cuộc họp hôm qua; đoạn ngay sau tác giả nêu thực trạng máy bán hàng tự động chứa đồ ăn nhiều đường/muối và đề xuất thay bằng đồ uống, đồ ăn nhẹ lành mạnh. Vì vậy câu (C) đóng vai trò cầu nối mở ra đề xuất ở đoạn tiếp theo.\n- **Loại trừ:** (A) phàn nàn cuộc họp kéo dài, (B) tiếc vì không được báo sớm hơn, (D) xin chủ trì buổi tiếp nối — đều không dẫn vào nội dung góp ý về máy bán hàng ở đoạn sau.\n- **Mẹo TOEIC:** Với câu điền cả câu ở cuối đoạn 1 Part 6, hãy đọc câu mở đầu đoạn 2 để tìm mạch chuyển ý trực tiếp (ví dụ từ *discussion* → *make a suggestion*).",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 144,
+          "qid": "ETS24_T03_Q144",
+          "part": "Part 6",
+          "stem": "Chọn đáp án thích hợp điền vào chỗ trống [144].",
+          "options": {
+            "A": "will offer",
+            "B": "have offered",
+            "C": "were offering",
+            "D": "should be offering"
+          },
+          "context_md": "### Questions 143-146 refer to the following e-mail.\n\n> To: Dana Paulwell\n> From: Silas Laveau\n> Date: August 22\n> Subject: My input\n> Attachment: Article\n>\n> Dear Dr. Paulwell,\n>\n> This message is in response to yesterday's staff meeting, particularly the discussion on how certain aspects of the clinic may affect our work and mission. — [143] —.\n>\n> Currently, the vending machines in the hall outside our waiting room are stocked with sugary and salty products such as soft drinks and chips. As a health care provider, we — [144] — beverages and snacks that show our commitment to wellness. — [145] —, our mission is focused on good health.\n>\n> I have attached an article about actions that medical centers like ours are taking to improve their hospitality stations. I hope you find it — [146] —. It details some easy and cost-effective changes we could consider.\n>\n> Kind regards,\n> Silas Laveau",
+          "correct": "D",
+          "answer_text": "should be offering",
+          "dang_cau": "Động từ khuyết thiếu & Thì (Part 6)",
+          "explanation_md": "- **Dịch nghĩa:** Là một đơn vị cung cấp dịch vụ chăm sóc sức khỏe, chúng ta nên cung cấp những loại đồ uống và đồ ăn nhẹ thể hiện cam kết của mình đối với sức khỏe.\n- **Giải thích:** Đoạn văn đối chiếu giữa thực trạng hiện tại (đồ ngọt/mặn) và điều phòng khám *nên* làm để phù hợp với vai trò đơn vị y tế (`As a health care provider`). Cấu trúc `should be + V-ing` diễn tả hành động nên đang được thực hiện phù hợp về mặt ngữ nghĩa.\n- **Loại trừ:** (A) `will offer` (sẽ cung cấp - mang tính khẳng định tương lai chưa có cơ sở vì mới đang đề xuất), (B) `have offered` (đã cung cấp - trái với thực tế đoạn trước), (C) `were offering` (đã từng cung cấp - sai thì và ngữ cảnh).\n- **Mẹo TOEIC:** Trong email góp ý/đề xuất Part 6, cụm `As a ..., we should (be) + V...` thường dùng để nêu trách nhiệm hoặc giải pháp mong muốn.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 145,
+          "qid": "ETS24_T03_Q145",
+          "part": "Part 6",
+          "stem": "Chọn đáp án thích hợp điền vào chỗ trống [145].",
+          "options": {
+            "A": "After all",
+            "B": "By the way",
+            "C": "In the meantime",
+            "D": "On the other hand"
+          },
+          "context_md": "### Questions 143-146 refer to the following e-mail.\n\n> To: Dana Paulwell\n> From: Silas Laveau\n> Date: August 22\n> Subject: My input\n> Attachment: Article\n>\n> Dear Dr. Paulwell,\n>\n> This message is in response to yesterday's staff meeting, particularly the discussion on how certain aspects of the clinic may affect our work and mission. — [143] —.\n>\n> Currently, the vending machines in the hall outside our waiting room are stocked with sugary and salty products such as soft drinks and chips. As a health care provider, we — [144] — beverages and snacks that show our commitment to wellness. — [145] —, our mission is focused on good health.\n>\n> I have attached an article about actions that medical centers like ours are taking to improve their hospitality stations. I hope you find it — [146] —. It details some easy and cost-effective changes we could consider.\n>\n> Kind regards,\n> Silas Laveau",
+          "correct": "A",
+          "answer_text": "After all",
+          "dang_cau": "Trạng từ liên kết (Part 6)",
+          "explanation_md": "- **Dịch nghĩa:** Suy cho cùng, sứ mệnh của chúng ta là tập trung vào sức khỏe tốt.\n- **Giải thích:** Câu trước nêu phòng khám nên cung cấp đồ ăn uống tốt cho sức khỏe; câu [145] giải thích lý do/cơ sở hiển nhiên cho đề xuất đó (*suy cho cùng / xét cho cùng*, sứ mệnh của chúng ta là hướng tới sức khỏe). Chọn (A) `After all`.\n- **Loại trừ:** (B) `By the way` (nhân tiện - chuyển chủ đề), (C) `In the meantime` (trong lúc đó - chỉ thời gian), (D) `On the other hand` (mặt khác - chỉ tương phản).\n- **Mẹo TOEIC:** `After all` đứng đầu câu mang nghĩa \"xét cho cùng / bởi lẽ\", dùng để củng cố lý do cho lời khuyên hoặc nhận định ở câu ngay trước.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 146,
+          "qid": "ETS24_T03_Q146",
+          "part": "Part 6",
+          "stem": "Chọn đáp án thích hợp điền vào chỗ trống [146].",
+          "options": {
+            "A": "useful",
+            "B": "eventful",
+            "C": "profitable",
+            "D": "comfortable"
+          },
+          "context_md": "### Questions 143-146 refer to the following e-mail.\n\n> To: Dana Paulwell\n> From: Silas Laveau\n> Date: August 22\n> Subject: My input\n> Attachment: Article\n>\n> Dear Dr. Paulwell,\n>\n> This message is in response to yesterday's staff meeting, particularly the discussion on how certain aspects of the clinic may affect our work and mission. — [143] —.\n>\n> Currently, the vending machines in the hall outside our waiting room are stocked with sugary and salty products such as soft drinks and chips. As a health care provider, we — [144] — beverages and snacks that show our commitment to wellness. — [145] —, our mission is focused on good health.\n>\n> I have attached an article about actions that medical centers like ours are taking to improve their hospitality stations. I hope you find it — [146] —. It details some easy and cost-effective changes we could consider.\n>\n> Kind regards,\n> Silas Laveau",
+          "correct": "A",
+          "answer_text": "useful",
+          "dang_cau": "Từ vựng (Tính từ) (Part 6)",
+          "explanation_md": "- **Dịch nghĩa:** Tôi đã đính kèm một bài viết về những hành động mà các trung tâm y tế giống như chúng ta đang thực hiện để cải thiện các quầy phục vụ của họ. Tôi hy vọng bạn thấy bài viết này hữu ích.\n- **Giải thích:** Cấu trúc `find + O + adj` (thấy cái gì như thế nào). Về nghĩa, gửi bài viết tham khảo các giải pháp dễ làm và tiết kiệm chi phí nên người viết mong người nhận thấy nó `useful` (hữu ích).\n- **Loại trừ:** (B) `eventful` (nhiều sự kiện), (C) `profitable` (có lợi nhuận - không hợp với bài viết tham khảo cho phòng khám), (D) `comfortable` (thoải mái).\n- **Mẹo TOEIC:** Cụm `find it useful / helpful / informative` xuất hiện rất thường xuyên ở phần kết email đính kèm tài liệu trong Part 6 và Part 7.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        }
+      ]
+    }
+  ]
+}

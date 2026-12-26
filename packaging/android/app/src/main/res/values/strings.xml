@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">TOEIC Study</string>
+    <string name="loading_subtitle">Đang khởi động kho đề TOEIC offline...</string>
+    <string name="retry_button">Thử lại</string>
+    <string name="back_exit_hint">Bấm quay lại lần nữa để thoát TOEIC Study</string>
+    <string name="share_export_title">Lưu hoặc gửi file sao lưu TOEIC Study</string>
+</resources>

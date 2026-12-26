@@ -1,0 +1,649 @@
+{
+  "schema_version": 1,
+  "id": "ets2025_t01_reading",
+  "title": "ETS 2025 — Test 01 (Reading Part 5–6)",
+  "category": "Kho đề ETS 2025",
+  "source": "READING/2025/t1/DE_P5.docx, READING/2025/t1/DE_P6.docx",
+  "intro_md": "Bộ câu hỏi chuẩn ETS (33 câu · Part 5: 29 câu, Part 6: 4 câu). Đáp án đã được đối chiếu 100% với khóa gốc và kiểm định độc lập 2 tầng kèm giải thích chi tiết tiếng Việt.",
+  "sections": [
+    {
+      "title": "Part 5 — Incomplete Sentences (Hoàn thành câu) (Câu 101–130)",
+      "part_hint": "Part 5",
+      "questions": [
+        {
+          "local_num": 101,
+          "qid": "ETS25_T01_Q101",
+          "part": "Part 5",
+          "stem": "The town council must be given advance notice of _____ to official historic structures.",
+          "options": {
+            "A": "modifications",
+            "B": "modifying",
+            "C": "modified",
+            "D": "modifies"
+          },
+          "context_md": "",
+          "correct": "A",
+          "answer_text": "modifications",
+          "dang_cau": "Từ loại (Danh từ)",
+          "explanation_md": "- **Dịch nghĩa:** Hội đồng thị trấn phải được thông báo trước về những sửa đổi đối với các công trình lịch sử chính thức.\n- **Giải thích:** Chỗ trống đứng sau giới từ *of* và trước cụm giới từ *to official historic structures* (không có tân ngữ theo sau để dùng V-ing), nên cần một danh từ; **modifications** (danh từ số nhiều: *những sự sửa đổi*) hoàn toàn chính xác.\n- **Loại trừ:** **B** (*modifying* - danh động từ/hiện tại phân từ) cần tân ngữ trực tiếp theo sau nếu đóng vai trò ngoại động từ; **C** (*modified* - tính từ/phân từ quá khứ) và **D** (*modifies* - động từ chia ngôi thứ 3 số ít) sai từ loại.\n- **Mẹo TOEIC:** Sau giới từ (`of`, `for`, `about`...) nếu phía sau là giới từ khác (`to`, `in`...) chứ không phải tân ngữ trực tiếp, ưu tiên chọn **danh từ** thay vì V-ing.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 102,
+          "qid": "ETS25_T01_Q102",
+          "part": "Part 5",
+          "stem": "Upon its founder’s retirement, the magazine published a special article on _____ achievements.",
+          "options": {
+            "A": "he",
+            "B": "him",
+            "C": "his",
+            "D": "himself"
+          },
+          "context_md": "",
+          "correct": "C",
+          "answer_text": "his",
+          "dang_cau": "Đại từ & Tính từ sở hữu",
+          "explanation_md": "- **Dịch nghĩa:** Nhân dịp người sáng lập nghỉ hưu, tạp chí đã xuất bản một bài báo đặc biệt về những thành tựu của ông ấy.\n- **Giải thích:** Chỗ trống đứng ngay trước danh từ *achievements*, cần một tính từ sở hữu để bổ nghĩa; **his** (*của ông ấy*) đúng ngữ pháp và hợp nghĩa.\n- **Loại trừ:** **A** (*he* - đại từ chủ ngữ), **B** (*him* - đại từ tân ngữ) và **D** (*himself* - đại từ phản thân) không thể đứng trước danh từ để chỉ sự sở hữu.\n- **Mẹo TOEIC:** Trước danh từ (`_____ + N`), luôn chọn **tính từ sở hữu** (`his`, `her`, `their`, `its`, `our`, `your`, `my`).",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 103,
+          "qid": "ETS25_T01_Q103",
+          "part": "Part 5",
+          "stem": "Many restaurants have _____ been using mobile apps to manage their staff work schedules.",
+          "options": {
+            "A": "successfully",
+            "B": "succeeding",
+            "C": "succeeded",
+            "D": "successes"
+          },
+          "context_md": "",
+          "correct": "A",
+          "answer_text": "successfully",
+          "dang_cau": "Từ loại (Trạng từ)",
+          "explanation_md": "- **Dịch nghĩa:** Nhiều nhà hàng đã sử dụng thành công các ứng dụng di động để quản lý lịch làm việc của nhân viên.\n- **Giải thích:** Chỗ trống nằm giữa trợ động từ *have* và cụm động từ *been using*, cần một trạng từ để bổ nghĩa cho hành động *using*, nên **successfully** (*một cách thành công*) là đáp án đúng.\n- **Loại trừ:** **B** (*succeeding* - V-ing), **C** (*succeeded* - V-ed) và **D** (*successes* - danh từ số nhiều) không thể xen vào giữa *have* và *been using*.\n- **Mẹo TOEIC:** Vị trí giữa trợ động từ và động từ chính (`have + _____ + been + V-ing` hoặc `be + _____ + V3/V-ing`) luôn ưu tiên điền **trạng từ (-ly)**.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 104,
+          "qid": "ETS25_T01_Q104",
+          "part": "Part 5",
+          "stem": "Mena Hotel has prospered mainly because its management understands _____ to create comfortable spaces for guests.",
+          "options": {
+            "A": "yet",
+            "B": "how",
+            "C": "about",
+            "D": "that"
+          },
+          "context_md": "",
+          "correct": "B",
+          "answer_text": "how",
+          "dang_cau": "Từ để hỏi / Liên từ (Part 5)",
+          "explanation_md": "- **Dịch nghĩa:** Khách sạn Mena phát triển thịnh vượng chủ yếu là do ban quản lý của họ hiểu cách tạo ra những không gian thoải mái cho khách.\n- **Giải thích:** Động từ *understands* kết hợp với cụm `how + to V` (*hiểu cách làm gì*), nên **how** điền vào trước *to create* là chính xác.\n- **Loại trừ:** **A** (*yet* - chưa/nhưng), **C** (*about* - về) và **D** (*that* - rằng) không kết hợp trực tiếp với động từ nguyên mẫu *to create* sau *understand*.\n- **Mẹo TOEIC:** Các động từ tri thức như `know`, `understand`, `learn`, `explain`, `decide` thường đi với cụm `wh-word (how/what/where/when) + to V`.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 105,
+          "qid": "ETS25_T01_Q105",
+          "part": "Part 5",
+          "stem": "Ms. Cox’s computer is _____ old that it cannot run the new teleconferencing software.",
+          "options": {
+            "A": "too",
+            "B": "soon",
+            "C": "enough",
+            "D": "so"
+          },
+          "context_md": "",
+          "correct": "D",
+          "answer_text": "so",
+          "dang_cau": "Cấu trúc câu (So...that)",
+          "explanation_md": "- **Dịch nghĩa:** Máy tính của cô Cox quá cũ đến nỗi nó không thể chạy phần mềm hội nghị truyền hình mới.\n- **Giải thích:** Phía sau có tính từ *old* và mệnh đề kết quả *that it cannot run...*, khớp đúng với cấu trúc `so + adj/adv + that + S + V` (*quá... đến nỗi mà...*), nên chọn **so**.\n- **Loại trừ:** **A** (*too*) đi với `to V` (`too + adj + to V`), không đi với mệnh đề `that`; **B** (*soon* - sớm) không bổ nghĩa cho *old*; **C** (*enough*) phải đứng sau tính từ (`old enough`).\n- **Mẹo TOEIC:** Thấy cấu trúc `_____ + Adj + that + mệnh đề`, chọn ngay **so** (phân biệt với `such + (a/an) + Adj + N + that`).",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 106,
+          "qid": "ETS25_T01_Q106",
+          "part": "Part 5",
+          "stem": "Focus group participants are instructed _____ the group’s discussions confidential.",
+          "options": {
+            "A": "keeping",
+            "B": "keeps",
+            "C": "to keep",
+            "D": "having kept"
+          },
+          "context_md": "",
+          "correct": "C",
+          "answer_text": "to keep",
+          "dang_cau": "Dạng động từ (To-V)",
+          "explanation_md": "- **Dịch nghĩa:** Những người tham gia nhóm thảo luận tập trung được hướng dẫn giữ bí mật các cuộc thảo luận của nhóm.\n- **Giải thích:** Động từ *instruct* dùng theo mẫu `instruct sb to V` (*hướng dẫn ai làm gì*); khi chuyển sang bị động (`be instructed`), theo sau vẫn phải là động từ nguyên mẫu có *to*, tức **to keep**.\n- **Loại trừ:** **A** (*keeping* - V-ing), **B** (*keeps* - V chia thì) và **D** (*having kept* - phân từ hoàn thành) đều sai cấu trúc sau *be instructed*.\n- **Mẹo TOEIC:** Các động từ yêu cầu/hướng dẫn ở dạng bị động (`be instructed / asked / advised / required / encouraged`) luôn đi với **to V**.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 107,
+          "qid": "ETS25_T01_Q107",
+          "part": "Part 5",
+          "stem": "Visit our Web site to learn the sources of the ingredients used _____ our products.",
+          "options": {
+            "A": "from",
+            "B": "to",
+            "C": "in",
+            "D": "up"
+          },
+          "context_md": "",
+          "correct": "C",
+          "answer_text": "in",
+          "dang_cau": "Giới từ",
+          "explanation_md": "- **Dịch nghĩa:** Hãy truy cập trang web của chúng tôi để tìm hiểu nguồn gốc của các thành phần được sử dụng trong sản phẩm của chúng tôi.\n- **Giải thích:** Cần một giới từ chỉ vị trí/phạm vi đi với động từ `used` mang nghĩa \"được sử dụng trong\" các sản phẩm (`used in our products`).\n- **Loại trừ:** `from` (từ), `to` (đến/cho), `up` (lên) không tạo thành cụm giới từ phù hợp với nghĩa \"trong sản phẩm\".\n- **Mẹo TOEIC:** Ghi nhớ cụm cố định `be used in + sản phẩm/lĩnh vực` (được dùng trong...), phân biệt với `be used for + mục đích` và `be made from + nguyên liệu`.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 108,
+          "qid": "ETS25_T01_Q108",
+          "part": "Part 5",
+          "stem": "Donors to nonprofit organizations receive _____ tax benefits under the province’s new tax policy.",
+          "options": {
+            "A": "dominant",
+            "B": "generous",
+            "C": "enthusiastic",
+            "D": "respective"
+          },
+          "context_md": "",
+          "correct": "B",
+          "answer_text": "generous",
+          "dang_cau": "Từ vựng (Tính từ)",
+          "explanation_md": "- **Dịch nghĩa:** Những người quyên góp cho các tổ chức phi lợi nhuận được hưởng các ưu đãi thuế hậu hĩnh theo chính sách thuế mới của tỉnh.\n- **Giải thích:** Trước cụm danh từ `tax benefits` (lợi ích/ưu đãi về thuế) cần một tính từ hợp nghĩa. `generous` (hậu hĩnh, lớn, hào phóng) kết hợp tự nhiên thành `generous tax benefits`.\n- **Loại trừ:** `dominant` (chiếm ưu thế), `enthusiastic` (nhiệt tình - thường dùng cho người/thái độ), `respective` (tương ứng) không hợp nghĩa với `tax benefits`.\n- **Mẹo TOEIC:** Tính từ `generous` trong TOEIC không chỉ dùng cho tính cách con người mà còn rất hay đi với `benefits`, `discount`, `package`, `offer` mang nghĩa \"hậu hĩnh/lớn\".",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 109,
+          "qid": "ETS25_T01_Q109",
+          "part": "Part 5",
+          "stem": "_____ the renovation of its office is completed, most Montes Corporation employees will be working remotely.",
+          "options": {
+            "A": "Finally",
+            "B": "During",
+            "C": "Around",
+            "D": "Until"
+          },
+          "context_md": "",
+          "correct": "D",
+          "answer_text": "Until",
+          "dang_cau": "Liên từ",
+          "explanation_md": "- **Dịch nghĩa:** Cho đến khi việc cải tạo văn phòng hoàn tất, hầu hết nhân viên của Tập đoàn Montes sẽ làm việc từ xa.\n- **Giải thích:** Chỗ trống đứng đầu một mệnh đề hoàn chỉnh (`the renovation of its office is completed`) nên cần một liên từ. `Until` (cho đến khi) nối mệnh đề chỉ mốc thời gian ở hiện tại đơn với mệnh đề chính ở tương lai tiếp diễn (`will be working`) rất chuẩn ngữ pháp.\n- **Loại trừ:** `Finally` (trạng từ: cuối cùng) không thể nối hai mệnh đề; `During` (giới từ: trong suốt) và `Around` (giới từ: khoảng/xung quanh) chỉ đi với danh từ/cụm danh từ, không đi với mệnh đề.\n- **Mẹo TOEIC:** Nhìn ngay sau chỗ trống xem có cụm `S + V` hay không để loại nhanh giới từ (`during`, `around`) và chọn liên từ (`until`).",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 110,
+          "qid": "ETS25_T01_Q110",
+          "part": "Part 5",
+          "stem": "The Steppeville Star Award honors citizens who have made _____ contributions to the community.",
+          "options": {
+            "A": "meaningful",
+            "B": "mean",
+            "C": "meaning",
+            "D": "meaningfully"
+          },
+          "context_md": "",
+          "correct": "A",
+          "answer_text": "meaningful",
+          "dang_cau": "Từ loại (Tính từ)",
+          "explanation_md": "- **Dịch nghĩa:** Giải thưởng Ngôi sao Steppeville vinh danh những công dân đã có những đóng góp đầy ý nghĩa cho cộng đồng.\n- **Giải thích:** Chỗ trống đứng trước danh từ số nhiều `contributions` (những đóng góp) nên cần một tính từ để bổ nghĩa. `meaningful` (có ý nghĩa) là tính từ phù hợp về cả ngữ pháp lẫn ngữ nghĩa.\n- **Loại trừ:** `mean` (động từ: có nghĩa là / tính từ: keo kiệt, xấu tính), `meaning` (danh từ: ý nghĩa), `meaningfully` (trạng từ: một cách có ý nghĩa).\n- **Mẹo TOEIC:** Cụm `make meaningful contributions to...` (có những đóng góp ý nghĩa cho...) là collocation rất quen thuộc trong Part 5.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 111,
+          "qid": "ETS25_T01_Q111",
+          "part": "Part 5",
+          "stem": "The Drayton supermarket chain claims that the _____ of its frozen foods is carried out via state-of-the-art refrigerated trucks.",
+          "options": {
+            "A": "variety",
+            "B": "transport",
+            "C": "appraisal",
+            "D": "freshness"
+          },
+          "context_md": "",
+          "correct": "B",
+          "answer_text": "transport",
+          "dang_cau": "Từ vựng (Danh từ)",
+          "explanation_md": "- **Dịch nghĩa:** Chuỗi siêu thị Drayton tuyên bố rằng việc vận chuyển thực phẩm đông lạnh của họ được thực hiện thông qua các xe tải đông lạnh hiện đại.\n- **Giải thích:** Chỗ trống nằm trong cấu trúc `the _____ of its frozen foods` và gắn với phương tiện `via state-of-the-art refrigerated trucks` (thông qua xe tải đông lạnh), nên danh từ hợp nghĩa nhất là `transport` (việc vận chuyển).\n- **Loại trừ:** `variety` (sự đa dạng), `appraisal` (sự đánh giá), `freshness` (độ tươi) đều không đi hợp lý với `is carried out via ... trucks`.\n- **Mẹo TOEIC:** Dựa vào từ khóa hành động/phương tiện phía sau (`carried out via ... trucks`) để chốt nhanh danh từ chỉ quá trình `transport`.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 112,
+          "qid": "ETS25_T01_Q112",
+          "part": "Part 5",
+          "stem": "The Lytleton Historical Archives prohibits the _____ of its collection by visitors.",
+          "options": {
+            "A": "photocopier",
+            "B": "photocopying",
+            "C": "photocopied",
+            "D": "photocopy"
+          },
+          "context_md": "",
+          "correct": "B",
+          "answer_text": "photocopying",
+          "dang_cau": "Từ loại (Danh từ / Danh động từ)",
+          "explanation_md": "- **Dịch nghĩa:** Cơ quan Lưu trữ Lịch sử Lytleton nghiêm cấm việc sao chụp bộ sưu tập của mình bởi khách tham quan.\n- **Giải thích:** Sau mạo từ `the` và trước giới từ `of` cần một danh từ chỉ hành động. `photocopying` (danh động từ/danh từ: việc sao chụp) diễn tả hành vi bị nghiêm cấm (`prohibits the photocopying of its collection`).\n- **Loại trừ:** `photocopier` (danh từ chỉ vật: máy photocopy), `photocopied` (động từ quá khứ/phân từ), `photocopy` (danh từ đếm được: bản sao — nếu dùng danh từ này ở số ít phải có ý chỉ một bản sao cụ thể chứ không chỉ hành động sao chụp).\n- **Mẹo TOEIC:** Cấu trúc `the + V-ing (danh động từ) + of + N` thường dùng để chỉ một hành động/quy trình (như `the handling of`, `the copying of`).",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 114,
+          "qid": "ETS25_T01_Q114",
+          "part": "Part 5",
+          "stem": "Market research shows that most people _____ Hardwood Gym’s membership fee pricing very reasonable.",
+          "options": {
+            "A": "appreciate",
+            "B": "consider",
+            "C": "agree",
+            "D": "view"
+          },
+          "context_md": "",
+          "correct": "B",
+          "answer_text": "consider",
+          "dang_cau": "Từ vựng (Động từ) & Cấu trúc",
+          "explanation_md": "- **Dịch nghĩa:** Nghiên cứu thị trường cho thấy hầu hết mọi người coi mức phí thành viên của Phòng tập Hardwood là rất hợp lý.\n- **Giải thích:** Cấu trúc câu là `most people + V + O (pricing) + Adj (very reasonable)`. Động từ `consider` có cấu trúc `consider + O + Adj` (coi/xem cái gì là như thế nào).\n- **Loại trừ:** `appreciate` (đánh giá cao) không đi với bổ ngữ tính từ phía sau tân ngữ; `agree` (đồng ý) là nội động từ, không nhận trực tiếp tân ngữ; `view` (xem như) thường cần giới từ `as` (`view X as Y`).\n- **Mẹo TOEIC:** Gặp mẫu câu `V + O + Adj` trong TOEIC, nghĩ ngay đến các động từ `consider`, `find`, `make`, `keep`.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 115,
+          "qid": "ETS25_T01_Q115",
+          "part": "Part 5",
+          "stem": "Regardless of _____ goods are being stored there at the moment, the warehouse must be secured at night.",
+          "options": {
+            "A": "either",
+            "B": "while",
+            "C": "whether",
+            "D": "following"
+          },
+          "context_md": "",
+          "correct": "C",
+          "answer_text": "whether",
+          "dang_cau": "Liên từ",
+          "explanation_md": "- **Dịch nghĩa:** Bất kể lúc này có hàng hóa nào đang được lưu trữ ở đó hay không, nhà kho vẫn phải được khóa an toàn vào ban đêm.\n- **Giải thích:** Sau cụm giới từ `Regardless of` (bất kể) là một mệnh đề hoàn chỉnh (`goods are being stored there at the moment`). Liên từ `whether` (liệu ... hay không) mở đầu mệnh đề danh ngữ làm tân ngữ cho `Regardless of`.\n- **Loại trừ:** `either` (không mở đầu mệnh đề danh ngữ sau giới từ ở đây), `while` (trong khi - không đứng sau `of`), `following` (giới từ: sau khi - không đi với mệnh đề `S + V`).\n- **Mẹo TOEIC:** Cụm `Regardless of whether + S + V` (bất kể việc liệu có... hay không) là cấu trúc xuất hiện thường xuyên trong Part 5 và Part 6.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 116,
+          "qid": "ETS25_T01_Q116",
+          "part": "Part 5",
+          "stem": "The social media platform Connectra deletes all of the data associated with _____ user accounts after one year.",
+          "options": {
+            "A": "inactive",
+            "B": "indirect",
+            "C": "unlikely",
+            "D": "unattainable"
+          },
+          "context_md": "",
+          "correct": "A",
+          "answer_text": "inactive",
+          "dang_cau": "Từ vựng (Tính từ)",
+          "explanation_md": "- **Dịch nghĩa:** Nền tảng mạng xã hội Connectra sẽ xóa toàn bộ dữ liệu liên quan đến các tài khoản người dùng không hoạt động sau một năm.\n- **Giải thích:** Cần tính từ bổ nghĩa cho `user accounts` phù hợp với ngữ cảnh bị xóa dữ liệu sau một năm. `inactive` (không hoạt động, ngưng sử dụng) là đáp án chính xác.\n- **Loại trừ:** `indirect` (gián tiếp), `unlikely` (không có khả năng), `unattainable` (không thể đạt được) không hợp nghĩa khi mô tả tài khoản người dùng.\n- **Mẹo TOEIC:** Chú ý cặp từ vựng công nghệ/tài khoản thường gặp: `active / inactive account` (tài khoản đang hoạt động / không hoạt động).",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 117,
+          "qid": "ETS25_T01_Q117",
+          "part": "Part 5",
+          "stem": "The ability to broadcast live video through Showvia is the platform’s most _____ requested feature.",
+          "options": {
+            "A": "potentially",
+            "B": "sharply",
+            "C": "perfectly",
+            "D": "heavily"
+          },
+          "context_md": "",
+          "correct": "D",
+          "answer_text": "heavily",
+          "dang_cau": "Từ vựng (Trạng từ)",
+          "explanation_md": "- **Dịch nghĩa:** Khả năng phát video trực tiếp qua Showvia là tính năng được yêu cầu nhiều nhất trên nền tảng này.\n- **Giải thích:** Chỗ trống đứng trước phân từ/tính từ `requested` trong cấu trúc so sánh nhất `most _____ requested`. Trạng từ `heavily` (nhiều, ở mức độ lớn) kết hợp với `requested` tạo thành cụm tự nhiên `most heavily requested feature` (tính năng được yêu cầu nhiều nhất).\n- **Loại trừ:** `potentially` (có tiềm năng), `sharply` (mạnh, đột ngột - thường đi với tăng/giảm), `perfectly` (một cách hoàn hảo) không phù hợp về nghĩa với `requested`.\n- **Mẹo TOEIC:** `heavily` trong tiếng Anh thương mại thường dùng với nghĩa \"ở mức độ cao/nhiều\" như `heavily requested`, `heavily discounted`, `heavily reliant`.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 118,
+          "qid": "ETS25_T01_Q118",
+          "part": "Part 5",
+          "stem": "An efficiency consultant could help us _____ parts of our production process that should be simplified.",
+          "options": {
+            "A": "identify",
+            "B": "prevent",
+            "C": "ensure",
+            "D": "excel"
+          },
+          "context_md": "",
+          "correct": "A",
+          "answer_text": "identify",
+          "dang_cau": "Từ vựng (Động từ)",
+          "explanation_md": "- **Dịch nghĩa:** Một chuyên gia tư vấn hiệu quả có thể giúp chúng tôi xác định những phần trong quy trình sản xuất cần được đơn giản hóa.\n- **Giải thích:** Sau `help us` cần một động từ nguyên mẫu hợp nghĩa với tân ngữ `parts of our production process that should be simplified`. `identify` (nhận diện, xác định) hoàn toàn phù hợp.\n- **Loại trừ:** `prevent` (ngăn chặn), `ensure` (đảm bảo), `excel` (xuất sắc - thường là nội động từ `excel at/in`) đều sai nghĩa hoặc sai ngữ pháp.\n- **Mẹo TOEIC:** `identify` rất hay đi cùng các danh từ chỉ vấn đề/phần cần cải thiện như `identify areas`, `identify problems`, `identify parts`.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 119,
+          "qid": "ETS25_T01_Q119",
+          "part": "Part 5",
+          "stem": "There is _____ more skilled at attracting positive media attention than our new head of public relations.",
+          "options": {
+            "A": "other",
+            "B": "anyone",
+            "C": "whoever",
+            "D": "no one"
+          },
+          "context_md": "",
+          "correct": "D",
+          "answer_text": "no one",
+          "dang_cau": "Đại từ bất định",
+          "explanation_md": "- **Dịch nghĩa:** Không có ai có kỹ năng thu hút sự chú ý tích cực của giới truyền thông tốt hơn trưởng phòng quan hệ công chúng mới của chúng tôi.\n- **Giải thích:** Trong câu khẳng định với `There is ... more skilled ... than ...` nhằm nhấn mạnh không ai giỏi hơn người mới, cần đại từ phủ định `no one` (không ai).\n- **Loại trừ:** `other` (cần danh từ theo sau hoặc `others`), `anyone` (thường dùng trong câu phủ định/nghi vấn; nếu dùng ở câu khẳng định `There is anyone...` sẽ sai nghĩa), `whoever` (bất cứ ai - không phù hợp cấu trúc `There is`).\n- **Mẹo TOEIC:** Công thức nhấn mạnh bậc nhất bằng so sánh hơn: `There is no one / nothing + so sánh hơn + than...` (Không ai/không gì ... hơn...).",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 120,
+          "qid": "ETS25_T01_Q120",
+          "part": "Part 5",
+          "stem": "_____ the projector in the conference room broke down, the IT team was able to fix it before the meeting was scheduled to start.",
+          "options": {
+            "A": "Unless",
+            "B": "Besides",
+            "C": "Although",
+            "D": "Amid"
+          },
+          "context_md": "",
+          "correct": "C",
+          "answer_text": "Although",
+          "dang_cau": "Liên từ",
+          "explanation_md": "- **Dịch nghĩa:** Mặc dù máy chiếu trong phòng hội nghị bị hỏng, đội ngũ CNTT đã có thể sửa nó trước giờ cuộc họp dự kiến bắt đầu.\n- **Giải thích:** Hai mệnh đề mang nghĩa tương phản (máy chiếu bị hỏng >< đội IT vẫn sửa kịp trước cuộc họp) và cần một liên từ đứng đầu mệnh đề `the projector ... broke down`. `Although` (mặc dù) là đáp án đúng.\n- **Loại trừ:** `Unless` (trừ khi - sai nghĩa), `Besides` (trạng từ nối hoặc giới từ: ngoài ra - không dùng nối 2 mệnh đề theo cách này), `Amid` (giới từ: giữa lúc - không đi với mệnh đề `S + V`).\n- **Mẹo TOEIC:** Phân biệt nhanh liên từ tương phản (`Although / Even though + S + V`) với giới từ tương phản (`Despite / In spite of + N/V-ing`).",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 121,
+          "qid": "ETS25_T01_Q121",
+          "part": "Part 5",
+          "stem": "Ms. Cardenas is trying to improve her career _____ by earning additional qualifications.",
+          "options": {
+            "A": "intentions",
+            "B": "prospects",
+            "C": "selections",
+            "D": "obstacles"
+          },
+          "context_md": "",
+          "correct": "B",
+          "answer_text": "prospects",
+          "dang_cau": "Từ vựng (Danh từ)",
+          "explanation_md": "- **Dịch nghĩa:** Cô Cardenas đang cố gắng cải thiện triển vọng nghề nghiệp của mình bằng cách lấy thêm các bằng cấp chuyên môn.\n- **Giải thích:** Kết hợp với `improve her career _____` (cải thiện ... nghề nghiệp) nhờ việc học thêm bằng cấp, danh từ `prospects` (triển vọng, cơ hội phát triển) tạo thành cụm cố định `career prospects`.\n- **Loại trừ:** `intentions` (ý định), `selections` (sự lựa chọn), `obstacles` (trở ngại - không hợp với động từ `improve`) đều không hợp nghĩa.\n- **Mẹo TOEIC:** Học thuộc cụm danh từ ghép phổ biến: `career prospects` / `job prospects` (triển vọng nghề nghiệp / việc làm).",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 122,
+          "qid": "ETS25_T01_Q122",
+          "part": "Part 5",
+          "stem": "Many reviews of Silver Sword give special praise to its director for the thrilling action scene _____ the end of the film.",
+          "options": {
+            "A": "near",
+            "B": "except",
+            "C": "like",
+            "D": "upon"
+          },
+          "context_md": "",
+          "correct": "A",
+          "answer_text": "near",
+          "dang_cau": "Giới từ",
+          "explanation_md": "- **Dịch nghĩa:** Nhiều bài đánh giá về bộ phim Silver Sword dành lời khen ngợi đặc biệt cho đạo diễn vì cảnh hành động gay cấn gần cuối phim.\n- **Giải thích:** Trước cụm danh từ chỉ vị trí/thời điểm `the end of the film` (cuối phim), giới từ `near` (gần) tạo thành cụm `near the end of the film` (gần cuối phim) rất tự nhiên.\n- **Loại trừ:** `except` (ngoại trừ), `like` (như/giống), `upon` (khi/ngay khi - không đi hợp nghĩa với cảnh quay nằm ở cuối phim như `near`).\n- **Mẹo TOEIC:** Ghi nhớ cụm chỉ thời điểm/vị trí `near the end of + N` (gần cuối của...) hoặc `toward the end of + N`.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 123,
+          "qid": "ETS25_T01_Q123",
+          "part": "Part 5",
+          "stem": "The interior decorator explained that measuring the lobby’s dimensions _____ was an important part of her planning process.",
+          "options": {
+            "A": "highly",
+            "B": "precisely",
+            "C": "extremely",
+            "D": "identically"
+          },
+          "context_md": "",
+          "correct": "B",
+          "answer_text": "precisely",
+          "dang_cau": "Từ vựng (Trạng từ)",
+          "explanation_md": "- **Dịch nghĩa:** Nhà thiết kế nội thất giải thích rằng việc đo đạc kích thước sảnh một cách chính xác là một phần quan trọng trong quy trình lập kế hoạch của cô.\n- **Giải thích:** Cần một trạng từ bổ nghĩa cho danh động từ `measuring` (việc đo đạc). `precisely` (một cách chính xác) phù hợp nhất với ngữ cảnh đo kích thước (`measuring ... dimensions`).\n- **Loại trừ:** `highly` (cao, hết sức - thường đi với tính từ/quá khứ phân từ như `highly recommended`), `extremely` (cực kỳ - bổ nghĩa cho tính từ/trạng từ, không bổ nghĩa cho động từ `measure`), `identically` (một cách giống hệt nhau).\n- **Mẹo TOEIC:** `highly` và `extremely` chủ yếu đứng trước tính từ/trạng từ để tăng mức độ, hiếm khi đứng sau bổ nghĩa cho hành động như `measure precisely`.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 124,
+          "qid": "ETS25_T01_Q124",
+          "part": "Part 5",
+          "stem": "_____ its limited collection of artworks, the Zielinski Museum consistently attracts remarkable numbers of visitors.",
+          "options": {
+            "A": "Among",
+            "B": "Along with",
+            "C": "In spite of",
+            "D": "Rather than"
+          },
+          "context_md": "",
+          "correct": "C",
+          "answer_text": "In spite of",
+          "dang_cau": "Giới từ",
+          "explanation_md": "- **Dịch nghĩa:** Mặc dù bộ sưu tập tác phẩm nghệ thuật còn hạn chế, Bảo tàng Zielinski vẫn liên tục thu hút lượng khách tham quan đáng kể.\n- **Giải thích:** Sau chỗ trống là cụm danh từ `its limited collection of artworks` (không phải mệnh đề) và hai vế mang nghĩa tương phản (bộ sưu tập hạn chế >< vẫn thu hút đông khách). `In spite of` (mặc dù + cụm danh từ) là đáp án đúng.\n- **Loại trừ:** `Among` (trong số), `Along with` (cùng với), `Rather than` (thay vì) không thể hiện quan hệ nhượng bộ/tương phản giữa hai vế.\n- **Mẹo TOEIC:** `In spite of` = `Despite` (+ N/V-ing), dùng để mở đầu cụm từ chỉ sự tương phản; luôn kiểm tra vế sau có động từ chia thì không để phân biệt với `Although`.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 125,
+          "qid": "ETS25_T01_Q125",
+          "part": "Part 5",
+          "stem": "Now that Mr. Jo _____ from the firm, another attorney at South Bay Law Group is overseeing our legal affairs.",
+          "options": {
+            "A": "departing",
+            "B": "has departed",
+            "C": "to depart",
+            "D": "depart"
+          },
+          "context_md": "",
+          "correct": "B",
+          "answer_text": "has departed",
+          "dang_cau": "Thì & Chia động từ",
+          "explanation_md": "- **Dịch nghĩa:** Vì ông Jo đã rời công ty rồi, một luật sư khác tại Nhóm Luật South Bay đang phụ trách các vấn đề pháp lý của chúng tôi.\n- **Giải thích:** Sau liên từ `Now that` (vì giờ đây) cần một mệnh đề hoàn chỉnh có động từ chia thì phù hợp với chủ ngữ số ít `Mr. Jo`. Thì hiện tại hoàn thành `has departed` diễn tả việc ông Jo đã rời đi và ảnh hưởng đến hiện tại (người khác đang tiếp quản).\n- **Loại trừ:** `departing` (V-ing) và `to depart` (to-V) không phải động từ chia thì chính; `depart` (nguyên mẫu/số nhiều) không hòa hợp với chủ ngữ ngôi thứ ba số ít `Mr. Jo`.\n- **Mẹo TOEIC:** Liên từ `Now that` mang nghĩa \"vì bây giờ...\" luôn đi kèm động từ chia ở hiện tại đơn hoặc hiện tại hoàn thành để nêu nguyên nhân dẫn đến kết quả ở hiện tại/tương lai.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 126,
+          "qid": "ETS25_T01_Q126",
+          "part": "Part 5",
+          "stem": "The state environmental agency has made _____ progress in reducing air pollution.",
+          "options": {
+            "A": "impressively",
+            "B": "impressed",
+            "C": "impressive",
+            "D": "impressions"
+          },
+          "context_md": "",
+          "correct": "C",
+          "answer_text": "impressive",
+          "dang_cau": "Từ loại (Tính từ)",
+          "explanation_md": "- **Dịch nghĩa:** Cơ quan môi trường tiểu bang đã đạt được những tiến bộ ấn tượng trong việc giảm thiểu ô nhiễm không khí.\n- **Giải thích:** Chỗ trống đứng trước danh từ không đếm được `progress` (tiến bộ) nên cần một tính từ bổ nghĩa. `impressive` (ấn tượng) hợp ngữ pháp và nghĩa.\n- **Loại trừ:** `impressively` (trạng từ), `impressed` (tính từ đuôi -ed: cảm thấy ấn tượng - dùng cho người, không dùng cho `progress`), `impressions` (danh từ: ấn tượng).\n- **Mẹo TOEIC:** Phân biệt cặp tính từ phân từ: `impressive` (gây ấn tượng, dùng cho vật/kết quả như `progress`) và `impressed` (bị ấn tượng, dùng cho người).",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 127,
+          "qid": "ETS25_T01_Q127",
+          "part": "Part 5",
+          "stem": "Please draw up a list of alternative dinner venues _____ the clients do not want to go to the Italian restaurant.",
+          "options": {
+            "A": "after all",
+            "B": "apart from",
+            "C": "which",
+            "D": "in case"
+          },
+          "context_md": "",
+          "correct": "D",
+          "answer_text": "in case",
+          "dang_cau": "Liên từ",
+          "explanation_md": "- **Dịch nghĩa:** Vui lòng lập một danh sách các địa điểm ăn tối thay thế phòng trường hợp khách hàng không muốn đến nhà hàng Ý.\n- **Giải thích:** Chỗ trống nối hai mệnh đề hoàn chỉnh và mang nghĩa dự phòng rủi ro/tình huống có thể xảy ra (`alternative dinner venues` ... `the clients do not want to go`). Liên từ `in case` (phòng khi, đề phòng trường hợp) là lựa chọn chính xác.\n- **Loại trừ:** `after all` (sau tất cả/xét cho cùng - trạng từ nối), `apart from` (giới từ: ngoài... ra - không đi với mệnh đề `S + V`), `which` (đại từ quan hệ - không dùng nối hai mệnh đề độc lập theo nghĩa dự phòng này).\n- **Mẹo TOEIC:** Gặp từ khóa như `backup`, `alternative`, `extra` ở vế trước, rất hay đi cùng `in case + S + V` (phòng khi) ở vế sau.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 128,
+          "qid": "ETS25_T01_Q128",
+          "part": "Part 5",
+          "stem": "_____ the popularity of the résumé writing workshop, the library will decide whether to hold other events for job seekers.",
+          "options": {
+            "A": "Depending on",
+            "B": "Just as",
+            "C": "Not only",
+            "D": "Provided that"
+          },
+          "context_md": "",
+          "correct": "A",
+          "answer_text": "Depending on",
+          "dang_cau": "Giới từ",
+          "explanation_md": "- **Dịch nghĩa:** Tùy thuộc vào mức độ phổ biến của hội thảo viết sơ yếu lý lịch, thư viện sẽ quyết định có tổ chức thêm các sự kiện khác cho người tìm việc hay không.\n- **Giải thích:** Phía sau chỗ trống là một cụm danh từ (`the popularity of the résumé writing workshop`) nên cần một giới từ/cụm giới từ. `Depending on` (tùy thuộc vào) hợp ngữ pháp và kết nối logic với động từ `will decide whether...`.\n- **Loại trừ:** `Just as` (liên từ: giống như khi), `Not only` (không những - cần cấu trúc `but also` và đảo ngữ nếu đứng đầu câu), `Provided that` (liên từ: miễn là + S + V).\n- **Mẹo TOEIC:** Thấy động từ `decide` / `determine` ở mệnh đề chính và cụm danh từ ở đầu câu, kiểm tra ngay cụm giới từ `Depending on + N`.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 129,
+          "qid": "ETS25_T01_Q129",
+          "part": "Part 5",
+          "stem": "No other salesperson at Jinkwang Laboratories can speak _____ about the advantages of its medical devices than Vincent Cobb.",
+          "options": {
+            "A": "persuasive",
+            "B": "persuasively",
+            "C": "most persuasive",
+            "D": "more persuasively"
+          },
+          "context_md": "",
+          "correct": "D",
+          "answer_text": "more persuasively",
+          "dang_cau": "So sánh (Trạng từ)",
+          "explanation_md": "- **Dịch nghĩa:** Không một nhân viên bán hàng nào khác tại Phòng thí nghiệm Jinkwang có thể nói một cách thuyết phục hơn về những ưu điểm của các thiết bị y tế của công ty so với Vincent Cobb.\n- **Giải thích:** Trước hết, từ cần điền bổ nghĩa cho động từ thường `speak` nên phải là trạng từ; tiếp theo, phía sau có từ `than Vincent Cobb` báo hiệu cấu trúc so sánh hơn. Do đó `more persuasively` là đáp án đúng.\n- **Loại trừ:** `persuasive` (tính từ), `persuasively` (trạng từ nguyên dạng, thiếu cấp so sánh), `most persuasive` (tính từ so sánh nhất).\n- **Mẹo TOEIC:** Luôn kết hợp 2 bước khi làm câu so sánh: (1) xác định từ loại cần bổ nghĩa (động từ thường → trạng từ, `be`/danh từ → tính từ) và (2) nhìn dấu hiệu `than` để chọn so sánh hơn.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 130,
+          "qid": "ETS25_T01_Q130",
+          "part": "Part 5",
+          "stem": "Whitlow Engineering _____ a summer internship program for university students for the past five years.",
+          "options": {
+            "A": "is conducting",
+            "B": "will be conducting",
+            "C": "has been conducting",
+            "D": "would have been conducting"
+          },
+          "context_md": "",
+          "correct": "C",
+          "answer_text": "has been conducting",
+          "dang_cau": "Thì động từ (Hiện tại hoàn thành tiếp diễn)",
+          "explanation_md": "- **Dịch nghĩa:** Whitlow Engineering đã và đang tổ chức một chương trình thực tập mùa hè cho sinh viên đại học trong suốt năm năm qua.\n- **Giải thích:** Cụm trạng ngữ chỉ thời gian **for the past five years** (trong năm năm qua) diễn tả hành động bắt đầu trong quá khứ và vẫn tiếp diễn đến hiện tại, nên dùng thì hiện tại hoàn thành tiếp diễn **has been conducting** (C).\n- **Loại trừ:** (A) thì hiện tại tiếp diễn (chỉ hành động đang diễn ra lúc nói, không đi với *for the past five years*); (B) tương lai tiếp diễn (sai mốc thời gian); (D) câu điều kiện loại 3 (không có ngữ cảnh giả định).\n- **Mẹo TOEIC:** Thấy **for the past/last + khoảng thời gian** hoặc **since + mốc thời gian** -> ưu tiên thì hiện tại hoàn thành hoặc hiện tại hoàn thành tiếp diễn.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        }
+      ]
+    },
+    {
+      "title": "Part 6 — Text Completion (Hoàn thành đoạn văn) (Câu 131–134)",
+      "part_hint": "Part 6",
+      "questions": [
+        {
+          "local_num": 131,
+          "qid": "ETS25_T01_Q131",
+          "part": "Part 6",
+          "stem": "Chọn đáp án thích hợp điền vào chỗ trống [131].",
+          "options": {
+            "A": "total",
+            "B": "broad",
+            "C": "constant",
+            "D": "numerous"
+          },
+          "context_md": "### Questions 131-134 refer to the following article.\n\n> (May 19)—Meat substitutes, which are plant-based foods with meat-like tastes and textures, are currently enjoying a boom nationwide. The market for such products grew nearly 50% in the past year, and they can now be found in a — [131] — range of settings, from supermarket shelves to fast-food restaurants.\n>\n> A major reason for this trend is changing consumer — [132] —. According to Ivan Ortega, spokesperson for the Plant Based Food Association, the lower prices and better taste of newer meat substitutes have contributed — [133] —. Mr. Ortega believes that this sector of the industry will only continue to grow in the future. — [134] —.",
+          "correct": "B",
+          "answer_text": "broad",
+          "dang_cau": "Từ vựng (Tính từ) - Part 6",
+          "explanation_md": "- **Dịch nghĩa:** Thị trường cho các sản phẩm này đã tăng trưởng gần 50% trong năm qua, và giờ đây chúng có thể được tìm thấy trong một phạm vi môi trường rộng lớn, từ kệ siêu thị đến các nhà hàng thức ăn nhanh.\n- **Giải thích:** Cụm **a broad range of + N (số nhiều)** là kết hợp từ chuẩn mang nghĩa \"một loạt/phạm vi đa dạng các...\", phù hợp với hai đầu mút ví dụ *từ kệ siêu thị đến nhà hàng thức ăn nhanh*, nên chọn **broad** (B).\n- **Loại trừ:** (A) *total* (tổng cộng, toàn bộ) không hợp cụm *a total range of*; (C) *constant* (liên tục, không đổi) không đi với *range of settings*; (D) *numerous* (nhiều) đứng trực tiếp trước danh từ số nhiều, không chen vào giữa *a ___ range of*.\n- **Mẹo TOEIC:** Ghi nhớ collocation kinh điển: **a broad/wide range of** = một loạt đa dạng các...",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 132,
+          "qid": "ETS25_T01_Q132",
+          "part": "Part 6",
+          "stem": "Chọn đáp án thích hợp điền vào chỗ trống [132].",
+          "options": {
+            "A": "to prefer",
+            "B": "preferably",
+            "C": "preferring",
+            "D": "preferences"
+          },
+          "context_md": "### Questions 131-134 refer to the following article.\n\n> (May 19)—Meat substitutes, which are plant-based foods with meat-like tastes and textures, are currently enjoying a boom nationwide. The market for such products grew nearly 50% in the past year, and they can now be found in a — [131] — range of settings, from supermarket shelves to fast-food restaurants.\n>\n> A major reason for this trend is changing consumer — [132] —. According to Ivan Ortega, spokesperson for the Plant Based Food Association, the lower prices and better taste of newer meat substitutes have contributed — [133] —. Mr. Ortega believes that this sector of the industry will only continue to grow in the future. — [134] —.",
+          "correct": "D",
+          "answer_text": "preferences",
+          "dang_cau": "Từ loại (Danh từ) - Part 6",
+          "explanation_md": "- **Dịch nghĩa:** Một lý do chính cho xu hướng này là sự thay đổi trong thị hiếu của người tiêu dùng.\n- **Giải thích:** Sau tính từ phân từ **changing** và danh từ bổ nghĩa **consumer** (người tiêu dùng), vị trí cuối cụm danh từ làm bổ ngữ cho động từ *is* cần một danh từ chính -> chọn danh từ số nhiều **preferences** (D) tạo thành cụm *changing consumer preferences* (sự thay đổi sở thích/thị hiếu của người tiêu dùng).\n- **Loại trừ:** (A) *to prefer* (động từ nguyên mẫu có *to*); (B) *preferably* (trạng từ); (C) *preferring* (V-ing, không tạo cụm danh từ tự nhiên về mặt nghĩa bằng *preferences*).\n- **Mẹo TOEIC:** Trong cụm danh từ **Adj + N1 + N2**, N2 là danh từ chính (thường ở dạng số nhiều nếu đếm được và nói chung chung như *consumer preferences*).",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 133,
+          "qid": "ETS25_T01_Q133",
+          "part": "Part 6",
+          "stem": "Chọn đáp án thích hợp điền vào chỗ trống [133].",
+          "options": {
+            "A": "as well",
+            "B": "already",
+            "C": "so far",
+            "D": "mainly"
+          },
+          "context_md": "### Questions 131-134 refer to the following article.\n\n> (May 19)—Meat substitutes, which are plant-based foods with meat-like tastes and textures, are currently enjoying a boom nationwide. The market for such products grew nearly 50% in the past year, and they can now be found in a — [131] — range of settings, from supermarket shelves to fast-food restaurants.\n>\n> A major reason for this trend is changing consumer — [132] —. According to Ivan Ortega, spokesperson for the Plant Based Food Association, the lower prices and better taste of newer meat substitutes have contributed — [133] —. Mr. Ortega believes that this sector of the industry will only continue to grow in the future. — [134] —.",
+          "correct": "C",
+          "answer_text": "so far",
+          "dang_cau": "Từ vựng (Trạng từ) - Part 6",
+          "explanation_md": "- **Dịch nghĩa:** Theo ông Ivan Ortega, người phát ngôn của Hiệp hội Thực phẩm Gốc Thực vật, giá thành thấp hơn và hương vị ngon hơn của các sản phẩm thay thế thịt mới hơn đã góp phần tính đến nay.\n- **Giải thích:** Động từ chia ở thì hiện tại hoàn thành **have contributed** kết hợp với trạng từ **so far** (C) nghĩa là \"đã đóng góp tính đến thời điểm hiện tại\", đồng thời tạo sự đối chiếu mạch lạc với câu tiếp theo nói về tương lai (*continue to grow in the future*).\n- **Loại trừ:** (A) *as well* (cũng vậy - thiếu đối tượng đóng góp trước đó để bổ sung); (B) *already* (đã rồi - thường đứng giữa *have* và *contributed* hơn là cuối câu trong văn phong trang trọng); (D) *mainly* (chủ yếu - không tự nhiên khi đứng trơ ở cuối câu không có cụm bổ nghĩa đi kèm như *mainly to...*).\n- **Mẹo TOEIC:** **so far** (cho đến nay) thường đứng cuối câu và là dấu hiệu đặc trưng đi với thì hiện tại hoàn thành.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 134,
+          "qid": "ETS25_T01_Q134",
+          "part": "Part 6",
+          "stem": "Chọn đáp án thích hợp điền vào chỗ trống [134].",
+          "options": {
+            "A": "Furthermore, his health has improved since the removal of meat from his diet.",
+            "B": "His association also includes makers of dairy alternatives such as soy milk.",
+            "C": "Therefore, he feels the process for making meat substitutes is too complex.",
+            "D": "In fact, he predicts that substitutes will equal meat in popularity within 15 years."
+          },
+          "context_md": "### Questions 131-134 refer to the following article.\n\n> (May 19)—Meat substitutes, which are plant-based foods with meat-like tastes and textures, are currently enjoying a boom nationwide. The market for such products grew nearly 50% in the past year, and they can now be found in a — [131] — range of settings, from supermarket shelves to fast-food restaurants.\n>\n> A major reason for this trend is changing consumer — [132] —. According to Ivan Ortega, spokesperson for the Plant Based Food Association, the lower prices and better taste of newer meat substitutes have contributed — [133] —. Mr. Ortega believes that this sector of the industry will only continue to grow in the future. — [134] —.",
+          "correct": "D",
+          "answer_text": "In fact, he predicts that substitutes will equal meat in popularity within 15 years.",
+          "dang_cau": "Điền câu (Part 6)",
+          "explanation_md": "- **Dịch nghĩa:** Trên thực tế, ông dự đoán rằng các sản phẩm thay thế sẽ ngang bằng với thịt về mức độ phổ biến trong vòng 15 năm tới.\n- **Giải thích:** Câu trước nêu nhận định của ông Ortega rằng phân khúc này sẽ tiếp tục tăng trưởng trong tương lai (*will only continue to grow in the future*). Câu **In fact, he predicts...** (D) mở rộng và cụ thể hóa trực tiếp dự đoán về tương lai đó.\n- **Loại trừ:** (A) nói về sức khỏe cá nhân ông ấy sau khi bỏ thịt (lạc đề khỏi thị trường); (B) nói về các thành viên khác của hiệp hội như sữa đậu nành (không nối tiếp ý tăng trưởng tương lai); (C) mâu thuẫn ngữ cảnh (*Therefore* kết luận quy trình quá phức tạp trong khi câu trước nói triển vọng tăng trưởng).\n- **Mẹo TOEIC:** Với câu hỏi điền câu ở cuối đoạn Part 6, chọn câu triển khai cụ thể hoặc nhấn mạnh thêm bằng chứng cho câu ngay trước nó (thường bắt đầu bằng *In fact*, *For example*...).",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        }
+      ]
+    }
+  ]
+}

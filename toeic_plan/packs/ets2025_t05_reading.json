@@ -1,0 +1,567 @@
+{
+  "schema_version": 1,
+  "id": "ets2025_t05_reading",
+  "title": "ETS 2025 — Test 05 (Reading Part 5)",
+  "category": "Kho đề ETS 2025",
+  "source": "READING/2025/5/READING-PART5.docx",
+  "intro_md": "Bộ câu hỏi chuẩn ETS (29 câu · Part 5: 29 câu). Đáp án đã được đối chiếu 100% với khóa gốc và kiểm định độc lập 2 tầng kèm giải thích chi tiết tiếng Việt.",
+  "sections": [
+    {
+      "title": "Part 5 — Incomplete Sentences (Hoàn thành câu) (Câu 102–130)",
+      "part_hint": "Part 5",
+      "questions": [
+        {
+          "local_num": 102,
+          "qid": "ETS25_T05_Q102",
+          "part": "Part 5",
+          "stem": "Mr. Fletcher was transferred to another branch after _____ department was eliminated in the corporate restructuring.",
+          "options": {
+            "A": "he",
+            "B": "him",
+            "C": "his",
+            "D": "himself"
+          },
+          "context_md": "",
+          "correct": "C",
+          "answer_text": "his",
+          "dang_cau": "Đại từ / Tính từ sở hữu (Part 5)",
+          "explanation_md": "- **Dịch nghĩa:** Ông Fletcher được chuyển đến một chi nhánh khác sau khi bộ phận của ông ấy bị giải thể trong đợt tái cấu trúc công ty.\n- **Giải thích:** Phía trước danh từ `department` cần một tính từ sở hữu quy chiếu về `Mr. Fletcher` (nam giới, số ít), nên chọn `his`.\n- **Loại trừ:** A (`he`: đại từ chủ ngữ); B (`him`: đại từ tân ngữ); D (`himself`: đại từ phản thân) — không đứng trực tiếp trước danh từ để chỉ sở hữu.\n- **Mẹo TOEIC:** Cấu trúc `liên từ (after/when/because) + _____ + danh từ + động từ` gần như luôn cần tính từ sở hữu (`my/his/her/their/its`).",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 103,
+          "qid": "ETS25_T05_Q103",
+          "part": "Part 5",
+          "stem": "The tech team’s most _____ solution for the software issue will be used in the updated version of the program.",
+          "options": {
+            "A": "innovatively",
+            "B": "innovates",
+            "C": "innovative",
+            "D": "innovation"
+          },
+          "context_md": "",
+          "correct": "C",
+          "answer_text": "innovative",
+          "dang_cau": "Từ loại (Tính từ) (Part 5)",
+          "explanation_md": "- **Dịch nghĩa:** Giải pháp sáng tạo nhất của nhóm công nghệ cho vấn đề phần mềm sẽ được sử dụng trong phiên bản cập nhật của chương trình.\n- **Giải thích:** Chỗ trống nằm sau `most` (so sánh nhất) và trước danh từ `solution`, nên cần một tính từ (`innovative`: mang tính sáng tạo, đổi mới).\n- **Loại trừ:** A (`innovatively`: trạng từ); B (`innovates`: động từ chia số ít); D (`innovation`: danh từ, không đứng sau `most` để bổ nghĩa cho `solution`).\n- **Mẹo TOEIC:** Gặp dạng `the / sở hữu cách + most + _____ + N`, chắc chắn điền tính từ (hoặc quá khứ/hiện tại phân từ đóng vai trò tính từ).",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 104,
+          "qid": "ETS25_T05_Q104",
+          "part": "Part 5",
+          "stem": "Attendees of the writing conference can _____ participate in workshops on a number of relevant topics.",
+          "options": {
+            "A": "activate",
+            "B": "actively",
+            "C": "activity",
+            "D": "active"
+          },
+          "context_md": "",
+          "correct": "B",
+          "answer_text": "actively",
+          "dang_cau": "Từ loại (Trạng từ) (Part 5)",
+          "explanation_md": "- **Dịch nghĩa:** Những người tham dự hội nghị viết lách có thể tích cực tham gia vào các hội thảo về nhiều chủ đề liên quan.\n- **Giải thích:** Chỗ trống đứng giữa động từ khuyết thiếu `can` và động từ chính `participate`, cần một trạng từ bổ nghĩa cho hành động tham gia (`actively`: một cách tích cực).\n- **Loại trừ:** A (`activate`: động từ); C (`activity`: danh từ); D (`active`: tính từ) — không bổ nghĩa được cho động từ thường `participate`.\n- **Mẹo TOEIC:** Cấu trúc `modal verb (can/will/should) + [trạng từ] + V-bare` là vị trí kinh điển của trạng từ đuôi `-ly` trong Part 5.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 105,
+          "qid": "ETS25_T05_Q105",
+          "part": "Part 5",
+          "stem": "If an insured vehicle is involved in an accident, we will assess the _____ quickly, within three business days.",
+          "options": {
+            "A": "signal",
+            "B": "claim",
+            "C": "inventory",
+            "D": "conflict"
+          },
+          "context_md": "",
+          "correct": "B",
+          "answer_text": "claim",
+          "dang_cau": "Từ vựng (Danh từ) (Part 5)",
+          "explanation_md": "- **Dịch nghĩa:** Nếu một phương tiện được bảo hiểm gặp tai nạn, chúng tôi sẽ nhanh chóng đánh giá yêu cầu bồi thường trong vòng ba ngày làm việc.\n- **Giải thích:** Ngữ cảnh nói về bảo hiểm xe cộ (`insured vehicle`, `accident`), do đó danh từ làm tân ngữ cho `assess` (đánh giá/thẩm định) là `claim` (yêu cầu bồi thường bảo hiểm).\n- **Loại trừ:** A (`signal`: tín hiệu); C (`inventory`: hàng tồn kho); D (`conflict`: xung đột) — đều không phù hợp với quy trình xử lý tai nạn bảo hiểm.\n- **Mẹo TOEIC:** Trong chủ đề bảo hiểm (insurance), `claim` luôn mang nghĩa \"yêu cầu/hồ sơ đòi bồi thường\", thường đi với các động từ `file`, `submit`, `process`, `assess`.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 106,
+          "qid": "ETS25_T05_Q106",
+          "part": "Part 5",
+          "stem": "Problems with the air purifier may _____ either by incorrect storage or the use of the wrong filters.",
+          "options": {
+            "A": "realize",
+            "B": "select",
+            "C": "arise",
+            "D": "indicate"
+          },
+          "context_md": "",
+          "correct": "C",
+          "answer_text": "arise",
+          "dang_cau": "Từ vựng (Động từ) (Part 5)",
+          "explanation_md": "- **Dịch nghĩa:** Các vấn đề với máy lọc không khí có thể phát sinh do bảo quản không đúng cách hoặc sử dụng sai bộ lọc.\n- **Giải thích:** Sau `may` cần động từ nguyên mẫu phù hợp với chủ ngữ `Problems` (các vấn đề) và không có tân ngữ trực tiếp phía sau. `arise` là nội động từ mang nghĩa \"phát sinh, nảy sinh\", hoàn toàn phù hợp về ngữ nghĩa và cấu trúc.\n- **Loại trừ:** A (`realize`: nhận ra), B (`select`: lựa chọn), và D (`indicate`: chỉ ra) đều là ngoại động từ cần tân ngữ trực tiếp và không hợp nghĩa khi chủ ngữ là `Problems`.\n- **Mẹo TOEIC:** Gặp chủ ngữ chỉ sự cố/vấn đề/tình huống (`problems`, `issues`, `questions`, `delays`) + động từ không có tân ngữ phía sau, ưu tiên nghĩ ngay đến nội động từ `arise` (phát sinh) hoặc `occur`.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 107,
+          "qid": "ETS25_T05_Q107",
+          "part": "Part 5",
+          "stem": "The university’s new _____ coordinator has streamlined the steps to reduce processing times.",
+          "options": {
+            "A": "admissions",
+            "B": "admitted",
+            "C": "admits",
+            "D": "to admit"
+          },
+          "context_md": "",
+          "correct": "A",
+          "answer_text": "admissions",
+          "dang_cau": "Từ loại (Danh từ ghép) (Part 5)",
+          "explanation_md": "- **Dịch nghĩa:** Điều phối viên tuyển sinh mới của trường đại học đã hợp lý hóa các bước để giảm thời gian xử lý.\n- **Giải thích:** Chỗ trống đứng trước danh từ chỉ người `coordinator` (điều phối viên) để tạo thành cụm danh từ ghép chỉ chức danh: `admissions coordinator` (điều phối viên tuyển sinh). Danh từ `admissions` (số nhiều) được dùng chuẩn xác trong lĩnh vực tuyển sinh đại học.\n- **Loại trừ:** B (`admitted`: phân từ 2/quá khứ); C (`admits`: động từ chia số ít); D (`to admit`: động từ nguyên mẫu có `to`) — không tạo thành chức danh hợp lệ trước `coordinator`.\n- **Mẹo TOEIC:** Nhớ một số danh từ luôn giữ dạng `-s` khi đứng trước danh từ khác để chỉ phòng ban/chức danh: `admissions office/coordinator` (tuyển sinh), `sales representative` (bán hàng), `operations manager` (vận hành), `communications director` (truyền thông).",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 108,
+          "qid": "ETS25_T05_Q108",
+          "part": "Part 5",
+          "stem": "Ms. Burke will encourage the staff to donate canned goods _____ she did during the holidays last year.",
+          "options": {
+            "A": "likewise",
+            "B": "regarding",
+            "C": "as",
+            "D": "so"
+          },
+          "context_md": "",
+          "correct": "C",
+          "answer_text": "as",
+          "dang_cau": "Liên từ",
+          "explanation_md": "- **Dịch nghĩa:** Cô Burke sẽ khuyến khích nhân viên quyên góp thực phẩm đóng hộp như cô ấy đã làm vào kỳ nghỉ lễ năm ngoái.\n- **Giải thích:** Chỗ trống nối hai mệnh đề hoàn chỉnh (`Ms. Burke will encourage...` và `she did...`). Cần một liên từ mang nghĩa \"như là / giống như\", do đó **(C) as** chính xác về cả ngữ pháp và ngữ nghĩa.\n- **Loại trừ:** **(A) likewise** (tương tự như vậy) là trạng từ liên kết, không dùng để nối trực tiếp hai mệnh đề không có dấu chấm câu/liên từ; **(B) regarding** (về việc) là giới từ, không đi với mệnh đề; **(D) so** (nên, vì vậy) sai nghĩa.\n- **Mẹo TOEIC:** `as + S + V (did)` là cấu trúc so sánh/tương đồng rất hay gặp trong Part 5 để thay thế cho việc lặp lại động từ phía trước.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 109,
+          "qid": "ETS25_T05_Q109",
+          "part": "Part 5",
+          "stem": "The pharmacy’s medications and supplements must be _____ labeled.",
+          "options": {
+            "A": "clear",
+            "B": "clarify",
+            "C": "clearer",
+            "D": "clearly"
+          },
+          "context_md": "",
+          "correct": "D",
+          "answer_text": "clearly",
+          "dang_cau": "Từ loại (Trạng từ)",
+          "explanation_md": "- **Dịch nghĩa:** Thuốc và thực phẩm bổ sung của nhà thuốc phải được dán nhãn rõ ràng.\n- **Giải thích:** Cấu trúc bị động `must be + V3/ed` (`must be labeled`) cần một trạng từ đứng giữa để bổ nghĩa cho phân từ hai `labeled`. Do đó chọn **(D) clearly**.\n- **Loại trừ:** **(A) clear** (tính từ gốc), **(B) clarify** (động từ: làm rõ), **(C) clearer** (tính từ so sánh hơn) đều không thể bổ nghĩa cho động từ `labeled`.\n- **Mẹo TOEIC:** Khi thấy cấu trúc `be + _____ + V3/ed` hoặc `be + V3/ed + _____`, ưu tiên chọn trạng từ (`-ly`) bổ nghĩa cho động từ.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 110,
+          "qid": "ETS25_T05_Q110",
+          "part": "Part 5",
+          "stem": "Bayside Financial has expanded its customer base by an impressive ninety percent _____ the past five years.",
+          "options": {
+            "A": "by",
+            "B": "from",
+            "C": "between",
+            "D": "over"
+          },
+          "context_md": "",
+          "correct": "D",
+          "answer_text": "over",
+          "dang_cau": "Giới từ (Thời gian)",
+          "explanation_md": "- **Dịch nghĩa:** Bayside Financial đã mở rộng tệp khách hàng lên mức ấn tượng 90% trong vòng năm năm qua.\n- **Giải thích:** Câu dùng thì hiện tại hoàn thành (`has expanded`) đi kèm khoảng thời gian `the past five years`. Giới từ **(D) over** dùng với `the past/last + khoảng thời gian` mang nghĩa \"trong suốt / trong vòng ... vừa qua\".\n- **Loại trừ:** **(A) by** (trước mốc thời gian / tăng thêm bao nhiêu — đã có `by` ở phía trước cho `ninety percent`); **(B) from** (từ mốc thời gian, thường đi với `to`); **(C) between** (giữa hai đối tượng/mốc thời gian, đi với `and`).\n- **Mẹo TOEIC:** Cụm `over / during / in + the past / last + [khoảng thời gian]` là dấu hiệu kinh điển đi cùng thì hiện tại hoàn thành.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 111,
+          "qid": "ETS25_T05_Q111",
+          "part": "Part 5",
+          "stem": "You must assess all aspects of the properties before _____ which best suits your personal circumstances.",
+          "options": {
+            "A": "determines",
+            "B": "to determine",
+            "C": "determining",
+            "D": "must determine"
+          },
+          "context_md": "",
+          "correct": "C",
+          "answer_text": "determining",
+          "dang_cau": "Dạng động từ (V-ing)",
+          "explanation_md": "- **Dịch nghĩa:** Bạn phải đánh giá tất cả các khía cạnh của bất động sản trước khi xác định bất động sản nào phù hợp nhất với hoàn cảnh cá nhân của bạn.\n- **Giải thích:** Sau giới từ/liên từ `before` (khi rút gọn cùng chủ ngữ `You`), động từ phải chia ở dạng danh động từ **(C) determining**.\n- **Loại trừ:** **(A) determines** (động từ chia ngôi thứ 3 số ít), **(B) to determine** (động từ nguyên mẫu có `to` không đứng sau `before`), **(D) must determine** (cụm động từ thiếu chủ ngữ).\n- **Mẹo TOEIC:** Sau `before / after / without / by / in` (khi không có chủ ngữ theo sau), luôn chọn động từ dạng `V-ing`.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 112,
+          "qid": "ETS25_T05_Q112",
+          "part": "Part 5",
+          "stem": "FT Supplies’ headquarters building was _____ used as a ceramics factory because the surrounding area is rich in clay deposits.",
+          "options": {
+            "A": "to originate",
+            "B": "originally",
+            "C": "original",
+            "D": "origins"
+          },
+          "context_md": "",
+          "correct": "B",
+          "answer_text": "originally",
+          "dang_cau": "Từ loại (Trạng từ)",
+          "explanation_md": "- **Dịch nghĩa:** Tòa nhà trụ sở chính của FT Supplies ban đầu được sử dụng làm nhà máy gốm vì khu vực xung quanh giàu trầm tích đất sét.\n- **Giải thích:** Câu đã đủ cấu trúc bị động `was _____ used`. Cần một trạng từ chen giữa trợ động từ `was` và phân từ hai `used` để chỉ thời gian/trình tự, nên chọn **(B) originally** (ban đầu).\n- **Loại trừ:** **(A) to originate** (động từ nguyên mẫu), **(C) original** (tính từ), **(D) origins** (danh từ số nhiều) đều sai vị trí từ loại.\n- **Mẹo TOEIC:** Vị trí giữa `to be` và `V3/ed` (hoặc `V-ing`) thường xuyên kiểm tra từ loại trạng từ (`-ly`).",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 113,
+          "qid": "ETS25_T05_Q113",
+          "part": "Part 5",
+          "stem": "Every semester, Laurel Technical Institute offers online and in-person courses in an impressive _____ of fields.",
+          "options": {
+            "A": "effort",
+            "B": "version",
+            "C": "array",
+            "D": "degree"
+          },
+          "context_md": "",
+          "correct": "C",
+          "answer_text": "array",
+          "dang_cau": "Từ vựng (Danh từ)",
+          "explanation_md": "- **Dịch nghĩa:** Mỗi học kỳ, Học viện Kỹ thuật Laurel cung cấp các khóa học trực tuyến và trực tiếp trong một loạt lĩnh vực ấn tượng.\n- **Giải thích:** Sau mạo từ và tính từ `an impressive` và trước `of fields`, cần một danh từ hợp cụm cố định. Cụm `an array of + N (số nhiều)` mang nghĩa \"một loạt / rất nhiều...\", nên **(C) array** là đáp án chính xác.\n- **Loại trừ:** **(A) effort** (nỗ lực), **(B) version** (phiên bản), **(D) degree** (mức độ, bằng cấp — `a degree of` thường đi với danh từ không đếm được/trừu tượng, không đi với `fields`).\n- **Mẹo TOEIC:** Nhớ ngay cụm từ cố định hay ra thi: `a wide/impressive/vast array of + N (số nhiều)` (nhiều/đa dạng cái gì).",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 114,
+          "qid": "ETS25_T05_Q114",
+          "part": "Part 5",
+          "stem": "Many airline employees found learning the luggage tracking system difficult, but explaining it to passengers was an even _____ challenge.",
+          "options": {
+            "A": "hard",
+            "B": "hardly",
+            "C": "harder",
+            "D": "hardest"
+          },
+          "context_md": "",
+          "correct": "C",
+          "answer_text": "harder",
+          "dang_cau": "So sánh của tính từ",
+          "explanation_md": "- **Dịch nghĩa:** Nhiều nhân viên hàng không thấy việc học hệ thống theo dõi hành lý khá khó, nhưng việc giải thích nó cho hành khách còn là một thách thức khó khăn hơn nữa.\n- **Giải thích:** Trước chỗ trống có trạng từ nhấn mạnh so sánh hơn `even` (\"thậm chí còn ... hơn\") và sau chỗ trống là danh từ `challenge`. Do đó cần tính từ so sánh hơn **(C) harder**.\n- **Loại trừ:** **(A) hard** (tính từ nguyên thể không đi với `even` để tạo nghĩa so sánh hơn ở đây); **(B) hardly** (trạng từ mang nghĩa \"hầu như không\", sai cả loại từ lẫn nghĩa); **(D) hardest** (so sánh nhất, không đi với mạo từ `an` và `even`).\n- **Mẹo TOEIC:** Các từ `even / much / far / a lot / slightly` đứng trước chỗ trống là dấu hiệu nhận biết ngay đáp án so sánh hơn (`-er` hoặc `more + adj/adv`).",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 115,
+          "qid": "ETS25_T05_Q115",
+          "part": "Part 5",
+          "stem": "Once the interns have completed their probation period, a manager at Camco will evaluate _____ one of them.",
+          "options": {
+            "A": "whole",
+            "B": "each",
+            "C": "full",
+            "D": "total"
+          },
+          "context_md": "",
+          "correct": "B",
+          "answer_text": "each",
+          "dang_cau": "Đại từ / Từ hạn định",
+          "explanation_md": "- **Dịch nghĩa:** Sau khi các thực tập sinh hoàn thành thời gian thử việc, một quản lý tại Camco sẽ đánh giá từng người trong số họ.\n- **Giải thích:** Trước `one of them`, chỉ có **(B) each** tạo thành cụm đúng ngữ pháp `each one of them` (mỗi người một trong số họ).\n- **Loại trừ:** **(A) whole** (toàn bộ, dùng với danh từ đếm được số ít: `the whole...`); **(C) full** (đầy đủ) và **(D) total** (tổng cộng) không đứng trước `one of + đại từ số nhiều`.\n- **Mẹo TOEIC:** Cấu trúc `each (one) of + plural noun/pronoun` luôn mang nghĩa \"từng cái/người trong số...\" và chia động từ số ít.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 116,
+          "qid": "ETS25_T05_Q116",
+          "part": "Part 5",
+          "stem": "The automated system allows us to respond _____ to basic customer inquiries and requests.",
+          "options": {
+            "A": "instantly",
+            "B": "fondly",
+            "C": "abundantly",
+            "D": "curiously"
+          },
+          "context_md": "",
+          "correct": "A",
+          "answer_text": "instantly",
+          "dang_cau": "Từ vựng (Trạng từ)",
+          "explanation_md": "- **Dịch nghĩa:** Hệ thống tự động cho phép chúng tôi phản hồi ngay lập tức trước những thắc mắc và yêu cầu cơ bản của khách hàng.\n- **Giải thích:** Cả 4 phương án đều là trạng từ. Xét về ngữ nghĩa bổ nghĩa cho động từ `respond` (phản hồi) của một hệ thống tự động (`automated system`), **(A) instantly** (ngay lập tức) là phù hợp nhất.\n- **Loại trừ:** **(B) fondly** (một cách trìu mến/yêu quý), **(C) abundantly** (một cách dồi dào), **(D) curiously** (một cách tò mò) đều không hợp ngữ cảnh dịch vụ khách hàng tự động.\n- **Mẹo TOEIC:** Với các chủ đề về công nghệ/hệ thống tự động (`automated system`, `software`), cặp từ `respond instantly / immediately / promptly` rất phổ biến.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 117,
+          "qid": "ETS25_T05_Q117",
+          "part": "Part 5",
+          "stem": "Morrison Automotive has confirmed the _____ of its accounting and finance departments due to extensive corporate growth.",
+          "options": {
+            "A": "separated",
+            "B": "separate",
+            "C": "separates",
+            "D": "separation"
+          },
+          "context_md": "",
+          "correct": "D",
+          "answer_text": "separation",
+          "dang_cau": "Từ loại (Danh từ)",
+          "explanation_md": "- **Dịch nghĩa:** Morrison Automotive đã xác nhận việc tách riêng bộ phận kế toán và tài chính do sự tăng trưởng mạnh mẽ của công ty.\n- **Giải thích:** Đứng sau mạo từ `the` và trước giới từ `of` bắt buộc phải là một danh từ. Do đó chọn **(D) separation** (sự tách biệt/chia tách).\n- **Loại trừ:** **(A) separated** (tính từ / động từ quá khứ), **(B) separate** (động từ nguyên mẫu / tính từ), **(C) separates** (động từ chia ngôi thứ 3 số ít).\n- **Mẹo TOEIC:** Công thức vị trí danh từ kinh điển: `the + [Noun] + of`.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 118,
+          "qid": "ETS25_T05_Q118",
+          "part": "Part 5",
+          "stem": "The shopping mall kept the majority of its shops open _____ the renovation process because of working in phases.",
+          "options": {
+            "A": "while",
+            "B": "prior to",
+            "C": "throughout",
+            "D": "along"
+          },
+          "context_md": "",
+          "correct": "C",
+          "answer_text": "throughout",
+          "dang_cau": "Giới từ / Liên từ",
+          "explanation_md": "- **Dịch nghĩa:** Trung tâm mua sắm vẫn mở cửa phần lớn các cửa hàng trong suốt quá trình cải tạo nhờ thi công theo từng giai đoạn.\n- **Giải thích:** Theo sau chỗ trống là một cụm danh từ (`the renovation process`) nên cần một giới từ. **(C) throughout** (trong suốt khoảng thời gian/quá trình) hợp cả ngữ pháp và nghĩa.\n- **Loại trừ:** **(A) while** là liên từ, sau nó phải là mệnh đề hoặc `V-ing`, không đi trực tiếp với cụm danh từ; **(B) prior to** (trước khi) và **(D) along** (dọc theo) không hợp nghĩa với ngữ cảnh \"làm theo từng giai đoạn để giữ cửa hàng mở\".\n- **Mẹo TOEIC:** Phân biệt nhanh `while` (+ mệnh đề / V-ing) với `during / throughout` (+ cụm danh từ).",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 119,
+          "qid": "ETS25_T05_Q119",
+          "part": "Part 5",
+          "stem": "The café, _____ caters to vegan and vegetarian diners, has received positive reviews so far.",
+          "options": {
+            "A": "whether",
+            "B": "which",
+            "C": "neither",
+            "D": "it"
+          },
+          "context_md": "",
+          "correct": "B",
+          "answer_text": "which",
+          "dang_cau": "Đại từ quan hệ",
+          "explanation_md": "- **Dịch nghĩa:** Quán cà phê, nơi phục vụ thực khách ăn thuần chay và ăn chay, cho đến nay đã nhận được nhiều đánh giá tích cực.\n- **Giải thích:** Mệnh đề sau dấu phẩy bổ sung thông tin cho danh từ chỉ vật `The café` và thiếu chủ ngữ trước động từ `caters`. Cần đại từ quan hệ không xác định **(B) which**.\n- **Loại trừ:** **(A) whether** (liệu rằng) và **(C) neither** (cả hai đều không) không phải đại từ quan hệ; **(D) it** tạo ra lỗi nối hai mệnh đề độc lập chỉ bằng dấu phẩy (comma splice).\n- **Mẹo TOEIC:** Trong mệnh đề quan hệ có dấu phẩy (không xác định) thay cho danh từ chỉ vật làm chủ ngữ hoặc tân ngữ, luôn chọn `which` (không dùng `that`).",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 120,
+          "qid": "ETS25_T05_Q120",
+          "part": "Part 5",
+          "stem": "Angela Cruz, editor of the Newport Daily Herald, includes nothing but _____ facts in the newspaper’s articles.",
+          "options": {
+            "A": "intensive",
+            "B": "competent",
+            "C": "verifiable",
+            "D": "economical"
+          },
+          "context_md": "",
+          "correct": "C",
+          "answer_text": "verifiable",
+          "dang_cau": "Từ vựng (Tính từ)",
+          "explanation_md": "- **Dịch nghĩa:** Angela Cruz, biên tập viên của tờ Newport Daily Herald, chỉ đưa những sự thật có thể kiểm chứng vào các bài viết của tờ báo.\n- **Giải thích:** Đứng trước danh từ `facts` (các sự thật/thông tin) trong ngữ cảnh báo chí, tính từ **(C) verifiable** (có thể xác minh, kiểm chứng được) phù hợp nhất về nghĩa.\n- **Loại trừ:** **(A) intensive** (chuyên sâu, cường độ cao), **(B) competent** (có năng lực — thường mô tả người), **(D) economical** (tiết kiệm, kinh tế).\n- **Mẹo TOEIC:** Học các cụm tính từ hay đi với `facts / data / information`: `verifiable facts`, `accurate data`, `confidential information`.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 121,
+          "qid": "ETS25_T05_Q121",
+          "part": "Part 5",
+          "stem": "The judging panel can only consider art entries received _____ the designated period of June 28 to July 5.",
+          "options": {
+            "A": "above",
+            "B": "except",
+            "C": "among",
+            "D": "within"
+          },
+          "context_md": "",
+          "correct": "D",
+          "answer_text": "within",
+          "dang_cau": "Giới từ (Thời gian)",
+          "explanation_md": "- **Dịch nghĩa:** Ban giám khảo chỉ có thể xem xét các tác phẩm nghệ thuật được gửi đến trong khoảng thời gian quy định từ ngày 28 tháng 6 đến ngày 5 tháng 7.\n- **Giải thích:** Trước cụm danh từ chỉ khoảng thời gian có giới hạn đầu-cuối (`the designated period of June 28 to July 5`), giới từ **(D) within** (trong vòng / trong khoảng) là lựa chọn đúng.\n- **Loại trừ:** **(A) above** (ở trên/vượt mức), **(B) except** (ngoại trừ), **(C) among** (trong số — đi với danh từ số nhiều).\n- **Mẹo TOEIC:** `within + period/time frame/deadline` mang nghĩa \"trong phạm vi/trong khoảng thời gian cho phép\".",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 122,
+          "qid": "ETS25_T05_Q122",
+          "part": "Part 5",
+          "stem": "Ms. Kirby is _____ filling out paperwork for a small business loan for her bakery.",
+          "options": {
+            "A": "how",
+            "B": "lately",
+            "C": "anywhere",
+            "D": "currently"
+          },
+          "context_md": "",
+          "correct": "D",
+          "answer_text": "currently",
+          "dang_cau": "Từ vựng (Trạng từ)",
+          "explanation_md": "- **Dịch nghĩa:** Cô Kirby hiện đang điền hồ sơ xin vay vốn kinh doanh nhỏ cho tiệm bánh của mình.\n- **Giải thích:** Động từ của câu chia ở thì hiện tại tiếp diễn (`is _____ filling out`), diễn tả hành động đang diễn ra ở hiện tại nên chọn trạng từ **(D) currently** (hiện tại, hiện nay).\n- **Loại trừ:** **(A) how** (như thế nào, từ để hỏi/liên từ); **(B) lately** (gần đây, thường đi với thì hiện tại hoàn thành); **(C) anywhere** (bất cứ đâu, sai nghĩa).\n- **Mẹo TOEIC:** `be + currently + V-ing` là cặp bài trùng chỉ hành động đang diễn ra ở thời điểm nói.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 123,
+          "qid": "ETS25_T05_Q123",
+          "part": "Part 5",
+          "stem": "Dr. Charlotte Collins requires further funding to remain at the forefront of medical _____ in the field.",
+          "options": {
+            "A": "advanced",
+            "B": "is advancing",
+            "C": "advances",
+            "D": "advancing"
+          },
+          "context_md": "",
+          "correct": "C",
+          "answer_text": "advances",
+          "dang_cau": "Từ loại (Danh từ)",
+          "explanation_md": "- **Dịch nghĩa:** Tiến sĩ Charlotte Collins cần thêm kinh phí để duy trì vị trí dẫn đầu về những tiến bộ y học trong lĩnh vực này.\n- **Giải thích:** Sau giới từ `of` và tính từ `medical`, chỗ trống cần một danh từ để hoàn thành cụm danh từ `medical _____`. Chỉ có **(C) advances** (những tiến bộ — danh từ số nhiều) phù hợp.\n- **Loại trừ:** **(A) advanced** (tính từ: tiên tiến / động từ quá khứ); **(B) is advancing** (cụm động từ chia thì); **(D) advancing** (danh động từ/hiện tại phân từ, không ghép thành cụm tự nhiên thay cho danh từ `advances` trong ngữ cảnh này).\n- **Mẹo TOEIC:** `advance` vừa là động từ vừa là danh từ; trong TOEIC hay gặp cụm danh từ `medical / technological advances` (những tiến bộ y học/công nghệ).",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 124,
+          "qid": "ETS25_T05_Q124",
+          "part": "Part 5",
+          "stem": "Please take down the patio umbrellas today, as they are designed to _____ winds of up to twenty-five miles per hour only.",
+          "options": {
+            "A": "forbid",
+            "B": "expose",
+            "C": "occur",
+            "D": "withstand"
+          },
+          "context_md": "",
+          "correct": "D",
+          "answer_text": "withstand",
+          "dang_cau": "Từ vựng (Động từ)",
+          "explanation_md": "- **Dịch nghĩa:** Vui lòng hạ những chiếc ô ngoài trời xuống hôm nay, vì chúng chỉ được thiết kế để chịu được sức gió lên tới 25 dặm một giờ.\n- **Giải thích:** Sau `designed to` cần động từ nguyên mẫu phù hợp với tân ngữ `winds` (sức gió). **(D) withstand** (chịu đựng, chống chọi được) đúng nghĩa nhất với ngữ cảnh bảo vệ ô dù trước gió lớn.\n- **Loại trừ:** **(A) forbid** (ngăn cấm); **(B) expose** (phơi bày, tiếp xúc — thường đi với `to`); **(C) occur** (xảy ra — nội động từ, không có tân ngữ).\n- **Mẹo TOEIC:** Ghi nhớ collocation phổ biến trong mô tả sản phẩm/kỹ thuật: `withstand + winds / pressure / heat / wear and tear` (chịu được gió/áp lực/nhiệt/hao mòn).",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 125,
+          "qid": "ETS25_T05_Q125",
+          "part": "Part 5",
+          "stem": "The temporary workers that have been hired to assemble the trade fair booth will be _____ helpful to us.",
+          "options": {
+            "A": "enough",
+            "B": "shortly",
+            "C": "quite",
+            "D": "than"
+          },
+          "context_md": "",
+          "correct": "C",
+          "answer_text": "quite",
+          "dang_cau": "Trạng từ chỉ mức độ",
+          "explanation_md": "- **Dịch nghĩa:** Những nhân viên thời vụ được thuê để lắp đặt gian hàng hội chợ thương mại sẽ khá hữu ích đối với chúng ta.\n- **Giải thích:** Chỗ trống đứng ngay trước tính từ `helpful` để bổ nghĩa mức độ cho tính từ này. **(C) quite** (khá là) đứng trước tính từ hoàn toàn đúng ngữ pháp và nghĩa.\n- **Loại trừ:** **(A) enough** (đủ) khi bổ nghĩa cho tính từ phải đứng *sau* tính từ (`helpful enough`); **(B) shortly** (sắp sửa/chẳng bao lâu nữa) chỉ thời gian, không bổ nghĩa mức độ cho tính từ; **(D) than** (hơn) là từ nối so sánh.\n- **Mẹo TOEIC:** Cẩn thận bẫy vị trí của `enough`: `adj/adv + enough`, nhưng `enough + noun`. Trạng từ chỉ mức độ (`quite`, `very`, `extremely`) đứng trước tính từ.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 126,
+          "qid": "ETS25_T05_Q126",
+          "part": "Part 5",
+          "stem": "Book a room at Parkview Hotel to be looked after by our _____ staff during your stay.",
+          "options": {
+            "A": "optimal",
+            "B": "former",
+            "C": "attentive",
+            "D": "potential"
+          },
+          "context_md": "",
+          "correct": "C",
+          "answer_text": "attentive",
+          "dang_cau": "Từ vựng (Tính từ)",
+          "explanation_md": "- **Dịch nghĩa:** Hãy đặt phòng tại Khách sạn Parkview để được đội ngũ nhân viên chu đáo của chúng tôi chăm sóc trong suốt kỳ nghỉ của bạn.\n- **Giải thích:** Trong câu quảng cáo dịch vụ khách sạn, tính từ đứng trước `staff` để mô tả thái độ phục vụ (`be looked after by...`) phù hợp nhất là **(C) attentive** (chu đáo, tận tâm).\n- **Loại trừ:** **(A) optimal** (tối ưu — thường dùng cho kết quả, điều kiện, quy trình); **(B) former** (trước đây, cũ); **(D) potential** (tiềm năng — thường dùng cho khách hàng, vấn đề).\n- **Mẹo TOEIC:** `attentive staff / service` (nhân viên/dịch vụ chu đáo) là cụm từ kinh điển trong chủ đề nhà hàng - khách sạn của TOEIC.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 127,
+          "qid": "ETS25_T05_Q127",
+          "part": "Part 5",
+          "stem": "Hospital Director Owen Abbott expressed a desire to move _____ a more patient-centered approach to care.",
+          "options": {
+            "A": "toward",
+            "B": "since",
+            "C": "alongside",
+            "D": "through"
+          },
+          "context_md": "",
+          "correct": "A",
+          "answer_text": "toward",
+          "dang_cau": "Giới từ",
+          "explanation_md": "- **Dịch nghĩa:** Giám đốc Bệnh viện Owen Abbott bày tỏ mong muốn hướng tới một phương pháp chăm sóc lấy bệnh nhân làm trung tâm hơn.\n- **Giải thích:** Động từ `move` đi với giới từ **(A) toward** tạo thành cụm `move toward + N` mang nghĩa \"tiến tới / hướng tới (một mục tiêu, phương pháp mới)\".\n- **Loại trừ:** **(B) since** (kể từ khi / bởi vì); **(C) alongside** (bên cạnh, song song với); **(D) through** (xuyên qua, thông qua) không đi cùng `move` để diễn tả sự chuyển dịch hướng tới một cách tiếp cận mới.\n- **Mẹo TOEIC:** Cụm động từ thường gặp trong văn phong doanh nghiệp/y tế: `move toward + a goal / an approach / a solution` (hướng tới mục tiêu/cách tiếp cận/giải pháp).",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 128,
+          "qid": "ETS25_T05_Q128",
+          "part": "Part 5",
+          "stem": "Pinewell Supermarket’s customer loyalty program will continue _____ the target demographic is still participating in it.",
+          "options": {
+            "A": "as long as",
+            "B": "in spite of",
+            "C": "rather than",
+            "D": "in order to"
+          },
+          "context_md": "",
+          "correct": "A",
+          "answer_text": "as long as",
+          "dang_cau": "Liên từ",
+          "explanation_md": "- **Dịch nghĩa:** Chương trình khách hàng thân thiết của Siêu thị Pinewell sẽ tiếp tục miễn là nhóm khách hàng mục tiêu vẫn còn tham gia vào chương trình.\n- **Giải thích:** Theo sau chỗ trống là một mệnh đề hoàn chỉnh (`the target demographic is still participating in it`), nên ta cần một liên từ. **(A) as long as** (miễn là) vừa đúng cấu trúc đi với mệnh đề, vừa hợp nghĩa điều kiện.\n- **Loại trừ:** **(B) in spite of** (mặc dù) và **(C) rather than** (thay vì) là giới từ/cụm giới từ không đi với mệnh đề đầy đủ S+V; **(D) in order to** (để) đi với động từ nguyên mẫu `V-inf`.\n- **Mẹo TOEIC:** Nhìn ngay thành phần sau chỗ trống: nếu có `S + V` (mệnh đề) thì loại ngay các cụm giới từ như `in spite of`, `despite`, `in order to`, `because of`.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 129,
+          "qid": "ETS25_T05_Q129",
+          "part": "Part 5",
+          "stem": "_____ of prevention methods over cutting-edge treatments may lead to better health outcomes.",
+          "options": {
+            "A": "Consumption",
+            "B": "Prioritization",
+            "C": "Destination",
+            "D": "Intention"
+          },
+          "context_md": "",
+          "correct": "B",
+          "answer_text": "Prioritization",
+          "dang_cau": "Từ vựng (Danh từ)",
+          "explanation_md": "- **Dịch nghĩa:** Việc ưu tiên các phương pháp phòng ngừa hơn các phương pháp điều trị tiên tiến có thể mang lại kết quả sức khỏe tốt hơn.\n- **Giải thích:** Chỗ trống đứng đầu câu làm chủ ngữ trước giới từ `of`. Kết hợp với cấu trúc `... of A over B` (đặt A lên trên/hơn B) thì **(B) Prioritization** (sự ưu tiên) là đáp án chính xác nhất.\n- **Loại trừ:** **(A) Consumption** (sự tiêu thụ); **(C) Destination** (điểm đến); **(D) Intention** (ý định — thường đi với `of + V-ing` hoặc `to V`, không hợp nghĩa với `over`).\n- **Mẹo TOEIC:** Khi thấy giới từ `over` mang nghĩa so sánh hơn (\"hơn là\") đi cùng danh từ chỉ lựa chọn, chú ý ngay các từ thuộc họ `prioritize / prioritization / preference`.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        },
+        {
+          "local_num": 130,
+          "qid": "ETS25_T05_Q130",
+          "part": "Part 5",
+          "stem": "All standard orders for banner printing will _____ until the express requests have been completed and shipped.",
+          "options": {
+            "A": "suspend",
+            "B": "be suspended",
+            "C": "have suspended",
+            "D": "be suspending"
+          },
+          "context_md": "",
+          "correct": "B",
+          "answer_text": "be suspended",
+          "dang_cau": "Thì & Bị động",
+          "explanation_md": "- **Dịch nghĩa:** Tất cả các đơn đặt hàng tiêu chuẩn để in băng rôn sẽ bị tạm dừng cho đến khi các yêu cầu chuyển phát nhanh được hoàn thành và vận chuyển.\n- **Giải thích:** Chủ ngữ `All standard orders` (các đơn hàng) là vật chịu tác động của hành động tạm dừng, nên sau `will` cần động từ ở thể bị động `be + V3/ed` (`be suspended`).\n- **Loại trừ:** A (`suspend`) và C (`have suspended`) là thể chủ động; D (`be suspending`) là thì tương lai tiếp diễn ở thể chủ động, không phù hợp với chủ ngữ chỉ vật.\n- **Mẹo TOEIC:** Khi thấy `will _____` với chủ ngữ chỉ vật/sự việc và không có tân ngữ trực tiếp phía sau, ưu tiên kiểm tra cấu trúc bị động `will be + V3/ed`.",
+          "transcript_md": "",
+          "answer_key_source": "filled_en_docx"
+        }
+      ]
+    }
+  ]
+}
