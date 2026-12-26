@@ -8,6 +8,8 @@ venv/
 # Local secrets & signing keys (NEVER commit)
 sync_config.json
 toeic_web/sync_config.json
+ota_state.json
+toeic_web/ota_state.json
 *.jks
 *.keystore
 *.p12

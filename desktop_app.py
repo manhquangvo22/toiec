@@ -199,6 +199,9 @@ def start_background_server(
         error_log_path=paths.error_log_path,
         history_path=paths.history_path,
         vocab_path=paths.vocab_path,
+        sync_config_path=paths.sync_config_path,
+        override_static_dir=paths.override_static_dir,
+        ota_state_path=paths.ota_state_path,
     )
     bound_host, bound_port = server.server_address[:2]
     display_host = "127.0.0.1" if bound_host in {"0.0.0.0", ""} else bound_host

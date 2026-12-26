@@ -2134,7 +2134,13 @@
     const front = el(
       "div",
       { className: "vfc-face vfc-front" },
-      el("span", { className: "vfc-caption" }, isEnFront ? "Từ tiếng Anh · Bấm thẻ hoặc Space để lật" : "Nghĩa tiếng Việt · Bấm thẻ hoặc Space để lật"),
+      el(
+        "span",
+        { className: "vfc-caption" },
+        isEnFront
+          ? "Từ tiếng Anh · Space: Lật · 1: Không thuộc · 2: Đọc · 3: Thuộc"
+          : "Nghĩa tiếng Việt · Space: Lật · 1: Không thuộc · 2: Đọc · 3: Thuộc"
+      ),
       el("div", { className: "vfc-main-word" }, isEnFront ? card.word : card.meaning),
       isEnFront && card.pos ? el("span", { className: "badge badge-primary" }, card.pos) : null,
       isEnFront && card.phonetic ? el("div", { className: "vfc-ipa" }, card.phonetic) : null
@@ -2143,7 +2149,13 @@
     const back = el(
       "div",
       { className: "vfc-face vfc-back" },
-      el("span", { className: "vfc-caption" }, isEnFront ? "Nghĩa tiếng Việt" : "Từ tiếng Anh"),
+      el(
+        "span",
+        { className: "vfc-caption" },
+        isEnFront
+          ? "Nghĩa tiếng Việt · Bấm thẻ hoặc Space để lật lại"
+          : "Từ tiếng Anh · Bấm thẻ hoặc Space để lật lại"
+      ),
       el("div", { className: "vfc-main-word" }, isEnFront ? card.meaning : card.word),
       !isEnFront && card.phonetic ? el("div", { className: "vfc-ipa" }, card.phonetic) : null,
       card.example
@@ -2186,7 +2198,7 @@
         className: "btn btn-success",
         onClick: () => gradeFlashcard(true),
       },
-      "✓ Thuộc (Ctrl+2)"
+      "✓ Thuộc (3)"
     );
 
     const btnForget = el(
@@ -2196,7 +2208,17 @@
         className: "btn btn-secondary vocab-btn-danger",
         onClick: () => gradeFlashcard(false),
       },
-      "✕ Quên (Ctrl+1)"
+      "✕ Không thuộc (1)"
+    );
+
+    const btnSpeak = el(
+      "button",
+      {
+        type: "button",
+        className: "btn btn-secondary",
+        onClick: () => speakText(card.word),
+      },
+      "🔊 Đọc (2)"
     );
 
     const selfInput = el("input", {
@@ -2228,6 +2250,7 @@
     const toggleFlip = () => {
       sess.flipped = !sess.flipped;
       cardEl.classList.toggle("is-flipped", sess.flipped);
+      speakText(card.word);
     };
 
     const gradeFlashcard = (known) => {
@@ -2255,16 +2278,8 @@
         },
         "← Trước"
       ),
-      el(
-        "button",
-        {
-          type: "button",
-          className: "btn btn-secondary",
-          onClick: () => speakText(card.word),
-        },
-        "🔊 Đọc (Ctrl+S)"
-      ),
       btnForget,
+      btnSpeak,
       btnKnow,
       el(
         "button",
@@ -2282,20 +2297,37 @@
 
     els.arena.appendChild(el("div", { className: "vfc-stage" }, cardEl, selfRow, dock));
 
-    if (getSettings().auto_play_audio && isEnFront) speakText(card.word);
+    speakText(card.word);
 
     state.keyHandler = (e) => {
-      if (document.activeElement === selfInput) return;
-      if (e.code === "Space") {
+      if (els.modalBackdrop && !els.modalBackdrop.hidden) return;
+      const active = document.activeElement;
+      const tag = active && active.tagName ? String(active.tagName).toUpperCase() : "";
+      if (
+        active === selfInput ||
+        tag === "INPUT" ||
+        tag === "TEXTAREA" ||
+        tag === "SELECT" ||
+        (active && active.isContentEditable)
+      ) {
+        return;
+      }
+      if (e.altKey || e.metaKey) return;
+
+      if (e.code === "Space" || e.key === " ") {
+        if (e.repeat) return;
         e.preventDefault();
         toggleFlip();
-      } else if (e.ctrlKey && e.key.toLowerCase() === "s") {
-        e.preventDefault();
-        speakText(card.word);
-      } else if (e.ctrlKey && e.key === "1") {
+      } else if (!e.ctrlKey && (e.key === "1" || e.code === "Digit1" || e.code === "Numpad1")) {
+        if (e.repeat) return;
         e.preventDefault();
         gradeFlashcard(false);
-      } else if (e.ctrlKey && e.key === "2") {
+      } else if (!e.ctrlKey && (e.key === "2" || e.code === "Digit2" || e.code === "Numpad2")) {
+        if (e.repeat) return;
+        e.preventDefault();
+        speakText(card.word);
+      } else if (!e.ctrlKey && (e.key === "3" || e.code === "Digit3" || e.code === "Numpad3")) {
+        if (e.repeat) return;
         e.preventDefault();
         gradeFlashcard(true);
       } else if (e.ctrlKey && e.key === "ArrowLeft" && sess.index > 0) {

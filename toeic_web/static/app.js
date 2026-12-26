@@ -102,6 +102,12 @@
     btnSyncSave: document.getElementById("btn-sync-save"),
     btnSyncDisconnect: document.getElementById("btn-sync-disconnect"),
     syncStatus: document.getElementById("sync-status"),
+    otaBadge: document.getElementById("ota-badge"),
+    otaMetaLine: document.getElementById("ota-meta-line"),
+    btnOtaCheck: document.getElementById("btn-ota-check"),
+    btnOtaApply: document.getElementById("btn-ota-apply"),
+    btnOtaRollback: document.getElementById("btn-ota-rollback"),
+    otaStatus: document.getElementById("ota-status"),
     srSummaryCards: document.getElementById("sr-summary-cards"),
     srWeights: document.getElementById("sr-weights"),
     srPartFilter: document.getElementById("sr-part-filter"),
@@ -183,6 +189,8 @@
     backupInFlight: false,
     syncConfig: null,
     syncInFlight: false,
+    otaStatusData: null,
+    otaInFlight: false,
 
     analyticsLoaded: false,
     analyticsData: null,
@@ -5069,6 +5077,7 @@
       state.analyticsLoaded = true;
       renderAnalyticsView();
       loadCloudSyncConfig();
+      loadOtaUpdateStatus();
     } catch (err) {
       if (reqSeq !== state.analyticsReqSeq) return;
       console.error("Failed to load /api/analytics:", err);
@@ -7061,6 +7070,141 @@
       });
     }
 
+    const setOtaStatus = (msg, kind) => {
+      if (!els.otaStatus) return;
+      els.otaStatus.textContent = msg || "";
+      els.otaStatus.classList.toggle("is-error", kind === "error");
+      els.otaStatus.classList.toggle("is-ok", kind === "ok");
+    };
+
+    const renderOtaState = (st) => {
+      state.otaStatusData = st || null;
+      const supported = Boolean(st && st.supported);
+      const hasOverride = Boolean(st && st.has_override);
+      if (els.otaBadge) {
+        if (!supported) {
+          els.otaBadge.textContent = "Chế độ mã nguồn";
+          els.otaBadge.className = "badge badge-muted";
+        } else if (hasOverride) {
+          els.otaBadge.textContent = `Đã cập nhật ${st.applied_short_sha || ""}`.trim();
+          els.otaBadge.className = "badge badge-ok";
+        } else {
+          els.otaBadge.textContent = "Bản gốc";
+          els.otaBadge.className = "badge badge-muted";
+        }
+      }
+      if (els.otaMetaLine && st) {
+        if (!supported) {
+          els.otaMetaLine.textContent = `Đang chạy trực tiếp từ thư mục mã nguồn Linux (${st.repo}). Trên Windows/Android, nút này sẽ tự tải giao diện mới từ GitHub.`;
+        } else if (hasOverride) {
+          const parts = [`Nguồn: ${st.repo}@${st.branch}`];
+          if (st.updated_at) parts.push(`Cập nhật: ${formatDateShort(st.updated_at)}`);
+          if (st.commit_message) parts.push(st.commit_message);
+          els.otaMetaLine.textContent = parts.join(" · ");
+        } else {
+          els.otaMetaLine.textContent = `Nguồn: ${st.repo}@${st.branch} · Bấm 'Kiểm tra cập nhật' hoặc 'Cập nhật ngay' để nhận giao diện & tính năng mới mà không cần cài lại app.`;
+        }
+      }
+      if (els.btnOtaCheck) els.btnOtaCheck.disabled = state.otaInFlight;
+      if (els.btnOtaApply) els.btnOtaApply.disabled = !supported || state.otaInFlight;
+      if (els.btnOtaRollback) {
+        setVisible(els.btnOtaRollback, supported && hasOverride);
+        els.btnOtaRollback.disabled = state.otaInFlight;
+      }
+    };
+
+    window._toeicRenderOtaState = renderOtaState;
+
+    if (els.btnOtaCheck) {
+      els.btnOtaCheck.addEventListener("click", async () => {
+        if (state.otaInFlight) return;
+        state.otaInFlight = true;
+        renderOtaState(state.otaStatusData);
+        setOtaStatus("Đang kiểm tra bản mới nhất trên GitHub...", "");
+        try {
+          const res = await fetchJson("/api/update/check", {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify({}),
+          });
+          renderOtaState(res.status);
+          if (res.up_to_date) {
+            const note = res.backend_changed
+              ? " (Lưu ý: có thay đổi ở lõi Python/Android — tải bản cài mới từ GitHub Actions nếu cần)."
+              : "";
+            setOtaStatus(`Đang ở bản giao diện mới nhất (${res.latest_short_sha}).${note}`, "ok");
+          } else {
+            const changed = Array.isArray(res.changed_ui_files) ? res.changed_ui_files.join(", ") : "";
+            const note = res.backend_changed
+              ? " Có thêm thay đổi ở lõi backend."
+              : "";
+            setOtaStatus(
+              `Có bản mới ${res.latest_short_sha} (${res.latest_message || "cập nhật giao diện"}) · Tệp đổi: ${changed}.${note}`,
+              "ok"
+            );
+          }
+        } catch (err) {
+          setOtaStatus(`Không thể kiểm tra cập nhật: ${err.message || "lỗi mạng"}`, "error");
+        } finally {
+          state.otaInFlight = false;
+          renderOtaState(state.otaStatusData);
+        }
+      });
+    }
+
+    if (els.btnOtaApply) {
+      els.btnOtaApply.addEventListener("click", async () => {
+        if (state.otaInFlight) return;
+        state.otaInFlight = true;
+        if (els.btnOtaApply) els.btnOtaApply.textContent = "Đang tải...";
+        renderOtaState(state.otaStatusData);
+        setOtaStatus("Đang tải & xác thực checksum các tệp giao diện mới...", "");
+        try {
+          const res = await fetchJson("/api/update/apply", {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify({}),
+          });
+          renderOtaState(res.status);
+          setOtaStatus(
+            `Cập nhật thành công bản ${res.applied_short_sha}! Đang tải lại giao diện...`,
+            "ok"
+          );
+          window.setTimeout(() => window.location.reload(), 650);
+        } catch (err) {
+          setOtaStatus(`Cập nhật chưa thành công: ${err.message || "lỗi mạng"}`, "error");
+        } finally {
+          state.otaInFlight = false;
+          if (els.btnOtaApply) els.btnOtaApply.textContent = "⬇ Cập nhật ngay";
+          renderOtaState(state.otaStatusData);
+        }
+      });
+    }
+
+    if (els.btnOtaRollback) {
+      els.btnOtaRollback.addEventListener("click", async () => {
+        if (state.otaInFlight) return;
+        state.otaInFlight = true;
+        renderOtaState(state.otaStatusData);
+        setOtaStatus("Đang khôi phục giao diện gốc đóng sẵn trong app...", "");
+        try {
+          const res = await fetchJson("/api/update/rollback", {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify({}),
+          });
+          renderOtaState(res.status);
+          setOtaStatus("Đã khôi phục bản mặc định! Đang tải lại giao diện...", "ok");
+          window.setTimeout(() => window.location.reload(), 600);
+        } catch (err) {
+          setOtaStatus(`Không thể khôi phục: ${err.message || "lỗi không xác định"}`, "error");
+        } finally {
+          state.otaInFlight = false;
+          renderOtaState(state.otaStatusData);
+        }
+      });
+    }
+
     window.addEventListener("beforeunload", () => {
       stopInlineAudio();
       if (state.currentPackId) {
@@ -7077,6 +7221,17 @@
       }
     } catch {
       // Ignore transient load error on offline/initial boot
+    }
+  }
+
+  async function loadOtaUpdateStatus() {
+    try {
+      const st = await fetchJson("/api/update/status");
+      if (typeof window._toeicRenderOtaState === "function") {
+        window._toeicRenderOtaState(st);
+      }
+    } catch {
+      // Ignore transient load error
     }
   }
 

@@ -34,6 +34,7 @@ a = Analysis(
         "toeic_web.backup",
         "toeic_web.cloud_sync",
         "toeic_web.markdown_render",
+        "toeic_web.ota_updater",
         "toeic_web.parser",
         "toeic_web.runtime_paths",
         "toeic_web.server",

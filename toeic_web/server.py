@@ -18,7 +18,7 @@ from pathlib import Path
 from typing import Any
 from urllib.parse import parse_qs, unquote, urlsplit
 
-from . import analytics, audio_bank, backup, cloud_sync, parser, runtime_paths, sr_bridge, vocab
+from . import analytics, audio_bank, backup, cloud_sync, ota_updater, parser, runtime_paths, sr_bridge, vocab
 
 DEFAULT_STATIC_DIR: Path = runtime_paths.get_static_dir()
 MAX_JSON_BODY_BYTES: int = 5 * 1024 * 1024  # 5 MiB
@@ -250,6 +250,8 @@ class ToeicHTTPServer(ThreadingHTTPServer):
         history_path: Path,
         vocab_path: Path,
         sync_config_path: Path | None = None,
+        override_static_dir: Path | None = None,
+        ota_state_path: Path | None = None,
     ) -> None:
         self.plan_dir: Path = plan_dir.resolve()
         self.error_log_path: Path = error_log_path.resolve()
@@ -260,6 +262,14 @@ class ToeicHTTPServer(ThreadingHTTPServer):
             sync_config_path.resolve()
             if sync_config_path is not None
             else (self.history_path.parent / "sync_config.json").resolve()
+        )
+        self.override_static_dir: Path | None = (
+            override_static_dir.resolve() if override_static_dir is not None else None
+        )
+        self.ota_state_path: Path = (
+            ota_state_path.resolve()
+            if ota_state_path is not None
+            else (self.history_path.parent / "ota_state.json").resolve()
         )
         super().__init__(server_address, request_handler_class)
 
@@ -657,6 +667,17 @@ class ToeicRequestHandler(BaseHTTPRequestHandler):
         if method != "POST":
             raise _MethodNotAllowedError(("POST",))
 
+    def _resolve_static_asset(self, filename: str) -> Path:
+        """Prefer verified OTA override static asset when present, else built-in bundle static."""
+        ov_dir = self.server.override_static_dir
+        if ov_dir is not None and ov_dir.is_dir() and not ov_dir.is_symlink():
+            raw_ov = ov_dir.resolve() / filename
+            if not raw_ov.is_symlink():
+                ov_candidate = _resolve_contained_file(ov_dir, filename)
+                if ov_candidate.is_file():
+                    return ov_candidate
+        return _resolve_contained_file(self.server.static_dir, filename)
+
     def _route(
         self,
         method: str,
@@ -668,7 +689,7 @@ class ToeicRequestHandler(BaseHTTPRequestHandler):
         # Static UI entrypoint
         if raw_path == "/":
             self._require_get_or_head(method)
-            index_path = _resolve_contained_file(self.server.static_dir, "index.html")
+            index_path = self._resolve_static_asset("index.html")
             if not index_path.is_file():
                 raise _NotFoundError("index.html not found")
             self._serve_file(
@@ -706,7 +727,7 @@ class ToeicRequestHandler(BaseHTTPRequestHandler):
             self._require_get_or_head(method)
             raw_name = raw_path[len("/static/") :]
             filename = _validate_safe_segment(raw_name, "static filename")
-            file_path = _resolve_contained_file(self.server.static_dir, filename)
+            file_path = self._resolve_static_asset(filename)
             if not file_path.is_file():
                 raise _NotFoundError(f"Static file not found: {filename}")
             self._serve_file(
@@ -963,6 +984,32 @@ class ToeicRequestHandler(BaseHTTPRequestHandler):
         if raw_path == "/api/sync/now":
             self._require_post(method)
             self._handle_sync_now()
+            return
+
+        # In-App OTA UI Self-Updater (Windows EXE / Android APK)
+        if raw_path == "/api/update/status":
+            self._require_get_or_head(method)
+            st = ota_updater.get_status(
+                bundled_static_dir=self.server.static_dir,
+                override_static_dir=self.server.override_static_dir,
+                state_path=self.server.ota_state_path,
+            )
+            self._send_json(HTTPStatus.OK, st, send_body=send_body)
+            return
+
+        if raw_path == "/api/update/check":
+            self._require_post(method)
+            self._handle_ota_check()
+            return
+
+        if raw_path == "/api/update/apply":
+            self._require_post(method)
+            self._handle_ota_apply()
+            return
+
+        if raw_path == "/api/update/rollback":
+            self._require_post(method)
+            self._handle_ota_rollback()
             return
 
         # Vocabulary learning module (luyentu-inspired, zero coins/xu)
@@ -1876,6 +1923,40 @@ class ToeicRequestHandler(BaseHTTPRequestHandler):
             raise _HTTPError(exc.status_code, exc.message) from exc
         self._send_json(HTTPStatus.OK, res)
 
+    def _handle_ota_check(self) -> None:
+        try:
+            res = ota_updater.check_update(
+                bundled_static_dir=self.server.static_dir,
+                override_static_dir=self.server.override_static_dir,
+                state_path=self.server.ota_state_path,
+                sync_config_path=self.server.sync_config_path,
+            )
+        except (ota_updater.OtaError, ValueError) as exc:
+            status = exc.status_code if isinstance(exc, ota_updater.OtaError) else HTTPStatus.BAD_REQUEST
+            raise _HTTPError(status, str(exc)) from exc
+        self._send_json(HTTPStatus.OK, res)
+
+    def _handle_ota_apply(self) -> None:
+        try:
+            res = ota_updater.apply_update(
+                bundled_static_dir=self.server.static_dir,
+                override_static_dir=self.server.override_static_dir,
+                state_path=self.server.ota_state_path,
+                sync_config_path=self.server.sync_config_path,
+            )
+        except (ota_updater.OtaError, ValueError) as exc:
+            status = exc.status_code if isinstance(exc, ota_updater.OtaError) else HTTPStatus.BAD_REQUEST
+            raise _HTTPError(status, str(exc)) from exc
+        self._send_json(HTTPStatus.OK, res)
+
+    def _handle_ota_rollback(self) -> None:
+        res = ota_updater.rollback_update(
+            bundled_static_dir=self.server.static_dir,
+            override_static_dir=self.server.override_static_dir,
+            state_path=self.server.ota_state_path,
+        )
+        self._send_json(HTTPStatus.OK, res)
+
 
 def create_server(
     host: str = "127.0.0.1",
@@ -1885,6 +1966,8 @@ def create_server(
     history_path: Path | None = None,
     vocab_path: Path | None = None,
     sync_config_path: Path | None = None,
+    override_static_dir: Path | None = None,
+    ota_state_path: Path | None = None,
 ) -> ThreadingHTTPServer:
     """Create and bind a configured ThreadingHTTPServer for the TOEIC Web App."""
     if not isinstance(host, str) or not host.strip():
@@ -1919,6 +2002,11 @@ def create_server(
         if sync_config_path is not None
         else (resolved_history.parent / "sync_config.json").resolve()
     )
+    resolved_ota_state = (
+        Path(ota_state_path).resolve()
+        if ota_state_path is not None
+        else (resolved_history.parent / "ota_state.json").resolve()
+    )
 
     return ToeicHTTPServer(
         (host.strip(), port),
@@ -1929,4 +2017,6 @@ def create_server(
         history_path=resolved_history,
         vocab_path=resolved_vocab,
         sync_config_path=resolved_sync_config,
+        override_static_dir=override_static_dir,
+        ota_state_path=resolved_ota_state,
     )

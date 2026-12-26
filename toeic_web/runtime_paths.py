@@ -36,6 +36,8 @@ class RuntimePaths:
     history_path: Path
     vocab_path: Path
     sync_config_path: Path
+    override_static_dir: Path | None = None
+    ota_state_path: Path | None = None
 
 
 def is_frozen_bundle() -> bool:
@@ -256,6 +258,16 @@ def resolve_runtime_paths(
         if resolved_data_dir is not None
         else (resolved_history.parent / "sync_config.json").resolve()
     )
+    resolved_override_static = (
+        (resolved_data_dir / "overrides" / "static").resolve()
+        if resolved_data_dir is not None
+        else None
+    )
+    resolved_ota_state = (
+        (resolved_data_dir / "ota_state.json").resolve()
+        if resolved_data_dir is not None
+        else (resolved_history.parent / "ota_state.json").resolve()
+    )
 
     return RuntimePaths(
         bundle_root=bundle_root,
@@ -266,6 +278,8 @@ def resolve_runtime_paths(
         history_path=resolved_history,
         vocab_path=resolved_vocab,
         sync_config_path=resolved_sync_config,
+        override_static_dir=resolved_override_static,
+        ota_state_path=resolved_ota_state,
     )
 
 

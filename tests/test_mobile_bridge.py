@@ -279,6 +279,275 @@ const { createPlatformBridge } = require(process.argv[1]);
         parsed = json.loads(proc.stdout.strip())
         self.assertTrue(parsed.get("ok"))
 
+    def test_vocab_flashcard_auto_read_flip_read_and_123_space_shortcuts(self) -> None:
+        node_bin = shutil.which("node")
+        if not node_bin:
+            self.skipTest("node binary not available in test environment")
+
+        vocab_harness = r"""
+const assert = require("assert");
+const fs = require("fs");
+const vm = require("vm");
+const { createPlatformBridge } = require(process.argv[1]);
+const vocabCode = fs.readFileSync(process.argv[2], "utf-8");
+
+class FakeClassList {
+  constructor() { this.set = new Set(); }
+  add(...cs) { for (const c of cs) if (c) this.set.add(c); }
+  remove(...cs) { for (const c of cs) this.set.delete(c); }
+  contains(c) { return this.set.has(c); }
+  toggle(c, force) {
+    if (force === undefined) {
+      if (this.set.has(c)) { this.set.delete(c); return false; }
+      this.set.add(c); return true;
+    }
+    if (force) this.set.add(c); else this.set.delete(c);
+    return Boolean(force);
+  }
+}
+
+class FakeElement {
+  constructor(tag) {
+    this.tagName = String(tag || "DIV").toUpperCase();
+    this.children = [];
+    this.listeners = {};
+    this.dataset = {};
+    this.style = {};
+    this.classList = new FakeClassList();
+    this.hidden = false;
+    this.value = "";
+    this.textContent = "";
+    this.disabled = false;
+  }
+  set className(v) {
+    this._className = String(v || "");
+    this.classList = new FakeClassList();
+    for (const tok of this._className.split(/\s+/)) if (tok) this.classList.add(tok);
+  }
+  get className() { return Array.from(this.classList.set).join(" "); }
+  appendChild(ch) { this.children.push(ch); return ch; }
+  replaceChildren(...nodes) { this.children = [...nodes]; }
+  setAttribute(k, v) { this[k] = v; }
+  addEventListener(evt, fn) {
+    (this.listeners[evt] = this.listeners[evt] || []).push(fn);
+  }
+  removeEventListener(evt, fn) {
+    if (!this.listeners[evt]) return;
+    this.listeners[evt] = this.listeners[evt].filter((f) => f !== fn);
+  }
+  click() {
+    for (const fn of (this.listeners.click || [])) fn({ preventDefault() {}, stopPropagation() {}, target: this });
+  }
+  findFirst(pred) {
+    if (pred(this)) return this;
+    for (const ch of this.children) {
+      if (ch && typeof ch.findFirst === "function") {
+        const found = ch.findFirst(pred);
+        if (found) return found;
+      }
+    }
+    return null;
+  }
+}
+
+const byId = new Map();
+const arena = new FakeElement("div");
+const modalBackdrop = new FakeElement("div");
+modalBackdrop.hidden = true;
+byId.set("vocab-arena", arena);
+byId.set("vocab-modal-backdrop", modalBackdrop);
+
+const spokenWords = [];
+const submittedPayloads = [];
+const winListeners = {};
+
+const fakeDoc = {
+  readyState: "complete",
+  activeElement: null,
+  documentElement: new FakeElement("html"),
+  body: new FakeElement("body"),
+  getElementById: (id) => {
+    if (!byId.has(id)) byId.set(id, new FakeElement("div"));
+    return byId.get(id);
+  },
+  createElement: (tag) => new FakeElement(tag),
+  createTextNode: (t) => ({ nodeType: 3, textContent: String(t) }),
+  addEventListener: () => {},
+  querySelectorAll: () => [],
+};
+
+const fakeWin = {
+  document: fakeDoc,
+  Node: FakeElement,
+  setTimeout,
+  clearTimeout,
+  setInterval,
+  clearInterval,
+  requestAnimationFrame: () => 0,
+  cancelAnimationFrame: () => {},
+  addEventListener: (evt, fn) => {
+    (winListeners[evt] = winListeners[evt] || []).push(fn);
+  },
+  removeEventListener: (evt, fn) => {
+    if (!winListeners[evt]) return;
+    winListeners[evt] = winListeners[evt].filter((f) => f !== fn);
+  },
+  AndroidTTS: {
+    speak: (_id, text) => spokenWords.push(text),
+    stop: () => {},
+  },
+  fetch: async (url, opts) => {
+    if (String(url).startsWith("/api/vocab/overview")) {
+      return {
+        ok: true,
+        status: 200,
+        json: async () => ({
+          profile: { settings: { auto_play_audio: true, sound_effects: false, volume: 70, tts_rate: 1.0, accent: "en-US" } },
+          stats: { total_sets: 1, total_words: 2, mastered_words: 0, unmastered_words: 2, due_words: 2, mastery_pct: 0, srs_levels: {} },
+          sets: [{ id: "s1", title: "Demo", word_count: 2 }],
+          sessions: [],
+        }),
+      };
+    }
+    if (String(url).startsWith("/api/vocab/session/start")) {
+      return {
+        ok: true,
+        status: 200,
+        json: async () => ({
+          mode: "flashcard",
+          cards: [
+            { word_id: "w1", word: "itinerary", meaning: "lịch trình", pos: "n", phonetic: "/aɪˈtɪnəreri/", srs_level: 0 },
+            { word_id: "w2", word: "reimburse", meaning: "hoàn tiền", pos: "v", phonetic: "/ˌriːɪmˈbɜːrs/", srs_level: 0 },
+          ],
+        }),
+      };
+    }
+    if (String(url).startsWith("/api/vocab/session/submit")) {
+      submittedPayloads.push(JSON.parse(opts.body));
+      return { ok: true, status: 200, json: async () => ({ summary: { accuracy_pct: 50, correct: 1, total: 2, wrong_word_ids: ["w1"] } }) };
+    }
+    return { ok: true, status: 200, json: async () => ({}) };
+  },
+};
+
+fakeWin.TOEICBridge = createPlatformBridge(fakeWin);
+
+const ctx = vm.createContext({
+  window: fakeWin,
+  document: fakeDoc,
+  Node: FakeElement,
+  fetch: fakeWin.fetch,
+  setTimeout,
+  clearTimeout,
+  setInterval,
+  clearInterval,
+  console,
+  URLSearchParams,
+  encodeURIComponent,
+  decodeURIComponent,
+});
+
+vm.runInContext(vocabCode, ctx);
+
+function fireKey(opts) {
+  let prevented = false;
+  const evt = Object.assign(
+    {
+      key: "",
+      code: "",
+      ctrlKey: false,
+      altKey: false,
+      metaKey: false,
+      repeat: false,
+      preventDefault() { prevented = true; },
+    },
+    opts
+  );
+  for (const fn of (winListeners.keydown || [])) fn(evt);
+  return prevented;
+}
+
+(async () => {
+  await fakeWin.TOEICVocab.launchPracticeSession("flashcard");
+
+  // 1. Initial card display auto-speaks card 1
+  assert.deepStrictEqual(spokenWords, ["itinerary"]);
+
+  const cardEl = arena.findFirst((n) => n.classList && n.classList.contains("vfc-card"));
+  assert.ok(cardEl, "Flashcard element must render");
+  assert.strictEqual(cardEl.classList.contains("is-flipped"), false);
+
+  // 2. Space flips front -> back AND speaks the word
+  assert.strictEqual(fireKey({ code: "Space", key: " " }), true);
+  assert.strictEqual(cardEl.classList.contains("is-flipped"), true);
+  assert.deepStrictEqual(spokenWords, ["itinerary", "itinerary"]);
+
+  // 3. Space flips back -> front AND speaks the word again
+  assert.strictEqual(fireKey({ code: "Space", key: " " }), true);
+  assert.strictEqual(cardEl.classList.contains("is-flipped"), false);
+  assert.deepStrictEqual(spokenWords, ["itinerary", "itinerary", "itinerary"]);
+
+  // 4. Clicking card also flips AND speaks
+  cardEl.click();
+  assert.strictEqual(cardEl.classList.contains("is-flipped"), true);
+  assert.strictEqual(spokenWords.length, 4);
+
+  // 5. Key '2' (and Numpad2) reads the word without changing card
+  assert.strictEqual(fireKey({ key: "2", code: "Digit2" }), true);
+  assert.strictEqual(fireKey({ key: "2", code: "Numpad2" }), true);
+  assert.strictEqual(spokenWords.length, 6);
+
+  // 6. Repeat keydown is ignored; typing inside <input> or open modal is ignored
+  fireKey({ key: "1", code: "Digit1", repeat: true });
+  assert.strictEqual(spokenWords.length, 6);
+
+  const inputEl = arena.findFirst((n) => n.tagName === "INPUT");
+  assert.ok(inputEl);
+  fakeDoc.activeElement = inputEl;
+  assert.strictEqual(fireKey({ key: "1", code: "Digit1" }), false);
+  assert.strictEqual(fireKey({ code: "Space", key: " " }), false);
+  fakeDoc.activeElement = null;
+
+  modalBackdrop.hidden = false;
+  assert.strictEqual(fireKey({ key: "3", code: "Digit3" }), false);
+  modalBackdrop.hidden = true;
+
+  // 7. Key '1' grades card 1 as NOT KNOWN (false), advances to card 2, and auto-speaks card 2
+  assert.strictEqual(fireKey({ key: "1", code: "Digit1" }), true);
+  assert.strictEqual(spokenWords[spokenWords.length - 1], "reimburse");
+
+  // 8. Key '3' grades card 2 as KNOWN (true) and submits session results [w1:false, w2:true]
+  assert.strictEqual(fireKey({ key: "3", code: "Digit3" }), true);
+  await new Promise((r) => setTimeout(r, 20));
+
+  assert.strictEqual(submittedPayloads.length, 1);
+  const resById = Object.fromEntries(submittedPayloads[0].results.map((r) => [r.word_id, r.is_correct]));
+  assert.deepStrictEqual(resById, { w1: false, w2: true });
+
+  console.log(JSON.stringify({ ok: true, spoken_count: spokenWords.length, results: resById }));
+})();
+"""
+        proc = subprocess.run(
+            [
+                node_bin,
+                "-e",
+                vocab_harness,
+                str(_STATIC_DIR / "platform_bridge.js"),
+                str(_STATIC_DIR / "vocab.js"),
+            ],
+            capture_output=True,
+            text=True,
+            timeout=15,
+        )
+        self.assertEqual(
+            proc.returncode,
+            0,
+            f"vocab.js flashcard test failed:\nSTDOUT: {proc.stdout}\nSTDERR: {proc.stderr}",
+        )
+        parsed = json.loads(proc.stdout.strip())
+        self.assertTrue(parsed.get("ok"))
+        self.assertEqual(parsed.get("results"), {"w1": False, "w2": True})
+
 
 if __name__ == "__main__":
     unittest.main()

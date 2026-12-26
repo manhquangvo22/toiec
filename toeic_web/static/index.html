@@ -333,6 +333,24 @@
             </div>
             <div id="sync-status" class="backup-status" aria-live="polite"></div>
           </div>
+
+          <div class="cloud-sync-box ota-update-box">
+            <div class="cloud-sync-head">
+              <div>
+                <div class="cloud-sync-title-row">
+                  <strong class="cloud-sync-title">⬇ Tự cập nhật giao diện &amp; tính năng (OTA)</strong>
+                  <span id="ota-badge" class="badge badge-muted">Bản gốc</span>
+                </div>
+                <p id="ota-meta-line" class="cloud-sync-meta">Cập nhật trực tiếp giao diện, phím tắt &amp; tính năng mới từ GitHub mà không cần cài lại .exe / .apk (vẫn chạy 100% offline sau khi tải).</p>
+              </div>
+              <div class="cloud-sync-actions">
+                <button id="btn-ota-check" class="btn btn-secondary btn-sm" type="button">Kiểm tra cập nhật</button>
+                <button id="btn-ota-apply" class="btn btn-primary btn-sm" type="button">⬇ Cập nhật ngay</button>
+                <button id="btn-ota-rollback" class="btn btn-secondary btn-sm" type="button" hidden>↩ Về bản mặc định</button>
+              </div>
+            </div>
+            <div id="ota-status" class="backup-status" aria-live="polite"></div>
+          </div>
         </div>
       </section>
 
