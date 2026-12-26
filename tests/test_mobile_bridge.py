@@ -52,9 +52,15 @@ class TestMobileBridgeAndResponsiveContract(unittest.TestCase):
         self.assertIn("TOEICBridge", app_js)
         self.assertIn("exportUrlAsFile", app_js)
         self.assertIn("handleBack", app_js)
+        self.assertIn('id="btn-topbar-sync"', index_html)
+        self.assertIn('id="chk-sync-auto"', index_html)
+        self.assertIn('id="app-sync-toast"', index_html)
+        self.assertIn("triggerTopbarSync", app_js)
+        self.assertIn("toeic:vocabSubmitted", app_js)
         self.assertIn("TOEICBridge", vocab_js)
         self.assertIn("exportUrlAsFile", vocab_js)
         self.assertIn("handleBack", vocab_js)
+        self.assertIn("toeic:vocabSubmitted", vocab_js)
 
         # Included in both Full and Lite bundle manifests
         for variant in ("full", "lite"):

@@ -2,6 +2,7 @@
   "use strict";
 
   const THEME_STORAGE_KEY = "toeic_theme";
+  const AUTO_SYNC_STORAGE_KEY = "toeic_auto_sync";
   const DRAFT_PREFIX = "toeic_draft_";
   const MOBILE_BREAKPOINT_QUERY = "(max-width: 900px)";
 
@@ -13,6 +14,9 @@
     tabDocs: document.getElementById("tab-docs"),
     tabAudio: document.getElementById("tab-audio"),
     tabSources: document.getElementById("tab-sources"),
+    btnTopbarSync: document.getElementById("btn-topbar-sync"),
+    topbarSyncLabel: document.getElementById("topbar-sync-label"),
+    appSyncToast: document.getElementById("app-sync-toast"),
     btnTheme: document.getElementById("btn-theme"),
     btnToggleSidebar: document.getElementById("btn-toggle-sidebar"),
     btnCloseSidebar: document.getElementById("btn-close-sidebar"),
@@ -93,6 +97,7 @@
     backupStatus: document.getElementById("backup-status"),
     syncBadge: document.getElementById("sync-badge"),
     syncMetaLine: document.getElementById("sync-meta-line"),
+    chkSyncAuto: document.getElementById("chk-sync-auto"),
     btnSyncNow: document.getElementById("btn-sync-now"),
     btnSyncToggleConfig: document.getElementById("btn-sync-toggle-config"),
     syncConfigPanel: document.getElementById("sync-config-panel"),
@@ -189,6 +194,8 @@
     backupInFlight: false,
     syncConfig: null,
     syncInFlight: false,
+    syncToastTimerId: null,
+    autoSyncTimerId: null,
     otaStatusData: null,
     otaInFlight: false,
 
@@ -6909,6 +6916,22 @@
       });
     }
 
+    const showSyncToast = (msg, kind = "ok") => {
+      if (!els.appSyncToast || !msg) return;
+      els.appSyncToast.textContent = msg;
+      els.appSyncToast.className = `app-sync-toast ${
+        kind === "error" ? "is-error" : kind === "info" ? "is-info" : "is-ok"
+      }`;
+      setVisible(els.appSyncToast, true);
+      if (state.syncToastTimerId !== null) {
+        window.clearTimeout(state.syncToastTimerId);
+      }
+      state.syncToastTimerId = window.setTimeout(() => {
+        state.syncToastTimerId = null;
+        if (els.appSyncToast) setVisible(els.appSyncToast, false);
+      }, 3600);
+    };
+
     const setSyncStatus = (msg, kind) => {
       if (!els.syncStatus) return;
       els.syncStatus.textContent = msg || "";
@@ -6916,15 +6939,34 @@
       els.syncStatus.classList.toggle("is-ok", kind === "ok");
     };
 
+    const isAutoSyncEnabled = () => storageGet(AUTO_SYNC_STORAGE_KEY) !== "0";
+
     const renderCloudSyncState = (cfg) => {
       state.syncConfig = cfg || null;
       const configured = Boolean(cfg && cfg.configured);
+      if (els.btnTopbarSync) {
+        els.btnTopbarSync.disabled = state.syncInFlight;
+        els.btnTopbarSync.classList.toggle("is-connected", configured);
+        els.btnTopbarSync.classList.toggle("is-syncing", state.syncInFlight);
+        els.btnTopbarSync.title = configured
+          ? `Bấm để đồng bộ ngay (${cfg.device_name || "Thiết bị này"}${
+              cfg.last_sync_at ? ` · lần cuối ${formatDateShort(cfg.last_sync_at)}` : ""
+            })`
+          : "Bấm để kết nối & đồng bộ dữ liệu giữa Linux, Windows và Android";
+      }
+      if (els.topbarSyncLabel) {
+        els.topbarSyncLabel.textContent = state.syncInFlight ? "Đang đồng bộ..." : "🔄 Đồng bộ";
+      }
+      if (els.chkSyncAuto) {
+        els.chkSyncAuto.checked = isAutoSyncEnabled();
+      }
       if (els.syncBadge) {
         els.syncBadge.textContent = configured ? "Đã kết nối" : "Chưa kết nối";
         els.syncBadge.className = configured ? "badge badge-ok" : "badge badge-muted";
       }
       if (els.btnSyncNow) {
         els.btnSyncNow.disabled = !configured || state.syncInFlight;
+        els.btnSyncNow.textContent = state.syncInFlight ? "Đang đồng bộ..." : "🔄 Đồng bộ ngay";
       }
       if (els.btnSyncDisconnect) {
         els.btnSyncDisconnect.disabled = !configured || state.syncInFlight;
@@ -6954,7 +6996,123 @@
       }
     };
 
+    const runCloudSyncNow = async ({ silent = false } = {}) => {
+      if (state.syncInFlight) return null;
+      state.syncInFlight = true;
+      renderCloudSyncState(state.syncConfig);
+      if (!silent) {
+        setSyncStatus("Đang kết nối GitHub Gist riêng tư và gộp tiến độ 2 chiều...", "");
+      }
+      try {
+        const res = await fetchJson("/api/sync/now", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({}),
+        });
+        renderCloudSyncState(res.config);
+        const s = res.summary || {};
+        const actionLabel =
+          res.action === "created"
+            ? "Đã tạo kho đồng bộ riêng tư & tải tiến độ lên"
+            : res.action === "up_to_date"
+            ? "Dữ liệu 3 thiết bị đã khớp mới nhất"
+            : "Đã đồng bộ & gộp 2 chiều thành công";
+        const detailLine = `${actionLabel}: ${s.sessions ?? 0} phiên · ${s.completed_packs ?? 0} đề xong · ${s.sr_items ?? 0} lỗi SR · ${s.vocab_words ?? 0} từ vựng.`;
+        setSyncStatus(detailLine, "ok");
+        if (!silent) {
+          showSyncToast(`✓ ${actionLabel} (${s.sessions ?? 0} phiên · ${s.sr_items ?? 0} lỗi SR · ${s.vocab_words ?? 0} từ)`, "ok");
+        } else if (res.action === "merged") {
+          showSyncToast(`☁ Đã tự động gộp dữ liệu mới (${s.sessions ?? 0} phiên · ${s.vocab_words ?? 0} từ)`, "ok");
+        }
+
+        const shouldRefreshViews = !silent || res.action === "merged" || res.remote_pulled;
+        if (shouldRefreshViews) {
+          state.analyticsLoaded = false;
+          state.srLoaded = false;
+          loadPacksList();
+          if (state.activeTab === "analytics") {
+            loadAnalyticsDashboard();
+          } else if (state.activeTab === "sr") {
+            loadSrDashboard();
+          }
+          if (window.TOEICVocab && typeof window.TOEICVocab.refreshOverview === "function") {
+            window.TOEICVocab.refreshOverview(true);
+          }
+        }
+        return res;
+      } catch (err) {
+        if (!silent) {
+          const msg = err && err.message ? err.message : "lỗi mạng";
+          setSyncStatus(`Đồng bộ chưa thành công: ${msg}`, "error");
+          showSyncToast(`✕ Đồng bộ lỗi: ${msg}`, "error");
+        }
+        loadCloudSyncConfig();
+        return null;
+      } finally {
+        state.syncInFlight = false;
+        renderCloudSyncState(state.syncConfig);
+      }
+    };
+
+    const scheduleSilentAutoSync = (delayMs = 1500) => {
+      if (!isAutoSyncEnabled()) return;
+      if (!(state.syncConfig && state.syncConfig.configured)) return;
+      if (state.autoSyncTimerId !== null) {
+        window.clearTimeout(state.autoSyncTimerId);
+      }
+      state.autoSyncTimerId = window.setTimeout(() => {
+        state.autoSyncTimerId = null;
+        if (isAutoSyncEnabled() && state.syncConfig && state.syncConfig.configured && !state.syncInFlight) {
+          runCloudSyncNow({ silent: true });
+        }
+      }, delayMs);
+    };
+
+    const triggerTopbarSync = async () => {
+      if (state.syncInFlight) return;
+      if (!state.syncConfig) {
+        await loadCloudSyncConfig();
+      }
+      if (!(state.syncConfig && state.syncConfig.configured)) {
+        switchTab("analytics");
+        closeSidebarOnMobile();
+        if (els.syncConfigPanel) setVisible(els.syncConfigPanel, true);
+        if (els.analyticsBackupCard) {
+          els.analyticsBackupCard.scrollIntoView({ behavior: "smooth", block: "center" });
+        }
+        if (els.inputSyncToken) {
+          window.setTimeout(() => els.inputSyncToken && els.inputSyncToken.focus(), 200);
+        }
+        showSyncToast("Dán GitHub Token 1 lần duy nhất rồi bấm 'Lưu & Đồng bộ ngay'", "info");
+        return;
+      }
+      await runCloudSyncNow({ silent: false });
+    };
+
     window._toeicRenderCloudSyncState = renderCloudSyncState;
+    window._toeicRunCloudSyncNow = runCloudSyncNow;
+    window._toeicTriggerTopbarSync = triggerTopbarSync;
+    window._toeicScheduleSilentAutoSync = scheduleSilentAutoSync;
+    window._toeicIsAutoSyncEnabled = isAutoSyncEnabled;
+
+    if (els.btnTopbarSync) {
+      els.btnTopbarSync.addEventListener("click", () => {
+        triggerTopbarSync();
+      });
+    }
+
+    if (els.chkSyncAuto) {
+      els.chkSyncAuto.checked = isAutoSyncEnabled();
+      els.chkSyncAuto.addEventListener("change", () => {
+        storageSet(AUTO_SYNC_STORAGE_KEY, els.chkSyncAuto.checked ? "1" : "0");
+        showSyncToast(
+          els.chkSyncAuto.checked
+            ? "Đã bật tự động đồng bộ ngầm khi có mạng"
+            : "Đã tắt tự động đồng bộ ngầm (chỉ đồng bộ khi bấm nút)",
+          "info"
+        );
+      });
+    }
 
     if (els.btnSyncToggleConfig && els.syncConfigPanel) {
       els.btnSyncToggleConfig.addEventListener("click", () => {
@@ -6979,7 +7137,9 @@
         }
 
         state.syncInFlight = true;
+        renderCloudSyncState(state.syncConfig);
         setSyncStatus("Đang lưu cấu hình đồng bộ...", "");
+        let savedOk = false;
         try {
           const payload = { device_name: devVal, gist_id: gidVal };
           if (tokenVal) payload.token = tokenVal;
@@ -6990,15 +7150,21 @@
           });
           if (els.inputSyncToken) els.inputSyncToken.value = "";
           renderCloudSyncState(updated);
-          setSyncStatus("Đã lưu cấu hình đồng bộ. Bấm 'Đồng bộ ngay' để gộp tiến độ 2 chiều.", "ok");
           if (els.syncConfigPanel && updated.configured) {
             setVisible(els.syncConfigPanel, false);
+          }
+          savedOk = Boolean(updated && updated.configured);
+          if (!savedOk) {
+            setSyncStatus("Đã lưu cấu hình đồng bộ.", "ok");
           }
         } catch (err) {
           setSyncStatus(`Không thể lưu cấu hình: ${err.message || "lỗi không xác định"}`, "error");
         } finally {
           state.syncInFlight = false;
           renderCloudSyncState(state.syncConfig);
+        }
+        if (savedOk) {
+          await runCloudSyncNow({ silent: false });
         }
       });
     }
@@ -7007,6 +7173,7 @@
       els.btnSyncDisconnect.addEventListener("click", async () => {
         if (state.syncInFlight) return;
         state.syncInFlight = true;
+        renderCloudSyncState(state.syncConfig);
         setSyncStatus("Đang xóa token đồng bộ cục bộ...", "");
         try {
           const cleared = await fetchJson("/api/sync/config", { method: "DELETE" });
@@ -7024,51 +7191,13 @@
     }
 
     if (els.btnSyncNow) {
-      els.btnSyncNow.addEventListener("click", async () => {
-        if (state.syncInFlight) return;
-        state.syncInFlight = true;
-        if (els.btnSyncNow) {
-          els.btnSyncNow.disabled = true;
-          els.btnSyncNow.textContent = "Đang đồng bộ...";
-        }
-        setSyncStatus("Đang kết nối GitHub Gist riêng tư và gộp tiến độ 2 chiều...", "");
-        try {
-          const res = await fetchJson("/api/sync/now", {
-            method: "POST",
-            headers: { "Content-Type": "application/json" },
-            body: JSON.stringify({}),
-          });
-          renderCloudSyncState(res.config);
-          const s = res.summary || {};
-          const actionLabel =
-            res.action === "created"
-              ? "Đã tạo Gist riêng tư và tải tiến độ lên"
-              : res.action === "up_to_date"
-              ? "Dữ liệu đã đồng bộ mới nhất"
-              : "Đã gộp 2 chiều thành công";
-          setSyncStatus(
-            `${actionLabel}: ${s.sessions ?? 0} phiên · ${s.completed_packs ?? 0} đề xong · ${s.sr_items ?? 0} lỗi SR · ${s.vocab_words ?? 0} từ vựng.`,
-            "ok"
-          );
-          state.analyticsLoaded = false;
-          state.srLoaded = false;
-          loadPacksList();
-          loadAnalyticsDashboard();
-          if (window.TOEICVocab && typeof window.TOEICVocab.refreshOverview === "function") {
-            window.TOEICVocab.refreshOverview(true);
-          }
-        } catch (err) {
-          setSyncStatus(`Đồng bộ chưa thành công: ${err.message || "lỗi mạng"}`, "error");
-          loadCloudSyncConfig();
-        } finally {
-          state.syncInFlight = false;
-          if (els.btnSyncNow) {
-            els.btnSyncNow.textContent = "🔄 Đồng bộ ngay";
-          }
-          renderCloudSyncState(state.syncConfig);
-        }
+      els.btnSyncNow.addEventListener("click", () => {
+        runCloudSyncNow({ silent: false });
       });
     }
+
+    window.addEventListener("toeic:quizGraded", () => scheduleSilentAutoSync(2000));
+    window.addEventListener("toeic:vocabSubmitted", () => scheduleSilentAutoSync(2000));
 
     const setOtaStatus = (msg, kind) => {
       if (!els.otaStatus) return;
@@ -7219,8 +7348,9 @@
       if (typeof window._toeicRenderCloudSyncState === "function") {
         window._toeicRenderCloudSyncState(cfg);
       }
+      return cfg;
     } catch {
-      // Ignore transient load error on offline/initial boot
+      return null;
     }
   }
 
@@ -7260,7 +7390,16 @@
   }
 
   function init() {
-    window.TOEICApp = { switchTab, handleBack };
+    window.TOEICApp = {
+      switchTab,
+      handleBack,
+      syncNow: () => {
+        if (typeof window._toeicTriggerTopbarSync === "function") {
+          return window._toeicTriggerTopbarSync();
+        }
+        return Promise.resolve();
+      },
+    };
     initTheme();
     bindEvents();
     closeSidebarOnMobile();
@@ -7270,6 +7409,17 @@
     switchTab("packs");
     loadPacksList();
     loadQuickDrillCatalog();
+    loadCloudSyncConfig().then((cfg) => {
+      if (
+        cfg &&
+        cfg.configured &&
+        typeof window._toeicIsAutoSyncEnabled === "function" &&
+        window._toeicIsAutoSyncEnabled() &&
+        typeof window._toeicScheduleSilentAutoSync === "function"
+      ) {
+        window._toeicScheduleSilentAutoSync(1200);
+      }
+    });
     if (
       typeof window !== "undefined" &&
       "speechSynthesis" in window &&

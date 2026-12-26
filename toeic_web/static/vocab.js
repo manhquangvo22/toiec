@@ -3007,6 +3007,9 @@
       });
       await refreshOverview(true);
       renderSessionSummary(summary);
+      if (typeof window !== "undefined" && typeof window.dispatchEvent === "function" && typeof CustomEvent === "function") {
+        window.dispatchEvent(new CustomEvent("toeic:vocabSubmitted", { detail: summary }));
+      }
     } catch (err) {
       clearEl(els.arena);
       els.arena.appendChild(

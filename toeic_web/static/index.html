@@ -41,6 +41,13 @@
 
     <div class="topbar-right">
       <button
+        id="btn-topbar-sync"
+        class="btn btn-secondary btn-sm topbar-sync-btn"
+        type="button"
+        aria-label="Đồng bộ dữ liệu giữa các thiết bị"
+        title="Đồng bộ tiến độ Linux ↔ Windows ↔ Android"
+      ><span class="topbar-sync-dot" aria-hidden="true"></span><span id="topbar-sync-label">🔄 Đồng bộ</span></button>
+      <button
         id="btn-theme"
         class="btn btn-secondary btn-sm theme-btn"
         type="button"
@@ -303,6 +310,10 @@
                   <span id="sync-badge" class="badge badge-muted">Chưa kết nối</span>
                 </div>
                 <p id="sync-meta-line" class="cloud-sync-meta">3 máy chạy độc lập offline — có mạng chỉ cần bấm 1 nút để tự gộp 2 chiều lịch sử, lỗi SR &amp; từ vựng.</p>
+                <label class="cloud-sync-auto-toggle">
+                  <input id="chk-sync-auto" type="checkbox" checked>
+                  <span>Tự đồng bộ ngầm khi mở app &amp; sau khi nộp bài (khi có mạng)</span>
+                </label>
               </div>
               <div class="cloud-sync-actions">
                 <button id="btn-sync-now" class="btn btn-primary btn-sm" type="button" disabled>🔄 Đồng bộ ngay</button>
@@ -311,7 +322,7 @@
             </div>
 
             <div id="sync-config-panel" class="cloud-sync-form" hidden>
-              <p class="cloud-sync-help">Tạo GitHub Personal Access Token (chỉ tick duy nhất quyền <code>gist</code>), dán cùng 1 token trên Linux, Windows và Android — app tự tìm đúng Gist riêng tư của bạn. Token chỉ lưu cục bộ, không xuất ra file backup.</p>
+              <p class="cloud-sync-help">Tạo GitHub Personal Access Token (tick quyền <code>gist</code>, thêm <code>repo</code> nếu chuyển repo sang Private), dán cùng 1 token trên Linux, Windows và Android — app tự tìm đúng Gist riêng tư của bạn. Token chỉ lưu cục bộ, không xuất ra file backup.</p>
               <div class="cloud-sync-fields">
                 <label class="cloud-sync-field">
                   <span>GitHub Token (quyền <code>gist</code>)</span>
@@ -327,7 +338,7 @@
                 </label>
               </div>
               <div class="cloud-sync-form-actions">
-                <button id="btn-sync-save" class="btn btn-primary btn-sm" type="button">Lưu cấu hình</button>
+                <button id="btn-sync-save" class="btn btn-primary btn-sm" type="button">Lưu &amp; Đồng bộ ngay</button>
                 <button id="btn-sync-disconnect" class="btn btn-secondary btn-sm" type="button">Ngắt kết nối</button>
               </div>
             </div>
@@ -612,6 +623,7 @@
   <button id="vocab-selection-pill" class="vocab-selection-pill" type="button" hidden>+ Lưu từ mới</button>
   <div id="vocab-quick-add-popover" class="vocab-quick-add-popover" hidden role="dialog" aria-label="Lưu nhanh từ mới"></div>
   <div id="vocab-toast" class="vocab-toast" hidden role="status" aria-live="polite"></div>
+  <div id="app-sync-toast" class="app-sync-toast" hidden role="status" aria-live="polite"></div>
 
   <script src="/static/platform_bridge.js"></script>
   <script src="/static/app.js"></script>
