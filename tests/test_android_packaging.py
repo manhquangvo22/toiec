@@ -99,6 +99,10 @@ class TestAndroidPackagingAndBoot(unittest.TestCase):
         self.assertIn("packaging/android/stage_assets.py", wf_text)
         self.assertIn("-PtoeicBuildPython=", wf_text)
         self.assertIn("assets/toeic_bundle.zip", wf_text)
+        for line in wf_text.splitlines():
+            stripped = line.strip()
+            if stripped.startswith("if:"):
+                self.assertNotIn("secrets.", stripped, "GitHub Actions disallows secrets.* inside step if:")
 
     def test_stage_assets_and_boot_end_to_end_with_upgrade_persistence(self) -> None:
         stage_mod = _load_module_from_file("_test_stage_assets", _ANDROID_ROOT / "stage_assets.py")
