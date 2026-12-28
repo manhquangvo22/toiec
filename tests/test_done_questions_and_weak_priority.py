@@ -748,8 +748,81 @@ class TestDoneQuestionsAndWeakPriorityAPI(unittest.TestCase):
             ".done-weak-topic-row",
             ".done-item-card",
             ".done-retry-bar",
+            ".passage-blank-marker.is-inactive-blank",
+            ".passage-box.has-partial-blanks .passage-blank-marker.is-active-blank",
         ):
             self.assertIn(css_sel, style_css)
+
+    def test_part6_preserves_original_local_num_in_done_drill_quick_drill_and_grade(self) -> None:
+        # Grade a single Part 6 blank (ETS23_T04_Q132, local_num=132) wrong so it enters Done Questions
+        ex_r, ans_r = parser._load_pack_source("ets2023_t04_reading", parser.PLAN_DIR)
+        p6_q132 = next(q for q in ex_r.questions if q.qid == "ETS23_T04_Q132")
+        self.assertEqual(p6_q132.local_num, 132)
+
+        st_seed, _ = self._request(
+            "/api/quick-drill/grade",
+            method="POST",
+            json_body={
+                "items": [{"qid": "ETS23_T04_Q132", "source_pack": "ets2023_t04_reading"}],
+                "answers": {
+                    "ETS23_T04_Q132": _wrong_letter(
+                        ans_r.details["ETS23_T04_Q132"].letter, "Part 6"
+                    )
+                },
+                "timings": {"ETS23_T04_Q132": 13},
+                "title": "Seed Part 6",
+                "duration_minutes": 5,
+                "mode": "part",
+                "part": "Part 6",
+            },
+        )
+        self.assertEqual(st_seed, 200)
+
+        # 1. Done-questions retry drill for ETS23_T04_Q132 must keep local_num == 132 (NOT 1!)
+        st_dr, dr = self._request(
+            "/api/done-questions/drill",
+            method="POST",
+            json_body={"qids": ["ETS23_T04_Q132"]},
+        )
+        self.assertEqual(st_dr, 200, dr)
+        self.assertEqual(dr["question_count"], 1)
+        q_out = dr["questions"][0]
+        self.assertEqual(q_out["qid"], "ETS23_T04_Q132")
+        self.assertEqual(q_out["global_num"], 1)
+        self.assertEqual(q_out["local_num"], 132)
+
+        # 2. Grading that retry drill also preserves local_num == 132 on the result row
+        st_gr, gr = self._request(
+            "/api/quick-drill/grade",
+            method="POST",
+            json_body={
+                "items": [{"qid": "ETS23_T04_Q132", "source_pack": "ets2023_t04_reading"}],
+                "answers": {"ETS23_T04_Q132": ans_r.details["ETS23_T04_Q132"].letter},
+                "timings": {"ETS23_T04_Q132": 10},
+                "title": dr["title"],
+                "duration_minutes": dr["duration_minutes"],
+                "mode": "done_review",
+                "part": "Part 6",
+            },
+        )
+        self.assertEqual(st_gr, 200, gr)
+        self.assertEqual(gr["results"][0]["local_num"], 132)
+        self.assertEqual(gr["results"][0]["global_num"], 1)
+
+        # 3. Quick Drill Part 6 preserves each question's original blank number (local_num matches QID/pack)
+        st_qd, qd = self._request(
+            "/api/quick-drill",
+            method="POST",
+            json_body={"mode": "part", "part": "Part 6", "count": 1, "unit": "groups", "seed": 5},
+        )
+        self.assertEqual(st_qd, 200, qd)
+        self.assertGreaterEqual(len(qd["questions"]), 4)
+        src_pack = qd["questions"][0]["source_pack"]
+        src_ex, _ = parser._load_pack_source(src_pack, parser.PLAN_DIR)
+        orig_local = {q.qid: q.local_num for q in src_ex.questions}
+        for idx, q in enumerate(qd["questions"], start=1):
+            self.assertEqual(q["global_num"], idx)
+            self.assertEqual(q["local_num"], orig_local[q["qid"]])
 
 
 if __name__ == "__main__":

@@ -2386,11 +2386,14 @@ def generate_quick_drill(
     if not selected_questions:
         raise RuntimeError("Không tìm thấy câu hỏi có đáp án để tạo bài luyện nhanh.")
 
-    # Assign clean sequential global_num / local_num, clean timing banners, and namespace context_id
+    # Assign sequential global_num; preserve original local_num for Part 6 so passage blanks match 1-to-1
     part_counts: Counter[str] = Counter()
     for idx, q in enumerate(selected_questions, start=1):
         q["global_num"] = idx
-        q["local_num"] = idx
+        if q.get("part") == "Part 6" and isinstance(q.get("local_num"), int) and q["local_num"] > 0:
+            pass
+        else:
+            q["local_num"] = idx
         if q.get("context_id"):
             q["context_id"] = f"{q['source_pack']}::{q['context_id']}"
         if q.get("context_html"):
@@ -2864,7 +2867,10 @@ def generate_done_drill(
     part_counts: Counter[str] = Counter()
     for idx, q in enumerate(selected_questions, start=1):
         q["global_num"] = idx
-        q["local_num"] = idx
+        if q.get("part") == "Part 6" and isinstance(q.get("local_num"), int) and q["local_num"] > 0:
+            pass
+        else:
+            q["local_num"] = idx
         if q.get("context_id"):
             q["context_id"] = f"{q['source_pack']}::{q['context_id']}"
         if q.get("context_html"):
@@ -2995,7 +3001,14 @@ def grade_quick_drill(
             raise KeyError(f"Question '{qid}' not found in source pack '{src}'")
         row_copy = dict(row)
         row_copy["global_num"] = idx
-        row_copy["local_num"] = idx
+        if (
+            row_copy.get("part") == "Part 6"
+            and isinstance(row_copy.get("local_num"), int)
+            and row_copy["local_num"] > 0
+        ):
+            pass
+        else:
+            row_copy["local_num"] = idx
         row_copy["source_pack"] = src
         is_answered = _is_answered_item(row_copy)
         row_copy["is_answered"] = is_answered

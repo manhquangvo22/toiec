@@ -1635,6 +1635,30 @@ html[data-theme="dark"] .passage-blank-marker:hover {
   color: #bfdbfe;
 }
 
+.passage-blank-marker.is-inactive-blank {
+  background-color: var(--bg-subtle);
+  color: var(--text-muted);
+  font-weight: 500;
+  opacity: 0.62;
+  cursor: default;
+}
+
+.passage-blank-marker.is-inactive-blank:hover {
+  background-color: var(--bg-subtle);
+  color: var(--text-muted);
+}
+
+.passage-box.has-partial-blanks .passage-blank-marker.is-active-blank {
+  background-color: var(--primary);
+  color: #ffffff;
+  box-shadow: 0 0 0 2px var(--primary-soft);
+}
+
+.passage-box.has-partial-blanks .passage-blank-marker.is-active-blank:hover {
+  background-color: var(--primary-hover);
+  color: #ffffff;
+}
+
 .split-questions-pane {
   display: flex;
   flex-direction: column;

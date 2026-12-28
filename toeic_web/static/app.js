@@ -4351,9 +4351,11 @@
           validP6Nums.add(qidNumStr);
           p6MetaByKey.set(qidNumStr, meta);
         }
-        validP6Nums.add(relPosStr);
-        if (!p6MetaByKey.has(relPosStr)) {
-          p6MetaByKey.set(relPosStr, meta);
+        if (!localStr && !qidNumStr) {
+          validP6Nums.add(relPosStr);
+          if (!p6MetaByKey.has(relPosStr)) {
+            p6MetaByKey.set(relPosStr, meta);
+          }
         }
         if (qidStr) {
           p6MetaByKey.set(qidStr, meta);
@@ -4403,6 +4405,7 @@
       ? /(?:\b(\d{1,3})\s*[—–_-]{1,10}\s*[\[(]\1[\])]\s*[—–_-]{1,10}|[—–_-]{1,10}\s*[\[(](?:[A-Za-z0-9_]*?)(\d{1,3})[\])]\s*[—–_-]{1,10}|--\((\d{1,3})\)--|\[(\d{1,3})\]|(?<=^|[\s(])(13[1-9]|14[0-6])\.(?=\s|$))/g
       : /(?:[—–-]{1,4}\s*[\[(](\d{1,3})[\])]\s*[—–-]{1,4}|--\((\d{1,3})\)--)/g;
 
+    let hasInactiveP6Blank = false;
     for (const tNode of textNodes) {
       const text = tNode.nodeValue || "";
       markerRe.lastIndex = 0;
@@ -4452,15 +4455,31 @@
 
         const targetQid = meta && meta.qid ? meta.qid : "";
         const targetLocal = meta && meta.localNum ? meta.localNum : numStr;
+        const isInactiveP6Blank = Boolean(isPart6Group && isPart6Blank && !meta);
+        if (isInactiveP6Blank) {
+          hasInactiveP6Blank = true;
+        }
+        const blankClasses = [
+          "passage-blank-marker",
+          isPart6Blank ? "is-p6-blank" : "is-p7-slot",
+        ];
+        if (isPart6Group && isPart6Blank) {
+          blankClasses.push(isInactiveP6Blank ? "is-inactive-blank" : "is-active-blank");
+        }
         const markerBtn = el(
           "button",
           {
             type: "button",
-            className: `passage-blank-marker${isPart6Blank ? " is-p6-blank" : " is-p7-slot"}`,
+            className: blankClasses.join(" "),
+            disabled: isInactiveP6Blank,
             dataset: { blankNum: numStr },
-            title: isPart6Blank ? `Chuyển tới câu ${numStr}` : `Vị trí chèn câu [${numStr}]`,
+            title: isInactiveP6Blank
+              ? `Chỗ trống ${numStr} (không nằm trong lượt làm này)`
+              : isPart6Blank
+              ? `Chuyển tới câu ${numStr}`
+              : `Vị trí chèn câu [${numStr}]`,
             onClick: () => {
-              if (!groupWrap || !isPart6Blank) return;
+              if (!groupWrap || !isPart6Blank || isInactiveP6Blank) return;
               const targetCard =
                 (targetQid &&
                   groupWrap.querySelector(
@@ -4533,6 +4552,10 @@
           }
         }
       }
+    }
+
+    if (isPart6Group && hasInactiveP6Blank) {
+      passageBox.classList.add("has-partial-blanks");
     }
   }
 
