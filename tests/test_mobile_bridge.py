@@ -915,6 +915,360 @@ function makeSelection(text, parentEl) {
         self.assertEqual(parsed.get("translateCalls"), 2)
         self.assertEqual(parsed.get("quickAddWord"), "meticulous")
 
+    def test_vocab_inline_edit_meaning_during_flashcard_and_quiz_sessions(self) -> None:
+        node_bin = shutil.which("node")
+        if not node_bin:
+            self.skipTest("node binary not available in test environment")
+
+        harness = r"""
+const assert = require("assert");
+const fs = require("fs");
+const vm = require("vm");
+
+const bridgeCode = fs.readFileSync(process.argv[1], "utf8");
+const vocabCode = fs.readFileSync(process.argv[2], "utf8");
+
+function makeClassList(el) {
+  const set = new Set();
+  return {
+    add(...cls) { cls.forEach((c) => { if (c) set.add(c); }); el.className = Array.from(set).join(" "); },
+    remove(...cls) { cls.forEach((c) => set.delete(c)); el.className = Array.from(set).join(" "); },
+    toggle(c, force) {
+      const next = force === undefined ? !set.has(c) : Boolean(force);
+      if (next) set.add(c); else set.delete(c);
+      el.className = Array.from(set).join(" ");
+      return next;
+    },
+    contains(c) { return set.has(c); },
+  };
+}
+
+class FakeElement {
+  constructor(tag, id = "") {
+    this.tagName = String(tag || "div").toUpperCase();
+    this.id = id;
+    this.children = [];
+    this.parentNode = null;
+    this.listeners = {};
+    this.dataset = {};
+    this.style = {};
+    this.hidden = false;
+    this.disabled = false;
+    this.value = "";
+    this.selected = false;
+    this.focused = false;
+    this.selectedAll = false;
+    this._text = "";
+    this.classList = makeClassList(this);
+  }
+  set className(val) {
+    this._className = String(val || "");
+    if (this.classList) {
+      this._classTokens = new Set(this._className.split(/\s+/).filter(Boolean));
+      this.classList.contains = (c) => this._classTokens.has(c);
+      this.classList.add = (...cs) => { cs.forEach((x) => this._classTokens.add(x)); this._className = Array.from(this._classTokens).join(" "); };
+      this.classList.remove = (...cs) => { cs.forEach((x) => this._classTokens.delete(x)); this._className = Array.from(this._classTokens).join(" "); };
+      this.classList.toggle = (c, f) => {
+        const next = f === undefined ? !this._classTokens.has(c) : Boolean(f);
+        if (next) this._classTokens.add(c); else this._classTokens.delete(c);
+        this._className = Array.from(this._classTokens).join(" ");
+        return next;
+      };
+    }
+  }
+  get className() { return this._className || ""; }
+  set textContent(v) { this._text = String(v ?? ""); this.children = []; }
+  get textContent() {
+    if (this.children.length === 0) return this._text;
+    return this._text + this.children.map((c) => c.textContent).join("");
+  }
+  appendChild(child) {
+    if (!child) return child;
+    child.parentNode = this;
+    this.children.push(child);
+    if (this.tagName === "SELECT" && child.tagName === "OPTION" && (child.selected || !this.value)) {
+      this.value = child.value;
+    }
+    return child;
+  }
+  replaceChildren(...nodes) {
+    this.children = [];
+    for (const n of nodes) this.appendChild(n);
+  }
+  removeChild(child) { this.children = this.children.filter((c) => c !== child); }
+  get firstChild() { return this.children[0] || null; }
+  addEventListener(type, fn) { (this.listeners[type] = this.listeners[type] || []).push(fn); }
+  removeEventListener(type, fn) {
+    if (this.listeners[type]) this.listeners[type] = this.listeners[type].filter((f) => f !== fn);
+  }
+  setAttribute(k, v) { this[k] = v; }
+  focus() { this.focused = true; fakeDoc.activeElement = this; }
+  select() { this.selectedAll = true; }
+  click() {
+    for (const fn of (this.listeners.click || [])) fn({ target: this, preventDefault() {}, stopPropagation() {} });
+  }
+  submit() {
+    for (const fn of (this.listeners.submit || [])) fn({ target: this, preventDefault() {}, stopPropagation() {} });
+  }
+  findAll(pred, out = []) {
+    if (pred(this)) out.push(this);
+    for (const c of this.children) { if (c && c.findAll) c.findAll(pred, out); }
+    return out;
+  }
+  findFirst(pred) {
+    if (pred(this)) return this;
+    for (const c of this.children) {
+      if (c && c.findFirst) {
+        const hit = c.findFirst(pred);
+        if (hit) return hit;
+      }
+    }
+    return null;
+  }
+}
+
+const byId = {};
+const arena = new FakeElement("div", "vocab-arena");
+arena.hidden = true;
+const modalBackdrop = new FakeElement("div", "vocab-modal-backdrop");
+modalBackdrop.hidden = true;
+const modalDialog = new FakeElement("div", "vocab-modal-dialog");
+const toast = new FakeElement("div", "vocab-toast");
+for (const node of [arena, modalBackdrop, modalDialog, toast]) byId[node.id] = node;
+
+const winListeners = {};
+const docListeners = {};
+const fakeDoc = {
+  readyState: "complete",
+  activeElement: null,
+  documentElement: new FakeElement("html"),
+  body: new FakeElement("body"),
+  getElementById(id) {
+    if (!byId[id]) byId[id] = new FakeElement("div", id);
+    return byId[id];
+  },
+  createElement(tag) { return new FakeElement(tag); },
+  createTextNode(txt) { const n = new FakeElement("#text"); n._text = String(txt ?? ""); return n; },
+  addEventListener(type, fn) { (docListeners[type] = docListeners[type] || []).push(fn); },
+  querySelectorAll() { return []; },
+};
+
+const spokenWords = [];
+const putCalls = [];
+let activeMode = "flashcard";
+
+const fakeWin = {
+  location: { href: "http://127.0.0.1:8765/" },
+  innerWidth: 1280,
+  innerHeight: 800,
+  navigator: { userAgent: "Mozilla/5.0" },
+  document: fakeDoc,
+  Node: FakeElement,
+  requestAnimationFrame: () => 0,
+  cancelAnimationFrame: () => {},
+  CustomEvent: function CustomEvent(name, init) { this.type = name; this.detail = init && init.detail; },
+  dispatchEvent() {},
+  addEventListener(type, fn) { (winListeners[type] = winListeners[type] || []).push(fn); },
+  removeEventListener(type, fn) { winListeners[type] = (winListeners[type] || []).filter((f) => f !== fn); },
+  setTimeout,
+  clearTimeout,
+  setInterval,
+  clearInterval,
+  confirm: () => true,
+  SpeechSynthesisUtterance: function (text) { this.text = text; this.lang = "en-US"; this.rate = 1; },
+  speechSynthesis: {
+    cancel() {},
+    speak(u) { spokenWords.push(u.text); },
+  },
+  fetch: async (url, opts = {}) => {
+    const u = String(url);
+    if (u.startsWith("/api/vocab/overview")) {
+      return {
+        ok: true,
+        status: 200,
+        json: async () => ({
+          sets: [{ id: "set1", title: "Core Set", emoji: "📘" }],
+          stats: { total_words: 2, mastered_words: 0, due_words: 2 },
+          sessions: [],
+          profile: { streak_days: 1, settings: { auto_play_audio: true, auto_advance: false, question_timer_sec: 30, sound_effects: false } },
+        }),
+      };
+    }
+    if (u.startsWith("/api/vocab/session/start")) {
+      if (activeMode === "flashcard") {
+        return {
+          ok: true,
+          status: 200,
+          json: async () => ({
+            mode: "flashcard",
+            set_id: "set1",
+            set_title: "Core Set",
+            total: 1,
+            cards: [
+              { word_id: "w1", set_id: "set1", word: "itinerary", meaning: "lịch trình", pos: "noun", phonetic: "/aɪˈtɪnəreri/", example: "Check the itinerary.", note: "hay gặp Part 7", srs_level: 0 },
+            ],
+          }),
+        };
+      }
+      return {
+        ok: true,
+        status: 200,
+        json: async () => ({
+          mode: "quiz",
+          set_id: "set1",
+          set_title: "Core Set",
+          total: 1,
+          cards: [
+            {
+              word_id: "w2",
+              set_id: "set1",
+              word: "reimburse",
+              meaning: "hoàn tiền",
+              pos: "verb",
+              phonetic: "/ˌriːɪmˈbɜːrs/",
+              example: "We reimburse travel costs.",
+              note: "",
+              srs_level: 0,
+              exercise_type: "quiz",
+              quiz_direction: "en_to_vi",
+              options: [
+                { key: "1", text: "hoàn tiền", is_correct: true },
+                { key: "2", text: "từ chối", is_correct: false },
+                { key: "3", text: "gia hạn", is_correct: false },
+                { key: "4", text: "thông báo", is_correct: false },
+              ],
+            },
+          ],
+        }),
+      };
+    }
+    if (u.startsWith("/api/vocab/words/") && opts.method === "PUT") {
+      const wid = decodeURIComponent(u.slice("/api/vocab/words/".length));
+      const body = JSON.parse(opts.body);
+      putCalls.push({ wid, body });
+      return { ok: true, status: 200, json: async () => ({ word: Object.assign({ id: wid }, body) }) };
+    }
+    return { ok: true, status: 200, json: async () => ({}) };
+  },
+};
+
+const bridgeSandbox = vm.createContext({ window: fakeWin, document: fakeDoc, navigator: fakeWin.navigator });
+vm.runInContext(bridgeCode, bridgeSandbox);
+
+const ctx = vm.createContext({
+  window: fakeWin,
+  document: fakeDoc,
+  Node: FakeElement,
+  fetch: fakeWin.fetch,
+  setTimeout,
+  clearTimeout,
+  setInterval,
+  clearInterval,
+  console,
+  URLSearchParams,
+  encodeURIComponent,
+  decodeURIComponent,
+});
+vm.runInContext(vocabCode, ctx);
+
+function fireKey(opts) {
+  let prevented = false;
+  const evt = Object.assign({ key: "", code: "", ctrlKey: false, altKey: false, metaKey: false, repeat: false, preventDefault() { prevented = true; } }, opts);
+  for (const fn of (winListeners.keydown || [])) fn(evt);
+  return prevented;
+}
+
+(async () => {
+  // === Part A: Flashcard inline meaning edit ===
+  activeMode = "flashcard";
+  await fakeWin.TOEICVocab.launchPracticeSession("flashcard");
+  const cardEl = arena.findFirst((n) => n.classList.contains("vfc-card"));
+  assert.ok(cardEl);
+  // Flip card to back face
+  cardEl.click();
+  assert.strictEqual(cardEl.classList.contains("is-flipped"), true);
+  const spokenBeforeEdit = spokenWords.length;
+
+  const editBtnFc = arena.findFirst((n) => n.tagName === "BUTTON" && n.textContent.includes("Sửa nghĩa"));
+  assert.ok(editBtnFc, "Flashcard header must show Sửa nghĩa button");
+  editBtnFc.click();
+  assert.strictEqual(modalBackdrop.hidden, false, "Edit modal must open");
+
+  // Shortcuts blocked while edit modal is open
+  assert.strictEqual(fireKey({ code: "Space", key: " " }), false);
+  assert.strictEqual(fireKey({ key: "3", code: "Digit3" }), false);
+
+  const inputs = modalDialog.findAll((n) => n.tagName === "INPUT");
+  const meaningInp = inputs.find((i) => i.value === "lịch trình");
+  assert.ok(meaningInp && meaningInp.focused, "Meaning input must be focused by default");
+  meaningInp.value = "lịch trình chi tiết";
+
+  const formEl = modalDialog.findFirst((n) => n.tagName === "FORM");
+  assert.ok(formEl, "Word edit modal must submit via form");
+  formEl.submit();
+  await new Promise((r) => setTimeout(r, 30));
+
+  assert.strictEqual(modalBackdrop.hidden, true);
+  assert.strictEqual(putCalls.length, 1);
+  assert.strictEqual(putCalls[0].wid, "w1");
+  assert.strictEqual(putCalls[0].body.meaning, "lịch trình chi tiết");
+  const updatedCardEl = arena.findFirst((n) => n.classList.contains("vfc-card"));
+  assert.strictEqual(updatedCardEl.classList.contains("is-flipped"), true, "Flipped state must be preserved");
+  assert.ok(updatedCardEl.textContent.includes("lịch trình chi tiết"), "Updated meaning must render immediately");
+  assert.strictEqual(spokenWords.length, spokenBeforeEdit, "Saving edited meaning must not unexpectedly re-speak word");
+
+  // === Part B: Quiz inline meaning edit updates option & feedback live ===
+  activeMode = "quiz";
+  await fakeWin.TOEICVocab.launchPracticeSession("quiz");
+  const editBtnQuiz = arena.findFirst((n) => n.tagName === "BUTTON" && n.textContent.includes("Sửa nghĩa"));
+  assert.ok(editBtnQuiz, "Quiz header must show Sửa nghĩa button");
+  editBtnQuiz.click();
+  assert.strictEqual(modalBackdrop.hidden, false);
+
+  // Key '1' must be blocked while modal is open so user can type digits in modal safely
+  assert.strictEqual(fireKey({ key: "1", code: "Digit1" }), false);
+
+  const qInputs = modalDialog.findAll((n) => n.tagName === "INPUT");
+  const qMeaningInp = qInputs.find((i) => i.value === "hoàn tiền");
+  assert.ok(qMeaningInp && qMeaningInp.focused);
+  qMeaningInp.value = "hoàn trả chi phí";
+  modalDialog.findFirst((n) => n.tagName === "FORM").submit();
+  await new Promise((r) => setTimeout(r, 30));
+
+  assert.strictEqual(putCalls.length, 2);
+  assert.strictEqual(putCalls[1].wid, "w2");
+  const optBtns = arena.findAll((n) => n.classList.contains("vquiz-opt-btn"));
+  assert.ok(optBtns[0].textContent.includes("hoàn trả chi phí"), "Correct quiz option must update immediately");
+
+  // Answer option 1 and confirm feedback box displays new meaning
+  optBtns[0].click();
+  const fb = arena.findFirst((n) => n.classList.contains("vquiz-feedback"));
+  assert.ok(fb && !fb.hidden && fb.textContent.includes("hoàn trả chi phí"));
+
+  console.log(JSON.stringify({ ok: true, putCount: putCalls.length }));
+})();
+"""
+        proc = subprocess.run(
+            [
+                node_bin,
+                "-e",
+                harness,
+                str(_STATIC_DIR / "platform_bridge.js"),
+                str(_STATIC_DIR / "vocab.js"),
+            ],
+            capture_output=True,
+            text=True,
+            timeout=15,
+        )
+        self.assertEqual(
+            proc.returncode,
+            0,
+            f"vocab.js inline edit test failed:\nSTDOUT: {proc.stdout}\nSTDERR: {proc.stderr}",
+        )
+        parsed = json.loads(proc.stdout.strip())
+        self.assertTrue(parsed.get("ok"))
+        self.assertEqual(parsed.get("putCount"), 2)
+
 
 if __name__ == "__main__":
     unittest.main()

@@ -1688,8 +1688,13 @@ def submit_session(
             graded_items.append(
                 {
                     "word_id": wid,
+                    "set_id": word.get("set_id", ""),
                     "word": word["word"],
                     "meaning": word["meaning"],
+                    "phonetic": word.get("phonetic", ""),
+                    "pos": word.get("pos", ""),
+                    "example": word.get("example", ""),
+                    "note": word.get("note", ""),
                     "is_correct": is_correct,
                     "prev_level": prev_lvl,
                     "new_level": new_lvl,

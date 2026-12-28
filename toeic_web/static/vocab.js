@@ -94,6 +94,7 @@
     activeTimerId: null,
     autoAdvanceTimerId: null,
     meteorRafId: null,
+    modalOnClose: null,
   };
 
   // ---------------------------------------------------------------------------
@@ -360,8 +361,9 @@
   // Modal Infrastructure
   // ---------------------------------------------------------------------------
 
-  function openModal(contentNode, wide = false) {
+  function openModal(contentNode, wide = false, onClose = null) {
     if (!els.modalBackdrop || !els.modalDialog) return;
+    state.modalOnClose = typeof onClose === "function" ? onClose : null;
     clearEl(els.modalDialog);
     els.modalDialog.classList.toggle("vocab-modal-wide", Boolean(wide));
     els.modalDialog.appendChild(contentNode);
@@ -370,8 +372,13 @@
 
   function closeModal() {
     if (!els.modalBackdrop || !els.modalDialog) return;
+    const onCloseCb = state.modalOnClose;
+    state.modalOnClose = null;
     setVisible(els.modalBackdrop, false);
     clearEl(els.modalDialog);
+    if (typeof onCloseCb === "function") {
+      onCloseCb();
+    }
   }
 
   // ---------------------------------------------------------------------------
@@ -1354,15 +1361,18 @@
     openModal(box);
   }
 
-  function openWordModal(existingWord, defaultSetId) {
+  function openWordModal(existingWord, defaultSetId, options = {}) {
     const sets = (state.overview && state.overview.sets) || [];
+    const wordId = existingWord ? existingWord.id || existingWord.word_id : null;
+    const isEdit = Boolean(wordId);
+    const targetSetId = (existingWord && existingWord.set_id) || defaultSetId;
     const selSet = el(
       "select",
       { className: "select-input" },
       sets.map((s) =>
         el(
           "option",
-          { value: s.id, selected: s.id === (existingWord ? existingWord.set_id : defaultSetId) },
+          { value: s.id, selected: s.id === targetSetId },
           `${s.emoji || "📚"} ${s.title}`
         )
       )
@@ -1378,13 +1388,74 @@
     const inpExample = el("textarea", { className: "vocab-textarea", rows: "2", placeholder: "Câu ví dụ tiếng Anh..." }, (existingWord && existingWord.example) || "");
     const inpNote = el("input", { type: "text", className: "vocab-input", placeholder: "Ghi chú / bẫy TOEIC...", value: (existingWord && existingWord.note) || "" });
 
-    const box = el(
-      "div",
-      { className: "vocab-modal-body" },
+    let savedSuccessfully = false;
+    let saving = false;
+    const btnSave = el(
+      "button",
+      { type: "submit", className: "btn btn-primary" },
+      isEdit ? "Lưu thay đổi" : "Thêm từ"
+    );
+
+    const handleSave = async (evt) => {
+      if (evt && typeof evt.preventDefault === "function") evt.preventDefault();
+      if (saving) return;
+      const payload = {
+        set_id: selSet.value || targetSetId || AUTO_PRACTICE_SET_ID,
+        word: inpWord.value.trim(),
+        meaning: inpMeaning.value.trim(),
+        phonetic: inpPhon.value.trim(),
+        pos: inpPos.value.trim(),
+        example: inpExample.value.trim(),
+        note: inpNote.value.trim(),
+      };
+      if (!payload.word || !payload.meaning) {
+        showToast("Cần nhập đủ Từ vựng và Nghĩa tiếng Việt.", "err");
+        return;
+      }
+      saving = true;
+      btnSave.disabled = true;
+      try {
+        let savedWord = null;
+        if (isEdit) {
+          const resp = await apiJson(`/api/vocab/words/${encodeURIComponent(wordId)}`, {
+            method: "PUT",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify(payload),
+          });
+          savedWord = (resp && resp.word) || { ...(existingWord || {}), ...payload, id: wordId };
+          showToast(`Đã cập nhật "${payload.word}".`);
+        } else {
+          const resp = await apiJson("/api/vocab/words", {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify(payload),
+          });
+          savedWord = (resp && resp.word) || payload;
+          showToast(`Đã thêm "${payload.word}".`);
+        }
+        savedSuccessfully = true;
+        closeModal();
+        if (typeof options.onSaved === "function") {
+          options.onSaved(savedWord, payload);
+        }
+        if (options.skipRefresh !== true) {
+          await refreshOverview(Boolean(options.silentRefresh));
+        }
+      } catch (err) {
+        showToast(`Lỗi lưu từ: ${err.message}`, "err");
+      } finally {
+        saving = false;
+        btnSave.disabled = false;
+      }
+    };
+
+    const form = el(
+      "form",
+      { className: "vocab-modal-body", onSubmit: handleSave },
       el(
         "div",
         { className: "vocab-modal-header" },
-        el("h3", null, existingWord ? "Sửa từ vựng" : "Thêm từ vựng mới"),
+        el("h3", null, options.title || (isEdit ? "Sửa từ vựng" : "Thêm từ vựng mới")),
         el("button", { type: "button", className: "btn btn-secondary btn-sm", onClick: closeModal }, "Đóng")
       ),
       el(
@@ -1406,54 +1477,20 @@
         "div",
         { className: "vocab-modal-footer" },
         el("button", { type: "button", className: "btn btn-secondary", onClick: closeModal }, "Hủy"),
-        el(
-          "button",
-          {
-            type: "button",
-            className: "btn btn-primary",
-            onClick: async () => {
-              const payload = {
-                set_id: selSet.value || AUTO_PRACTICE_SET_ID,
-                word: inpWord.value.trim(),
-                meaning: inpMeaning.value.trim(),
-                phonetic: inpPhon.value.trim(),
-                pos: inpPos.value.trim(),
-                example: inpExample.value.trim(),
-                note: inpNote.value.trim(),
-              };
-              if (!payload.word || !payload.meaning) {
-                showToast("Cần nhập đủ Từ vựng và Nghĩa tiếng Việt.", "err");
-                return;
-              }
-              try {
-                if (existingWord) {
-                  await apiJson(`/api/vocab/words/${encodeURIComponent(existingWord.id)}`, {
-                    method: "PUT",
-                    headers: { "Content-Type": "application/json" },
-                    body: JSON.stringify(payload),
-                  });
-                  showToast(`Đã cập nhật "${payload.word}".`);
-                } else {
-                  await apiJson("/api/vocab/words", {
-                    method: "POST",
-                    headers: { "Content-Type": "application/json" },
-                    body: JSON.stringify(payload),
-                  });
-                  showToast(`Đã thêm "${payload.word}".`);
-                }
-                closeModal();
-                await refreshOverview();
-              } catch (err) {
-                showToast(`Lỗi lưu từ: ${err.message}`, "err");
-              }
-            },
-          },
-          existingWord ? "Lưu thay đổi" : "Thêm từ"
-        )
+        btnSave
       )
     );
-    openModal(box);
-    inpWord.focus();
+    openModal(form, false, () => {
+      if (typeof options.onClose === "function") {
+        options.onClose(savedSuccessfully);
+      }
+    });
+    if (options.focusField === "meaning") {
+      inpMeaning.focus();
+      if (typeof inpMeaning.select === "function") inpMeaning.select();
+    } else {
+      inpWord.focus();
+    }
   }
 
   function openImportModal(defaultSetId) {
@@ -2058,24 +2095,117 @@
       state.activeTimerId = null;
     }
     const secLimit = Number(getSettings().question_timer_sec || 0);
-    if (!timerBadgeEl) return;
+    const noopCtrl = { pause: () => {}, resume: () => {} };
+    if (!timerBadgeEl) return noopCtrl;
     if (secLimit <= 0) {
       timerBadgeEl.textContent = "∞";
-      return;
+      return noopCtrl;
     }
     let left = secLimit;
+    let finished = false;
     timerBadgeEl.textContent = `${left}s`;
     timerBadgeEl.classList.remove("is-urgent");
-    state.activeTimerId = window.setInterval(() => {
+
+    const tick = () => {
       left -= 1;
       timerBadgeEl.textContent = `${Math.max(0, left)}s`;
       if (left <= 5) timerBadgeEl.classList.add("is-urgent");
       if (left <= 0) {
-        window.clearInterval(state.activeTimerId);
-        state.activeTimerId = null;
+        finished = true;
+        if (state.activeTimerId) {
+          window.clearInterval(state.activeTimerId);
+          state.activeTimerId = null;
+        }
         if (typeof onTimeout === "function") onTimeout();
       }
-    }, 1000);
+    };
+
+    const resume = () => {
+      if (finished || left <= 0 || state.activeTimerId) return;
+      state.activeTimerId = window.setInterval(tick, 1000);
+    };
+    const pause = () => {
+      if (state.activeTimerId) {
+        window.clearInterval(state.activeTimerId);
+        state.activeTimerId = null;
+      }
+    };
+
+    resume();
+    return { pause, resume };
+  }
+
+  function applyEditedWordToSession(savedWord) {
+    if (!state.session || !Array.isArray(state.session.cards) || !savedWord) return;
+    const wid = savedWord.id || savedWord.word_id;
+    if (!wid) return;
+    for (const c of state.session.cards) {
+      if (!c || c.word_id !== wid) continue;
+      c.word = savedWord.word ?? c.word;
+      c.meaning = savedWord.meaning ?? c.meaning;
+      c.phonetic = savedWord.phonetic ?? c.phonetic;
+      c.pos = savedWord.pos ?? c.pos;
+      c.example = savedWord.example ?? c.example;
+      c.note = savedWord.note ?? c.note;
+      if (savedWord.set_id) c.set_id = savedWord.set_id;
+      if (Array.isArray(c.options)) {
+        const dir = c.quiz_direction || "en_to_vi";
+        for (const opt of c.options) {
+          if (opt && opt.is_correct) {
+            opt.text = dir === "en_to_vi" ? c.meaning : c.word;
+          }
+        }
+      }
+      if (c.cloze_sentence && c.example && c.word) {
+        const escaped = c.word.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+        const re = new RegExp(`\\b${escaped}\\b`, "i");
+        if (re.test(c.example)) {
+          c.cloze_sentence = c.example.replace(re, "______");
+        }
+      }
+    }
+  }
+
+  function openArenaEditWordModal(card, opts = {}) {
+    if (!card || !(card.word_id || card.id)) return;
+    if (opts.timerCtrl && typeof opts.timerCtrl.pause === "function") {
+      opts.timerCtrl.pause();
+    } else if (state.activeTimerId) {
+      window.clearInterval(state.activeTimerId);
+      state.activeTimerId = null;
+    }
+    if (state.autoAdvanceTimerId) {
+      window.clearTimeout(state.autoAdvanceTimerId);
+      state.autoAdvanceTimerId = null;
+    }
+
+    const wordObj = {
+      id: card.word_id || card.id,
+      set_id: card.set_id || (state.session && state.session.set_id) || AUTO_PRACTICE_SET_ID,
+      word: card.word || "",
+      meaning: card.meaning || "",
+      phonetic: card.phonetic || "",
+      pos: card.pos || "",
+      example: card.example || "",
+      note: card.note || "",
+    };
+
+    openWordModal(wordObj, wordObj.set_id, {
+      title: "Sửa nghĩa từ đang học",
+      focusField: "meaning",
+      silentRefresh: true,
+      onSaved: (savedWord) => {
+        applyEditedWordToSession(savedWord);
+        if (typeof opts.onAfterSave === "function") {
+          opts.onAfterSave(savedWord);
+        }
+      },
+      onClose: (wasSaved) => {
+        if (!wasSaved && typeof opts.onCancel === "function") {
+          opts.onCancel();
+        }
+      },
+    });
   }
 
   function recordCardResult(wordId, isCorrect) {
@@ -2140,6 +2270,22 @@
   // ---- MODE 1: Flashcard ----
   function renderFlashcardView(card, modeTitle) {
     const sess = state.session;
+    const editBtn = el(
+      "button",
+      {
+        type: "button",
+        className: "btn btn-secondary btn-sm",
+        title: "Sửa nghĩa hoặc thông tin từ đang học",
+        onClick: () =>
+          openArenaEditWordModal(card, {
+            onAfterSave: () => {
+              sess.suppressNextAutoSpeak = true;
+              renderArenaCard();
+            },
+          }),
+      },
+      "✎ Sửa nghĩa"
+    );
     const dirBtn = el(
       "button",
       {
@@ -2154,7 +2300,13 @@
       sess.fcDirection === "en_to_vi" ? "EN → VN" : "VN → EN"
     );
 
-    els.arena.appendChild(buildArenaHeader(modeTitle, `Thẻ ${sess.index + 1} / ${sess.total}`, dirBtn));
+    els.arena.appendChild(
+      buildArenaHeader(
+        modeTitle,
+        `Thẻ ${sess.index + 1} / ${sess.total}`,
+        el("div", { className: "vocab-inline-flex" }, editBtn, dirBtn)
+      )
+    );
 
     const isEnFront = sess.fcDirection === "en_to_vi";
     const front = el(
@@ -2323,7 +2475,11 @@
 
     els.arena.appendChild(el("div", { className: "vfc-stage" }, cardEl, selfRow, dock));
 
-    speakText(card.word);
+    if (sess.suppressNextAutoSpeak) {
+      sess.suppressNextAutoSpeak = false;
+    } else {
+      speakText(card.word);
+    }
 
     state.keyHandler = (e) => {
       if (els.modalBackdrop && !els.modalBackdrop.hidden) return;
@@ -2373,63 +2529,46 @@
   function renderQuizCardView(card, modeTitle) {
     const sess = state.session;
     const timerBadge = el("span", { className: "vocab-timer-badge" }, "30s");
-    els.arena.appendChild(buildArenaHeader(modeTitle, `Câu ${sess.index + 1} / ${sess.total}`, timerBadge));
+    let timerCtrl = { pause: () => {}, resume: () => {} };
+    let lastOutcome = null;
 
     const dir = card.quiz_direction || "en_to_vi";
     const promptWrap = el("div", { className: "vquiz-prompt" });
-    if (dir === "context" && card.cloze_sentence) {
-      promptWrap.appendChild(el("span", { className: "badge badge-primary" }, "Điền từ vào ngữ cảnh"));
-      promptWrap.appendChild(el("p", { className: "vquiz-cloze" }, card.cloze_sentence));
-      if (card.meaning) promptWrap.appendChild(el("p", { className: "vocab-muted-note" }, `Gợi ý nghĩa: ${card.meaning}`));
-    } else if (dir === "vi_to_en") {
-      promptWrap.appendChild(el("span", { className: "badge badge-primary" }, "Chọn từ tiếng Anh tương ứng"));
-      promptWrap.appendChild(el("div", { className: "vquiz-big-word" }, card.meaning));
-      if (card.pos) promptWrap.appendChild(el("span", { className: "badge badge-muted" }, card.pos));
-    } else {
-      promptWrap.appendChild(
-        el(
-          "div",
-          { className: "vquiz-word-row" },
-          el("div", { className: "vquiz-big-word" }, card.word),
-          el("button", { type: "button", className: "vocab-speak-btn", title: "Nghe phát âm (Ctrl+X)", onClick: () => speakText(card.word) }, "🔊")
-        )
-      );
-      if (card.pos || card.phonetic) {
+    const renderPrompt = () => {
+      clearEl(promptWrap);
+      if (dir === "context" && card.cloze_sentence) {
+        promptWrap.appendChild(el("span", { className: "badge badge-primary" }, "Điền từ vào ngữ cảnh"));
+        promptWrap.appendChild(el("p", { className: "vquiz-cloze" }, card.cloze_sentence));
+        if (card.meaning) promptWrap.appendChild(el("p", { className: "vocab-muted-note" }, `Gợi ý nghĩa: ${card.meaning}`));
+      } else if (dir === "vi_to_en") {
+        promptWrap.appendChild(el("span", { className: "badge badge-primary" }, "Chọn từ tiếng Anh tương ứng"));
+        promptWrap.appendChild(el("div", { className: "vquiz-big-word" }, card.meaning));
+        if (card.pos) promptWrap.appendChild(el("span", { className: "badge badge-muted" }, card.pos));
+      } else {
         promptWrap.appendChild(
           el(
             "div",
-            { className: "vquiz-meta-row" },
-            card.pos ? el("span", { className: "badge badge-muted" }, card.pos) : null,
-            card.phonetic ? el("span", { className: "vocab-phonetic" }, card.phonetic) : null
+            { className: "vquiz-word-row" },
+            el("div", { className: "vquiz-big-word" }, card.word),
+            el("button", { type: "button", className: "vocab-speak-btn", title: "Nghe phát âm (Ctrl+X)", onClick: () => speakText(card.word) }, "🔊")
           )
         );
+        if (card.pos || card.phonetic) {
+          promptWrap.appendChild(
+            el(
+              "div",
+              { className: "vquiz-meta-row" },
+              card.pos ? el("span", { className: "badge badge-muted" }, card.pos) : null,
+              card.phonetic ? el("span", { className: "vocab-phonetic" }, card.phonetic) : null
+            )
+          );
+        }
       }
-    }
+    };
+    renderPrompt();
 
     const feedbackBox = el("div", { className: "vquiz-feedback", hidden: true });
-    const btnNext = el("button", { type: "button", className: "btn btn-primary", hidden: true, onClick: advanceOrFinish }, sess.index + 1 < sess.total ? "Câu tiếp theo →" : "Xem tổng kết");
-
-    const options = card.options || [];
-    const optButtons = [];
-    const chooseOption = (chosenOpt, timedOut = false) => {
-      if (sess.answeredCurrent) return;
-      sess.answeredCurrent = true;
-      if (state.activeTimerId) {
-        window.clearInterval(state.activeTimerId);
-        state.activeTimerId = null;
-      }
-      const isCorrect = Boolean(!timedOut && chosenOpt && chosenOpt.is_correct);
-      playTone(isCorrect ? "correct" : "wrong");
-      recordCardResult(card.word_id, isCorrect);
-
-      optButtons.forEach(({ btn, opt }) => {
-        btn.disabled = true;
-        if (opt.is_correct) btn.classList.add("is-correct");
-        else if (chosenOpt && opt.key === chosenOpt.key) btn.classList.add("is-wrong");
-      });
-
-      if (dir !== "en_to_vi") speakText(card.word);
-
+    const renderFeedback = (isCorrect, timedOut) => {
       clearEl(feedbackBox);
       feedbackBox.className = `vquiz-feedback ${isCorrect ? "is-ok" : "is-wrong"}`;
       feedbackBox.appendChild(
@@ -2444,6 +2583,67 @@
         )
       );
       if (card.example) feedbackBox.appendChild(el("p", null, `Ví dụ: ${card.example}`));
+    };
+
+    const options = card.options || [];
+    const optButtons = [];
+
+    const editBtn = el(
+      "button",
+      {
+        type: "button",
+        className: "btn btn-secondary btn-sm",
+        title: "Sửa nghĩa hoặc thông tin từ đang học",
+        onClick: () =>
+          openArenaEditWordModal(card, {
+            timerCtrl,
+            onAfterSave: () => {
+              renderPrompt();
+              for (const item of optButtons) {
+                if (item.textSpan) item.textSpan.textContent = item.opt.text;
+              }
+              if (sess.answeredCurrent && lastOutcome) {
+                renderFeedback(lastOutcome.isCorrect, lastOutcome.timedOut);
+              } else {
+                timerCtrl.resume();
+              }
+            },
+            onCancel: () => {
+              if (!sess.answeredCurrent) timerCtrl.resume();
+            },
+          }),
+      },
+      "✎ Sửa nghĩa"
+    );
+
+    els.arena.appendChild(
+      buildArenaHeader(
+        modeTitle,
+        `Câu ${sess.index + 1} / ${sess.total}`,
+        el("div", { className: "vocab-inline-flex" }, editBtn, timerBadge)
+      )
+    );
+
+    const btnNext = el("button", { type: "button", className: "btn btn-primary", hidden: true, onClick: advanceOrFinish }, sess.index + 1 < sess.total ? "Câu tiếp theo →" : "Xem tổng kết");
+
+    const chooseOption = (chosenOpt, timedOut = false) => {
+      if (sess.answeredCurrent) return;
+      sess.answeredCurrent = true;
+      timerCtrl.pause();
+      const isCorrect = Boolean(!timedOut && chosenOpt && chosenOpt.is_correct);
+      lastOutcome = { isCorrect, timedOut };
+      playTone(isCorrect ? "correct" : "wrong");
+      recordCardResult(card.word_id, isCorrect);
+
+      optButtons.forEach(({ btn, opt }) => {
+        btn.disabled = true;
+        if (opt.is_correct) btn.classList.add("is-correct");
+        else if (chosenOpt && opt.key === chosenOpt.key) btn.classList.add("is-wrong");
+      });
+
+      if (dir !== "en_to_vi") speakText(card.word);
+
+      renderFeedback(isCorrect, timedOut);
       setVisible(feedbackBox, true);
       setVisible(btnNext, true);
       if (isCorrect) scheduleAutoAdvance();
@@ -2453,6 +2653,7 @@
       "div",
       { className: "vquiz-options" },
       options.map((opt) => {
+        const textSpan = el("span", { className: "vquiz-opt-text" }, opt.text);
         const btn = el(
           "button",
           {
@@ -2461,9 +2662,9 @@
             onClick: () => chooseOption(opt, false),
           },
           el("span", { className: "vquiz-opt-key" }, opt.key),
-          el("span", { className: "vquiz-opt-text" }, opt.text)
+          textSpan
         );
-        optButtons.push({ btn, opt });
+        optButtons.push({ btn, opt, textSpan });
         return btn;
       })
     );
@@ -2471,9 +2672,15 @@
     els.arena.appendChild(el("div", { className: "vquiz-card" }, promptWrap, optGrid, feedbackBox, el("div", { className: "vquiz-footer" }, btnNext)));
 
     if (getSettings().auto_play_audio && dir === "en_to_vi") speakText(card.word);
-    startQuestionCountdown(timerBadge, () => chooseOption(null, true));
+    timerCtrl = startQuestionCountdown(timerBadge, () => chooseOption(null, true));
 
     state.keyHandler = (e) => {
+      if (els.modalBackdrop && !els.modalBackdrop.hidden) return;
+      const active = document.activeElement;
+      const tag = active && active.tagName ? String(active.tagName).toUpperCase() : "";
+      if (tag === "INPUT" || tag === "TEXTAREA" || tag === "SELECT" || (active && active.isContentEditable)) {
+        return;
+      }
       if (e.ctrlKey && e.key.toLowerCase() === "x") {
         e.preventDefault();
         speakText(card.word);
@@ -2655,6 +2862,9 @@
   function renderTypingDictationView(card, modeTitle, isDictation) {
     const sess = state.session;
     const timerBadge = el("span", { className: "vocab-timer-badge" }, "30s");
+    let timerCtrl = { pause: () => {}, resume: () => {} };
+    let lastOutcome = null;
+
     const extraCtrl = isDictation
       ? el(
           "button",
@@ -2670,10 +2880,6 @@
         )
       : null;
 
-    els.arena.appendChild(
-      buildArenaHeader(modeTitle, `Câu ${sess.index + 1} / ${sess.total}`, el("div", { className: "vocab-inline-flex" }, extraCtrl, timerBadge))
-    );
-
     const hintEl = el("div", { className: "vtype-hint" }, card.hints_disabled ? "Cấp độ SRS cao — Đã tắt gợi ý" : "Chưa dùng gợi ý");
     const exampleEl = el("p", { className: "vtype-example", hidden: true }, card.example || "Từ này chưa có câu ví dụ.");
     const inputEl = el("input", {
@@ -2685,6 +2891,103 @@
     });
     const feedbackEl = el("div", { className: "vquiz-feedback", hidden: true });
     const btnNext = el("button", { type: "button", className: "btn btn-primary", hidden: true, onClick: advanceOrFinish }, sess.index + 1 < sess.total ? "Câu tiếp theo →" : "Xem tổng kết");
+
+    const promptHeader = el("div");
+    const renderPromptHeader = () => {
+      clearEl(promptHeader);
+      promptHeader.className = isDictation ? "vdict-hero" : "vquiz-prompt";
+      if (isDictation) {
+        promptHeader.appendChild(
+          el(
+            "button",
+            {
+              type: "button",
+              className: "vdict-play-btn",
+              onClick: () => speakText(card.word, sess.dictationRate),
+            },
+            "🔊 Nghe phát âm (Ctrl+X)"
+          )
+        );
+        promptHeader.appendChild(el("p", { className: "vocab-muted-note" }, "Nghe và gõ từ tiếng Anh"));
+        if (card.pos) promptHeader.appendChild(el("span", { className: "badge badge-muted" }, card.pos));
+        if (!hasSpeechSupport()) {
+          promptHeader.appendChild(
+            el("p", { className: "badge badge-warn" }, `Trình duyệt không hỗ trợ giọng đọc TTS — gợi ý nghĩa: ${card.meaning}`)
+          );
+        }
+      } else {
+        promptHeader.appendChild(el("span", { className: "badge badge-primary" }, "Nhìn nghĩa tiếng Việt và gõ từ tiếng Anh"));
+        promptHeader.appendChild(el("div", { className: "vquiz-big-word" }, card.meaning));
+        promptHeader.appendChild(
+          el(
+            "div",
+            { className: "vquiz-meta-row" },
+            card.pos ? el("span", { className: "badge badge-muted" }, card.pos) : null,
+            el("button", { type: "button", className: "vocab-speak-btn", title: "Nghe phát âm (Ctrl+X)", onClick: () => speakText(card.word) }, "🔊")
+          )
+        );
+      }
+    };
+    renderPromptHeader();
+
+    const renderTypingFeedback = (isCorrect, timedOut, typedRaw) => {
+      clearEl(feedbackEl);
+      feedbackEl.className = `vquiz-feedback ${isCorrect ? "is-ok" : "is-wrong"}`;
+      feedbackEl.appendChild(
+        el(
+          "strong",
+          null,
+          timedOut
+            ? `⏱ Hết giờ! Đáp án: ${card.word} (${card.meaning})`
+            : isCorrect
+            ? `✓ Chính xác! ${card.word} — ${card.meaning}`
+            : `✕ Chưa đúng (bạn gõ: "${typedRaw || "trống"}"). Đáp án: ${card.word} — ${card.meaning}`
+        )
+      );
+      if (card.phonetic) feedbackEl.appendChild(el("div", { className: "vocab-phonetic" }, card.phonetic));
+      if (card.example) feedbackEl.appendChild(el("p", null, `Ví dụ: ${card.example}`));
+    };
+
+    const editBtn = el(
+      "button",
+      {
+        type: "button",
+        className: "btn btn-secondary btn-sm",
+        title: "Sửa nghĩa hoặc thông tin từ đang học",
+        onClick: () =>
+          openArenaEditWordModal(card, {
+            timerCtrl,
+            onAfterSave: () => {
+              renderPromptHeader();
+              if (sess.showExample) {
+                const safeEx = card.example ? card.example.replace(new RegExp(card.word.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"), "gi"), "______") : "Chưa có câu ví dụ.";
+                exampleEl.textContent = `Ví dụ: ${safeEx}`;
+              }
+              if (sess.answeredCurrent && lastOutcome) {
+                renderTypingFeedback(lastOutcome.isCorrect, lastOutcome.timedOut, lastOutcome.typedRaw);
+              } else {
+                timerCtrl.resume();
+                inputEl.focus();
+              }
+            },
+            onCancel: () => {
+              if (!sess.answeredCurrent) {
+                timerCtrl.resume();
+                inputEl.focus();
+              }
+            },
+          }),
+      },
+      "✎ Sửa nghĩa"
+    );
+
+    els.arena.appendChild(
+      buildArenaHeader(
+        modeTitle,
+        `Câu ${sess.index + 1} / ${sess.total}`,
+        el("div", { className: "vocab-inline-flex" }, editBtn, extraCtrl, timerBadge)
+      )
+    );
 
     const revealHint = () => {
       if (card.hints_disabled || sess.answeredCurrent) return;
@@ -2731,69 +3034,22 @@
     const checkAnswer = (timedOut = false) => {
       if (sess.answeredCurrent) return;
       sess.answeredCurrent = true;
-      if (state.activeTimerId) {
-        window.clearInterval(state.activeTimerId);
-        state.activeTimerId = null;
-      }
+      timerCtrl.pause();
+      const typedRaw = inputEl.value.trim();
       const userNorm = normalizeAnswer(inputEl.value);
       const targetNorm = normalizeAnswer(card.word);
       const isCorrect = !timedOut && userNorm === targetNorm;
+      lastOutcome = { isCorrect, timedOut, typedRaw };
       playTone(isCorrect ? "correct" : "wrong");
       recordCardResult(card.word_id, isCorrect);
       inputEl.disabled = true;
 
-      clearEl(feedbackEl);
-      feedbackEl.className = `vquiz-feedback ${isCorrect ? "is-ok" : "is-wrong"}`;
-      feedbackEl.appendChild(
-        el(
-          "strong",
-          null,
-          timedOut
-            ? `⏱ Hết giờ! Đáp án: ${card.word} (${card.meaning})`
-            : isCorrect
-            ? `✓ Chính xác! ${card.word} — ${card.meaning}`
-            : `✕ Chưa đúng (bạn gõ: "${inputEl.value.trim() || "trống"}"). Đáp án: ${card.word} — ${card.meaning}`
-        )
-      );
-      if (card.phonetic) feedbackEl.appendChild(el("div", { className: "vocab-phonetic" }, card.phonetic));
-      if (card.example) feedbackEl.appendChild(el("p", null, `Ví dụ: ${card.example}`));
+      renderTypingFeedback(isCorrect, timedOut, typedRaw);
       setVisible(feedbackEl, true);
       setVisible(btnNext, true);
       speakText(card.word, sess.dictationRate);
       if (isCorrect) scheduleAutoAdvance();
     };
-
-    const promptHeader = isDictation
-      ? el(
-          "div",
-          { className: "vdict-hero" },
-          el(
-            "button",
-            {
-              type: "button",
-              className: "vdict-play-btn",
-              onClick: () => speakText(card.word, sess.dictationRate),
-            },
-            "🔊 Nghe phát âm (Ctrl+X)"
-          ),
-          el("p", { className: "vocab-muted-note" }, "Nghe và gõ từ tiếng Anh"),
-          card.pos ? el("span", { className: "badge badge-muted" }, card.pos) : null,
-          !hasSpeechSupport()
-            ? el("p", { className: "badge badge-warn" }, `Trình duyệt không hỗ trợ giọng đọc TTS — gợi ý nghĩa: ${card.meaning}`)
-            : null
-        )
-      : el(
-          "div",
-          { className: "vquiz-prompt" },
-          el("span", { className: "badge badge-primary" }, "Nhìn nghĩa tiếng Việt và gõ từ tiếng Anh"),
-          el("div", { className: "vquiz-big-word" }, card.meaning),
-          el(
-            "div",
-            { className: "vquiz-meta-row" },
-            card.pos ? el("span", { className: "badge badge-muted" }, card.pos) : null,
-            el("button", { type: "button", className: "vocab-speak-btn", title: "Nghe phát âm (Ctrl+X)", onClick: () => speakText(card.word) }, "🔊")
-          )
-        );
 
     const form = el(
       "form",
@@ -2821,9 +3077,10 @@
     inputEl.focus();
 
     if (isDictation) speakText(card.word, sess.dictationRate);
-    startQuestionCountdown(timerBadge, () => checkAnswer(true));
+    timerCtrl = startQuestionCountdown(timerBadge, () => checkAnswer(true));
 
     state.keyHandler = (e) => {
+      if (els.modalBackdrop && !els.modalBackdrop.hidden) return;
       if (e.ctrlKey && e.code === "Space") {
         e.preventDefault();
         revealHint();
@@ -3056,16 +3313,61 @@
     const items = summary.items || [];
     const wrongIds = s.wrong_word_ids || [];
 
-    const rows = items.map((it) =>
-      el(
+    const cardMap = new Map(
+      ((state.session && state.session.cards) || []).map((c) => [c.word_id, c])
+    );
+
+    const rows = items.map((it) => {
+      const wordStrong = el("strong", null, it.word);
+      const meaningTd = el("td", null, it.meaning);
+      const editRowBtn = el(
+        "button",
+        {
+          type: "button",
+          className: "btn btn-secondary btn-sm",
+          title: "Sửa nghĩa hoặc thông tin từ này",
+          onClick: () => {
+            const orig = cardMap.get(it.word_id) || {};
+            const wordObj = {
+              id: it.word_id,
+              set_id: it.set_id || orig.set_id || (s.set_id && s.set_id !== "all" ? s.set_id : AUTO_PRACTICE_SET_ID),
+              word: it.word || orig.word || "",
+              meaning: it.meaning || orig.meaning || "",
+              phonetic: it.phonetic !== undefined ? it.phonetic : orig.phonetic || "",
+              pos: it.pos !== undefined ? it.pos : orig.pos || "",
+              example: it.example !== undefined ? it.example : orig.example || "",
+              note: it.note !== undefined ? it.note : orig.note || "",
+            };
+            openWordModal(wordObj, wordObj.set_id, {
+              title: "Sửa nghĩa từ vựng",
+              focusField: "meaning",
+              silentRefresh: true,
+              onSaved: (saved) => {
+                it.word = saved.word ?? it.word;
+                it.meaning = saved.meaning ?? it.meaning;
+                it.phonetic = saved.phonetic ?? it.phonetic;
+                it.pos = saved.pos ?? it.pos;
+                it.example = saved.example ?? it.example;
+                it.note = saved.note ?? it.note;
+                if (saved.set_id) it.set_id = saved.set_id;
+                wordStrong.textContent = it.word;
+                meaningTd.textContent = it.meaning;
+              },
+            });
+          },
+        },
+        "✎ Sửa"
+      );
+      return el(
         "tr",
         null,
-        el("td", null, el("strong", null, it.word)),
-        el("td", null, it.meaning),
+        el("td", null, wordStrong),
+        meaningTd,
         el("td", null, el("span", { className: `badge ${it.is_correct ? "badge-ok" : "badge-warn"}` }, it.is_correct ? "Đúng" : "Cần ôn lại")),
-        el("td", null, `Lv ${it.prev_level} → Lv ${it.new_level}`)
-      )
-    );
+        el("td", null, `Lv ${it.prev_level} → Lv ${it.new_level}`),
+        el("td", null, editRowBtn)
+      );
+    });
 
     els.arena.appendChild(
       el(
@@ -3110,7 +3412,7 @@
           el(
             "table",
             { className: "vocab-table" },
-            el("thead", null, el("tr", null, el("th", null, "Từ vựng"), el("th", null, "Nghĩa"), el("th", null, "Kết quả"), el("th", null, "Cập nhật SRS"))),
+            el("thead", null, el("tr", null, el("th", null, "Từ vựng"), el("th", null, "Nghĩa"), el("th", null, "Kết quả"), el("th", null, "Cập nhật SRS"), el("th", null, "Sửa"))),
             el("tbody", null, rows)
           )
         )
@@ -4069,6 +4371,11 @@
     });
     document.addEventListener("keydown", (evt) => {
       if (evt && evt.key === "Escape") {
+        if (els.modalBackdrop && !els.modalBackdrop.hidden) {
+          evt.preventDefault();
+          closeModal();
+          return;
+        }
         if (
           (els.quickAddPopover && !els.quickAddPopover.hidden) ||
           (els.selectionBar && !els.selectionBar.hidden)
