@@ -31,6 +31,7 @@
 
     <nav class="top-nav" aria-label="Mục chính">
       <button id="tab-packs" class="nav-tab active" data-tab="packs" type="button" aria-controls="view-packs">Luyện đề</button>
+      <button id="tab-done" class="nav-tab" data-tab="done" type="button" aria-controls="view-done">Câu đã làm <span id="tab-done-badge" class="nav-tab-count" hidden>0</span></button>
       <button id="tab-vocab" class="nav-tab" data-tab="vocab" type="button" aria-controls="view-vocab">Học từ vựng</button>
       <button id="tab-analytics" class="nav-tab" data-tab="analytics" type="button" aria-controls="view-analytics">Tiến độ &amp; Đề xuất</button>
       <button id="tab-sr" class="nav-tab" data-tab="sr" type="button" aria-controls="view-sr">Ôn tập SR</button>
@@ -86,6 +87,7 @@
               <p class="practice-hero-lead">Chọn một bộ đề để làm bài, theo dõi tiến độ và tiếp tục đúng chỗ bạn đã dừng.</p>
               <div class="practice-hero-actions">
                 <button id="btn-home-quick-drill" class="btn btn-primary" type="button">Luyện nhanh 10 phút</button>
+                <button id="btn-home-open-done" class="btn btn-secondary" type="button">Danh sách đã làm</button>
                 <button id="btn-empty-open-analytics" class="btn btn-secondary" type="button">Xem tiến độ</button>
               </div>
               <p id="home-quick-status" class="home-quick-status" aria-live="polite"></p>
@@ -102,8 +104,9 @@
                 <h2 id="home-part-drill-title" class="part-drill-title">Luyện nhanh theo từng Part</h2>
                 <p class="part-drill-subtitle">Chia nhỏ bài tập cho lúc rảnh — chọn riêng Part 2–7, số câu/bài vừa sức, phát giọng gốc ETS cho Part 2–4.</p>
               </div>
-              <span class="badge badge-primary">Chia nhỏ · Không lặp câu</span>
+              <span class="badge badge-primary">Không lặp câu đã làm · Ưu tiên dạng sai</span>
             </div>
+            <div id="home-weak-topics-strip" class="weak-topics-strip" hidden></div>
             <div id="home-part-drill-parts" class="qd-part-grid" role="radiogroup" aria-label="Chọn Part TOEIC muốn luyện nhanh"></div>
             <div class="part-drill-controls">
               <div class="qd-field">
@@ -198,6 +201,95 @@
         </div>
       </section>
 
+      <!-- View: Done Questions History & Free-Time Retry -->
+      <section id="view-done" class="view-panel view-done" hidden aria-label="Danh sách câu đã làm">
+        <div class="panel-header done-header">
+          <div>
+            <h2 class="panel-title">Danh sách câu đã làm</h2>
+            <p class="panel-subtitle">Tất cả câu bạn đã trả lời (cả sai lẫn đúng) được tách riêng khỏi các lượt luyện mới. Khi rảnh bạn có thể lọc và làm lại bất kỳ lúc nào.</p>
+          </div>
+          <button id="btn-done-refresh" class="btn btn-secondary btn-sm" type="button">Tải lại</button>
+        </div>
+
+        <div id="done-summary-cards" class="sr-summary-cards"></div>
+
+        <div id="done-weak-topics-card" class="panel-card done-weak-topics-card" hidden>
+          <div class="done-section-head">
+            <div>
+              <h3 class="panel-card-title">Dạng câu hay sai — Tự ưu tiên câu MỚI cho lượt tiếp theo</h3>
+              <p class="done-section-sub">Hệ thống tóm gọn các dạng bạn hay sai để đẩy câu mới chưa làm thuộc đúng dạng đó lên trước ở lượt luyện kế tiếp.</p>
+            </div>
+          </div>
+          <div id="done-weak-topics-list" class="done-weak-topics-list"></div>
+        </div>
+
+        <div class="panel-card done-controls-card">
+          <div id="done-status-tabs" class="done-status-tabs" role="group" aria-label="Lọc theo trạng thái câu đã làm"></div>
+
+          <div class="done-filter-grid">
+            <label class="done-filter-field">
+              <span>Part</span>
+              <select id="done-part-filter" class="select-input">
+                <option value="">Tất cả các Part</option>
+                <option value="Part 1">Part 1</option>
+                <option value="Part 2">Part 2</option>
+                <option value="Part 3">Part 3</option>
+                <option value="Part 4">Part 4</option>
+                <option value="Part 5">Part 5</option>
+                <option value="Part 6">Part 6</option>
+                <option value="Part 7">Part 7</option>
+              </select>
+            </label>
+            <label class="done-filter-field">
+              <span>Dạng câu</span>
+              <select id="done-topic-filter" class="select-input">
+                <option value="">Tất cả dạng câu</option>
+              </select>
+            </label>
+            <label class="done-filter-field">
+              <span>Sắp xếp</span>
+              <select id="done-sort-select" class="select-input">
+                <option value="recent">Mới làm gần nhất</option>
+                <option value="most_wrong">Sai nhiều nhất trước</option>
+                <option value="oldest">Làm lâu nhất trước</option>
+              </select>
+            </label>
+            <label class="done-filter-field done-filter-search">
+              <span>Tìm kiếm</span>
+              <input id="done-search-input" class="done-search-input" type="search" placeholder="Mã câu, dạng câu, bộ đề..." autocomplete="off">
+            </label>
+          </div>
+
+          <div class="done-retry-bar">
+            <div class="done-retry-left">
+              <label class="done-select-all-label">
+                <input id="chk-done-select-all" type="checkbox">
+                <span>Chọn tất cả đang hiển thị</span>
+              </label>
+              <label class="done-count-wrap">
+                <span>Số câu làm lại:</span>
+                <select id="done-retry-count" class="select-input select-input-sm">
+                  <option value="5">5 câu</option>
+                  <option value="10" selected>10 câu</option>
+                  <option value="20">20 câu</option>
+                  <option value="100">Tất cả (tối đa 100)</option>
+                </select>
+              </label>
+            </div>
+            <div class="done-retry-actions">
+              <button id="btn-done-retry-wrong" class="btn btn-primary btn-sm" type="button">Làm lại câu đang sai</button>
+              <button id="btn-done-retry-filtered" class="btn btn-secondary btn-sm" type="button">Làm lại theo bộ lọc</button>
+              <button id="btn-done-retry-selected" class="btn btn-success btn-sm" type="button" hidden>Làm lại 0 câu đã chọn</button>
+              <button id="btn-done-clear-selection" class="btn btn-secondary btn-sm" type="button" hidden>Bỏ chọn</button>
+            </div>
+          </div>
+          <div id="done-retry-status" class="done-retry-status" aria-live="polite"></div>
+        </div>
+
+        <div id="done-list-meta" class="done-list-meta" aria-live="polite"></div>
+        <div id="done-questions-list" class="done-questions-list"></div>
+      </section>
+
       <!-- View 2: Adaptive Progress & Quick Drill -->
       <section id="view-analytics" class="view-panel view-analytics" hidden aria-label="Tiến độ và Đề xuất">
         <div class="panel-header analytics-header">
@@ -220,6 +312,7 @@
           </div>
 
           <div id="qd-panel-by-part" class="qd-tab-panel" role="tabpanel" aria-labelledby="qd-tab-by-part">
+            <div id="analytics-weak-topics-strip" class="weak-topics-strip" hidden></div>
             <div id="analytics-part-drill-parts" class="qd-part-grid" role="radiogroup" aria-label="Chọn Part TOEIC muốn luyện nhanh"></div>
             <div class="part-drill-controls">
               <div class="qd-field">

@@ -26,6 +26,7 @@ MAX_VOCAB_WORDS = 10000
 MAX_VOCAB_SETS = 500
 MAX_VOCAB_TOMBSTONES = 4000
 MAX_PACK_STATUS = 500
+MAX_QUESTION_HISTORY = 20000
 _VALID_IMPORT_MODES = frozenset({"merge", "replace"})
 
 
@@ -106,10 +107,28 @@ def _validate_study_history(obj: Any) -> dict[str, Any]:
             "completed": entry["completed"],
             "updated_at": str(entry.get("updated_at") or _utc_now_iso()),
         }
+    raw_qh = obj.get("question_history")
+    if raw_qh is not None:
+        if not isinstance(raw_qh, dict):
+            raise ValueError("study_history.question_history must be an object")
+        if len(raw_qh) > MAX_QUESTION_HISTORY:
+            raise ValueError(
+                f"study_history.question_history exceeds limit ({MAX_QUESTION_HISTORY})"
+            )
+        for qid, qentry in raw_qh.items():
+            if not isinstance(qid, str) or not qid.strip() or not isinstance(qentry, dict):
+                raise ValueError("Invalid entry in study_history.question_history")
+    clean_sessions = copy.deepcopy(sessions)
+    clean_qh = analytics.merge_question_history_dicts(
+        raw_qh if isinstance(raw_qh, dict) else {},
+        {},
+        clean_sessions,
+    )
     return {
         "version": 1,
-        "sessions": copy.deepcopy(sessions),
+        "sessions": clean_sessions,
         "pack_status": clean_ps,
+        "question_history": clean_qh,
     }
 
 
@@ -202,10 +221,17 @@ def _merge_study_history(
             if inc_ts >= cur_ts:
                 merged_ps[pid] = copy.deepcopy(inc_entry)
 
+    merged_qh = analytics.merge_question_history_dicts(
+        current.get("question_history"),
+        incoming.get("question_history"),
+        merged_sessions,
+    )
+
     return {
         "version": 1,
         "sessions": merged_sessions,
         "pack_status": merged_ps,
+        "question_history": merged_qh,
     }
 
 
@@ -605,12 +631,14 @@ def _summarize_state(
     sessions = (history_data or {}).get("sessions") or []
     comp_map = analytics._compute_pack_completion_from_data(history_data or {})
     completed_packs = sum(1 for v in comp_map.values() if v.get("completed"))
+    done_questions = len((history_data or {}).get("question_history") or {})
     sr_items = len((error_log_data or {}).get("items") or {})
     vocab_words = len((vocab_data or {}).get("words") or [])
     vocab_sets = len((vocab_data or {}).get("sets") or [])
     return {
         "sessions": len(sessions),
         "completed_packs": completed_packs,
+        "done_questions": done_questions,
         "sr_items": sr_items,
         "vocab_sets": vocab_sets,
         "vocab_words": vocab_words,

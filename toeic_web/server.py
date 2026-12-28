@@ -945,10 +945,14 @@ class ToeicRequestHandler(BaseHTTPRequestHandler):
             self._handle_sr_log()
             return
 
-        # Quick Drill bank catalog & per-Part presets (lightweight, no SR subprocess)
+        # Quick Drill bank catalog & per-Part presets (enriched with done/unseen & weak-topic stats)
         if raw_path == "/api/quick-drill/catalog":
             self._require_get_or_head(method)
-            catalog = analytics.build_quick_drill_catalog(self.server.plan_dir)
+            catalog = analytics.build_quick_drill_catalog(
+                self.server.plan_dir,
+                history_path=self.server.history_path,
+                fallback_plan_dir=self.server.bundled_plan_dir,
+            )
             self._send_json(HTTPStatus.OK, catalog, send_body=send_body)
             return
 
@@ -962,6 +966,17 @@ class ToeicRequestHandler(BaseHTTPRequestHandler):
         if raw_path == "/api/quick-drill/grade":
             self._require_post(method)
             self._handle_grade_quick_drill()
+            return
+
+        # Persistent Done Questions list (wrong & correct) and retry drill generator
+        if raw_path == "/api/done-questions":
+            self._require_get_or_head(method)
+            self._handle_list_done_questions(raw_query, send_body=send_body)
+            return
+
+        if raw_path == "/api/done-questions/drill":
+            self._require_post(method)
+            self._handle_generate_done_drill()
             return
 
         # Adaptive performance analytics & next-session recommendations
@@ -1497,6 +1512,10 @@ class ToeicRequestHandler(BaseHTTPRequestHandler):
             if not all(isinstance(q, str) and q.strip() for q in exclude_qids):
                 raise _BadRequestError("Every item in 'exclude_qids' must be a non-empty string")
 
+        exclude_done = body.get("exclude_done", True)
+        if not isinstance(exclude_done, bool):
+            raise _BadRequestError("Field 'exclude_done' must be a boolean")
+
         seed = body.get("seed")
         if seed is not None and (isinstance(seed, bool) or not isinstance(seed, int)):
             raise _BadRequestError("Field 'seed' must be an integer or null")
@@ -1511,10 +1530,111 @@ class ToeicRequestHandler(BaseHTTPRequestHandler):
                 unit=unit,
                 passage_type=passage_type,
                 exclude_qids=exclude_qids,
+                exclude_done=exclude_done,
                 plan_dir=self.server.plan_dir,
+                fallback_plan_dir=self.server.bundled_plan_dir,
                 history_path=self.server.history_path,
                 error_log_path=self.server.error_log_path,
                 seed=seed,
+            )
+        except (ValueError, sr_bridge.SRValidationError) as exc:
+            raise _BadRequestError(str(exc)) from exc
+
+        self._send_json(HTTPStatus.OK, drill)
+
+    def _handle_list_done_questions(self, raw_query: str, *, send_body: bool) -> None:
+        qs = parse_qs(raw_query, keep_blank_values=False)
+        status_val = (qs.get("status") or ["all"])[-1].strip() or "all"
+        part_val = (qs.get("part") or [""])[-1].strip() or None
+        topic_val = (qs.get("topic_key") or [""])[-1].strip() or None
+        query_val = (qs.get("q") or [""])[-1].strip()
+        sort_val = (qs.get("sort") or ["recent"])[-1].strip() or "recent"
+
+        limit = 500
+        if "limit" in qs and qs["limit"][-1].strip():
+            try:
+                limit = int(qs["limit"][-1].strip())
+            except ValueError as exc:
+                raise _BadRequestError("Query parameter 'limit' must be an integer") from exc
+
+        offset = 0
+        if "offset" in qs and qs["offset"][-1].strip():
+            try:
+                offset = int(qs["offset"][-1].strip())
+            except ValueError as exc:
+                raise _BadRequestError("Query parameter 'offset' must be an integer") from exc
+
+        try:
+            data = analytics.list_done_questions(
+                status=status_val,
+                part=part_val,
+                topic_key=topic_val,
+                query=query_val,
+                sort=sort_val,
+                limit=limit,
+                offset=offset,
+                plan_dir=self.server.plan_dir,
+                history_path=self.server.history_path,
+            )
+        except (ValueError, sr_bridge.SRValidationError) as exc:
+            raise _BadRequestError(str(exc)) from exc
+
+        self._send_json(HTTPStatus.OK, data, send_body=send_body)
+
+    def _handle_generate_done_drill(self) -> None:
+        body = self._read_json_body()
+
+        status_val = body.get("status", "wrong")
+        if status_val is None:
+            status_val = "wrong"
+        if not isinstance(status_val, str) or not status_val.strip():
+            raise _BadRequestError("Field 'status' must be 'all', 'wrong', 'ever_wrong', or 'correct'")
+
+        part_val = body.get("part")
+        if part_val is not None and (not isinstance(part_val, str) or not part_val.strip()):
+            raise _BadRequestError("Field 'part' must be a non-empty string or null")
+
+        topic_val = body.get("topic_key")
+        if topic_val is not None and (not isinstance(topic_val, str) or not topic_val.strip()):
+            raise _BadRequestError("Field 'topic_key' must be a non-empty string or null")
+
+        qids_val = body.get("qids")
+        if qids_val is not None:
+            if not isinstance(qids_val, list) or not qids_val:
+                raise _BadRequestError("Field 'qids' must be a non-empty array of QID strings or null")
+            if len(qids_val) > analytics.MAX_DONE_DRILL_COUNT:
+                raise _BadRequestError(
+                    f"Field 'qids' cannot exceed {analytics.MAX_DONE_DRILL_COUNT} items"
+                )
+            if not all(isinstance(q, str) and q.strip() for q in qids_val):
+                raise _BadRequestError("Every item in 'qids' must be a non-empty string")
+
+        count_val = body.get("count")
+        if count_val is not None and (isinstance(count_val, bool) or not isinstance(count_val, int)):
+            raise _BadRequestError("Field 'count' must be an integer or null")
+
+        order_val = body.get("order", "wrong_first")
+        if order_val is None:
+            order_val = "wrong_first"
+        if not isinstance(order_val, str) or not order_val.strip():
+            raise _BadRequestError("Field 'order' must be a non-empty string")
+
+        seed_val = body.get("seed")
+        if seed_val is not None and (isinstance(seed_val, bool) or not isinstance(seed_val, int)):
+            raise _BadRequestError("Field 'seed' must be an integer or null")
+
+        try:
+            drill = analytics.generate_done_drill(
+                status=status_val,
+                part=part_val,
+                topic_key=topic_val,
+                qids=qids_val,
+                count=count_val,
+                order=order_val,
+                plan_dir=self.server.plan_dir,
+                fallback_plan_dir=self.server.bundled_plan_dir,
+                history_path=self.server.history_path,
+                seed=seed_val,
             )
         except (ValueError, sr_bridge.SRValidationError) as exc:
             raise _BadRequestError(str(exc)) from exc

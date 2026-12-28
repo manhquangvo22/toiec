@@ -273,7 +273,7 @@ def _load_ets_timestamps(
     fallback_plan_dir: Path | None = None,
 ) -> dict[str, Any]:
     """Load toeic_plan/ets_audio/timestamps.json with mtime/size caching and MP3 fallback."""
-    empty: dict[str, Any] = {"tracks": {}, "by_qid": {}, "by_group": {}}
+    empty: dict[str, Any] = {"tracks": {}, "by_qid": {}, "by_group": {}, "by_member": {}}
     ets_dirs = _resolve_ets_audio_dirs(plan_dir, fallback_plan_dir)
 
     ts_path: Path | None = None
@@ -346,15 +346,29 @@ def _load_ets_timestamps(
             by_qid[str(qid)] = entry
 
     by_group: dict[str, dict[str, Any]] = {}
+    by_member: dict[str, dict[str, Any]] = {}
     raw_by_group = raw.get("by_group") if isinstance(raw.get("by_group"), dict) else {}
     for gkey, entry in raw_by_group.items():
         if not isinstance(entry, dict):
             continue
         tid = str(entry.get("track_id") or "")
         if tid in valid_tracks:
-            by_group[str(gkey)] = entry
+            gkey_str = str(gkey)
+            by_group[gkey_str] = entry
+            pack_prefix = str(entry.get("pack_id") or "").strip()
+            if not pack_prefix and ":" in gkey_str:
+                pack_prefix = gkey_str.split(":", 1)[0]
+            if pack_prefix:
+                for mqid in entry.get("qids") or []:
+                    if isinstance(mqid, str) and mqid.strip():
+                        by_member[f"{pack_prefix}:{mqid.strip()}"] = entry
 
-    payload = {"tracks": valid_tracks, "by_qid": by_qid, "by_group": by_group}
+    payload = {
+        "tracks": valid_tracks,
+        "by_qid": by_qid,
+        "by_group": by_group,
+        "by_member": by_member,
+    }
     with _CACHE_LOCK:
         _ETS_TIMESTAMPS_CACHE[cache_key] = (dir_sig, payload)
     return payload
@@ -542,6 +556,7 @@ def attach_audio_to_questions(
     ets_tracks = ets_ts["tracks"]
     ets_by_qid = ets_ts["by_qid"]
     ets_by_group = ets_ts["by_group"]
+    ets_by_member = ets_ts.get("by_member", {})
 
     i = 0
     n = len(questions)
@@ -596,12 +611,13 @@ def attach_audio_to_questions(
 
             if group and pack_id:
                 group_key = f"{pack_id}:{group[0].get('qid', '')}"
+                ets_entry = ets_by_group.get(group_key) or ets_by_member.get(group_key)
                 audio_payload = _build_group_listening_audio(
                     group,
                     part,
                     pack_id,
                     plan_dir,
-                    ets_by_group.get(group_key),
+                    ets_entry,
                     ets_tracks,
                 )
                 group_audio_id = f"aud_{pack_id}_{group[0].get('qid', i)}"

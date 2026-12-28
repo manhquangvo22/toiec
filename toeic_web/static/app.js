@@ -8,6 +8,8 @@
 
   const els = {
     tabPacks: document.getElementById("tab-packs"),
+    tabDone: document.getElementById("tab-done"),
+    tabDoneBadge: document.getElementById("tab-done-badge"),
     tabVocab: document.getElementById("tab-vocab"),
     tabAnalytics: document.getElementById("tab-analytics"),
     tabSr: document.getElementById("tab-sr"),
@@ -24,6 +26,7 @@
     sidebarSearch: document.getElementById("sidebar-search"),
     sidebarList: document.getElementById("sidebar-list"),
     viewPacks: document.getElementById("view-packs"),
+    viewDone: document.getElementById("view-done"),
     viewVocab: document.getElementById("view-vocab"),
     viewAnalytics: document.getElementById("view-analytics"),
     viewSr: document.getElementById("view-sr"),
@@ -31,8 +34,10 @@
     viewSources: document.getElementById("view-sources"),
     packEmpty: document.getElementById("pack-empty"),
     btnEmptyOpenAnalytics: document.getElementById("btn-empty-open-analytics"),
+    btnHomeOpenDone: document.getElementById("btn-home-open-done"),
     btnHomeQuickDrill: document.getElementById("btn-home-quick-drill"),
     homeQuickStatus: document.getElementById("home-quick-status"),
+    homeWeakTopicsStrip: document.getElementById("home-weak-topics-strip"),
     homePartDrillParts: document.getElementById("home-part-drill-parts"),
     homePartDrillSizes: document.getElementById("home-part-drill-sizes"),
     homePartDrillPtypeWrap: document.getElementById("home-part-drill-ptype-wrap"),
@@ -40,6 +45,24 @@
     homePartDrillNote: document.getElementById("home-part-drill-note"),
     btnHomeStartPartDrill: document.getElementById("btn-home-start-part-drill"),
     homePartDrillStatus: document.getElementById("home-part-drill-status"),
+    btnDoneRefresh: document.getElementById("btn-done-refresh"),
+    doneSummaryCards: document.getElementById("done-summary-cards"),
+    doneWeakTopicsCard: document.getElementById("done-weak-topics-card"),
+    doneWeakTopicsList: document.getElementById("done-weak-topics-list"),
+    doneStatusTabs: document.getElementById("done-status-tabs"),
+    donePartFilter: document.getElementById("done-part-filter"),
+    doneTopicFilter: document.getElementById("done-topic-filter"),
+    doneSortSelect: document.getElementById("done-sort-select"),
+    doneSearchInput: document.getElementById("done-search-input"),
+    chkDoneSelectAll: document.getElementById("chk-done-select-all"),
+    doneRetryCount: document.getElementById("done-retry-count"),
+    btnDoneRetryWrong: document.getElementById("btn-done-retry-wrong"),
+    btnDoneRetryFiltered: document.getElementById("btn-done-retry-filtered"),
+    btnDoneRetrySelected: document.getElementById("btn-done-retry-selected"),
+    btnDoneClearSelection: document.getElementById("btn-done-clear-selection"),
+    doneRetryStatus: document.getElementById("done-retry-status"),
+    doneListMeta: document.getElementById("done-list-meta"),
+    doneQuestionsList: document.getElementById("done-questions-list"),
     packCatalog: document.getElementById("pack-catalog"),
     packCatalogSummary: document.getElementById("pack-catalog-summary"),
     packCatalogSearch: document.getElementById("pack-catalog-search"),
@@ -72,6 +95,7 @@
     qdTabByTime: document.getElementById("qd-tab-by-time"),
     qdPanelByPart: document.getElementById("qd-panel-by-part"),
     qdPanelByTime: document.getElementById("qd-panel-by-time"),
+    analyticsWeakTopicsStrip: document.getElementById("analytics-weak-topics-strip"),
     analyticsPartDrillParts: document.getElementById("analytics-part-drill-parts"),
     analyticsPartDrillSizes: document.getElementById("analytics-part-drill-sizes"),
     analyticsPartDrillPtypeWrap: document.getElementById("analytics-part-drill-ptype-wrap"),
@@ -163,6 +187,20 @@
     isQuickDrill: false,
     quickDrillMeta: null,
     quickDrillInFlight: false,
+    returnTabAfterWorkspace: "packs",
+    doneLoaded: false,
+    doneLoading: false,
+    doneError: null,
+    doneData: null,
+    doneStatus: "all",
+    donePart: "",
+    doneTopicKey: "",
+    doneSort: "recent",
+    doneSearch: "",
+    doneSelectedQids: new Set(),
+    doneReqSeq: 0,
+    doneDrillInFlight: false,
+    doneSearchTimerId: null,
     countdownTotalSeconds: 0,
     qdDurationMinutes: 10,
     qdMode: "balanced",
@@ -727,7 +765,7 @@
   // ---------------------------------------------------------------------------
 
   function switchTab(tabName) {
-    const validTabs = ["packs", "vocab", "analytics", "sr", "docs", "sources"];
+    const validTabs = ["packs", "done", "vocab", "analytics", "sr", "docs", "sources"];
     if (!validTabs.includes(tabName)) return;
 
     if (state.activeTab === "packs" && tabName !== "packs") {
@@ -749,6 +787,7 @@
 
     const tabMap = {
       packs: [els.tabPacks, els.viewPacks],
+      done: [els.tabDone, els.viewDone],
       vocab: [els.tabVocab, els.viewVocab],
       analytics: [els.tabAnalytics, els.viewAnalytics],
       sr: [els.tabSr, els.viewSr],
@@ -783,7 +822,13 @@
     renderSidebar();
     if (tabName === "packs") renderPackCatalog();
 
-    if (tabName === "vocab") {
+    if (tabName === "done") {
+      if (!state.doneLoaded && !state.doneLoading) {
+        loadDoneQuestions();
+      } else {
+        renderDoneQuestionsView();
+      }
+    } else if (tabName === "vocab") {
       if (window.TOEICVocab && typeof window.TOEICVocab.onEnter === "function") {
         window.TOEICVocab.onEnter();
       }
@@ -802,6 +847,7 @@
     const hideSidebar =
       state.activeTab === "sources" ||
       state.activeTab === "vocab" ||
+      state.activeTab === "done" ||
       (state.activeTab === "packs" && !state.currentPackId);
     if (els.sidebar) {
       els.sidebar.hidden = hideSidebar;
@@ -1639,7 +1685,9 @@
     }
   }
 
-  function returnToPackCatalog() {
+  function returnToPackCatalog(forceTargetTab) {
+    const returnTab = forceTargetTab || state.returnTabAfterWorkspace || "packs";
+    state.returnTabAfterWorkspace = "packs";
     pauseTimer();
     stopInlineAudio();
     saveCurrentDraft();
@@ -1690,6 +1738,11 @@
     syncSidebarVisibility();
     renderTimer();
     renderPackCatalog();
+
+    if (returnTab === "done") {
+      switchTab("done");
+      loadDoneQuestions();
+    }
   }
 
   function renderPackHeader() {
@@ -5133,6 +5186,8 @@
       state.resultFilter = "all";
       state.srLoggedForCurrentGrade = false;
       state.analyticsLoaded = false;
+      state.doneLoaded = false;
+      loadQuickDrillCatalog();
 
       const total = Number(result.total ?? scopedQuestions.length);
       const answered = Number(result.answered ?? answeredCount);
@@ -5212,18 +5267,29 @@
                 )
               : null,
             state.isQuickDrill && state.quickDrillMeta
-              ? el(
-                  "button",
-                  {
-                    type: "button",
-                    className: "btn btn-primary btn-sm",
-                    style: { marginLeft: "auto" },
-                    onClick: () => startNextQuickDrillSet("workspace"),
-                  },
-                  state.quickDrillMeta.part
-                    ? `Làm bộ ${state.quickDrillMeta.part} mới →`
-                    : "Làm bộ luyện nhanh mới →"
-                )
+              ? state.quickDrillMeta.mode === "done_review"
+                ? el(
+                    "button",
+                    {
+                      type: "button",
+                      className: "btn btn-primary btn-sm",
+                      style: { marginLeft: "auto" },
+                      onClick: () => returnToPackCatalog("done"),
+                    },
+                    "← Về Danh sách đã làm"
+                  )
+                : el(
+                    "button",
+                    {
+                      type: "button",
+                      className: "btn btn-primary btn-sm",
+                      style: { marginLeft: "auto" },
+                      onClick: () => startNextQuickDrillSet("workspace"),
+                    },
+                    state.quickDrillMeta.part
+                      ? `Làm bộ ${state.quickDrillMeta.part} mới →`
+                      : "Làm bộ luyện nhanh mới →"
+                  )
               : null
           )
         );
@@ -5697,6 +5763,70 @@
     setVisible(els.qdPanelByTime, !isPart);
   }
 
+  function updateDoneTabBadge(totalDone, currentWrong) {
+    const doneNum = Math.max(0, Number(totalDone || 0));
+    const wrongNum = Math.max(0, Number(currentWrong || 0));
+    if (els.tabDoneBadge) {
+      els.tabDoneBadge.textContent = String(doneNum);
+      setVisible(els.tabDoneBadge, doneNum > 0);
+      els.tabDoneBadge.classList.toggle("has-wrong", wrongNum > 0);
+      els.tabDoneBadge.title =
+        wrongNum > 0
+          ? `${doneNum} câu đã làm (${wrongNum} câu đang sai)`
+          : `${doneNum} câu đã làm`;
+    }
+    if (els.btnHomeOpenDone) {
+      els.btnHomeOpenDone.textContent =
+        doneNum > 0
+          ? wrongNum > 0
+            ? `Danh sách đã làm (${doneNum} · ${wrongNum} sai)`
+            : `Danh sách đã làm (${doneNum})`
+          : "Danh sách đã làm";
+    }
+  }
+
+  function renderWeakTopicsStrip(containerEl) {
+    if (!containerEl) return;
+    clearEl(containerEl);
+    const list =
+      state.qdCatalog && Array.isArray(state.qdCatalog.prioritized_weak_topics)
+        ? state.qdCatalog.prioritized_weak_topics
+        : [];
+    if (list.length === 0) {
+      setVisible(containerEl, false);
+      return;
+    }
+
+    containerEl.appendChild(
+      el("span", { className: "weak-topics-strip-label" }, "Ưu tiên lượt tới (câu mới):")
+    );
+    const chipRow = el("div", { className: "weak-topics-chips" });
+    for (const wt of list.slice(0, 5)) {
+      const wrongTxt =
+        Number(wt.current_wrong || 0) > 0
+          ? `${wt.current_wrong} sai`
+          : `${wt.total_wrong || 1} lần sai`;
+      chipRow.appendChild(
+        el(
+          "button",
+          {
+            type: "button",
+            className: "weak-topic-chip",
+            title: `Chọn ${wt.part} — còn ${wt.unseen_available ?? 0} câu mới thuộc dạng "${wt.topic_label}"`,
+            onClick: () => {
+              selectPerPartChoice(wt.part);
+            },
+          },
+          el("span", { className: "weak-topic-chip-part" }, wt.part),
+          el("span", null, wt.topic_label),
+          el("span", { className: "weak-topic-chip-meta" }, wrongTxt)
+        )
+      );
+    }
+    containerEl.appendChild(chipRow);
+    setVisible(containerEl, true);
+  }
+
   function renderOnePerPartLauncher(target) {
     if (!target.partsEl || !target.sizesEl || !target.ctaBtn) return;
     const partMap = getQuickDrillPartMap();
@@ -5706,15 +5836,34 @@
     }
     const activeSpec = partMap[state.qdPart] || partMap["Part 5"];
 
+    renderWeakTopicsStrip(target.weakStripEl);
+
     clearEl(target.partsEl);
     for (const partName of partsOrder) {
       const spec = partMap[partName];
       if (!spec || Number(spec.total_questions || 0) <= 0) continue;
       const isSelected = partName === state.qdPart;
-      const metaText =
-        spec.unit === "groups"
-          ? `${spec.total_groups} ${spec.unit_label} · ${spec.total_questions} câu`
-          : `${spec.total_questions} câu`;
+      const doneQ = Number(spec.done_questions || 0);
+      const unseenQ =
+        typeof spec.unseen_questions === "number"
+          ? spec.unseen_questions
+          : Number(spec.total_questions || 0);
+      const unseenG =
+        typeof spec.unseen_groups === "number"
+          ? spec.unseen_groups
+          : Number(spec.total_groups || 0);
+      let metaText;
+      if (doneQ > 0) {
+        metaText =
+          spec.unit === "groups"
+            ? `Còn ${unseenG}/${spec.total_groups} ${spec.unit_label} mới · ${doneQ} đã làm`
+            : `Còn ${unseenQ}/${spec.total_questions} mới · ${doneQ} đã làm`;
+      } else {
+        metaText =
+          spec.unit === "groups"
+            ? `${spec.total_groups} ${spec.unit_label} · ${spec.total_questions} câu`
+            : `${spec.total_questions} câu`;
+      }
       const iconPrefix = spec.is_listening ? "🎧 " : "📖 ";
 
       target.partsEl.appendChild(
@@ -5814,6 +5963,24 @@
 
     if (target.noteEl) {
       clearEl(target.noteEl);
+      const partWeakList = Array.isArray(activeSpec.weak_topics) ? activeSpec.weak_topics : [];
+      const partDoneQ = Number(activeSpec.done_questions || 0);
+      const partUnseenQ =
+        typeof activeSpec.unseen_questions === "number"
+          ? activeSpec.unseen_questions
+          : Number(activeSpec.total_questions || 0);
+      const weakSuffix =
+        partWeakList.length > 0
+          ? ` · Ưu tiên câu mới dạng: ${partWeakList
+              .slice(0, 2)
+              .map((w) => w.topic_label)
+              .join(", ")}.`
+          : "";
+      const doneSuffix =
+        partDoneQ > 0
+          ? ` Đã ẩn ${partDoneQ} câu đã làm (còn ${partUnseenQ} câu mới).`
+          : "";
+
       if (activeSpec.is_listening) {
         const etsCnt = Number(activeSpec.ets_mp3_questions || 0);
         const mp3Hint =
@@ -5824,7 +5991,7 @@
           el("span", { className: "badge badge-ok" }, "🎧 Giọng gốc ETS")
         );
         target.noteEl.appendChild(
-          el("span", null, `${state.qdPart} lấy 100% từ kho đề ETS${mp3Hint}`)
+          el("span", null, `${state.qdPart} lấy 100% từ kho đề ETS${mp3Hint}${doneSuffix}${weakSuffix}`)
         );
       } else {
         target.noteEl.appendChild(
@@ -5834,7 +6001,7 @@
           el(
             "span",
             null,
-            `${activeSpec.total_questions} câu (${activeSpec.total_groups} nhóm nguyên vẹn) · tự ưu tiên câu từng sai hoặc chưa làm.`
+            `${partUnseenQ}/${activeSpec.total_questions} câu mới chưa làm (${activeSpec.total_groups} nhóm nguyên vẹn).${doneSuffix}${weakSuffix || " Tự bỏ qua câu đã làm và ưu tiên câu mới thuộc dạng hay sai."}`
           )
         );
       }
@@ -5843,6 +6010,7 @@
 
   function renderPerPartLaunchers() {
     renderOnePerPartLauncher({
+      weakStripEl: els.homeWeakTopicsStrip,
       partsEl: els.homePartDrillParts,
       sizesEl: els.homePartDrillSizes,
       ptypeWrap: els.homePartDrillPtypeWrap,
@@ -5851,6 +6019,7 @@
       ctaBtn: els.btnHomeStartPartDrill,
     });
     renderOnePerPartLauncher({
+      weakStripEl: els.analyticsWeakTopicsStrip,
       partsEl: els.analyticsPartDrillParts,
       sizesEl: els.analyticsPartDrillSizes,
       ptypeWrap: els.analyticsPartDrillPtypeWrap,
@@ -5865,6 +6034,14 @@
       const cat = await fetchJson("/api/quick-drill/catalog");
       if (cat && cat.by_part) {
         state.qdCatalog = cat;
+        updateDoneTabBadge(
+          typeof cat.history_done_questions === "number"
+            ? cat.history_done_questions
+            : cat.done_questions,
+          typeof cat.history_wrong_questions === "number"
+            ? cat.history_wrong_questions
+            : cat.wrong_questions
+        );
         renderPerPartLaunchers();
       }
     } catch (err) {
@@ -5895,37 +6072,75 @@
       return;
     }
     const meta = state.quickDrillMeta;
+    const isDoneReview = meta.mode === "done_review";
     const regenLabel = meta.part
       ? `Làm bộ ${meta.part} mới (không lặp)`
       : "Tạo đề nhanh mới";
-    els.quickDrillBanner.appendChild(
-      el(
-        "div",
-        { className: "quick-drill-banner-text" },
-        el("strong", null, "Lý do chọn đề: "),
-        meta.selection_reason || `Bài luyện nhanh ${meta.duration_minutes} phút.`
-      )
+    const prioTopics = Array.isArray(meta.prioritized_weak_topics)
+      ? meta.prioritized_weak_topics
+      : [];
+
+    const textBlock = el(
+      "div",
+      { className: "quick-drill-banner-text" },
+      el("strong", null, isDoneReview ? "Chế độ làm lại: " : "Lý do chọn đề: "),
+      meta.selection_reason || `Bài luyện nhanh ${meta.duration_minutes} phút.`
     );
+
+    if (prioTopics.length > 0 || Number(meta.done_excluded_count || 0) > 0) {
+      const badgeLine = el("div", { className: "qd-banner-tags" });
+      if (Number(meta.done_excluded_count || 0) > 0 && !meta.pool_reset) {
+        badgeLine.appendChild(
+          el(
+            "span",
+            { className: "badge badge-muted" },
+            `Đã ẩn ${meta.done_excluded_count} câu làm rồi`
+          )
+        );
+      }
+      for (const wt of prioTopics.slice(0, 4)) {
+        badgeLine.appendChild(
+          el(
+            "span",
+            { className: "badge badge-warn" },
+            `Ưu tiên: ${wt.topic_label} (${wt.selected_count} câu mới)`
+          )
+        );
+      }
+      textBlock.appendChild(badgeLine);
+    }
+
+    els.quickDrillBanner.appendChild(textBlock);
     els.quickDrillBanner.appendChild(
       el(
         "div",
         { className: "quick-drill-banner-actions" },
-        el(
-          "button",
-          {
-            type: "button",
-            className: "btn btn-secondary btn-sm btn-quick-drill-regen",
-            disabled: state.quickDrillInFlight,
-            onClick: () => startNextQuickDrillSet("workspace"),
-          },
-          state.quickDrillInFlight ? "Đang tạo đề nhanh..." : regenLabel
-        ),
+        isDoneReview
+          ? el(
+              "button",
+              {
+                type: "button",
+                className: "btn btn-primary btn-sm",
+                onClick: () => returnToPackCatalog("done"),
+              },
+              "← Về Danh sách đã làm"
+            )
+          : el(
+              "button",
+              {
+                type: "button",
+                className: "btn btn-secondary btn-sm btn-quick-drill-regen",
+                disabled: state.quickDrillInFlight,
+                onClick: () => startNextQuickDrillSet("workspace"),
+              },
+              state.quickDrillInFlight ? "Đang tạo đề nhanh..." : regenLabel
+            ),
         el(
           "button",
           {
             type: "button",
             className: "btn btn-secondary btn-sm",
-            onClick: () => returnToPackCatalog(),
+            onClick: () => returnToPackCatalog("packs"),
           },
           "Quay lại danh sách bộ đề"
         )
@@ -6082,6 +6297,7 @@
       pauseTimer();
       stopInlineAudio();
       state.isQuickDrill = true;
+      state.returnTabAfterWorkspace = "packs";
       state.quickDrillMeta = drill;
       state.countdownTotalSeconds = Number(drill.countdown_seconds || dur * 60);
       state.currentPackId = drill.drill_id;
@@ -6168,6 +6384,617 @@
               : "Tạo đề nhanh mới";
         }
       }
+    }
+  }
+
+  // ---------------------------------------------------------------------------
+  // Done Questions List & Free-Time Retry Drills (Danh sách câu đã làm)
+  // ---------------------------------------------------------------------------
+
+  function syncDoneSelectionControls() {
+    const items =
+      state.doneData && Array.isArray(state.doneData.items) ? state.doneData.items : [];
+    const availItems = items.filter((it) => it && it.available_in_bank !== false);
+    const selCount = state.doneSelectedQids.size;
+
+    if (els.btnDoneRetrySelected) {
+      setVisible(els.btnDoneRetrySelected, selCount > 0);
+      els.btnDoneRetrySelected.textContent = `Làm lại ${selCount} câu đã chọn`;
+      els.btnDoneRetrySelected.disabled = state.doneDrillInFlight || selCount === 0;
+    }
+    if (els.btnDoneClearSelection) {
+      setVisible(els.btnDoneClearSelection, selCount > 0);
+      els.btnDoneClearSelection.disabled = state.doneDrillInFlight;
+    }
+    if (els.chkDoneSelectAll) {
+      if (availItems.length === 0) {
+        els.chkDoneSelectAll.checked = false;
+        els.chkDoneSelectAll.indeterminate = false;
+        els.chkDoneSelectAll.disabled = true;
+      } else {
+        els.chkDoneSelectAll.disabled = false;
+        const selectedVisible = availItems.filter((it) =>
+          state.doneSelectedQids.has(it.qid)
+        ).length;
+        els.chkDoneSelectAll.checked = selectedVisible === availItems.length;
+        els.chkDoneSelectAll.indeterminate =
+          selectedVisible > 0 && selectedVisible < availItems.length;
+      }
+    }
+  }
+
+  function getSelectedDoneRetryCount() {
+    const raw = els.doneRetryCount ? Number(els.doneRetryCount.value) : 10;
+    return Number.isFinite(raw) && raw >= 1 && raw <= 100 ? raw : 10;
+  }
+
+  async function loadDoneQuestions() {
+    const reqSeq = ++state.doneReqSeq;
+    state.doneLoading = true;
+    state.doneError = null;
+    if (els.doneRetryStatus) els.doneRetryStatus.textContent = "";
+
+    if (!state.doneData && els.doneQuestionsList) {
+      clearEl(els.doneQuestionsList);
+      els.doneQuestionsList.appendChild(createLoadingBox("Đang tải danh sách câu đã làm..."));
+    }
+
+    const params = new URLSearchParams();
+    params.set("status", state.doneStatus || "all");
+    if (state.donePart) params.set("part", state.donePart);
+    if (state.doneTopicKey) params.set("topic_key", state.doneTopicKey);
+    if (state.doneSort) params.set("sort", state.doneSort);
+    if (state.doneSearch && state.doneSearch.trim()) {
+      params.set("q", state.doneSearch.trim());
+    }
+    params.set("limit", "500");
+
+    try {
+      const data = await fetchJson(`/api/done-questions?${params.toString()}`);
+      if (reqSeq !== state.doneReqSeq) return;
+      state.doneData = data;
+      state.doneLoaded = true;
+      const sum = (data && data.summary) || {};
+      updateDoneTabBadge(sum.total_done, sum.current_wrong);
+
+      // Keep only QIDs that still exist in the current visible items so bulk select is predictable
+      const visibleAvail = new Set(
+        ((data && data.items) || [])
+          .filter((it) => it && it.available_in_bank !== false)
+          .map((it) => it.qid)
+      );
+      for (const qid of Array.from(state.doneSelectedQids)) {
+        if (!visibleAvail.has(qid)) {
+          state.doneSelectedQids.delete(qid);
+        }
+      }
+      renderDoneQuestionsView();
+    } catch (err) {
+      if (reqSeq !== state.doneReqSeq) return;
+      console.error("Failed to load /api/done-questions:", err);
+      state.doneError = err.message || "Không thể tải danh sách câu đã làm.";
+      if (els.doneQuestionsList) {
+        clearEl(els.doneQuestionsList);
+        els.doneQuestionsList.appendChild(
+          createErrorBanner(state.doneError, () => loadDoneQuestions())
+        );
+      }
+    } finally {
+      if (reqSeq === state.doneReqSeq) {
+        state.doneLoading = false;
+      }
+    }
+  }
+
+  function renderDoneQuestionsView() {
+    const data = state.doneData;
+    if (!data) return;
+    const sum = data.summary || {};
+    const items = Array.isArray(data.items) ? data.items : [];
+    const totalDone = Number(sum.total_done || 0);
+    const curWrong = Number(sum.current_wrong || 0);
+    const everWrong = Number(sum.ever_wrong || 0);
+    const curCorrect = Number(sum.current_correct || 0);
+
+    // 1. Summary KPI cards
+    if (els.doneSummaryCards) {
+      clearEl(els.doneSummaryCards);
+      const cards = [
+        {
+          label: "Tổng câu đã làm",
+          value: String(totalDone),
+          sub: "Tự ẩn khỏi lượt luyện mới",
+          badgeClass: "badge-primary",
+        },
+        {
+          label: "Đang sai",
+          value: String(curWrong),
+          sub: curWrong > 0 ? "Ưu tiên làm lại để vá lỗi" : "Chưa có câu đang sai",
+          badgeClass: curWrong > 0 ? "badge-danger" : "badge-ok",
+        },
+        {
+          label: "Từng sai",
+          value: String(everWrong),
+          sub: "Gồm cả câu đã làm lại đúng",
+          badgeClass: everWrong > 0 ? "badge-warn" : "badge-muted",
+        },
+        {
+          label: "Đang đúng",
+          value: String(curCorrect),
+          sub: "Lúc rảnh vẫn mở làm lại được",
+          badgeClass: "badge-ok",
+        },
+      ];
+      for (const c of cards) {
+        els.doneSummaryCards.appendChild(
+          el(
+            "div",
+            { className: "sr-card" },
+            el("div", { className: `badge ${c.badgeClass}` }, c.label),
+            el(
+              "div",
+              {
+                className: "sr-stat-value",
+                style: { fontSize: "1.6rem", fontWeight: "700", marginTop: "0.4rem" },
+              },
+              c.value
+            ),
+            el(
+              "div",
+              { className: "sr-stat-sub", style: { marginTop: "0.25rem", opacity: "0.8" } },
+              c.sub
+            )
+          )
+        );
+      }
+    }
+
+    // 2. Prioritized weak topics card
+    const weakTopics = Array.isArray(sum.prioritized_weak_topics)
+      ? sum.prioritized_weak_topics
+      : [];
+    if (els.doneWeakTopicsCard && els.doneWeakTopicsList) {
+      clearEl(els.doneWeakTopicsList);
+      if (weakTopics.length === 0) {
+        setVisible(els.doneWeakTopicsCard, false);
+      } else {
+        for (const wt of weakTopics) {
+          const wrongStat =
+            Number(wt.current_wrong || 0) > 0
+              ? `Đang sai ${wt.current_wrong} · Tổng sai ${wt.total_wrong}`
+              : `Đã sai ${wt.total_wrong} lần (${Number(wt.accuracy_pct || 0).toFixed(0)}% đúng)`;
+          els.doneWeakTopicsList.appendChild(
+            el(
+              "div",
+              { className: "done-weak-topic-row" },
+              el(
+                "div",
+                { className: "done-weak-topic-info" },
+                el(
+                  "div",
+                  { className: "done-weak-topic-title-line" },
+                  el("span", { className: "badge badge-muted" }, wt.part),
+                  el("strong", { className: "done-weak-topic-name" }, wt.topic_label)
+                ),
+                el(
+                  "div",
+                  { className: "done-weak-topic-meta" },
+                  `${wrongStat} · Còn ${wt.unseen_available ?? 0} câu mới trong kho`
+                )
+              ),
+              el(
+                "div",
+                { className: "done-weak-topic-actions" },
+                el(
+                  "button",
+                  {
+                    type: "button",
+                    className: "btn btn-primary btn-sm",
+                    disabled: state.quickDrillInFlight,
+                    onClick: () => {
+                      const partMap = getQuickDrillPartMap();
+                      const spec = partMap[wt.part] || {};
+                      startQuickDrill(
+                        {
+                          mode: "part",
+                          part: wt.part,
+                          count: Number(spec.default_count || 10),
+                          unit: spec.unit || "questions",
+                          avoidRepeat: true,
+                        },
+                        null,
+                        "done"
+                      );
+                    },
+                  },
+                  "Luyện câu mới"
+                ),
+                el(
+                  "button",
+                  {
+                    type: "button",
+                    className: "btn btn-secondary btn-sm",
+                    onClick: () => {
+                      state.doneStatus = "ever_wrong";
+                      state.donePart = wt.part;
+                      state.doneTopicKey = wt.topic_key;
+                      if (els.donePartFilter) els.donePartFilter.value = wt.part;
+                      loadDoneQuestions();
+                      if (els.doneQuestionsList) {
+                        els.doneQuestionsList.scrollIntoView({
+                          behavior: "smooth",
+                          block: "start",
+                        });
+                      }
+                    },
+                  },
+                  "Xem câu đã làm"
+                )
+              )
+            )
+          );
+        }
+        setVisible(els.doneWeakTopicsCard, true);
+      }
+    }
+
+    // 3. Status filter pills
+    if (els.doneStatusTabs) {
+      clearEl(els.doneStatusTabs);
+      const tabs = [
+        { key: "all", label: `Tất cả đã làm (${totalDone})` },
+        { key: "wrong", label: `Đang sai (${curWrong})` },
+        { key: "ever_wrong", label: `Từng sai (${everWrong})` },
+        { key: "correct", label: `Đã đúng (${curCorrect})` },
+      ];
+      for (const tab of tabs) {
+        const isActive = state.doneStatus === tab.key;
+        els.doneStatusTabs.appendChild(
+          el(
+            "button",
+            {
+              type: "button",
+              className: `filter-btn${isActive ? " active" : ""}`,
+              "aria-pressed": String(isActive),
+              dataset: { doneStatus: tab.key },
+              onClick: () => {
+                if (state.doneStatus === tab.key) return;
+                state.doneStatus = tab.key;
+                loadDoneQuestions();
+              },
+            },
+            tab.label
+          )
+        );
+      }
+    }
+
+    // 4. Populate dynamic topic filter select (matching selected Part)
+    if (els.doneTopicFilter) {
+      const topicsAll = Array.isArray(sum.topics) ? sum.topics : [];
+      const matchingTopics = state.donePart
+        ? topicsAll.filter((t) => t.part === state.donePart)
+        : topicsAll;
+      clearEl(els.doneTopicFilter);
+      els.doneTopicFilter.appendChild(el("option", { value: "" }, "Tất cả dạng câu"));
+      let foundSelected = false;
+      for (const t of matchingTopics) {
+        const val = t.topic_key;
+        if (val === state.doneTopicKey) foundSelected = true;
+        const prefix = state.donePart ? "" : `${t.part} · `;
+        const lbl = `${prefix}${t.topic_label} (${t.done_count} câu · ${t.current_wrong} sai)`;
+        els.doneTopicFilter.appendChild(el("option", { value: val }, lbl));
+      }
+      if (!foundSelected && state.doneTopicKey) {
+        state.doneTopicKey = "";
+      }
+      els.doneTopicFilter.value = state.doneTopicKey || "";
+    }
+
+    if (els.donePartFilter) els.donePartFilter.value = state.donePart || "";
+    if (els.doneSortSelect) els.doneSortSelect.value = state.doneSort || "recent";
+
+    // 5. Update retry action buttons
+    const availMatchedCount = items.filter((it) => it && it.available_in_bank !== false).length;
+    if (els.btnDoneRetryWrong) {
+      els.btnDoneRetryWrong.disabled = state.doneDrillInFlight || curWrong === 0;
+      els.btnDoneRetryWrong.textContent =
+        curWrong > 0 ? `Làm lại câu đang sai (${curWrong})` : "Chưa có câu đang sai";
+    }
+    if (els.btnDoneRetryFiltered) {
+      els.btnDoneRetryFiltered.disabled = state.doneDrillInFlight || availMatchedCount === 0;
+      const filterLbl =
+        state.doneStatus === "correct"
+          ? "Làm lại câu đã đúng"
+          : state.doneStatus === "ever_wrong"
+          ? "Làm lại câu từng sai"
+          : state.doneStatus === "wrong"
+          ? "Làm lại câu sai đang lọc"
+          : "Làm lại theo bộ lọc";
+      els.btnDoneRetryFiltered.textContent =
+        availMatchedCount > 0 ? `${filterLbl} (${availMatchedCount})` : filterLbl;
+    }
+    syncDoneSelectionControls();
+
+    // 6. List meta & question items
+    if (els.doneListMeta) {
+      const totalMatched = Number(data.total_matched ?? items.length);
+      els.doneListMeta.textContent =
+        totalDone === 0
+          ? "Chưa có câu hỏi nào trong danh sách đã làm."
+          : `Đang hiển thị ${items.length}/${totalMatched} câu khớp bộ lọc (${availMatchedCount} câu sẵn sàng làm lại).`;
+    }
+
+    if (!els.doneQuestionsList) return;
+    clearEl(els.doneQuestionsList);
+
+    if (totalDone === 0) {
+      els.doneQuestionsList.appendChild(
+        el(
+          "div",
+          { className: "catalog-empty" },
+          el("strong", null, "Bạn chưa làm câu nào trên ứng dụng."),
+          el(
+            "span",
+            null,
+            "Hãy làm một bài Luyện nhanh hoặc Bộ đề — mọi câu bạn trả lời sẽ tự động gom vào đây."
+          ),
+          el(
+            "div",
+            { style: { marginTop: "0.75rem" } },
+            el(
+              "button",
+              {
+                type: "button",
+                className: "btn btn-primary btn-sm",
+                onClick: () => switchTab("packs"),
+              },
+              "Về màn hình Luyện đề"
+            )
+          )
+        )
+      );
+      return;
+    }
+
+    if (items.length === 0) {
+      els.doneQuestionsList.appendChild(
+        el(
+          "div",
+          { className: "catalog-empty" },
+          el("strong", null, "Không tìm thấy câu đã làm nào khớp bộ lọc."),
+          el("span", null, "Thử đổi trạng thái, Part, dạng câu hoặc xóa ô tìm kiếm."),
+          el(
+            "div",
+            { style: { marginTop: "0.75rem" } },
+            el(
+              "button",
+              {
+                type: "button",
+                className: "btn btn-secondary btn-sm",
+                onClick: () => {
+                  state.doneStatus = "all";
+                  state.donePart = "";
+                  state.doneTopicKey = "";
+                  state.doneSearch = "";
+                  if (els.doneSearchInput) els.doneSearchInput.value = "";
+                  loadDoneQuestions();
+                },
+              },
+              "Xóa toàn bộ bộ lọc"
+            )
+          )
+        )
+      );
+      return;
+    }
+
+    for (const item of items) {
+      const canRetry = item.available_in_bank !== false;
+      const isChecked = canRetry && state.doneSelectedQids.has(item.qid);
+      const isCorrect = item.last_is_correct === true;
+      const wasWrong = item.ever_wrong === true;
+
+      let statusBadgeClass = "badge-ok";
+      let statusBadgeText = "✓ Đã đúng";
+      if (!isCorrect) {
+        statusBadgeClass = "badge-danger";
+        statusBadgeText = "✕ Đang sai";
+      } else if (wasWrong) {
+        statusBadgeClass = "badge-warn";
+        statusBadgeText = "✓ Đã sửa đúng";
+      }
+
+      const checkboxEl = el("input", {
+        type: "checkbox",
+        className: "done-item-checkbox",
+        checked: isChecked,
+        disabled: !canRetry,
+        "aria-label": `Chọn câu ${item.qid} để làm lại`,
+        onChange: (evt) => {
+          if (evt.target.checked) {
+            state.doneSelectedQids.add(item.qid);
+          } else {
+            state.doneSelectedQids.delete(item.qid);
+          }
+          syncDoneSelectionControls();
+        },
+      });
+
+      const answerInfo = item.last_chosen
+        ? item.correct
+          ? `Chọn gần nhất: ${item.last_chosen} (Đáp án: ${item.correct})`
+          : `Chọn gần nhất: ${item.last_chosen}`
+        : "";
+      const timeInfo = item.last_done_at ? formatDateShort(item.last_done_at) : "";
+      const metaPieces = [
+        `Đã làm ${item.attempts} lần (Đúng ${item.correct_count} · Sai ${item.wrong_count})`,
+        answerInfo,
+        item.source_title || item.source_pack,
+        timeInfo,
+      ].filter(Boolean);
+
+      const showRawDetail =
+        item.dang_cau &&
+        item.dang_cau.trim().toLowerCase() !== (item.topic_label || "").trim().toLowerCase();
+
+      els.doneQuestionsList.appendChild(
+        el(
+          "article",
+          {
+            className: `done-item-card${!isCorrect ? " is-wrong" : ""}${
+              !canRetry ? " is-unavailable" : ""
+            }`,
+            dataset: { qid: item.qid },
+          },
+          el("div", { className: "done-item-check-col" }, checkboxEl),
+          el(
+            "div",
+            { className: "done-item-main" },
+            el(
+              "div",
+              { className: "done-item-badges" },
+              el("span", { className: `badge ${statusBadgeClass}` }, statusBadgeText),
+              el("span", { className: "badge badge-muted" }, item.part),
+              el("span", { className: "badge badge-primary" }, item.topic_label || "Tổng hợp"),
+              el("code", { className: "done-item-qid" }, item.qid)
+            ),
+            item.stem_preview
+              ? el("p", { className: "done-item-preview" }, item.stem_preview)
+              : null,
+            showRawDetail
+              ? el("p", { className: "done-item-raw-topic" }, `Chi tiết dạng: ${item.dang_cau}`)
+              : null,
+            el("div", { className: "done-item-meta" }, metaPieces.join(" · "))
+          ),
+          el(
+            "div",
+            { className: "done-item-actions" },
+            canRetry
+              ? el(
+                  "button",
+                  {
+                    type: "button",
+                    className: "btn btn-secondary btn-sm",
+                    disabled: state.doneDrillInFlight,
+                    onClick: () => startDoneDrill({ qids: [item.qid] }),
+                  },
+                  "Làm lại"
+                )
+              : el(
+                  "span",
+                  {
+                    className: "badge badge-muted",
+                    title: "Câu hỏi cũ không còn trong kho đề hiện tại (vẫn dùng để ưu tiên dạng sai)",
+                  },
+                  "Đề cũ"
+                )
+          )
+        )
+      );
+    }
+  }
+
+  async function startDoneDrill(requestBody) {
+    if (state.doneDrillInFlight || state.quickDrillInFlight) return;
+    state.doneDrillInFlight = true;
+    if (els.doneRetryStatus) {
+      els.doneRetryStatus.textContent = "Đang tạo bài làm lại từ danh sách đã làm...";
+    }
+    syncDoneSelectionControls();
+    if (els.btnDoneRetryWrong) els.btnDoneRetryWrong.disabled = true;
+    if (els.btnDoneRetryFiltered) els.btnDoneRetryFiltered.disabled = true;
+
+    pauseTimer();
+    stopInlineAudio();
+    saveCurrentDraft();
+    const reqSeq = ++state.packReqSeq;
+
+    try {
+      const drill = await fetchJson("/api/done-questions/drill", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(requestBody || { status: "wrong" }),
+      });
+
+      if (reqSeq !== state.packReqSeq) return;
+      const questions = Array.isArray(drill.questions) ? drill.questions : [];
+      if (questions.length === 0) {
+        throw new Error("Không tìm thấy câu hỏi nào để làm lại.");
+      }
+
+      const syntheticPack = {
+        id: drill.drill_id,
+        title: drill.title || "Làm lại danh sách đã làm",
+        has_answers: true,
+        question_count: questions.length,
+        intro_html: "",
+        full_audio: drill.full_audio || null,
+        sections: [
+          {
+            index: 0,
+            title: "Làm lại câu đã làm",
+            question_count: questions.length,
+            full_audio: drill.full_audio || null,
+            questions,
+          },
+        ],
+      };
+
+      pauseTimer();
+      stopInlineAudio();
+      state.isQuickDrill = true;
+      state.returnTabAfterWorkspace = "done";
+      state.quickDrillMeta = drill;
+      state.countdownTotalSeconds = Number(drill.countdown_seconds || 0);
+      state.currentPackId = drill.drill_id;
+      state.currentPack = syntheticPack;
+      state.activeSectionIndex = null;
+      state.answers = {};
+      state.timings = {};
+      state.gradeResult = null;
+      state.gradedSectionIndex = null;
+      state.resultFilter = "all";
+      state.srLoggedForCurrentGrade = false;
+      state.timerSeconds = 0;
+      state.lastActivityMs = null;
+      state.audioRevealMap.clear();
+      state.fullAudioPosMap.clear();
+      state.activeFullAudioCtrl = null;
+      state.p2InlineStarters = [];
+
+      if (els.doneRetryStatus) els.doneRetryStatus.textContent = "";
+
+      switchTab("packs");
+      closeSidebarOnMobile();
+      window.scrollTo({ top: 0, behavior: "auto" });
+      setVisible(els.packEmpty, false);
+      setVisible(els.packWorkspace, true);
+      setVisible(els.resultBanner, false);
+      setVisible(els.resultRecommendations, false);
+      setVisible(els.resultFilters, false);
+      setVisible(els.btnLogSr, false);
+      if (els.srLogStatus) els.srLogStatus.textContent = "";
+
+      renderPackHeader();
+      renderQuickDrillBanner();
+      renderSectionPills();
+      renderQuizBody();
+      updateAnsweredCount();
+      syncSubmitButtonState();
+      renderTimer();
+      startTimer();
+    } catch (err) {
+      if (reqSeq !== state.packReqSeq) return;
+      console.error("Failed to start done-questions retry drill:", err);
+      if (els.doneRetryStatus) {
+        els.doneRetryStatus.textContent = `Không thể tạo bài làm lại: ${
+          err.message || "lỗi không xác định"
+        }`;
+      }
+    } finally {
+      state.doneDrillInFlight = false;
+      renderDoneQuestionsView();
     }
   }
 
@@ -7605,6 +8432,9 @@
     if (els.tabPacks) {
       els.tabPacks.addEventListener("click", () => switchTab("packs"));
     }
+    if (els.tabDone) {
+      els.tabDone.addEventListener("click", () => switchTab("done"));
+    }
     if (els.tabVocab) {
       els.tabVocab.addEventListener("click", () => switchTab("vocab"));
     }
@@ -7619,6 +8449,120 @@
     }
     if (els.tabSources) {
       els.tabSources.addEventListener("click", () => switchTab("sources"));
+    }
+    if (els.btnHomeOpenDone) {
+      els.btnHomeOpenDone.addEventListener("click", () => {
+        switchTab("done");
+        closeSidebarOnMobile();
+      });
+    }
+    if (els.btnDoneRefresh) {
+      els.btnDoneRefresh.addEventListener("click", () => loadDoneQuestions());
+    }
+    if (els.donePartFilter) {
+      els.donePartFilter.addEventListener("change", () => {
+        state.donePart = els.donePartFilter.value || "";
+        state.doneTopicKey = "";
+        loadDoneQuestions();
+      });
+    }
+    if (els.doneTopicFilter) {
+      els.doneTopicFilter.addEventListener("change", () => {
+        state.doneTopicKey = els.doneTopicFilter.value || "";
+        loadDoneQuestions();
+      });
+    }
+    if (els.doneSortSelect) {
+      els.doneSortSelect.addEventListener("change", () => {
+        state.doneSort = els.doneSortSelect.value || "recent";
+        loadDoneQuestions();
+      });
+    }
+    if (els.doneSearchInput) {
+      els.doneSearchInput.addEventListener("input", () => {
+        state.doneSearch = els.doneSearchInput.value || "";
+        if (state.doneSearchTimerId !== null) {
+          window.clearTimeout(state.doneSearchTimerId);
+        }
+        state.doneSearchTimerId = window.setTimeout(() => {
+          state.doneSearchTimerId = null;
+          loadDoneQuestions();
+        }, 220);
+      });
+    }
+    if (els.chkDoneSelectAll) {
+      els.chkDoneSelectAll.addEventListener("change", () => {
+        const items =
+          state.doneData && Array.isArray(state.doneData.items) ? state.doneData.items : [];
+        const checked = els.chkDoneSelectAll.checked;
+        for (const it of items) {
+          if (!it || it.available_in_bank === false) continue;
+          if (checked) {
+            state.doneSelectedQids.add(it.qid);
+          } else {
+            state.doneSelectedQids.delete(it.qid);
+          }
+        }
+        renderDoneQuestionsView();
+      });
+    }
+    if (els.btnDoneRetryWrong) {
+      els.btnDoneRetryWrong.addEventListener("click", () => {
+        startDoneDrill({
+          status: "wrong",
+          part: state.donePart || null,
+          topic_key: state.doneTopicKey || null,
+          count: getSelectedDoneRetryCount(),
+          order: "wrong_first",
+        });
+      });
+    }
+    if (els.btnDoneRetryFiltered) {
+      els.btnDoneRetryFiltered.addEventListener("click", () => {
+        const items =
+          state.doneData && Array.isArray(state.doneData.items) ? state.doneData.items : [];
+        const limit = getSelectedDoneRetryCount();
+        // If user typed a search query, pass the matched visible QIDs directly; otherwise use filter fields
+        if (state.doneSearch && state.doneSearch.trim()) {
+          const matchedQids = items
+            .filter((it) => it && it.available_in_bank !== false)
+            .slice(0, limit)
+            .map((it) => it.qid);
+          if (matchedQids.length === 0) {
+            if (els.doneRetryStatus) {
+              els.doneRetryStatus.textContent = "Không có câu khả dụng nào khớp từ khóa hiện tại.";
+            }
+            return;
+          }
+          startDoneDrill({ qids: matchedQids });
+          return;
+        }
+        startDoneDrill({
+          status: state.doneStatus || "all",
+          part: state.donePart || null,
+          topic_key: state.doneTopicKey || null,
+          count: limit,
+          order:
+            state.doneSort === "oldest"
+              ? "oldest"
+              : state.doneSort === "recent"
+              ? "recent"
+              : "wrong_first",
+        });
+      });
+    }
+    if (els.btnDoneRetrySelected) {
+      els.btnDoneRetrySelected.addEventListener("click", () => {
+        const qids = Array.from(state.doneSelectedQids).slice(0, 100);
+        if (qids.length === 0) return;
+        startDoneDrill({ qids });
+      });
+    }
+    if (els.btnDoneClearSelection) {
+      els.btnDoneClearSelection.addEventListener("click", () => {
+        state.doneSelectedQids.clear();
+        renderDoneQuestionsView();
+      });
     }
     if (els.btnEmptyOpenAnalytics) {
       els.btnEmptyOpenAnalytics.addEventListener("click", () => {
@@ -8063,8 +9007,12 @@
         if (shouldRefreshViews) {
           state.analyticsLoaded = false;
           state.srLoaded = false;
+          state.doneLoaded = false;
           loadPacksList();
-          if (state.activeTab === "analytics") {
+          loadQuickDrillCatalog();
+          if (state.activeTab === "done") {
+            loadDoneQuestions();
+          } else if (state.activeTab === "analytics") {
             loadAnalyticsDashboard();
           } else if (state.activeTab === "sr") {
             loadSrDashboard();
