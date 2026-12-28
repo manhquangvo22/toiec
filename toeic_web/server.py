@@ -337,14 +337,46 @@ class ToeicRequestHandler(BaseHTTPRequestHandler):
     def _is_api_path(self, raw_path: str) -> bool:
         return raw_path == "/api" or raw_path.startswith("/api/")
 
-    def _has_unexpected_request_body(self) -> bool:
-        """Return True if a non-POST/PUT request carries Transfer-Encoding or non-zero Content-Length."""
-        if self.command in {"POST", "PUT"}:
-            return False
+    def _request_has_body(self) -> bool:
+        """Return True if the request declares Transfer-Encoding or a non-zero Content-Length."""
         if self.headers.get_all("Transfer-Encoding"):
             return True
         cl_values = self.headers.get_all("Content-Length") or []
         return any(val.strip() not in {"", "0"} for val in cl_values)
+
+    def _has_unread_request_body(self) -> bool:
+        """Return True when unread request payload bytes could poison an HTTP/1.1 keep-alive socket."""
+        if getattr(self, "_body_consumed", False):
+            return False
+        return self._request_has_body()
+
+    def _drain_optional_body(self) -> None:
+        """Consume small optional request bodies (e.g. '{}') so HTTP/1.1 keep-alive stays synchronized."""
+        if getattr(self, "_body_consumed", False):
+            return
+        if self.headers.get_all("Transfer-Encoding"):
+            return
+        cl_values = self.headers.get_all("Content-Length") or []
+        if not cl_values:
+            self._body_consumed = True
+            return
+        normalized_cl: set[int] = set()
+        for raw_val in cl_values:
+            try:
+                normalized_cl.add(int(raw_val.strip()))
+            except ValueError:
+                return
+        if len(normalized_cl) != 1:
+            return
+        content_length = next(iter(normalized_cl))
+        if content_length == 0:
+            self._body_consumed = True
+            return
+        if content_length < 0 or content_length > MAX_JSON_BODY_BYTES:
+            return
+        raw_bytes = self.rfile.read(content_length)
+        if len(raw_bytes) == content_length:
+            self._body_consumed = True
 
     def _send_bytes(
         self,
@@ -356,7 +388,7 @@ class ToeicRequestHandler(BaseHTTPRequestHandler):
         no_store: bool = False,
         send_body: bool = True,
     ) -> None:
-        should_close = status >= 400 or self._has_unexpected_request_body()
+        should_close = status >= 400 or self._has_unread_request_body()
         if should_close:
             self.close_connection = True
         try:
@@ -413,7 +445,7 @@ class ToeicRequestHandler(BaseHTTPRequestHandler):
 
         total = st.st_size
         etag = _make_weak_etag(st)
-        has_unexpected_body = self._has_unexpected_request_body()
+        has_unexpected_body = self._has_unread_request_body()
 
         if _if_none_match_matches(self.headers.get_all("If-None-Match"), etag):
             if has_unexpected_body:
@@ -522,7 +554,7 @@ class ToeicRequestHandler(BaseHTTPRequestHandler):
         send_body: bool = True,
     ) -> None:
         total = len(data)
-        has_unexpected_body = self._has_unexpected_request_body()
+        has_unexpected_body = self._has_unread_request_body()
 
         if _if_none_match_matches(self.headers.get_all("If-None-Match"), etag):
             if has_unexpected_body:
@@ -631,6 +663,7 @@ class ToeicRequestHandler(BaseHTTPRequestHandler):
         raw_bytes = self.rfile.read(content_length)
         if len(raw_bytes) != content_length:
             raise _BadRequestError("Incomplete request body")
+        self._body_consumed = True
 
         try:
             text = raw_bytes.decode("utf-8")
@@ -651,6 +684,7 @@ class ToeicRequestHandler(BaseHTTPRequestHandler):
     # ------------------------------------------------------------------
 
     def _dispatch(self, method: str) -> None:
+        self._body_consumed = False
         parsed = urlsplit(self.path)
         raw_path = parsed.path or "/"
         send_body = method != "HEAD"
@@ -1761,6 +1795,7 @@ class ToeicRequestHandler(BaseHTTPRequestHandler):
         )
 
     def _handle_vocab_adopt_roadmap(self, roadmap_id: str) -> None:
+        self._drain_optional_body()
         try:
             res = vocab.adopt_roadmap_set(
                 roadmap_id,
@@ -1940,6 +1975,7 @@ class ToeicRequestHandler(BaseHTTPRequestHandler):
         self._send_json(HTTPStatus.OK, updated)
 
     def _handle_sync_now(self) -> None:
+        self._drain_optional_body()
         try:
             res = cloud_sync.sync_now(
                 config_path=self.server.sync_config_path,
@@ -1952,6 +1988,7 @@ class ToeicRequestHandler(BaseHTTPRequestHandler):
         self._send_json(HTTPStatus.OK, res)
 
     def _handle_ota_check(self) -> None:
+        self._drain_optional_body()
         try:
             res = ota_updater.check_update(
                 bundled_static_dir=self.server.static_dir,
@@ -1970,6 +2007,7 @@ class ToeicRequestHandler(BaseHTTPRequestHandler):
         self._send_json(HTTPStatus.OK, res)
 
     def _handle_ota_apply(self) -> None:
+        self._drain_optional_body()
         try:
             res = ota_updater.apply_update(
                 bundled_static_dir=self.server.static_dir,
@@ -1988,6 +2026,7 @@ class ToeicRequestHandler(BaseHTTPRequestHandler):
         self._send_json(HTTPStatus.OK, res)
 
     def _handle_ota_rollback(self) -> None:
+        self._drain_optional_body()
         res = ota_updater.rollback_update(
             bundled_static_dir=self.server.static_dir,
             override_static_dir=self.server.override_static_dir,
@@ -2001,6 +2040,7 @@ class ToeicRequestHandler(BaseHTTPRequestHandler):
         self._send_json(HTTPStatus.OK, res)
 
     def _handle_ota_restart(self) -> None:
+        self._drain_optional_body()
         cb = self.server.on_restart_requested
         if cb is None:
             raise _BadRequestError(

@@ -1379,6 +1379,74 @@ class TestToeicServer(unittest.TestCase):
         st_bad, _, _ = self._request("/api/vocab/words/../etc", method="DELETE")
         self.assertEqual(st_bad, 400)
 
+    def test_keep_alive_consecutive_bodyless_posts_never_corrupt_next_method(self) -> None:
+        """Regression test for HTTP/1.1 501 Unsupported method ('{}POST') on Android WebView."""
+        from unittest import mock
+        from toeic_web import cloud_sync as _cloud_sync
+        from toeic_web import ota_updater as _ota_updater
+
+        host, port = self.httpd.server_address[:2]
+        headers = {
+            "Content-Type": "application/json",
+            "Connection": "keep-alive",
+        }
+        with (
+            mock.patch.object(
+                _ota_updater,
+                "check_update",
+                return_value={"ok": True, "has_update": True, "status": {"supported": True}},
+            ),
+            mock.patch.object(
+                _ota_updater,
+                "apply_update",
+                return_value={"ok": True, "updated": True, "status": {"supported": True}},
+            ),
+            mock.patch.object(
+                _cloud_sync,
+                "sync_now",
+                return_value={"ok": True, "action": "up_to_date", "local_changed": False, "summary": {}},
+            ),
+        ):
+            conn = http.client.HTTPConnection(host, port, timeout=10)
+            try:
+                for path in (
+                    "/api/update/check",
+                    "/api/update/apply",
+                    "/api/update/rollback",
+                    "/api/sync/now",
+                    "/api/sync/now",
+                ):
+                    conn.request("POST", path, body=b"{}", headers=headers)
+                    resp = conn.getresponse()
+                    raw = resp.read()
+                    self.assertEqual(
+                        resp.status,
+                        200,
+                        f"Expected 200 on keep-alive POST {path}, got {resp.status}: {raw!r}",
+                    )
+                    self.assertIsNone(
+                        resp.getheader("Connection"),
+                        f"Expected keep-alive to remain open after drained POST {path}",
+                    )
+                    self.assertTrue(json.loads(raw.decode("utf-8")).get("ok"))
+
+                # Follow immediately with GET on the exact same TCP socket
+                conn.request("GET", "/api/health", headers={"Connection": "keep-alive"})
+                h_resp = conn.getresponse()
+                h_body = h_resp.read()
+                self.assertEqual(h_resp.status, 200, f"Follow-up GET failed: {h_body!r}")
+                self.assertTrue(json.loads(h_body.decode("utf-8")).get("ok"))
+
+                # Global safety net: if an endpoint does not consume a non-empty body (e.g. GET with body),
+                # server must send Connection: close so unread bytes can never poison a keep-alive socket.
+                conn.request("GET", "/api/health", body=b"{}", headers=headers)
+                u_resp = conn.getresponse()
+                u_resp.read()
+                self.assertEqual(u_resp.status, 200)
+                self.assertEqual((u_resp.getheader("Connection") or "").lower(), "close")
+            finally:
+                conn.close()
+
 
 if __name__ == "__main__":
     unittest.main()
