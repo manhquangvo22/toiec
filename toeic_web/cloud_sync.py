@@ -15,17 +15,22 @@ Security guarantees:
 
 from __future__ import annotations
 
+import gzip
+import http.client
+import io
 import json
 import os
 import platform
 import re
 import ssl
 import threading
+import time
 import urllib.error
 import urllib.request
+import zlib
 from datetime import datetime, timezone
 from pathlib import Path
-from typing import Any
+from typing import Any, TypeVar
 from urllib.parse import urlsplit
 
 from . import backup, runtime_paths
@@ -34,7 +39,10 @@ DEFAULT_GITHUB_API_BASE = "https://api.github.com"
 SYNC_GIST_FILENAME = "toeic-study-sync-v1.json"
 SYNC_GIST_DESCRIPTION = "TOEIC Study Private Sync (study_history + error_log + vocab_data)"
 MAX_REMOTE_BYTES = 10 * 1024 * 1024  # 10 MiB
-DEFAULT_TIMEOUT_SECONDS = 20.0
+DEFAULT_TIMEOUT_SECONDS = 45.0
+DEFAULT_HTTP_RETRIES = 3
+
+_ErrT = TypeVar("_ErrT", bound=Exception)
 
 _GIST_ID_RE = re.compile(r"^[A-Za-z0-9]{8,64}$")
 _CONTROL_CHAR_RE = re.compile(r"[\r\n\x00-\x1f\x7f]")
@@ -214,6 +222,75 @@ def clear_config(config_path: Path) -> dict[str, Any]:
         return sanitize_public_config(cfg)
 
 
+def _is_connection_refused(exc: BaseException) -> bool:
+    if isinstance(exc, ConnectionRefusedError):
+        return True
+    reason = getattr(exc, "reason", None)
+    return isinstance(reason, ConnectionRefusedError)
+
+
+def _read_http_response_bytes(
+    resp: Any,
+    *,
+    max_bytes: int,
+    error_cls: type[_ErrT],
+    too_large_msg: str,
+) -> bytes:
+    """Read an HTTP response completely, verify Content-Length, and safely decompress gzip."""
+    expected_cl: int | None = None
+    raw_cl = resp.headers.get("Content-Length") if getattr(resp, "headers", None) is not None else None
+    if isinstance(raw_cl, str) and raw_cl.strip():
+        try:
+            parsed_cl = int(raw_cl.strip())
+            if parsed_cl >= 0:
+                expected_cl = parsed_cl
+        except ValueError:
+            expected_cl = None
+
+    if expected_cl is not None and expected_cl > max_bytes:
+        raise error_cls(too_large_msg, status_code=502)
+
+    chunks: list[bytes] = []
+    wire_len = 0
+    while True:
+        piece = resp.read(65536)
+        if not piece:
+            break
+        wire_len += len(piece)
+        if wire_len > max_bytes:
+            raise error_cls(too_large_msg, status_code=502)
+        chunks.append(piece)
+
+    raw = b"".join(chunks)
+    if expected_cl is not None and len(raw) < expected_cl:
+        raise http.client.IncompleteRead(raw, expected_cl - len(raw))
+
+    content_encoding = ""
+    if getattr(resp, "headers", None) is not None:
+        content_encoding = str(resp.headers.get("Content-Encoding") or "").strip().lower()
+
+    if content_encoding in {"gzip", "x-gzip"}:
+        try:
+            with gzip.GzipFile(fileobj=io.BytesIO(raw), mode="rb") as gz:
+                out_chunks: list[bytes] = []
+                out_len = 0
+                while True:
+                    piece = gz.read(65536)
+                    if not piece:
+                        break
+                    out_len += len(piece)
+                    if out_len > max_bytes:
+                        raise error_cls(too_large_msg, status_code=502)
+                    out_chunks.append(piece)
+                return b"".join(out_chunks)
+        except error_cls:
+            raise
+        except (EOFError, OSError, zlib.error) as exc:
+            raise http.client.IncompleteRead(raw) from exc
+
+    return raw
+
+
 def _github_request(
     method: str,
     url: str,
@@ -225,53 +302,69 @@ def _github_request(
 ) -> tuple[int, Any]:
     headers = {
         "Accept": "application/vnd.github+json",
+        "Accept-Encoding": "gzip",
         "Authorization": f"Bearer {token}",
         "X-GitHub-Api-Version": "2022-11-28",
         "User-Agent": "TOEIC-Study-Sync/1.0",
     }
     data_bytes: bytes | None = None
     if body is not None:
-        data_bytes = json.dumps(body, ensure_ascii=False).encode("utf-8")
+        data_bytes = json.dumps(body, ensure_ascii=False, separators=(",", ":")).encode("utf-8")
         headers["Content-Type"] = "application/json; charset=utf-8"
 
-    req = urllib.request.Request(url, data=data_bytes, headers=headers, method=method)
     is_https = urlsplit(url).scheme.lower() == "https"
     ctx = (ssl_context or _build_ssl_context()) if is_https else None
+    max_attempts = DEFAULT_HTTP_RETRIES if method.upper() in {"GET", "PATCH"} else 1
 
-    try:
-        with urllib.request.urlopen(req, timeout=timeout, context=ctx) as resp:
-            raw = resp.read(MAX_REMOTE_BYTES + 1)
-            if len(raw) > MAX_REMOTE_BYTES:
-                raise SyncError("Dữ liệu từ GitHub Gist vượt quá giới hạn 10 MB", status_code=502)
-            text = raw.decode("utf-8")
-            parsed = json.loads(text) if text.strip() else {}
-            return int(resp.status), parsed
-    except urllib.error.HTTPError as exc:
-        code = int(exc.code)
-        exc.close()
-        if code == 401:
+    last_net_err: BaseException | None = None
+    for attempt in range(max_attempts):
+        req = urllib.request.Request(url, data=data_bytes, headers=headers, method=method)
+        try:
+            with urllib.request.urlopen(req, timeout=timeout, context=ctx) as resp:
+                raw = _read_http_response_bytes(
+                    resp,
+                    max_bytes=MAX_REMOTE_BYTES,
+                    error_cls=SyncError,
+                    too_large_msg="Dữ liệu từ GitHub Gist vượt quá giới hạn 10 MB",
+                )
+                text = raw.decode("utf-8")
+                parsed = json.loads(text) if text.strip() else {}
+                return int(resp.status), parsed
+        except urllib.error.HTTPError as exc:
+            code = int(exc.code)
+            exc.close()
+            if code == 401:
+                raise SyncError(
+                    "GitHub Token không hợp lệ hoặc đã hết hạn. Vui lòng cập nhật lại token.",
+                    status_code=401,
+                ) from exc
+            if code == 403:
+                raise SyncError(
+                    "GitHub từ chối quyền truy cập (hãy chắc chắn Token có quyền 'gist').",
+                    status_code=403,
+                ) from exc
+            if code == 404:
+                raise SyncError(
+                    "Không tìm thấy Gist đồng bộ trên GitHub (có thể Gist ID sai hoặc đã bị xóa; hãy xóa Gist ID để tự tìm/tạo mới).",
+                    status_code=404,
+                ) from exc
+            raise SyncError(f"GitHub API trả về lỗi HTTP {code}.", status_code=502) from exc
+        except (http.client.IncompleteRead, urllib.error.URLError, TimeoutError, OSError) as exc:
+            last_net_err = exc
+            if attempt + 1 < max_attempts and not _is_connection_refused(exc):
+                time.sleep(0.25 * (attempt + 1))
+                continue
             raise SyncError(
-                "GitHub Token không hợp lệ hoặc đã hết hạn. Vui lòng cập nhật lại token.",
-                status_code=401,
+                "Không thể kết nối GitHub (kiểm tra mạng Internet). Bạn vẫn có thể học offline bình thường và đồng bộ sau.",
+                status_code=502,
             ) from exc
-        if code == 403:
-            raise SyncError(
-                "GitHub từ chối quyền truy cập (hãy chắc chắn Token có quyền 'gist').",
-                status_code=403,
-            ) from exc
-        if code == 404:
-            raise SyncError(
-                "Không tìm thấy Gist đồng bộ trên GitHub (có thể Gist ID sai hoặc đã bị xóa; hãy xóa Gist ID để tự tìm/tạo mới).",
-                status_code=404,
-            ) from exc
-        raise SyncError(f"GitHub API trả về lỗi HTTP {code}.", status_code=502) from exc
-    except (urllib.error.URLError, TimeoutError, OSError) as exc:
-        raise SyncError(
-            "Không thể kết nối GitHub (kiểm tra mạng Internet). Bạn vẫn có thể học offline bình thường và đồng bộ sau.",
-            status_code=502,
-        ) from exc
-    except json.JSONDecodeError as exc:
-        raise SyncError("Phản hồi từ GitHub Gist không phải JSON hợp lệ.", status_code=502) from exc
+        except (UnicodeDecodeError, json.JSONDecodeError) as exc:
+            raise SyncError("Phản hồi từ GitHub Gist không phải JSON hợp lệ.", status_code=502) from exc
+
+    raise SyncError(
+        "Không thể kết nối GitHub (kiểm tra mạng Internet). Bạn vẫn có thể học offline bình thường và đồng bộ sau.",
+        status_code=502,
+    ) from last_net_err
 
 
 def _fetch_raw_gist_content(
@@ -295,19 +388,32 @@ def _fetch_raw_gist_content(
         raise SyncError("Từ chối tải nội dung Gist qua HTTP không mã hóa.", status_code=502)
 
     headers = {
+        "Accept-Encoding": "gzip",
         "Authorization": f"Bearer {token}",
         "User-Agent": "TOEIC-Study-Sync/1.0",
     }
-    req = urllib.request.Request(raw_url, headers=headers, method="GET")
     ctx = (ssl_context or _build_ssl_context()) if parsed_raw.scheme.lower() == "https" else None
-    try:
-        with urllib.request.urlopen(req, timeout=timeout, context=ctx) as resp:
-            raw = resp.read(MAX_REMOTE_BYTES + 1)
-            if len(raw) > MAX_REMOTE_BYTES:
-                raise SyncError("Tệp đồng bộ trên Gist vượt quá giới hạn 10 MB.", status_code=502)
-            return raw.decode("utf-8")
-    except (urllib.error.URLError, TimeoutError, OSError) as exc:
-        raise SyncError("Không thể tải đầy đủ tệp đồng bộ từ GitHub Gist.", status_code=502) from exc
+    last_err: BaseException | None = None
+    for attempt in range(DEFAULT_HTTP_RETRIES):
+        req = urllib.request.Request(raw_url, headers=headers, method="GET")
+        try:
+            with urllib.request.urlopen(req, timeout=timeout, context=ctx) as resp:
+                raw = _read_http_response_bytes(
+                    resp,
+                    max_bytes=MAX_REMOTE_BYTES,
+                    error_cls=SyncError,
+                    too_large_msg="Tệp đồng bộ trên Gist vượt quá giới hạn 10 MB.",
+                )
+                return raw.decode("utf-8")
+        except (http.client.IncompleteRead, urllib.error.URLError, TimeoutError, OSError) as exc:
+            last_err = exc
+            if attempt + 1 < DEFAULT_HTTP_RETRIES and not _is_connection_refused(exc):
+                time.sleep(0.25 * (attempt + 1))
+                continue
+            raise SyncError("Không thể tải đầy đủ tệp đồng bộ từ GitHub Gist.", status_code=502) from exc
+        except UnicodeDecodeError as exc:
+            raise SyncError("Nội dung tệp đồng bộ trên Gist không phải UTF-8 hợp lệ.", status_code=502) from exc
+    raise SyncError("Không thể tải đầy đủ tệp đồng bộ từ GitHub Gist.", status_code=502) from last_err
 
 
 def _extract_bundle_from_gist(
@@ -474,7 +580,7 @@ def sync_now(
                 "device": device_name,
                 "synced_at": now_iso,
             }
-            serialized = json.dumps(merged_bundle, ensure_ascii=False, indent=2) + "\n"
+            serialized = json.dumps(merged_bundle, ensure_ascii=False, separators=(",", ":"))
 
             remote_checksums = (
                 remote_bundle.get("checksums")

@@ -885,6 +885,92 @@ class TestCloudSyncPrivateGist(unittest.TestCase):
             mock_srv.server_close()
             mock_th.join(timeout=5.0)
 
+    def test_gzip_response_truncated_content_length_retry_and_gzip_bomb_guard(self) -> None:
+        import gzip
+        from unittest import mock
+
+        attempts = {"truncated": 0, "gzip_seen": False}
+
+        class _TransportHandler(BaseHTTPRequestHandler):
+            def log_message(self, format: str, *args: Any) -> None:
+                return
+
+            def do_GET(self) -> None:
+                if "gzip" in (self.headers.get("Accept-Encoding") or "").lower():
+                    attempts["gzip_seen"] = True
+
+                if self.path == "/gists/truncated1234":
+                    attempts["truncated"] += 1
+                    full_body = json.dumps({"id": "truncated1234", "ok": True, "pad": "x" * 2048}).encode("utf-8")
+                    if attempts["truncated"] == 1:
+                        # Declare full Content-Length but drop connection early (repro of 935584/949821 bug)
+                        self.send_response(200)
+                        self.send_header("Content-Type", "application/json; charset=utf-8")
+                        self.send_header("Content-Length", str(len(full_body)))
+                        self.end_headers()
+                        self.wfile.write(full_body[:500])
+                        self.wfile.flush()
+                        self.close_connection = True
+                        return
+                    gz = gzip.compress(full_body)
+                    self.send_response(200)
+                    self.send_header("Content-Type", "application/json; charset=utf-8")
+                    self.send_header("Content-Encoding", "gzip")
+                    self.send_header("Content-Length", str(len(gz)))
+                    self.end_headers()
+                    self.wfile.write(gz)
+                    return
+
+                if self.path == "/gists/bomb1234":
+                    # Small compressed payload that expands beyond max_bytes
+                    gz_bomb = gzip.compress(b"A" * (64 * 1024))
+                    self.send_response(200)
+                    self.send_header("Content-Type", "application/json; charset=utf-8")
+                    self.send_header("Content-Encoding", "gzip")
+                    self.send_header("Content-Length", str(len(gz_bomb)))
+                    self.end_headers()
+                    self.wfile.write(gz_bomb)
+                    return
+
+                self.send_response(404)
+                self.end_headers()
+
+        srv = ThreadingHTTPServer(("127.0.0.1", 0), _TransportHandler)
+        th = threading.Thread(target=srv.serve_forever, kwargs={"poll_interval": 0.05}, daemon=True)
+        th.start()
+        try:
+            host, port = srv.server_address[:2]
+            with mock.patch.object(cloud_sync.time, "sleep", lambda _d: None):
+                status, parsed = cloud_sync._github_request(
+                    "GET",
+                    f"http://{host}:{port}/gists/truncated1234",
+                    token="ghp_TestGzipRetryToken12345",
+                    timeout=5.0,
+                    ssl_context=None,
+                )
+            self.assertEqual(status, 200)
+            self.assertTrue(parsed["ok"])
+            self.assertEqual(attempts["truncated"], 2)
+            self.assertTrue(attempts["gzip_seen"])
+
+            # Gzip bomb guard rejects payload expanding past MAX_REMOTE_BYTES
+            with (
+                mock.patch.object(cloud_sync, "MAX_REMOTE_BYTES", 8192),
+                self.assertRaises(cloud_sync.SyncError) as bomb_ctx,
+            ):
+                cloud_sync._github_request(
+                    "GET",
+                    f"http://{host}:{port}/gists/bomb1234",
+                    token="ghp_TestGzipRetryToken12345",
+                    timeout=5.0,
+                    ssl_context=None,
+                )
+            self.assertIn("vượt quá giới hạn", bomb_ctx.exception.message.lower())
+        finally:
+            srv.shutdown()
+            srv.server_close()
+            th.join(timeout=5.0)
+
 
 if __name__ == "__main__":
     unittest.main()

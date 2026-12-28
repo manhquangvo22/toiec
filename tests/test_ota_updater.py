@@ -916,6 +916,57 @@ class TestFullOtaAndDynamicLoader(unittest.TestCase):
             srv.server_close()
             th.join(timeout=5.0)
 
+        # 3. OTA _gh_get requests gzip, retries truncated Content-Length, and decompresses cleanly
+        import gzip
+
+        ota_calls = {"n": 0, "accept_gzip": False}
+
+        class _GzipRetryHandler(BaseHTTPRequestHandler):
+            def log_message(self, format: str, *args: Any) -> None:
+                return
+
+            def do_GET(self) -> None:
+                ota_calls["n"] += 1
+                if "gzip" in (self.headers.get("Accept-Encoding") or "").lower():
+                    ota_calls["accept_gzip"] = True
+                payload = b'{"sha":"abcdef1234567890abcdef1234567890abcdef12","pad":"' + (b"z" * 1024) + b'"}'
+                if ota_calls["n"] == 1:
+                    self.send_response(200)
+                    self.send_header("Content-Type", "application/json")
+                    self.send_header("Content-Length", str(len(payload)))
+                    self.end_headers()
+                    self.wfile.write(payload[:200])
+                    self.wfile.flush()
+                    self.close_connection = True
+                    return
+                gz = gzip.compress(payload)
+                self.send_response(200)
+                self.send_header("Content-Type", "application/json")
+                self.send_header("Content-Encoding", "gzip")
+                self.send_header("Content-Length", str(len(gz)))
+                self.end_headers()
+                self.wfile.write(gz)
+
+        srv2 = ThreadingHTTPServer(("127.0.0.1", 0), _GzipRetryHandler)
+        th2 = threading.Thread(target=srv2.serve_forever, kwargs={"poll_interval": 0.05}, daemon=True)
+        th2.start()
+        try:
+            host2, port2 = srv2.server_address[:2]
+            with mock.patch.object(ota_updater.time, "sleep", lambda _d: None):
+                res_obj = ota_updater._gh_get_json(
+                    f"http://{host2}:{port2}/repos/manhquangvo22/toiec/commits/main",
+                    token="",
+                    timeout=5.0,
+                    ssl_context=None,
+                )
+            self.assertEqual(res_obj["sha"], "abcdef1234567890abcdef1234567890abcdef12")
+            self.assertEqual(ota_calls["n"], 2)
+            self.assertTrue(ota_calls["accept_gzip"])
+        finally:
+            srv2.shutdown()
+            srv2.server_close()
+            th2.join(timeout=5.0)
+
 
 if __name__ == "__main__":
     unittest.main()

@@ -32,6 +32,7 @@ Security & reliability invariants:
 from __future__ import annotations
 
 import hashlib
+import http.client
 import json
 import os
 import re
@@ -461,21 +462,39 @@ def _gh_get(
     ssl_context: ssl.SSLContext | None,
     max_bytes: int = MAX_FILE_BYTES,
 ) -> bytes:
+    too_large_msg = f"Tệp cập nhật vượt quá giới hạn {max_bytes // (1024 * 1024)} MB"
+
     def _do_once(use_token: bool) -> bytes:
         headers = {
             "Accept": accept,
+            "Accept-Encoding": "gzip",
             "X-GitHub-Api-Version": "2022-11-28",
             "User-Agent": "TOEIC-Study-OTA/2.0",
         }
         if use_token and token:
             headers["Authorization"] = f"Bearer {token}"
-        req = urllib.request.Request(url, headers=headers, method="GET")
         ctx = (ssl_context or cloud_sync._build_ssl_context()) if url.lower().startswith("https://") else None
-        with urllib.request.urlopen(req, timeout=timeout, context=ctx) as resp:
-            raw = resp.read(max_bytes + 1)
-            if len(raw) > max_bytes:
-                raise OtaError(f"Tệp cập nhật vượt quá giới hạn {max_bytes // (1024 * 1024)} MB", status_code=502)
-            return raw
+        last_err: BaseException | None = None
+        for attempt in range(cloud_sync.DEFAULT_HTTP_RETRIES):
+            req = urllib.request.Request(url, headers=headers, method="GET")
+            try:
+                with urllib.request.urlopen(req, timeout=timeout, context=ctx) as resp:
+                    return cloud_sync._read_http_response_bytes(
+                        resp,
+                        max_bytes=max_bytes,
+                        error_cls=OtaError,
+                        too_large_msg=too_large_msg,
+                    )
+            except (http.client.IncompleteRead, urllib.error.URLError, TimeoutError, OSError) as exc:
+                if isinstance(exc, urllib.error.HTTPError):
+                    raise
+                last_err = exc
+                if attempt + 1 < cloud_sync.DEFAULT_HTTP_RETRIES and not cloud_sync._is_connection_refused(exc):
+                    time.sleep(0.25 * (attempt + 1))
+                    continue
+                raise
+        assert last_err is not None
+        raise last_err
 
     try:
         return _do_once(bool(token))
@@ -490,7 +509,7 @@ def _gh_get(
                 if int(exc2.code) != 404:
                     code = int(exc2.code)
                 exc2.close()
-            except (urllib.error.URLError, TimeoutError, OSError) as exc2:
+            except (http.client.IncompleteRead, urllib.error.URLError, TimeoutError, OSError) as exc2:
                 raise OtaError(
                     "Không có kết nối mạng để kiểm tra cập nhật (app vẫn chạy offline bình thường).",
                     status_code=502,
@@ -506,7 +525,7 @@ def _gh_get(
                 status_code=403,
             ) from exc
         raise OtaError(f"GitHub API trả về lỗi HTTP {code}.", status_code=502) from exc
-    except (urllib.error.URLError, TimeoutError, OSError) as exc:
+    except (http.client.IncompleteRead, urllib.error.URLError, TimeoutError, OSError) as exc:
         raise OtaError(
             "Không thể kết nối GitHub (kiểm tra mạng Internet). App vẫn hoạt động offline bình thường.",
             status_code=502,
