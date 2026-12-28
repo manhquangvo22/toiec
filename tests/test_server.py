@@ -626,16 +626,16 @@ class TestToeicServer(unittest.TestCase):
         self.assertEqual(len(cat["by_part"]), 7)
         self.assertEqual(cat["by_part"]["Part 1"]["total_questions"], 0)
         self.assertFalse(cat["by_part"]["Part 1"]["audio_supported"])
-        self.assertEqual(cat["by_part"]["Part 2"]["total_questions"], 375)
-        self.assertEqual(cat["by_part"]["Part 3"]["total_questions"], 555)
-        self.assertEqual(cat["by_part"]["Part 4"]["total_questions"], 381)
+        self.assertEqual(cat["by_part"]["Part 2"]["total_questions"], 614)
+        self.assertEqual(cat["by_part"]["Part 3"]["total_questions"], 924)
+        self.assertEqual(cat["by_part"]["Part 4"]["total_questions"], 654)
         self.assertGreaterEqual(cat["by_part"]["Part 7"]["single_groups"], 31)
         self.assertGreaterEqual(cat["by_part"]["Part 7"]["multi_groups"], 16)
         has_local_ets_mp3 = (PLAN_DIR / "ets_audio" / "ets2023_t01.mp3").is_file()
         if has_local_ets_mp3:
-            self.assertEqual(cat["by_part"]["Part 2"]["ets_mp3_questions"], 375)
-            self.assertEqual(cat["by_part"]["Part 3"]["ets_mp3_questions"], 555)
-            self.assertEqual(cat["by_part"]["Part 4"]["ets_mp3_questions"], 381)
+            self.assertEqual(cat["by_part"]["Part 2"]["ets_mp3_questions"], 614)
+            self.assertEqual(cat["by_part"]["Part 3"]["ets_mp3_questions"], 924)
+            self.assertEqual(cat["by_part"]["Part 4"]["ets_mp3_questions"], 654)
 
         head_status, _, head_body = self._request("/api/quick-drill/catalog", method="HEAD")
         self.assertEqual(head_status, 200)
@@ -751,7 +751,7 @@ class TestToeicServer(unittest.TestCase):
         all_p2_qids = [
             q["qid"] for grp in _analytics._collect_question_groups(PLAN_DIR)["Part 2"] for q in grp
         ]
-        self.assertEqual(len(all_p2_qids), 375)
+        self.assertEqual(len(all_p2_qids), 614)
         st_p2_reset, d_p2_reset = self._post_json(
             "/api/quick-drill",
             {

@@ -265,6 +265,51 @@ class TestBackupExportImportAndRollback(unittest.TestCase):
                 httpd.server_close()
                 th.join(timeout=5.0)
 
+    def test_backup_export_import_with_real_vocab_dict_schema(self) -> None:
+        from toeic_web import vocab
+
+        with tempfile.TemporaryDirectory(prefix="toeic_backup_vocab_dict_") as tmp:
+            root = Path(tmp)
+            hist = root / "study_history.json"
+            err = root / "error_log.json"
+            voc = root / "vocab_data.json"
+            hist.write_text(json.dumps({"version": 1, "sessions": [], "pack_status": {}}), encoding="utf-8")
+            err.write_text(json.dumps({"meta": {"version": 1}, "part_metrics": {}, "items": {}}), encoding="utf-8")
+
+            added = vocab.quick_add_word(word="logistics", meaning="hậu cần", vocab_path=voc)["word"]
+            vocab.submit_session(
+                mode="quiz",
+                results=[{"word_id": added["id"], "is_correct": True}],
+                set_id=vocab.AUTO_PRACTICE_SET_ID,
+                vocab_path=voc,
+            )
+
+            bundle, _ = backup.export_backup(history_path=hist, error_log_path=err, vocab_path=voc)
+            self.assertIsInstance(bundle["vocab_data"]["sets"], dict)
+            self.assertIsInstance(bundle["vocab_data"]["words"], dict)
+            self.assertEqual(bundle["summary"]["vocab_words"], 1)
+
+            # Dry-run & apply merge on real dict-schema bundle must succeed with checksum intact
+            dry = backup.import_backup(
+                bundle, history_path=hist, error_log_path=err, vocab_path=voc, mode="merge", dry_run=True
+            )
+            self.assertEqual(dry["resulting"]["vocab_words"], 1)
+            applied = backup.import_backup(
+                bundle, history_path=hist, error_log_path=err, vocab_path=voc, mode="merge", dry_run=False
+            )
+            self.assertTrue(applied["applied"])
+            ov = vocab.get_overview(vocab_path=voc)
+            self.assertEqual(ov["stats"]["total_words"], 1)
+
+            # Reject malformed mixed schema (sets=dict, words=list)
+            bad = json.loads(json.dumps(bundle))
+            bad.pop("checksums", None)
+            bad["vocab_data"]["words"] = []
+            with self.assertRaises(ValueError):
+                backup.import_backup(
+                    bad, history_path=hist, error_log_path=err, vocab_path=voc, mode="merge", dry_run=True
+                )
+
 
 class TestDesktopLauncherAndWindowsAssets(unittest.TestCase):
     def test_desktop_app_background_server_bootstrap_and_shutdown(self) -> None:

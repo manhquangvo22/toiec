@@ -150,6 +150,11 @@
     node.classList.toggle("hidden", !visible);
   }
 
+  const NON_MUTATING_VOCAB_POST_PATHS = new Set([
+    "/api/vocab/session/start",
+    "/api/vocab/translate",
+  ]);
+
   async function apiJson(url, options) {
     const resp = await window.fetch(url, options);
     let data = null;
@@ -161,6 +166,22 @@
     if (!resp.ok) {
       const msg = (data && (data.error || data.message)) || `HTTP ${resp.status}`;
       throw new Error(String(msg));
+    }
+    const method = String((options && options.method) || "GET").toUpperCase();
+    const urlPath = String(url || "").split("?")[0];
+    if (
+      (method === "POST" || method === "PUT" || method === "PATCH" || method === "DELETE") &&
+      urlPath.startsWith("/api/vocab/") &&
+      !NON_MUTATING_VOCAB_POST_PATHS.has(urlPath) &&
+      typeof window !== "undefined" &&
+      typeof window.dispatchEvent === "function" &&
+      typeof CustomEvent === "function"
+    ) {
+      window.dispatchEvent(
+        new CustomEvent("toeic:vocabMutated", {
+          detail: { method, url: urlPath },
+        })
+      );
     }
     return data;
   }

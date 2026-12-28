@@ -780,7 +780,7 @@ class TestPackAndDocParser(unittest.TestCase):
         groups = analytics._collect_question_groups(PLAN_DIR)
         self.assertEqual(len(groups["Part 1"]), 0, "Part 1 AI-TTS questions must be removed")
 
-        expected_group_counts = {"Part 2": 375, "Part 3": 185, "Part 4": 127}
+        expected_group_counts = {"Part 2": 614, "Part 3": 308, "Part 4": 218}
         has_local_ets_mp3 = (PLAN_DIR / "ets_audio" / "ets2023_t01.mp3").is_file()
 
         for part_name, expected_g in expected_group_counts.items():
@@ -789,7 +789,7 @@ class TestPackAndDocParser(unittest.TestCase):
             for grp in gs:
                 qs = [dict(q) for q in grp]
                 self.assertTrue(
-                    str(qs[0].get("source_pack") or "").startswith(("ets2021_", "ets2023_")),
+                    str(qs[0].get("source_pack") or "").startswith(("ets2021_", "ets2022_", "ets2023_")),
                     f"Non-ETS listening pack leaked into {part_name}: {qs[0].get('source_pack')}",
                 )
                 audio_bank.attach_audio_to_questions(qs, PLAN_DIR)

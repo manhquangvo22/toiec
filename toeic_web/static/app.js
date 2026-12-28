@@ -189,6 +189,8 @@
     syncInFlight: false,
     syncToastTimerId: null,
     autoSyncTimerId: null,
+    autoSyncPendingWhileInFlight: false,
+    lastSyncCompletedAtMs: 0,
     otaStatusData: null,
     otaInFlight: false,
 
@@ -995,6 +997,11 @@
         }
       );
       applyPackCompletionUpdate(packId, updated);
+      window.dispatchEvent(
+        new CustomEvent("toeic:progressMutated", {
+          detail: { action: "pack_status", packId, completed: Boolean(nextCompleted) },
+        })
+      );
     } catch (err) {
       console.error(`Failed to update pack status for ${packId}:`, err);
     } finally {
@@ -3767,6 +3774,11 @@
       // Mark SR & Analytics dashboards stale so next visit reflects fresh counts
       state.srLoaded = false;
       state.analyticsLoaded = false;
+      window.dispatchEvent(
+        new CustomEvent("toeic:progressMutated", {
+          detail: { action: "sr_log", count: loggedCount },
+        })
+      );
     } catch (err) {
       console.error("Failed to log quiz results to SR:", err);
       if (els.btnLogSr) {
@@ -5376,6 +5388,11 @@
             : "✗ Đã ghi nhận: Đưa lại vào lịch ôn tập.";
 
         refreshSrStatusOnly();
+        window.dispatchEvent(
+          new CustomEvent("toeic:progressMutated", {
+            detail: { action: "sr_review", itemId: item.id, outcome },
+          })
+        );
       } catch (err) {
         console.error(`Failed to log SR review for ${item.id}:`, err);
         btnCorrect.disabled = false;
@@ -6368,6 +6385,8 @@
       }
     };
 
+    const FOREGROUND_SYNC_COOLDOWN_MS = 30 * 1000;
+
     const runCloudSyncNow = async ({ silent = false } = {}) => {
       if (state.syncInFlight) return null;
       state.syncInFlight = true;
@@ -6381,23 +6400,29 @@
           headers: { "Content-Type": "application/json" },
           body: JSON.stringify({}),
         });
+        state.lastSyncCompletedAtMs = Date.now();
         renderCloudSyncState(res.config);
         const s = res.summary || {};
+        const hasRemoteChanges = Boolean(res.local_changed);
         const actionLabel =
           res.action === "created"
             ? "Đã tạo kho đồng bộ riêng tư & tải tiến độ lên"
             : res.action === "up_to_date"
-            ? "Dữ liệu 3 thiết bị đã khớp mới nhất"
+            ? hasRemoteChanges
+              ? "Đã kéo tiến độ mới nhất từ máy khác"
+              : "Dữ liệu 3 thiết bị đã khớp mới nhất"
             : "Đã đồng bộ & gộp 2 chiều thành công";
         const detailLine = `${actionLabel}: ${s.sessions ?? 0} phiên · ${s.completed_packs ?? 0} đề xong · ${s.sr_items ?? 0} lỗi SR · ${s.vocab_words ?? 0} từ vựng.`;
         setSyncStatus(detailLine, "ok");
         if (!silent) {
           showSyncToast(`✓ ${actionLabel} (${s.sessions ?? 0} phiên · ${s.sr_items ?? 0} lỗi SR · ${s.vocab_words ?? 0} từ)`, "ok");
+        } else if (hasRemoteChanges) {
+          showSyncToast(`☁ Đã tự cập nhật dữ liệu mới (${s.sessions ?? 0} phiên · ${s.vocab_words ?? 0} từ)`, "ok");
         } else if (res.action === "merged") {
-          showSyncToast(`☁ Đã tự động gộp dữ liệu mới (${s.sessions ?? 0} phiên · ${s.vocab_words ?? 0} từ)`, "ok");
+          showSyncToast(`☁ Đã tự đồng bộ lên Cloud (${s.sessions ?? 0} phiên · ${s.vocab_words ?? 0} từ)`, "ok");
         }
 
-        const shouldRefreshViews = !silent || res.action === "merged" || res.remote_pulled;
+        const shouldRefreshViews = !silent || hasRemoteChanges;
         if (shouldRefreshViews) {
           state.analyticsLoaded = false;
           state.srLoaded = false;
@@ -6423,6 +6448,10 @@
       } finally {
         state.syncInFlight = false;
         renderCloudSyncState(state.syncConfig);
+        if (state.autoSyncPendingWhileInFlight) {
+          state.autoSyncPendingWhileInFlight = false;
+          scheduleSilentAutoSync(800);
+        }
       }
     };
 
@@ -6434,10 +6463,29 @@
       }
       state.autoSyncTimerId = window.setTimeout(() => {
         state.autoSyncTimerId = null;
-        if (isAutoSyncEnabled() && state.syncConfig && state.syncConfig.configured && !state.syncInFlight) {
-          runCloudSyncNow({ silent: true });
+        if (!isAutoSyncEnabled() || !(state.syncConfig && state.syncConfig.configured)) {
+          return;
         }
+        if (state.syncInFlight) {
+          state.autoSyncPendingWhileInFlight = true;
+          return;
+        }
+        runCloudSyncNow({ silent: true });
       }, delayMs);
+    };
+
+    const scheduleForegroundAutoSync = (delayMs = 1000) => {
+      if (!isAutoSyncEnabled()) return;
+      if (!(state.syncConfig && state.syncConfig.configured)) return;
+      if (state.syncInFlight) return;
+      const nowMs = Date.now();
+      if (
+        state.lastSyncCompletedAtMs > 0 &&
+        nowMs - state.lastSyncCompletedAtMs < FOREGROUND_SYNC_COOLDOWN_MS
+      ) {
+        return;
+      }
+      scheduleSilentAutoSync(delayMs);
     };
 
     const triggerTopbarSync = async () => {
@@ -6570,6 +6618,21 @@
 
     window.addEventListener("toeic:quizGraded", () => scheduleSilentAutoSync(2000));
     window.addEventListener("toeic:vocabSubmitted", () => scheduleSilentAutoSync(2000));
+    window.addEventListener("toeic:vocabMutated", () => scheduleSilentAutoSync(2000));
+    window.addEventListener("toeic:progressMutated", () => scheduleSilentAutoSync(2000));
+    document.addEventListener("visibilitychange", () => {
+      if (document.visibilityState === "visible") {
+        scheduleForegroundAutoSync(1000);
+      }
+    });
+    window.addEventListener("focus", () => {
+      if (document.visibilityState !== "hidden") {
+        scheduleForegroundAutoSync(1000);
+      }
+    });
+    window.addEventListener("online", () => {
+      scheduleSilentAutoSync(1500);
+    });
 
     const setOtaStatus = (msg, kind) => {
       if (!els.otaStatus) return;

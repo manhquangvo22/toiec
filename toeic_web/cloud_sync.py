@@ -434,6 +434,14 @@ def sync_now(
                     ssl_context=ssl_context,
                 )
 
+            # Snapshot pre-merge checksums so clients know whether remote data actually changed local state
+            before_bundle, _ = backup.export_backup(
+                history_path=history_path,
+                error_log_path=error_log_path,
+                vocab_path=vocab_path,
+            )
+            before_checksums = before_bundle.get("checksums") or {}
+
             # Pull & merge remote progress into local storage (non-destructive merge)
             if remote_bundle is not None:
                 try:
@@ -468,6 +476,7 @@ def sync_now(
                 else None
             )
             local_checksums = merged_bundle.get("checksums") or {}
+            local_changed = before_checksums != local_checksums
 
             if not gist_id:
                 _, created = _github_request(
@@ -521,6 +530,7 @@ def sync_now(
                 "synced_at": now_iso,
                 "remote_pulled": remote_pulled,
                 "remote_pushed": remote_pushed,
+                "local_changed": local_changed,
                 "summary": summary,
                 "config": sanitize_public_config(cfg),
             }

@@ -19,8 +19,8 @@
       "Part 6": 0.08,
       "Part 7": 0.27
     },
-    "source_csv": "/home/quang/toeic_study/toeic_plan/normalized_errors.csv",
-    "source_stats": "/home/quang/toeic_study/toeic_plan/stats_report.json"
+    "source_csv": "normalized_errors.csv",
+    "source_stats": "stats_report.json"
   },
   "part_metrics": {
     "Part 1": {

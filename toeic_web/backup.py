@@ -8,6 +8,7 @@ JSON nesting validation, dry-run preview, merge/replace modes, and rollback.
 
 from __future__ import annotations
 
+import contextlib
 import copy
 import hashlib
 import json
@@ -15,7 +16,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any
 
-from . import analytics, runtime_paths, sr_bridge
+from . import analytics, runtime_paths, sr_bridge, vocab
 
 BUNDLE_VERSION = 1
 MAX_JSON_DEPTH = 16
@@ -131,14 +132,32 @@ def _validate_error_log(obj: Any) -> dict[str, Any]:
 def _validate_vocab_data(obj: Any) -> dict[str, Any]:
     if not isinstance(obj, dict):
         raise ValueError("Field 'vocab_data' must be a JSON object")
-    sets_list = obj.get("sets")
-    words_list = obj.get("words")
-    if not isinstance(sets_list, list) or not isinstance(words_list, list):
-        raise ValueError("vocab_data must contain 'sets' and 'words' lists")
-    if len(sets_list) > MAX_VOCAB_SETS:
+    raw_sets = obj.get("sets")
+    raw_words = obj.get("words")
+    is_dict_schema = isinstance(raw_sets, dict) and isinstance(raw_words, dict)
+    is_list_schema = isinstance(raw_sets, list) and isinstance(raw_words, list)
+    if not (is_dict_schema or is_list_schema):
+        raise ValueError(
+            "vocab_data must contain 'sets' and 'words' objects (or legacy lists)"
+        )
+    if len(raw_sets) > MAX_VOCAB_SETS:
         raise ValueError(f"vocab_data.sets exceeds limit ({MAX_VOCAB_SETS})")
-    if len(words_list) > MAX_VOCAB_WORDS:
+    if len(raw_words) > MAX_VOCAB_WORDS:
         raise ValueError(f"vocab_data.words exceeds limit ({MAX_VOCAB_WORDS})")
+    if is_dict_schema:
+        for sid, sdata in raw_sets.items():
+            if not isinstance(sid, str) or not sid.strip() or not isinstance(sdata, dict):
+                raise ValueError("Invalid entry inside vocab_data.sets")
+        for wid, wdata in raw_words.items():
+            if not isinstance(wid, str) or not wid.strip() or not isinstance(wdata, dict):
+                raise ValueError("Invalid entry inside vocab_data.words")
+    else:
+        for sdata in raw_sets:
+            if not isinstance(sdata, dict):
+                raise ValueError("Invalid item inside vocab_data.sets")
+        for wdata in raw_words:
+            if not isinstance(wdata, dict):
+                raise ValueError("Invalid item inside vocab_data.words")
     return copy.deepcopy(obj)
 
 
@@ -191,37 +210,257 @@ def _merge_error_log(
     current: dict[str, Any] | None,
     incoming: dict[str, Any],
 ) -> dict[str, Any]:
+    inc_clean = _sanitize_error_log(incoming)
     if not current or not isinstance(current.get("items"), dict):
-        res = _sanitize_error_log(incoming)
-        res.setdefault("meta", {})["updated_at"] = _utc_now_iso()
-        return res
+        return inc_clean
 
-    merged = _sanitize_error_log(current)
+    cur_clean = _sanitize_error_log(current)
+    merged = copy.deepcopy(cur_clean)
     merged_items = merged.setdefault("items", {})
-    for item_id, inc_item in incoming.get("items", {}).items():
+    for item_id, inc_item in inc_clean.get("items", {}).items():
         cur_item = merged_items.get(item_id)
         if cur_item is None or _sr_item_rank(inc_item) >= _sr_item_rank(cur_item):
             merged_items[item_id] = copy.deepcopy(inc_item)
 
-    merged.setdefault("meta", {})["updated_at"] = _utc_now_iso()
+    if merged.get("items") == inc_clean.get("items") and merged.get("part_metrics") == inc_clean.get("part_metrics"):
+        if isinstance(inc_clean.get("meta"), dict):
+            merged["meta"] = copy.deepcopy(inc_clean["meta"])
+    elif merged.get("items") != cur_clean.get("items"):
+        merged.setdefault("meta", {})["updated_at"] = _utc_now_iso()
     return merged
 
 
-def _vocab_word_rank(w: dict[str, Any]) -> tuple[int, int, str]:
+def _vocab_word_rank(w: dict[str, Any]) -> tuple[int, int, int, int, str, str]:
     srs = w.get("srs") if isinstance(w.get("srs"), dict) else {}
-    level = int(srs.get("level") or w.get("level") or 0)
-    reviews = int(srs.get("review_count") or w.get("review_count") or 0)
-    updated = str(w.get("updated_at") or w.get("last_reviewed_at") or "")
-    return (level, reviews, updated)
+    raw_level = w.get("srs_level")
+    if raw_level is None:
+        raw_level = srs.get("level") if srs.get("level") is not None else w.get("level")
+    level = int(raw_level or 0)
+
+    raw_reviews = w.get("total_reviews")
+    if raw_reviews is None:
+        raw_reviews = (
+            srs.get("review_count")
+            if srs.get("review_count") is not None
+            else w.get("review_count")
+        )
+    reviews = int(raw_reviews or 0)
+
+    mastered = 1 if w.get("mastered") is True else 0
+    correct = int(w.get("correct_reviews") or 0)
+    last_rev = str(w.get("last_reviewed_at") or "")
+    updated = str(w.get("updated_at") or "")
+    return (level, reviews, mastered, correct, last_rev, updated)
+
+
+def _merge_vocab_sessions(
+    cur_sessions: Any,
+    inc_sessions: Any,
+) -> list[dict[str, Any]]:
+    cur_list = cur_sessions if isinstance(cur_sessions, list) else []
+    inc_list = inc_sessions if isinstance(inc_sessions, list) else []
+    merged: list[dict[str, Any]] = []
+    seen_ids: set[str] = set()
+    for s in (*cur_list, *inc_list):
+        if not isinstance(s, dict):
+            continue
+        sid = str(s.get("session_id") or s.get("id") or "").strip()
+        if sid:
+            if sid in seen_ids:
+                continue
+            seen_ids.add(sid)
+        merged.append(copy.deepcopy(s))
+    if any(isinstance(s.get("timestamp"), str) for s in merged):
+        merged.sort(key=lambda s: str(s.get("timestamp") or ""))
+    return merged[-200:]
+
+
+def _merge_vocab_profile(
+    cur_profile: Any,
+    inc_profile: Any,
+    *,
+    inc_is_newer: bool,
+) -> dict[str, Any]:
+    cur_p = copy.deepcopy(cur_profile) if isinstance(cur_profile, dict) else {}
+    inc_p = copy.deepcopy(inc_profile) if isinstance(inc_profile, dict) else {}
+    if not cur_p:
+        return inc_p
+    if not inc_p:
+        return cur_p
+
+    base = copy.deepcopy(inc_p if inc_is_newer else cur_p)
+    base["longest_streak_days"] = max(
+        int(cur_p.get("longest_streak_days") or 0),
+        int(inc_p.get("longest_streak_days") or 0),
+    )
+
+    cur_date = str(cur_p.get("last_practice_date") or "")
+    inc_date = str(inc_p.get("last_practice_date") or "")
+    if inc_date > cur_date:
+        base["last_practice_date"] = inc_p.get("last_practice_date")
+        base["streak_days"] = int(inc_p.get("streak_days") or 0)
+    elif cur_date > inc_date:
+        base["last_practice_date"] = cur_p.get("last_practice_date")
+        base["streak_days"] = int(cur_p.get("streak_days") or 0)
+    else:
+        base["last_practice_date"] = inc_p.get("last_practice_date") or cur_p.get("last_practice_date")
+        base["streak_days"] = max(
+            int(cur_p.get("streak_days") or 0),
+            int(inc_p.get("streak_days") or 0),
+        )
+
+    cur_dp = cur_p.get("daily_progress") if isinstance(cur_p.get("daily_progress"), dict) else {}
+    inc_dp = inc_p.get("daily_progress") if isinstance(inc_p.get("daily_progress"), dict) else {}
+    cur_dp_date = str(cur_dp.get("date") or "")
+    inc_dp_date = str(inc_dp.get("date") or "")
+    if inc_dp_date > cur_dp_date:
+        base["daily_progress"] = copy.deepcopy(inc_dp)
+    elif cur_dp_date > inc_dp_date:
+        base["daily_progress"] = copy.deepcopy(cur_dp)
+    elif cur_dp or inc_dp:
+        base["daily_progress"] = {
+            "date": cur_dp_date or inc_dp_date,
+            "reviewed": max(int(cur_dp.get("reviewed") or 0), int(inc_dp.get("reviewed") or 0)),
+            "mastered_today": max(
+                int(cur_dp.get("mastered_today") or 0),
+                int(inc_dp.get("mastered_today") or 0),
+            ),
+        }
+    return base
+
+
+def _coerce_vocab_to_dict_schema(raw: dict[str, Any]) -> dict[str, Any]:
+    out = copy.deepcopy(raw)
+    if isinstance(out.get("sets"), list):
+        sets_dict: dict[str, dict[str, Any]] = {}
+        for idx, s in enumerate(out["sets"]):
+            if not isinstance(s, dict):
+                continue
+            sid = str(s.get("id") or f"set_{idx}").strip()
+            entry = copy.deepcopy(s)
+            entry["id"] = sid
+            sets_dict[sid] = entry
+        out["sets"] = sets_dict
+    if isinstance(out.get("words"), list):
+        words_dict: dict[str, dict[str, Any]] = {}
+        for idx, w in enumerate(out["words"]):
+            if not isinstance(w, dict):
+                continue
+            wid = str(w.get("id") or f"w_{idx}").strip()
+            entry = copy.deepcopy(w)
+            entry["id"] = wid
+            words_dict[wid] = entry
+        out["words"] = words_dict
+    return out
+
+
+def _vocab_word_semantic_key(w: dict[str, Any]) -> tuple[str, str] | None:
+    sid = str(w.get("set_id") or "").strip()
+    norm = str(w.get("normalized") or w.get("word") or "").strip().lower()
+    if sid and norm:
+        return (sid, norm)
+    return None
+
+
+def _merge_vocab_data_dict(
+    current: dict[str, Any],
+    incoming: dict[str, Any],
+) -> dict[str, Any]:
+    cur = _coerce_vocab_to_dict_schema(current)
+    inc = _coerce_vocab_to_dict_schema(incoming)
+    cur_updated = str(cur.get("updated_at") or "")
+    inc_updated = str(inc.get("updated_at") or "")
+    inc_is_newer = inc_updated >= cur_updated
+
+    # Merge sets by set_id (newer updated_at wins)
+    merged_sets: dict[str, dict[str, Any]] = {}
+    for sid, sdata in (cur.get("sets") or {}).items():
+        if isinstance(sid, str) and isinstance(sdata, dict):
+            merged_sets[sid] = copy.deepcopy(sdata)
+    for sid, inc_s in (inc.get("sets") or {}).items():
+        if not isinstance(sid, str) or not isinstance(inc_s, dict):
+            continue
+        cur_s = merged_sets.get(sid)
+        if cur_s is None:
+            merged_sets[sid] = copy.deepcopy(inc_s)
+        else:
+            if str(inc_s.get("updated_at") or "") >= str(cur_s.get("updated_at") or ""):
+                merged_sets[sid] = copy.deepcopy(inc_s)
+
+    # Merge words by word_id or (set_id, normalized) preserving higher SRS/review progress
+    merged_words: dict[str, dict[str, Any]] = {}
+    sem_to_wid: dict[tuple[str, str], str] = {}
+    for wid, wdata in (cur.get("words") or {}).items():
+        if not isinstance(wid, str) or not isinstance(wdata, dict):
+            continue
+        merged_words[wid] = copy.deepcopy(wdata)
+        skey = _vocab_word_semantic_key(wdata)
+        if skey is not None:
+            sem_to_wid[skey] = wid
+
+    for wid, inc_w in (inc.get("words") or {}).items():
+        if not isinstance(wid, str) or not isinstance(inc_w, dict):
+            continue
+        skey = _vocab_word_semantic_key(inc_w)
+        matched_wid: str | None = None
+        if wid in merged_words:
+            matched_wid = wid
+        elif skey is not None and skey in sem_to_wid:
+            matched_wid = sem_to_wid[skey]
+
+        if matched_wid is None:
+            merged_words[wid] = copy.deepcopy(inc_w)
+            if skey is not None:
+                sem_to_wid[skey] = wid
+        else:
+            cur_w = merged_words[matched_wid]
+            if _vocab_word_rank(inc_w) >= _vocab_word_rank(cur_w):
+                if matched_wid != wid:
+                    merged_words.pop(matched_wid, None)
+                merged_words[wid] = copy.deepcopy(inc_w)
+                if skey is not None:
+                    sem_to_wid[skey] = wid
+
+    merged_sessions = _merge_vocab_sessions(cur.get("sessions"), inc.get("sessions"))
+    merged = copy.deepcopy(cur)
+    if "profile" in cur or "profile" in inc:
+        merged["profile"] = _merge_vocab_profile(
+            cur.get("profile"),
+            inc.get("profile"),
+            inc_is_newer=inc_is_newer,
+        )
+    merged["version"] = int(inc.get("version") or cur.get("version") or 1)
+    merged["sets"] = merged_sets
+    merged["words"] = merged_words
+    merged["sessions"] = merged_sessions
+
+    # Preserve exact updated_at when merged state matches incoming or current so idle re-syncs stay up_to_date
+    def _content_tuple(d: dict[str, Any]) -> tuple[Any, Any, Any, Any]:
+        return (d.get("sets"), d.get("words"), d.get("profile"), d.get("sessions"))
+
+    if _content_tuple(merged) == _content_tuple(inc) and inc_updated:
+        merged["updated_at"] = inc_updated
+    elif _content_tuple(merged) == _content_tuple(cur) and cur_updated:
+        merged["updated_at"] = cur_updated
+    else:
+        merged["updated_at"] = _utc_now_iso()
+    return merged
 
 
 def _merge_vocab_data(
     current: dict[str, Any] | None,
     incoming: dict[str, Any],
 ) -> dict[str, Any]:
-    if not current or not isinstance(current.get("words"), list):
+    if not current or (
+        not isinstance(current.get("words"), (dict, list))
+        or not isinstance(current.get("sets"), (dict, list))
+    ):
         return copy.deepcopy(incoming)
 
+    if isinstance(current.get("sets"), dict) or isinstance(incoming.get("sets"), dict):
+        return _merge_vocab_data_dict(current, incoming)
+
+    # Legacy list-based vocab_data merge
     merged = copy.deepcopy(current)
 
     # Merge sets by id
@@ -253,19 +492,23 @@ def _merge_vocab_data(
             words_by_key[k] = copy.deepcopy(w)
     merged["words"] = list(words_by_key.values())
 
-    # Union sessions by id
-    cur_sessions = merged.get("sessions") if isinstance(merged.get("sessions"), list) else []
-    inc_sessions = incoming.get("sessions") if isinstance(incoming.get("sessions"), list) else []
-    ses_seen: set[str] = {str(s.get("id")) for s in cur_sessions if isinstance(s, dict) and s.get("id")}
-    for s in inc_sessions:
-        if isinstance(s, dict):
-            sid = str(s.get("id") or "")
-            if not sid or sid not in ses_seen:
-                cur_sessions.append(copy.deepcopy(s))
-                if sid:
-                    ses_seen.add(sid)
-    merged["sessions"] = cur_sessions[-200:]
-    merged["updated_at"] = _utc_now_iso()
+    merged["sessions"] = _merge_vocab_sessions(merged.get("sessions"), incoming.get("sessions"))
+    if (
+        merged.get("sets") == incoming.get("sets")
+        and merged.get("words") == incoming.get("words")
+        and merged.get("sessions") == incoming.get("sessions")
+        and isinstance(incoming.get("updated_at"), str)
+    ):
+        merged["updated_at"] = incoming["updated_at"]
+    elif (
+        merged.get("sets") == current.get("sets")
+        and merged.get("words") == current.get("words")
+        and merged.get("sessions") == current.get("sessions")
+        and isinstance(current.get("updated_at"), str)
+    ):
+        merged["updated_at"] = current["updated_at"]
+    else:
+        merged["updated_at"] = _utc_now_iso()
     return merged
 
 
@@ -296,13 +539,13 @@ def export_backup(
     vocab_path: Path | None = None,
 ) -> tuple[dict[str, Any], str]:
     """Export all writable TOEIC Study progress into a portable JSON bundle."""
-    with analytics._HISTORY_LOCK, sr_bridge._SR_WRITE_LOCK:
+    v_path = Path(vocab_path) if vocab_path is not None else None
+    vocab_lock = vocab._get_lock(v_path) if v_path is not None else contextlib.nullcontext()
+    with analytics._HISTORY_LOCK, sr_bridge._SR_WRITE_LOCK, vocab_lock:
         history_data = analytics.load_history(history_path)
         error_raw = _read_json_if_exists(Path(error_log_path))
         error_data = _sanitize_error_log(error_raw) if error_raw else None
-        vocab_data = (
-            _read_json_if_exists(Path(vocab_path)) if vocab_path is not None else None
-        )
+        vocab_data = _read_json_if_exists(v_path) if v_path is not None else None
 
     checksums: dict[str, str] = {
         "study_history": _canonical_sha256(history_data),
@@ -385,7 +628,8 @@ def import_backup(
     e_path = Path(error_log_path)
     v_path = Path(vocab_path) if vocab_path is not None else None
 
-    with analytics._HISTORY_LOCK, sr_bridge._SR_WRITE_LOCK:
+    vocab_lock = vocab._get_lock(v_path) if v_path is not None else contextlib.nullcontext()
+    with analytics._HISTORY_LOCK, sr_bridge._SR_WRITE_LOCK, vocab_lock:
         cur_history = analytics.load_history(h_path)
         cur_error = _read_json_if_exists(e_path)
         cur_vocab = _read_json_if_exists(v_path) if v_path is not None else None

@@ -508,6 +508,210 @@ class TestCloudSyncPrivateGist(unittest.TestCase):
             self.assertEqual(ctx_off.exception.status_code, 502)
             self.assertIn("offline", ctx_off.exception.message.lower())
 
+    def test_real_vocab_dict_store_two_way_gist_sync_and_overview(self) -> None:
+        """Regression test: real vocab.py dict-schema vocab_data.json syncs 2-way cleanly without validation errors."""
+        import datetime as dt
+        from toeic_web import vocab
+
+        token = "ghp_RealVocabDictSchemaSyncToken12345"
+        mock_state = _MockGistState(expected_token=token)
+        mock_srv, mock_th, api_base = _start_mock_gist_server(mock_state)
+        try:
+            with tempfile.TemporaryDirectory(prefix="toeic_sync_vocab_dict_") as tmp:
+                tmp_root = Path(tmp)
+                t1 = dt.datetime(2026, 12, 26, 9, 0, tzinfo=dt.timezone.utc)
+                t2 = dt.datetime(2026, 12, 26, 14, 0, tzinfo=dt.timezone.utc)
+                t3 = dt.datetime(2026, 12, 27, 8, 0, tzinfo=dt.timezone.utc)
+
+                def _init_empty_device(dev_dir: Path) -> tuple[Path, Path, Path, Path]:
+                    dev_dir.mkdir(parents=True, exist_ok=True)
+                    cfg = dev_dir / "sync_config.json"
+                    hist = dev_dir / "study_history.json"
+                    err = dev_dir / "error_log.json"
+                    voc = dev_dir / "vocab_data.json"
+                    hist.write_text(json.dumps({"version": 1, "sessions": [], "pack_status": {}}), encoding="utf-8")
+                    err.write_text(
+                        json.dumps({"meta": {"version": 1}, "part_metrics": {}, "items": {}}),
+                        encoding="utf-8",
+                    )
+                    return cfg, hist, err, voc
+
+                a_cfg, a_hist, a_err, a_voc = _init_empty_device(tmp_root / "linux")
+                b_cfg, b_hist, b_err, b_voc = _init_empty_device(tmp_root / "android")
+
+                # Device A creates real dict-schema vocab_data.json via vocab.py APIs
+                wa_inv = vocab.quick_add_word(
+                    word="invoice", meaning="hóa đơn", vocab_path=a_voc, now=t1
+                )["word"]
+                vocab.quick_add_word(
+                    word="reimburse", meaning="hoàn tiền", vocab_path=a_voc, now=t1
+                )
+                vocab.submit_session(
+                    mode="quiz",
+                    results=[{"word_id": wa_inv["id"], "is_correct": True}],
+                    set_id=vocab.AUTO_PRACTICE_SET_ID,
+                    vocab_path=a_voc,
+                    now=t1,
+                )
+
+                # Device B independently adds same word 'invoice' (different random id) + 'itinerary' and studies 'invoice' twice
+                wb_inv = vocab.quick_add_word(
+                    word="invoice", meaning="hóa đơn thương mại", vocab_path=b_voc, now=t2
+                )["word"]
+                vocab.quick_add_word(
+                    word="itinerary", meaning="lịch trình", vocab_path=b_voc, now=t2
+                )
+                vocab.submit_session(
+                    mode="quiz",
+                    results=[{"word_id": wb_inv["id"], "is_correct": True}],
+                    set_id=vocab.AUTO_PRACTICE_SET_ID,
+                    vocab_path=b_voc,
+                    now=t2,
+                )
+                vocab.submit_session(
+                    mode="typing",
+                    results=[{"word_id": wb_inv["id"], "is_correct": True}],
+                    set_id=vocab.AUTO_PRACTICE_SET_ID,
+                    vocab_path=b_voc,
+                    now=t3,
+                )
+
+                self.assertIsInstance(json.loads(a_voc.read_text(encoding="utf-8"))["sets"], dict)
+                self.assertIsInstance(json.loads(a_voc.read_text(encoding="utf-8"))["words"], dict)
+
+                cloud_sync.update_config(a_cfg, {"token": token, "device_name": "Linux"})
+                cloud_sync.update_config(b_cfg, {"token": token, "device_name": "Android"})
+
+                # 1. Linux creates Gist
+                r1 = cloud_sync.sync_now(
+                    config_path=a_cfg,
+                    history_path=a_hist,
+                    error_log_path=a_err,
+                    vocab_path=a_voc,
+                    api_base=api_base,
+                )
+                self.assertEqual(r1["action"], "created")
+                self.assertFalse(r1["local_changed"])
+                self.assertEqual(r1["summary"]["vocab_words"], 2)
+
+                # 2. Linux syncs a second time against its own dict-schema Gist -> must succeed (previously threw vocab_data list error!)
+                r1_again = cloud_sync.sync_now(
+                    config_path=a_cfg,
+                    history_path=a_hist,
+                    error_log_path=a_err,
+                    vocab_path=a_voc,
+                    api_base=api_base,
+                )
+                self.assertEqual(r1_again["action"], "up_to_date")
+                self.assertTrue(r1_again["remote_pulled"])
+                self.assertFalse(r1_again["remote_pushed"])
+                self.assertFalse(r1_again["local_changed"])
+
+                # 3. Android discovers Gist & merges both devices' real dict-schema stores
+                r2 = cloud_sync.sync_now(
+                    config_path=b_cfg,
+                    history_path=b_hist,
+                    error_log_path=b_err,
+                    vocab_path=b_voc,
+                    api_base=api_base,
+                )
+                self.assertEqual(r2["action"], "merged")
+                self.assertTrue(r2["local_changed"])
+                self.assertEqual(r2["summary"]["vocab_words"], 3)
+
+                # 4. Linux pulls merged Gist -> local state updates (local_changed=True) with zero extra PATCH
+                r3 = cloud_sync.sync_now(
+                    config_path=a_cfg,
+                    history_path=a_hist,
+                    error_log_path=a_err,
+                    vocab_path=a_voc,
+                    api_base=api_base,
+                )
+                self.assertEqual(r3["action"], "up_to_date")
+                self.assertTrue(r3["remote_pulled"])
+                self.assertFalse(r3["remote_pushed"])
+                self.assertTrue(r3["local_changed"])
+
+                # 5. Linux syncs once more immediately -> idle no-op (local_changed=False)
+                r4 = cloud_sync.sync_now(
+                    config_path=a_cfg,
+                    history_path=a_hist,
+                    error_log_path=a_err,
+                    vocab_path=a_voc,
+                    api_base=api_base,
+                )
+                self.assertEqual(r4["action"], "up_to_date")
+                self.assertFalse(r4["remote_pushed"])
+                self.assertFalse(r4["local_changed"])
+
+                # Both devices must load cleanly in vocab.get_overview() with zero corrupt backups
+                for label, vp in (("linux", a_voc), ("android", b_voc)):
+                    ov = vocab.get_overview(vocab_path=vp, now=t3)
+                    self.assertEqual(ov["stats"]["total_words"], 3, label)
+                    self.assertEqual(list(vp.parent.glob("vocab_data.corrupt.*.json")), [], label)
+                    raw = json.loads(vp.read_text(encoding="utf-8"))
+                    self.assertIsInstance(raw["sets"], dict, label)
+                    self.assertIsInstance(raw["words"], dict, label)
+                    by_norm = {w["normalized"]: w for w in raw["words"].values()}
+                    self.assertEqual(set(by_norm.keys()), {"invoice", "reimburse", "itinerary"}, label)
+                    self.assertEqual(by_norm["invoice"]["srs_level"], 2, label)
+                    self.assertEqual(by_norm["invoice"]["total_reviews"], 2, label)
+                    self.assertEqual(len(raw["sessions"]), 3, label)
+        finally:
+            mock_srv.shutdown()
+            mock_srv.server_close()
+            mock_th.join(timeout=5.0)
+
+    def test_frontend_auto_sync_triggers_and_js_syntax(self) -> None:
+        import shutil
+        import subprocess
+
+        app_js = (_REPO_ROOT / "toeic_web" / "static" / "app.js").read_text(encoding="utf-8")
+        vocab_js = (_REPO_ROOT / "toeic_web" / "static" / "vocab.js").read_text(encoding="utf-8")
+
+        for required_snippet in (
+            'window.addEventListener("toeic:quizGraded"',
+            'window.addEventListener("toeic:vocabSubmitted"',
+            'window.addEventListener("toeic:vocabMutated"',
+            'window.addEventListener("toeic:progressMutated"',
+            'document.addEventListener("visibilitychange"',
+            'window.addEventListener("focus"',
+            'window.addEventListener("online"',
+            "FOREGROUND_SYNC_COOLDOWN_MS",
+            "autoSyncPendingWhileInFlight",
+            "res.local_changed",
+            'action: "pack_status"',
+            'action: "sr_log"',
+            'action: "sr_review"',
+        ):
+            self.assertIn(required_snippet, app_js)
+
+        for required_vocab_snippet in (
+            "NON_MUTATING_VOCAB_POST_PATHS",
+            '"/api/vocab/session/start"',
+            '"/api/vocab/translate"',
+            'new CustomEvent("toeic:vocabMutated"',
+        ):
+            self.assertIn(required_vocab_snippet, vocab_js)
+
+        node_bin = shutil.which("node")
+        if node_bin:
+            for js_file in (
+                _REPO_ROOT / "toeic_web" / "static" / "app.js",
+                _REPO_ROOT / "toeic_web" / "static" / "vocab.js",
+            ):
+                proc = subprocess.run(
+                    [node_bin, "--check", str(js_file)],
+                    capture_output=True,
+                    text=True,
+                    check=False,
+                )
+                self.assertEqual(
+                    proc.returncode,
+                    0,
+                    f"JS syntax check failed for {js_file.name}: {proc.stderr}",
+                )
+
 
 if __name__ == "__main__":
     unittest.main()
