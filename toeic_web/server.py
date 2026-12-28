@@ -1253,6 +1253,7 @@ class ToeicRequestHandler(BaseHTTPRequestHandler):
             error_log_path=self.server.error_log_path,
         )
         result["session"] = {
+            "recorded": bool(session_rec.get("recorded", True)),
             "session_id": session_rec["session_id"],
             "by_part": session_rec["by_part"],
         }

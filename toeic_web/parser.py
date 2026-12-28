@@ -1452,10 +1452,11 @@ def grade_pack(
         detail = ans_pack.details.get(q.qid)
         correct_letter = resolved_letters.get(q.qid, "")
         chosen_letter = _normalize_chosen_letter(answers.get(q.qid, ""))
-        if chosen_letter:
+        is_answered = bool(chosen_letter)
+        if is_answered:
             answered_count += 1
 
-        is_correct = bool(correct_letter and chosen_letter == correct_letter)
+        is_correct = bool(is_answered and correct_letter and chosen_letter == correct_letter)
         if is_correct:
             correct_count += 1
 
@@ -1501,10 +1502,10 @@ def grade_pack(
         else:
             transcript_html = ""
 
-        # Pacing metrics
+        # Pacing metrics (only for answered questions so unanswered items never skew speed)
         seconds: float | None = None
         pace_ok: bool | None = None
-        if timings is not None and q.qid in timings and timings[q.qid] is not None:
+        if is_answered and timings is not None and q.qid in timings and timings[q.qid] is not None:
             sec_val = max(0.0, float(timings[q.qid]))
             seconds = round(sec_val, 2)
             pace_ok = sec_val <= ets_target
@@ -1519,6 +1520,7 @@ def grade_pack(
                 "ets_target": ets_target,
                 "chosen": chosen_letter,
                 "correct": correct_letter,
+                "is_answered": is_answered,
                 "is_correct": is_correct,
                 "answer_text": answer_text,
                 "dang_cau": dang_cau,
@@ -1531,8 +1533,9 @@ def grade_pack(
         )
 
     total = len(target_questions)
-    wrong_count = total - correct_count
-    accuracy_pct = round(correct_count / total * 100.0, 1) if total else 0.0
+    unanswered_count = total - answered_count
+    wrong_count = answered_count - correct_count
+    accuracy_pct = round(correct_count / answered_count * 100.0, 1) if answered_count > 0 else None
     total_seconds = round(sum(timed_values), 1) if timed_values else 0.0
     avg_seconds = round(total_seconds / len(timed_values), 1) if timed_values else 0.0
 
@@ -1541,6 +1544,7 @@ def grade_pack(
         "title": ex_pack.title,
         "total": total,
         "answered": answered_count,
+        "unanswered_count": unanswered_count,
         "correct_count": correct_count,
         "wrong_count": wrong_count,
         "accuracy_pct": accuracy_pct,

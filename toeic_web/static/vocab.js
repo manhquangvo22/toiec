@@ -3165,7 +3165,7 @@
       const baseEl = anchor.nodeType === 3 ? anchor.parentElement : anchor;
       const block =
         baseEl && typeof baseEl.closest === "function"
-          ? baseEl.closest("p, li, .question-stem, .option-label, .explanation-box, td, .vfc-example, .sr-item-stem")
+          ? baseEl.closest("p, li, .question-stem, .option-text, .option-label, .explanation-box, td, .vfc-example, .sr-item-stem")
           : null;
       const full = (block ? block.textContent : anchor.textContent || "").replace(/\s+/g, " ").trim();
       if (!full) return "";
@@ -3781,10 +3781,11 @@
     const result = detail.result;
     const questions = Array.isArray(detail.questions) ? detail.questions : [];
     const gradedItems = (result && (result.results || result.items)) || [];
-    if (!gradedItems.length) return;
+    const answeredItems = gradedItems.filter((it) => Boolean(it && (it.is_answered ?? it.chosen)));
+    if (!answeredItems.length) return;
 
     const qMap = new Map(questions.map((q) => [q.qid, q]));
-    const enriched = gradedItems.map((it) => {
+    const enriched = answeredItems.map((it) => {
       const q = qMap.get(it.qid) || {};
       return {
         qid: it.qid,

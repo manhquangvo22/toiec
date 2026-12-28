@@ -500,17 +500,50 @@ def _render_fenced_code(
     return f"<pre><code>{escaped_code}</code></pre>", i
 
 
+_HEADER_FIELD_NAME = r"(?:To|From|Date|Sent|Subject|Re|Cc|Bcc|Attachments?)"
+_HEADER_FIELD_LINE_RE = re.compile(
+    rf"^(?:\*{{1,2}}|_{{1,2}})?{_HEADER_FIELD_NAME}"
+    rf"(?:(?:\*{{1,2}}|_{{1,2}})?\s*:|\s*:(?:\*{{1,2}}|_{{1,2}})?)(?:\s|$)",
+    re.IGNORECASE,
+)
+_HEADER_MID_SPLIT_RE = re.compile(
+    r"(?<=\S)\s+(?=(?:\*{1,2}|_{1,2})?"
+    r"(?:To|From|Date|Sent|Subject|Cc|Bcc|Attachments?)"
+    r"(?:(?:\*{1,2}|_{1,2})?\s*:|\s*:(?:\*{1,2}|_{1,2})?)(?:\s|$))",
+    re.IGNORECASE,
+)
+
+
+def _expand_header_lines(raw_lines: list[str]) -> list[str]:
+    """Split single-line multi-field email/memo headers (e.g. 'To: ... From: ...') into separate lines."""
+    expanded: list[str] = []
+    for raw in raw_lines:
+        stripped = raw.strip()
+        if stripped and _HEADER_FIELD_LINE_RE.match(stripped) and _HEADER_MID_SPLIT_RE.search(stripped):
+            parts = [p.strip() for p in _HEADER_MID_SPLIT_RE.split(stripped) if p.strip()]
+            if len(parts) > 1:
+                expanded.extend(parts)
+                continue
+        expanded.append(raw)
+    return expanded
+
+
 def _should_break_between(prev_raw: str, next_raw: str, *, in_blockquote: bool) -> bool:
     """Decide whether a single newline between two paragraph lines becomes ``<br>``."""
     # Explicit Markdown hard line breaks (trailing 2+ spaces or trailing backslash)
     if prev_raw.endswith("  ") or prev_raw.endswith("\\"):
         return True
-    if not in_blockquote:
-        return False
 
     prev_s = prev_raw.strip()
     next_s = next_raw.strip()
     if not prev_s or not next_s:
+        return False
+
+    # Always keep each email/memo header field (To/From/Date/Subject/Attachment...) on its own line
+    if _HEADER_FIELD_LINE_RE.match(prev_s) or _HEADER_FIELD_LINE_RE.match(next_s):
+        return True
+
+    if not in_blockquote:
         return False
 
     # Preserve line breaks for headers, chat messages, bold/italic metadata lines, URLs
@@ -534,10 +567,11 @@ def _join_inline_lines(raw_lines: list[str], *, in_blockquote: bool) -> str:
     """Join lines of a paragraph or list item lead with smart ``<br>`` handling."""
     if not raw_lines:
         return ""
-    segments: list[list[str]] = [[raw_lines[0]]]
-    for idx in range(1, len(raw_lines)):
-        prev_raw = raw_lines[idx - 1]
-        cur_raw = raw_lines[idx]
+    logical_lines = _expand_header_lines(raw_lines)
+    segments: list[list[str]] = [[logical_lines[0]]]
+    for idx in range(1, len(logical_lines)):
+        prev_raw = logical_lines[idx - 1]
+        cur_raw = logical_lines[idx]
         if _should_break_between(prev_raw, cur_raw, in_blockquote=in_blockquote):
             segments.append([cur_raw])
         else:

@@ -933,6 +933,88 @@ class TestPackAndDocParser(unittest.TestCase):
             self.assertEqual(cat["by_part"]["Part 2"]["total_questions"], 1)
             self.assertEqual(cat["by_part"]["Part 5"]["total_questions"], 1)
 
+    def test_email_and_memo_headers_preserve_line_breaks(self) -> None:
+        raw_email = (
+            "To: rwiest@lupinecityhall.com\n"
+            "From: dbryant@arcospartners.com\n"
+            "Date: April 12\n"
+            "Subject: RE: Site Survey\n"
+            "Attachment: [Survey]"
+        )
+        html_out, _ = render_markdown(raw_email)
+        self.assertEqual(
+            html_out,
+            "<p>To: rwiest@lupinecityhall.com<br>"
+            "From: dbryant@arcospartners.com<br>"
+            "Date: April 12<br>"
+            "Subject: RE: Site Survey<br>"
+            "Attachment: [Survey]</p>",
+        )
+
+        bold_email = (
+            "**To:** amal.abboud@bunzifoundation.org\n"
+            "**From:** maria@myemail.com\n"
+            "**Subject:** Re: Project Coordinator"
+        )
+        bold_html, _ = render_markdown(bold_email)
+        self.assertIn("<strong>To:</strong> amal.abboud@bunzifoundation.org<br>", bold_html)
+        self.assertIn("<strong>From:</strong> maria@myemail.com<br>", bold_html)
+        self.assertIn("<strong>Subject:</strong> Re: Project Coordinator", bold_html)
+
+        inline_header = "> Subject: Application Attachment: Résumé"
+        inline_html, _ = render_markdown(inline_header)
+        self.assertIn("Subject: Application<br>Attachment: Résumé", inline_html)
+
+        # Verify actual ETS pack email passage breaks To/From/Date/Subject/Attachment onto separate lines
+        ets_pack = load_pack("ets2021_t01_reading", PLAN_DIR)
+        rwiest_html = ""
+        for sec in ets_pack["sections"]:
+            for q in sec["questions"]:
+                if "rwiest@lupinecityhall.com" in (q.get("context_html") or ""):
+                    rwiest_html = q["context_html"]
+                    break
+            if rwiest_html:
+                break
+        self.assertIn(
+            "To: rwiest@lupinecityhall.com<br>From: dbryant@arcospartners.com<br>"
+            "Date: April 12<br>Subject: Site Survey<br>Attachment: [Survey]",
+            rwiest_html,
+        )
+
+    def test_grade_pack_ignores_unanswered_questions(self) -> None:
+        # Partial submit: 2 answered (1 correct, 1 wrong), 10 unanswered in week1 section 1
+        partial = grade_pack(
+            "week1",
+            {"W1_D1_Q01": "B", "W1_D1_Q02": "D"},
+            section_index=1,
+            timings={"W1_D1_Q01": 15.0, "W1_D1_Q02": 25.0, "W1_D1_Q03": 99.0},
+            plan_dir=PLAN_DIR,
+        )
+        self.assertEqual(partial["total"], 12)
+        self.assertEqual(partial["answered"], 2)
+        self.assertEqual(partial["unanswered_count"], 10)
+        self.assertEqual(partial["correct_count"], 1)
+        self.assertEqual(partial["wrong_count"], 1)
+        self.assertAlmostEqual(float(partial["accuracy_pct"]), 50.0, places=1)
+        # Unanswered item timing must be excluded
+        self.assertAlmostEqual(float(partial["total_seconds"]), 40.0, places=1)
+        self.assertAlmostEqual(float(partial["avg_seconds"]), 20.0, places=1)
+        by_qid = {row["qid"]: row for row in partial["results"]}
+        self.assertTrue(by_qid["W1_D1_Q01"]["is_answered"])
+        self.assertTrue(by_qid["W1_D1_Q02"]["is_answered"])
+        self.assertFalse(by_qid["W1_D1_Q03"]["is_answered"])
+        self.assertIsNone(by_qid["W1_D1_Q03"]["seconds"])
+
+        # Zero-answer submit: accuracy_pct is None and wrong_count is 0
+        empty = grade_pack("week1", {}, section_index=1, plan_dir=PLAN_DIR)
+        self.assertEqual(empty["total"], 12)
+        self.assertEqual(empty["answered"], 0)
+        self.assertEqual(empty["unanswered_count"], 12)
+        self.assertEqual(empty["correct_count"], 0)
+        self.assertEqual(empty["wrong_count"], 0)
+        self.assertIsNone(empty["accuracy_pct"])
+        self.assertEqual(empty["total_seconds"], 0.0)
+
 
 if __name__ == "__main__":
     unittest.main()

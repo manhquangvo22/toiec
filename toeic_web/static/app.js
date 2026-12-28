@@ -1624,6 +1624,7 @@
       renderTimer();
       renderQuizBody();
       updateAnsweredCount();
+      syncSubmitButtonState();
       renderSidebar();
     } catch (err) {
       if (reqSeq !== state.packReqSeq) return;
@@ -1684,6 +1685,7 @@
     setVisible(els.btnLogSr, false);
     if (els.srLogStatus) els.srLogStatus.textContent = "";
     setVisible(els.packEmpty, true);
+    syncSubmitButtonState();
 
     syncSidebarVisibility();
     renderTimer();
@@ -1882,14 +1884,16 @@
       setVisible(els.resultFilters, false);
       setVisible(els.btnLogSr, false);
     } else if (state.gradeResult) {
+      const gradedAnswered = Number(state.gradeResult.answered ?? 0);
       setVisible(els.resultBanner, true);
       setVisible(els.resultFilters, true);
-      setVisible(els.btnLogSr, true);
+      setVisible(els.btnLogSr, gradedAnswered > 0);
     }
 
     renderSectionPills();
     renderQuizBody();
     updateAnsweredCount();
+    syncSubmitButtonState();
   }
 
   function getAllPackQuestions() {
@@ -3102,8 +3106,9 @@
     return bar;
   }
 
-  function buildGroupAudioStrip(group, playerKey, isGroupGraded, fullCtrl) {
+  function buildGroupAudioStrip(group, playerKey, isGroupGraded, fullCtrl, opts = {}) {
     const audioSpec = group.groupAudio || {};
+    const pairedWithInline = opts.pairedWithInline !== false;
     const firstQid =
       Array.isArray(group.questions) && group.questions[0] ? group.questions[0].qid : "";
     const cueIdx = fullCtrl ? fullCtrl.findCueIndexForGroup(group.audioGroupId, firstQid) : -1;
@@ -3121,7 +3126,7 @@
         `Mốc ${formatAudioClock(cueSec)}`
       );
       fullCtrl.registerCueTimeEl(cueIdx, timeBadge);
-    } else if (audioSpec.mode === "ets_audio_missing") {
+    } else if (!pairedWithInline && audioSpec.mode === "ets_audio_missing") {
       timeBadge = el("span", { className: "badge badge-warn" }, "Thiếu MP3 ETS");
     }
 
@@ -3131,7 +3136,7 @@
             "button",
             {
               type: "button",
-              className: "btn btn-primary btn-sm group-audio-jump-btn",
+              className: "btn btn-secondary btn-sm group-audio-jump-btn",
               title: "Phát liên tục từ đoạn hội thoại / bài nói này trên thanh Full Audio",
               onClick: () => fullCtrl.seekToCue(cueIdx, true, false),
             },
@@ -3141,7 +3146,7 @@
 
     let revealBtn = null;
     let scriptPreviewEl = null;
-    if (!isGroupGraded && scriptLines.length > 0) {
+    if (!pairedWithInline && !isGroupGraded && scriptLines.length > 0) {
       const isShown = state.audioRevealMap.get(playerKey) === true;
       scriptPreviewEl = el("div", {
         className: "inline-audio-script-preview",
@@ -3174,7 +3179,7 @@
     }
 
     const missingNote =
-      !isGroupGraded && audioSpec.mode === "ets_audio_missing" && audioSpec.audio_note
+      !pairedWithInline && !isGroupGraded && audioSpec.mode === "ets_audio_missing" && audioSpec.audio_note
         ? el("div", { className: "inline-audio-note" }, String(audioSpec.audio_note))
         : null;
 
@@ -3182,7 +3187,7 @@
       "div",
       {
         className: `group-audio-strip${isGroupGraded ? " is-graded" : ""}`,
-        dataset: { audioKey: playerKey },
+        dataset: { audioStripKey: playerKey },
       },
       el(
         "div",
@@ -3773,9 +3778,12 @@
 
   function buildQuestionCard(q, gradeRes, audioOpts = {}) {
     const chosenLetter = state.answers[q.qid] || "";
+    const isGradedAnswered = Boolean(gradeRes && (gradeRes.is_answered ?? gradeRes.chosen));
     const cardClasses = ["question-card"];
     if (gradeRes) {
-      cardClasses.push(gradeRes.is_correct ? "is-correct" : "is-wrong");
+      cardClasses.push(
+        !isGradedAnswered ? "is-unanswered" : gradeRes.is_correct ? "is-correct" : "is-wrong"
+      );
     }
 
     const headerBadges = [];
@@ -3807,11 +3815,11 @@
     if (gradeRes) {
       if (gradeRes.is_correct) {
         headerBadges.push(el("span", { className: "badge badge-ok" }, "✓ Đúng"));
-      } else if (gradeRes.chosen) {
+      } else if (isGradedAnswered) {
         headerBadges.push(el("span", { className: "badge badge-warn" }, "✗ Sai"));
       } else {
         headerBadges.push(
-          el("span", { className: "badge badge-warn" }, "Chưa trả lời")
+          el("span", { className: "badge badge-muted" }, "Chưa chọn")
         );
       }
       if (
@@ -3921,6 +3929,14 @@
         optTextEl
       );
 
+      labelEl.addEventListener("click", (evt) => {
+        if (evt.target === radioInput) return;
+        const sel = window.getSelection ? window.getSelection() : null;
+        if (sel && !sel.isCollapsed && String(sel.toString() || "").trim().length > 0) {
+          evt.preventDefault();
+        }
+      });
+
       radioInput.addEventListener("change", () => {
         if (!radioInput.checked) return;
         handleOptionSelect(q.qid, optKey, optionListEl);
@@ -3935,6 +3951,7 @@
         className: cardClasses.join(" "),
         dataset: {
           qid: q.qid,
+          isAnswered: gradeRes ? String(isGradedAnswered) : "",
           isCorrect: gradeRes ? String(Boolean(gradeRes.is_correct)) : "",
         },
       },
@@ -4049,10 +4066,12 @@
     for (const cell of cells) {
       const qid = cell.dataset.qid;
       const gRes = resultsMap.get(qid);
+      const gAnswered = Boolean(gRes && (gRes.is_answered ?? gRes.chosen));
       const answered = Boolean(state.answers[qid]);
       cell.classList.toggle("is-answered", !gRes && answered);
       cell.classList.toggle("is-correct", Boolean(gRes && gRes.is_correct));
-      cell.classList.toggle("is-wrong", Boolean(gRes && !gRes.is_correct));
+      cell.classList.toggle("is-wrong", Boolean(gRes && gAnswered && !gRes.is_correct));
+      cell.classList.toggle("is-unanswered", Boolean(gRes && !gAnswered));
     }
     const progEl = els.quizNavigator.querySelector(".qnav-progress-badge");
     if (progEl) {
@@ -4081,7 +4100,7 @@
         `.question-card[data-qid="${CSS.escape(qid)}"]`
       );
       if (target) {
-        if (target.hidden && state.resultFilter === "wrong") {
+        if (target.hidden && state.resultFilter !== "all") {
           applyResultFilter("all");
         }
         target.scrollIntoView({ behavior: "smooth", block: "center" });
@@ -4138,14 +4157,22 @@
       );
     } else {
       const gradedVisible = allVisibleQs.filter((q) => resultsMap.has(q.qid));
-      const okN = gradedVisible.filter((q) => resultsMap.get(q.qid).is_correct).length;
-      const wrongN = gradedVisible.length - okN;
+      const answeredVisible = gradedVisible.filter((q) => {
+        const r = resultsMap.get(q.qid);
+        return Boolean(r && (r.is_answered ?? r.chosen));
+      });
+      const okN = answeredVisible.filter((q) => resultsMap.get(q.qid).is_correct).length;
+      const wrongN = answeredVisible.length - okN;
+      const skippedN = gradedVisible.length - answeredVisible.length;
       els.quizNavigator.appendChild(
         el(
           "div",
           { className: "qnav-score-strip" },
           el("span", { className: "qnav-score-ok" }, `✓ ${okN} đúng`),
-          el("span", { className: "qnav-score-wrong" }, `✗ ${wrongN} sai`)
+          el("span", { className: "qnav-score-wrong" }, `✗ ${wrongN} sai`),
+          skippedN > 0
+            ? el("span", { className: "qnav-score-skipped" }, `• ${skippedN} bỏ qua`)
+            : null
         )
       );
     }
@@ -4165,10 +4192,11 @@
 
       for (const q of qs) {
         const gRes = resultsMap.get(q.qid);
+        const gAnswered = Boolean(gRes && (gRes.is_answered ?? gRes.chosen));
         const isAns = Boolean(state.answers[q.qid]);
         const cls = ["qnav-cell"];
         if (gRes) {
-          cls.push(gRes.is_correct ? "is-correct" : "is-wrong");
+          cls.push(!gAnswered ? "is-unanswered" : gRes.is_correct ? "is-correct" : "is-wrong");
         } else if (isAns) {
           cls.push("is-answered");
         }
@@ -4232,12 +4260,83 @@
     );
   }
 
-  function decorateSplitPassageBlanks(passageBox, groupWrap, isPart6Group) {
+  function decorateSplitPassageBlanks(passageBox, groupWrap, isPart6Group, groupQuestions = []) {
     if (!passageBox) return;
+
+    const p6MetaByKey = new Map();
+    const validP6Nums = new Set();
+    if (isPart6Group && Array.isArray(groupQuestions)) {
+      groupQuestions.forEach((q, idx) => {
+        if (!q) return;
+        const opts = Array.isArray(q.options) ? q.options : [];
+        const nonEmptyOpts = opts
+          .map((o) => String((o && (o.text || o.html)) || "").replace(/<[^>]+>/g, "").trim())
+          .filter(Boolean);
+        const sentCount = nonEmptyOpts.filter((t) => /[.?!]["”']?$/.test(t)).length;
+        const isSentenceBlank =
+          nonEmptyOpts.length > 0 &&
+          (sentCount >= Math.min(3, nonEmptyOpts.length));
+
+        const localStr =
+          q.local_num !== undefined && q.local_num !== null ? String(q.local_num) : "";
+        const qidStr = String(q.qid || "");
+        const qidNumMatch = qidStr.match(/(\d{1,3})$/);
+        const qidNumStr = qidNumMatch ? String(Number(qidNumMatch[1])) : "";
+        const relPosStr = String(idx + 1);
+
+        const meta = {
+          qid: qidStr,
+          localNum: localStr,
+          displayNum: qidNumStr || localStr || relPosStr,
+          isSentenceBlank,
+        };
+        if (localStr) {
+          validP6Nums.add(localStr);
+          p6MetaByKey.set(localStr, meta);
+        }
+        if (qidNumStr) {
+          validP6Nums.add(qidNumStr);
+          p6MetaByKey.set(qidNumStr, meta);
+        }
+        validP6Nums.add(relPosStr);
+        if (!p6MetaByKey.has(relPosStr)) {
+          p6MetaByKey.set(relPosStr, meta);
+        }
+        if (qidStr) {
+          p6MetaByKey.set(qidStr, meta);
+        }
+      });
+    }
+
+    const getBlockPrefixText = (tNode, matchIndex) => {
+      const textBefore = (tNode.nodeValue || "").slice(0, matchIndex);
+      const block = tNode.parentElement
+        ? tNode.parentElement.closest("p, li, td, th, blockquote, div")
+        : null;
+      if (!block) return textBefore;
+      try {
+        const range = document.createRange();
+        range.setStart(block, 0);
+        range.setEnd(tNode, matchIndex);
+        return range.toString();
+      } catch {
+        return textBefore;
+      }
+    };
+
+    const shouldDropTrailingDot = (beforeBlockText, afterDotText, meta) => {
+      const beforeTrim = String(beforeBlockText || "").trim();
+      const afterTrim = String(afterDotText || "").trimStart();
+      const isAfterSentenceEnd = beforeTrim === "" || /[.?!][”"»']?$/.test(beforeTrim);
+      const isLowercaseAfter = /^[a-z]/.test(afterTrim);
+      const isSentenceBlank = Boolean(meta && meta.isSentenceBlank);
+      return isLowercaseAfter || isSentenceBlank || isAfterSentenceEnd;
+    };
+
     const walker = document.createTreeWalker(passageBox, NodeFilter.SHOW_TEXT);
     const textNodes = [];
     const markerTestRe = isPart6Group
-      ? /(?:[—–-]{1,4}\s*[\[(]\d{1,3}[\])]\s*[—–-]{1,4}|--\(\d{1,3}\)--|(?:^|[\s(])(13[1-9]|14[0-6])\.(?=\s|$))/
+      ? /(?:\b(\d{1,3})\s*[—–_-]{1,10}\s*[\[(]\1[\])]\s*[—–_-]{1,10}|[—–_-]{1,10}\s*[\[(][A-Za-z0-9_]*\d{1,3}[\])]\s*[—–_-]{1,10}|--\(\d{1,3}\)--|\[\d{1,3}\]|(?:^|[\s(])(13[1-9]|14[0-6])\.(?=\s|$))/
       : /(?:[—–-]{1,4}\s*[\[(]\d{1,3}[\])]\s*[—–-]{1,4}|--\(\d{1,3}\)--)/;
     let node;
     while ((node = walker.nextNode())) {
@@ -4248,22 +4347,58 @@
       }
     }
     const markerRe = isPart6Group
-      ? /(?:[—–-]{1,4}\s*[\[(](\d{1,3})[\])]\s*[—–-]{1,4}|--\((\d{1,3})\)--|(?<=^|[\s(])(13[1-9]|14[0-6])\.(?=\s|$))/g
+      ? /(?:\b(\d{1,3})\s*[—–_-]{1,10}\s*[\[(]\1[\])]\s*[—–_-]{1,10}|[—–_-]{1,10}\s*[\[(](?:[A-Za-z0-9_]*?)(\d{1,3})[\])]\s*[—–_-]{1,10}|--\((\d{1,3})\)--|\[(\d{1,3})\]|(?<=^|[\s(])(13[1-9]|14[0-6])\.(?=\s|$))/g
       : /(?:[—–-]{1,4}\s*[\[(](\d{1,3})[\])]\s*[—–-]{1,4}|--\((\d{1,3})\)--)/g;
+
     for (const tNode of textNodes) {
       const text = tNode.nodeValue || "";
       markerRe.lastIndex = 0;
       let lastIdx = 0;
       let match;
+      let replacedAny = false;
       const frag = document.createDocumentFragment();
+      let lastDroppedMeta = null;
+      let lastMatchEndedAtTextEnd = false;
+
       while ((match = markerRe.exec(text)) !== null) {
-        if (match.index > lastIdx) {
-          frag.appendChild(document.createTextNode(text.slice(lastIdx, match.index)));
+        const rawNum = match[1] || match[2] || match[3] || match[4] || match[5] || "";
+        const isBareBracket = Boolean(isPart6Group && match[4]);
+        const numStr = rawNum ? String(Number(rawNum)) : "";
+        if (!numStr) continue;
+        if (isBareBracket && !validP6Nums.has(numStr)) {
+          continue;
         }
-        const numStr = match[1] || match[2] || match[3] || "";
+
         const numVal = Number(numStr);
-        const isPart6Blank = numVal >= 131 && numVal <= 146;
-        const label = isPart6Blank ? `--(${numStr})--` : `[${numStr}]`;
+        const isPart6Blank = isPart6Group || (numVal >= 131 && numVal <= 146);
+        const meta = isPart6Group ? p6MetaByKey.get(numStr) || null : null;
+        const label = isPart6Blank ? `---${numStr}---` : `[${numStr}]`;
+
+        let segStart = match.index;
+        let segEnd = match.index + match[0].length;
+        const prefixSlice = text.slice(lastIdx, segStart);
+
+        if (prefixSlice) {
+          frag.appendChild(document.createTextNode(prefixSlice));
+        }
+        if (isPart6Blank && segStart > 0 && /[A-Za-z0-9]$/.test(text.slice(0, segStart))) {
+          frag.appendChild(document.createTextNode(" "));
+        }
+
+        if (isPart6Blank) {
+          const remaining = text.slice(segEnd);
+          const trailingDotMatch = remaining.match(/^(\s*)\./);
+          if (trailingDotMatch) {
+            const afterDot = remaining.slice(trailingDotMatch[0].length);
+            const beforeBlock = getBlockPrefixText(tNode, segStart);
+            if (shouldDropTrailingDot(beforeBlock, afterDot, meta)) {
+              segEnd += trailingDotMatch[0].length;
+            }
+          }
+        }
+
+        const targetQid = meta && meta.qid ? meta.qid : "";
+        const targetLocal = meta && meta.localNum ? meta.localNum : numStr;
         const markerBtn = el(
           "button",
           {
@@ -4273,7 +4408,17 @@
             title: isPart6Blank ? `Chuyển tới câu ${numStr}` : `Vị trí chèn câu [${numStr}]`,
             onClick: () => {
               if (!groupWrap || !isPart6Blank) return;
-              const targetCard = groupWrap.querySelector(`.question-card-split[data-local-num="${numStr}"]`);
+              const targetCard =
+                (targetQid &&
+                  groupWrap.querySelector(
+                    `.question-card-split[data-qid="${CSS.escape(targetQid)}"]`
+                  )) ||
+                groupWrap.querySelector(
+                  `.question-card-split[data-local-num="${CSS.escape(targetLocal)}"]`
+                ) ||
+                groupWrap.querySelector(
+                  `.question-card-split[data-local-num="${CSS.escape(numStr)}"]`
+                );
               if (targetCard) {
                 targetCard.scrollIntoView({ behavior: "smooth", block: "nearest" });
                 targetCard.classList.remove("is-pulse");
@@ -4285,13 +4430,55 @@
           label
         );
         frag.appendChild(markerBtn);
-        lastIdx = match.index + match[0].length;
+
+        if (isPart6Blank && segEnd < text.length && /^[A-Za-z0-9]/.test(text.slice(segEnd))) {
+          frag.appendChild(document.createTextNode(" "));
+        }
+
+        replacedAny = true;
+        lastIdx = segEnd;
+        markerRe.lastIndex = segEnd;
+        lastDroppedMeta = meta;
+        lastMatchEndedAtTextEnd = segEnd === text.length;
       }
-      if (lastIdx > 0) {
+
+      if (replacedAny) {
         if (lastIdx < text.length) {
           frag.appendChild(document.createTextNode(text.slice(lastIdx)));
         }
+        const parentEl = tNode.parentElement;
         tNode.parentNode.replaceChild(frag, tNode);
+
+        // Handle stray dot right after <strong>_____(2)_____</strong>.
+        if (
+          isPart6Group &&
+          lastMatchEndedAtTextEnd &&
+          parentEl &&
+          (parentEl.tagName === "STRONG" || parentEl.tagName === "B" || parentEl.tagName === "EM") &&
+          parentEl.nextSibling &&
+          parentEl.nextSibling.nodeType === 3
+        ) {
+          const nextTxt = parentEl.nextSibling.nodeValue || "";
+          const dotMatch = nextTxt.match(/^(\s*)\./);
+          if (dotMatch) {
+            const afterDot = nextTxt.slice(dotMatch[0].length);
+            const block = parentEl.closest("p, li, td, th, blockquote, div");
+            let beforeBlock = "";
+            if (block) {
+              try {
+                const r = document.createRange();
+                r.setStart(block, 0);
+                r.setEndBefore(parentEl);
+                beforeBlock = r.toString();
+              } catch {
+                beforeBlock = "";
+              }
+            }
+            if (shouldDropTrailingDot(beforeBlock, afterDot, lastDroppedMeta)) {
+              parentEl.nextSibling.nodeValue = afterDot;
+            }
+          }
+        }
       }
     }
   }
@@ -4309,11 +4496,14 @@
         ? String(q.global_num)
         : q.qid;
 
+    const isGradedAnswered = Boolean(gradeRes && (gradeRes.is_answered ?? gradeRes.chosen));
     const cardClasses = ["question-card", "question-card-split"];
     if (isPart6) cardClasses.push("is-split-p6");
     if (chosenLetter) cardClasses.push("is-answered");
     if (gradeRes) {
-      cardClasses.push(gradeRes.is_correct ? "is-correct" : "is-wrong");
+      cardClasses.push(
+        !isGradedAnswered ? "is-unanswered" : gradeRes.is_correct ? "is-correct" : "is-wrong"
+      );
     }
 
     const numBadge = el(
@@ -4384,6 +4574,14 @@
         el("span", { className: "option-key split-option-key" }, `${optKey}.`),
         optTextEl
       );
+
+      labelEl.addEventListener("click", (evt) => {
+        if (evt.target === radioInput) return;
+        const sel = window.getSelection ? window.getSelection() : null;
+        if (sel && !sel.isCollapsed && String(sel.toString() || "").trim().length > 0) {
+          evt.preventDefault();
+        }
+      });
 
       radioInput.addEventListener("change", () => {
         if (!radioInput.checked) return;
@@ -4478,6 +4676,7 @@
         dataset: {
           qid: q.qid,
           localNum: numDisplay,
+          isAnswered: gradeRes ? String(isGradedAnswered) : "",
           isCorrect: gradeRes ? String(Boolean(gradeRes.is_correct)) : "",
         },
       },
@@ -4621,7 +4820,7 @@
           const passageBox = el("div", { className: "passage-box split-passage-box" });
           mountTrustedHtml(passageBox, group.contextHtml);
           const isP6Grp = group.questions.some((q) => /^Part\s*6\b/i.test(String(q.part || "")));
-          decorateSplitPassageBlanks(passageBox, groupWrap, isP6Grp);
+          decorateSplitPassageBlanks(passageBox, groupWrap, isP6Grp, group.questions);
           passagePane.appendChild(passageBox);
           groupWrap.appendChild(passagePane);
 
@@ -4645,31 +4844,28 @@
             const isGroupGraded = group.questions.some((q) => resultsMap.has(q.qid));
             const groupPlayerKey = `g_${state.currentPackId || "pack"}_${group.groupKey}`;
             const useFullGroupMode =
-              scopeKind === "part34_continuous" || scopeKind === "full_listening";
+              (scopeKind === "part34_continuous" || scopeKind === "full_listening") &&
+              Boolean(state.activeFullAudioCtrl) &&
+              group.groupAudio.mode === "mp3_segment";
             if (useFullGroupMode) {
               groupWrap.appendChild(
                 buildGroupAudioStrip(
                   group,
                   groupPlayerKey,
                   isGroupGraded,
-                  state.activeFullAudioCtrl
-                )
-              );
-              if (isGroupGraded) {
-                groupWrap.appendChild(
-                  buildInlineAudioPlayer(group.groupAudio, groupPlayerKey, groupWrap, true)
-                );
-              }
-            } else {
-              groupWrap.appendChild(
-                buildInlineAudioPlayer(
-                  group.groupAudio,
-                  groupPlayerKey,
-                  groupWrap,
-                  isGroupGraded
+                  state.activeFullAudioCtrl,
+                  { pairedWithInline: true }
                 )
               );
             }
+            groupWrap.appendChild(
+              buildInlineAudioPlayer(
+                group.groupAudio,
+                groupPlayerKey,
+                groupWrap,
+                isGroupGraded
+              )
+            );
           }
           if (hasPassage) {
             const passageBox = el("div", { className: "passage-box" });
@@ -4722,8 +4918,25 @@
     els.answeredCount.textContent = `Đã làm: ${done}/${scoped.length} câu`;
   }
 
+  function isCurrentScopeGraded() {
+    if (!state.currentPack || !state.gradeResult) return false;
+    if (state.gradedSectionIndex === null) return true;
+    return state.gradedSectionIndex === state.activeSectionIndex;
+  }
+
+  function syncSubmitButtonState() {
+    if (!els.btnSubmitQuiz) return;
+    const graded = isCurrentScopeGraded();
+    els.btnSubmitQuiz.disabled = false;
+    els.btnSubmitQuiz.dataset.mode = graded ? "exit" : "submit";
+    els.btnSubmitQuiz.textContent = graded
+      ? "← Thoát về màn hình chính"
+      : "Nộp bài & Chấm điểm";
+  }
+
   function applyResultFilter(filterMode) {
-    state.resultFilter = filterMode === "wrong" ? "wrong" : "all";
+    state.resultFilter =
+      filterMode === "wrong" || filterMode === "answered" ? filterMode : "all";
 
     if (els.resultFilters) {
       const btns = els.resultFilters.querySelectorAll(".filter-btn");
@@ -4744,7 +4957,11 @@
 
     for (const card of cards) {
       const isWrong = card.classList.contains("is-wrong");
-      const show = state.resultFilter === "all" || isWrong;
+      const isAnswered = card.dataset.isAnswered === "true";
+      const show =
+        state.resultFilter === "all" ||
+        (state.resultFilter === "answered" && isAnswered) ||
+        (state.resultFilter === "wrong" && isWrong);
       setVisible(card, show);
       if (show) visibleCount += 1;
     }
@@ -4766,21 +4983,24 @@
     }
 
     if (state.resultFilter === "wrong" && visibleCount === 0 && cards.length > 0) {
+      const hasAnswered = Array.from(cards).some((c) => c.dataset.isAnswered === "true");
       els.quizBody.appendChild(
         el(
           "div",
           {
-            className: "question-card is-correct",
+            className: `question-card ${hasAnswered ? "is-correct" : "is-unanswered"}`,
             dataset: { filterEmptyNote: "true" },
           },
-          el("strong", null, "Xuất sắc! "),
-          "Bạn không sai câu nào trong phần này."
+          hasAnswered ? el("strong", null, "Xuất sắc! ") : null,
+          hasAnswered
+            ? "Bạn không sai câu nào trong các câu đã bấm chọn."
+            : "Bạn chưa bấm chọn câu nào trong phần này."
         )
       );
     }
   }
 
-  function renderResultFilters(totalCount, wrongCount) {
+  function renderResultFilters(totalCount, answeredCount, wrongCount, unansweredCount) {
     if (!els.resultFilters) return;
     clearEl(els.resultFilters);
 
@@ -4794,6 +5014,21 @@
       },
       `Tất cả (${totalCount})`
     );
+    els.resultFilters.appendChild(allBtn);
+
+    if (unansweredCount > 0 && answeredCount > 0) {
+      const answeredBtn = el(
+        "button",
+        {
+          type: "button",
+          className: `filter-btn${state.resultFilter === "answered" ? " active" : ""}`,
+          dataset: { filter: "answered" },
+          "aria-pressed": String(state.resultFilter === "answered"),
+        },
+        `Đã chọn (${answeredCount})`
+      );
+      els.resultFilters.appendChild(answeredBtn);
+    }
 
     const wrongBtn = el(
       "button",
@@ -4806,7 +5041,6 @@
       `Chỉ câu sai (${wrongCount})`
     );
 
-    els.resultFilters.appendChild(allBtn);
     els.resultFilters.appendChild(wrongBtn);
     setVisible(els.resultFilters, true);
   }
@@ -4827,9 +5061,9 @@
       if (state.answers[q.qid]) {
         scopedAnswers[q.qid] = state.answers[q.qid];
         answeredCount += 1;
-      }
-      if (typeof state.timings[q.qid] === "number" && state.timings[q.qid] > 0) {
-        scopedTimings[q.qid] = state.timings[q.qid];
+        if (typeof state.timings[q.qid] === "number" && state.timings[q.qid] > 0) {
+          scopedTimings[q.qid] = state.timings[q.qid];
+        }
       }
     }
 
@@ -4855,9 +5089,6 @@
       return;
     }
 
-    const originalSubmitLabel = els.btnSubmitQuiz
-      ? els.btnSubmitQuiz.textContent
-      : "Nộp bài & Chấm điểm";
     if (els.btnSubmitQuiz) {
       els.btnSubmitQuiz.disabled = true;
       els.btnSubmitQuiz.textContent = "Đang chấm điểm...";
@@ -4903,34 +5134,35 @@
       state.srLoggedForCurrentGrade = false;
       state.analyticsLoaded = false;
 
-      if (!state.isQuickDrill && state.currentPackId) {
-        applyPackCompletionUpdate(
-          state.currentPackId,
-          result.pack_completion || {
-            completed: true,
-            last_accuracy_pct: result.accuracy_pct,
-          }
-        );
+      const total = Number(result.total ?? scopedQuestions.length);
+      const answered = Number(result.answered ?? answeredCount);
+      const unanswered = Number(result.unanswered_count ?? Math.max(0, total - answered));
+      const correct = Number(result.correct_count ?? 0);
+      const wrong = Number(result.wrong_count ?? Math.max(0, answered - correct));
+      const pct =
+        answered > 0
+          ? Number(result.accuracy_pct ?? (correct / answered) * 100)
+          : null;
+      const sessionRecorded = result.session ? result.session.recorded !== false : answered > 0;
+
+      if (!state.isQuickDrill && state.currentPackId && result.pack_completion) {
+        applyPackCompletionUpdate(state.currentPackId, result.pack_completion);
         renderPackHeader();
         renderPackCatalog();
         renderSidebar();
       }
 
-      const total = Number(result.total ?? scopedQuestions.length);
-      const correct = Number(result.correct_count ?? 0);
-      const wrong = Number(result.wrong_count ?? Math.max(0, total - correct));
-      const pct = Number(
-        result.accuracy_pct ?? (total > 0 ? (correct / total) * 100 : 0)
-      );
       const elapsedSec =
         state.timerSeconds > 0
           ? state.timerSeconds
           : Number(result.total_seconds ?? 0);
       const avgSec =
-        typeof result.avg_seconds === "number" && result.avg_seconds > 0
-          ? result.avg_seconds
-          : answeredCount > 0 && elapsedSec > 0
-          ? elapsedSec / answeredCount
+        answered > 0
+          ? typeof result.avg_seconds === "number" && result.avg_seconds > 0
+            ? result.avg_seconds
+            : elapsedSec > 0
+            ? elapsedSec / answered
+            : 0
           : 0;
 
       if (els.resultBanner) {
@@ -4945,13 +5177,28 @@
             el(
               "strong",
               null,
-              `Kết quả: ${correct}/${total} câu đúng (${pct.toFixed(1)}%)`
+              answered > 0
+                ? `Kết quả: ${correct}/${answered} câu đã chọn đúng (${pct.toFixed(1)}%)`
+                : `Chưa bấm chọn câu nào (0/${total} câu)`
             ),
-            el(
-              "span",
-              { className: `badge ${wrong === 0 ? "badge-ok" : "badge-warn"}` },
-              wrong === 0 ? "Hoàn hảo" : `${wrong} câu sai / bỏ trống`
-            ),
+            answered > 0
+              ? el(
+                  "span",
+                  { className: `badge ${wrong === 0 ? "badge-ok" : "badge-warn"}` },
+                  wrong === 0 ? "Hoàn hảo" : `${wrong} câu sai`
+                )
+              : el(
+                  "span",
+                  { className: "badge badge-muted" },
+                  "Không ghi vào tiến độ"
+                ),
+            answered > 0 && unanswered > 0
+              ? el(
+                  "span",
+                  { className: "badge badge-muted" },
+                  `Bỏ qua: ${unanswered} câu (không tính tiến độ)`
+                )
+              : null,
             el(
               "span",
               { className: "badge badge-muted" },
@@ -4983,12 +5230,12 @@
         setVisible(els.resultBanner, true);
       }
 
-      renderResultFilters(total, wrong);
+      renderResultFilters(total, answered, wrong, unanswered);
       renderQuizBody();
       renderResultRecommendations(result.next_recommendations);
 
       if (els.btnLogSr) {
-        setVisible(els.btnLogSr, true);
+        setVisible(els.btnLogSr, answered > 0);
         els.btnLogSr.disabled = false;
         els.btnLogSr.textContent = "Lưu kết quả vào SR";
       }
@@ -4999,15 +5246,17 @@
       if (els.resultBanner) {
         els.resultBanner.scrollIntoView({ behavior: "smooth", block: "nearest" });
       }
-      window.dispatchEvent(
-        new CustomEvent("toeic:quizGraded", {
-          detail: {
-            packId: state.currentPackId,
-            result,
-            questions: scopedQuestions,
-          },
-        })
-      );
+      if (sessionRecorded) {
+        window.dispatchEvent(
+          new CustomEvent("toeic:quizGraded", {
+            detail: {
+              packId: state.currentPackId,
+              result,
+              questions: scopedQuestions,
+            },
+          })
+        );
+      }
     } catch (err) {
       if (gradeReqSeq !== state.packReqSeq) return;
       console.error("Failed to grade quiz:", err);
@@ -5022,10 +5271,7 @@
         setVisible(els.resultBanner, true);
       }
     } finally {
-      if (els.btnSubmitQuiz) {
-        els.btnSubmitQuiz.disabled = false;
-        els.btnSubmitQuiz.textContent = originalSubmitLabel;
-      }
+      syncSubmitButtonState();
     }
   }
 
@@ -5060,6 +5306,7 @@
     renderTimer();
     renderQuizBody();
     updateAnsweredCount();
+    syncSubmitButtonState();
     renderSidebar();
   }
 
@@ -5068,14 +5315,13 @@
       return;
     }
 
-    // Log every answered item (and wrong items if user answered at least one or wants full log)
+    // Only log items where the user actually selected an answer
     const gradedRows = state.gradeResult.results;
-    const answeredRows = gradedRows.filter((r) => Boolean(r.chosen));
-    const targetRows = answeredRows.length > 0 ? answeredRows : gradedRows;
+    const targetRows = gradedRows.filter((r) => Boolean(r && (r.is_answered ?? r.chosen)));
 
     if (targetRows.length === 0) {
       if (els.srLogStatus) {
-        els.srLogStatus.textContent = "Không có câu hỏi nào để lưu vào SR.";
+        els.srLogStatus.textContent = "Bạn chưa bấm chọn câu nào để lưu vào SR.";
       }
       return;
     }
@@ -5870,6 +6116,7 @@
       renderSectionPills();
       renderQuizBody();
       updateAnsweredCount();
+      syncSubmitButtonState();
       renderTimer();
       startTimer();
     } catch (err) {
@@ -6181,7 +6428,20 @@
       } else {
         const tbody = el("tbody");
         for (const s of sessions) {
+          const sAnswered = Number(s.answered ?? s.total ?? 0);
+          const sTotal = Number(s.total ?? sAnswered);
           const pct = Number(s.accuracy_pct ?? 0);
+          const partialSub =
+            sTotal > sAnswered
+              ? el(
+                  "span",
+                  {
+                    className: "session-partial-note",
+                    style: { marginLeft: "6px", fontSize: "12px", opacity: "0.75" },
+                  },
+                  `(${sAnswered}/${sTotal} câu)`
+                )
+              : null;
           tbody.appendChild(
             el(
               "tr",
@@ -6203,8 +6463,9 @@
                 el(
                   "span",
                   { className: `badge ${pct >= 80 ? "badge-ok" : "badge-warn"}` },
-                  `${s.correct_count}/${s.total} (${pct.toFixed(1)}%)`
-                )
+                  `${s.correct_count}/${sAnswered} (${pct.toFixed(1)}%)`
+                ),
+                partialSub
               ),
               el(
                 "td",
@@ -7446,7 +7707,13 @@
       els.btnTimerReset.addEventListener("click", resetTimer);
     }
     if (els.btnSubmitQuiz) {
-      els.btnSubmitQuiz.addEventListener("click", submitQuiz);
+      els.btnSubmitQuiz.addEventListener("click", () => {
+        if (isCurrentScopeGraded()) {
+          returnToPackCatalog();
+          return;
+        }
+        submitQuiz();
+      });
     }
     if (els.btnResetQuiz) {
       els.btnResetQuiz.addEventListener("click", resetQuiz);

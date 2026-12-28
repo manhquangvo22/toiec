@@ -1447,6 +1447,205 @@ class TestToeicServer(unittest.TestCase):
             finally:
                 conn.close()
 
+    def test_unanswered_questions_excluded_from_progress_analytics_and_history(self) -> None:
+        from toeic_web import analytics as _analytics
+
+        with tempfile.TemporaryDirectory(prefix="toeic_unanswered_prog_") as tmp_dir:
+            tmp_root = Path(tmp_dir)
+            hist_path = tmp_root / "study_history.json"
+            err_log = self.tmp_error_log
+
+            # 1. Zero-answer submit via HTTP does NOT record history or mark pack completed
+            httpd = create_server(
+                host="127.0.0.1",
+                port=0,
+                plan_dir=PLAN_DIR,
+                error_log_path=err_log,
+                history_path=hist_path,
+                vocab_path=tmp_root / "vocab_data.json",
+            )
+            host, port = httpd.server_address[:2]
+            t = threading.Thread(target=httpd.serve_forever, kwargs={"poll_interval": 0.05}, daemon=True)
+            t.start()
+
+            def _post(path: str, payload: dict[str, Any]) -> tuple[int, dict[str, Any]]:
+                body = json.dumps(payload).encode("utf-8")
+                conn = http.client.HTTPConnection(host, port, timeout=10)
+                try:
+                    conn.request(
+                        "POST",
+                        path,
+                        body=body,
+                        headers={"Content-Type": "application/json", "Content-Length": str(len(body))},
+                    )
+                    r = conn.getresponse()
+                    return r.status, json.loads(r.read().decode("utf-8"))
+                finally:
+                    conn.close()
+
+            def _get(path: str) -> tuple[int, dict[str, Any]]:
+                conn = http.client.HTTPConnection(host, port, timeout=10)
+                try:
+                    conn.request("GET", path)
+                    r = conn.getresponse()
+                    return r.status, json.loads(r.read().decode("utf-8"))
+                finally:
+                    conn.close()
+
+            try:
+                st0, res0 = _post("/api/packs/week1/grade", {"answers": {}, "section_index": 1})
+                self.assertEqual(st0, 200)
+                self.assertEqual(res0["answered"], 0)
+                self.assertEqual(res0["unanswered_count"], 12)
+                self.assertEqual(res0["wrong_count"], 0)
+                self.assertIsNone(res0["accuracy_pct"])
+                self.assertFalse(res0["session"]["recorded"])
+                self.assertIsNone(res0["session"]["session_id"])
+                self.assertIsNone(res0["pack_completion"])
+
+                st_a0, ana0 = _get("/api/analytics")
+                self.assertEqual(st_a0, 200)
+                self.assertEqual(ana0["overview"]["sessions_completed"], 0)
+                self.assertEqual(ana0["overview"]["total_questions_done"], 0)
+
+                # 2. Partial submit (2 of 12 answered: 1 right, 1 wrong) records ONLY the 2 answered items
+                st1, res1 = _post(
+                    "/api/packs/week1/grade",
+                    {
+                        "answers": {"W1_D1_Q01": "B", "W1_D1_Q02": "D"},
+                        "section_index": 1,
+                        "timings": {"W1_D1_Q01": 12, "W1_D1_Q02": 20},
+                    },
+                )
+                self.assertEqual(st1, 200)
+                self.assertEqual(res1["answered"], 2)
+                self.assertEqual(res1["unanswered_count"], 10)
+                self.assertEqual(res1["correct_count"], 1)
+                self.assertEqual(res1["wrong_count"], 1)
+                self.assertAlmostEqual(float(res1["accuracy_pct"]), 50.0, places=1)
+                self.assertTrue(res1["session"]["recorded"])
+                self.assertIsNotNone(res1["session"]["session_id"])
+
+                saved_hist = json.loads(hist_path.read_text(encoding="utf-8"))
+                self.assertEqual(len(saved_hist["sessions"]), 1)
+                self.assertEqual(len(saved_hist["sessions"][0]["items"]), 2)
+                self.assertTrue(all(it["chosen"] for it in saved_hist["sessions"][0]["items"]))
+
+                st_a1, ana1 = _get("/api/analytics")
+                self.assertEqual(st_a1, 200)
+                self.assertEqual(ana1["overview"]["sessions_completed"], 1)
+                self.assertEqual(ana1["overview"]["total_questions_done"], 2)
+                self.assertEqual(ana1["overview"]["total_correct"], 1)
+                self.assertAlmostEqual(float(ana1["overview"]["overall_accuracy_pct"]), 50.0, places=1)
+                self.assertEqual(ana1["recent_sessions"][0]["answered"], 2)
+                self.assertEqual(ana1["recent_sessions"][0]["total"], 12)
+                self.assertEqual(ana1["recent_sessions"][0]["unanswered_count"], 10)
+            finally:
+                httpd.shutdown()
+                httpd.server_close()
+                t.join(timeout=5.0)
+
+            # 3. Legacy study_history.json containing unanswered chosen="" items is auto-filtered cleanly
+            legacy_hist = {
+                "version": 1,
+                "sessions": [
+                    {
+                        "session_id": "ses_legacy_empty",
+                        "timestamp": "2026-12-27T10:00:00+00:00",
+                        "session_type": "pack",
+                        "source_id": "week1",
+                        "title": "Week 1 empty",
+                        "total": 5,
+                        "answered": 0,
+                        "correct_count": 0,
+                        "wrong_count": 5,
+                        "accuracy_pct": 0.0,
+                        "total_seconds": 0.0,
+                        "avg_seconds": 0.0,
+                        "by_part": {},
+                        "items": [
+                            {"qid": f"W1_D1_Q0{i}", "part": "Part 5", "dang_cau": "Từ loại", "chosen": "", "correct": "A", "is_correct": False, "seconds": None}
+                            for i in range(1, 6)
+                        ],
+                    },
+                    {
+                        "session_id": "ses_legacy_partial",
+                        "timestamp": "2026-12-27T11:00:00+00:00",
+                        "session_type": "pack",
+                        "source_id": "week1",
+                        "title": "Week 1 partial",
+                        "total": 10,
+                        "answered": 2,
+                        "correct_count": 1,
+                        "wrong_count": 9,
+                        "accuracy_pct": 10.0,
+                        "total_seconds": 30.0,
+                        "avg_seconds": 15.0,
+                        "by_part": {},
+                        "items": [
+                            {"qid": "W1_D1_Q01", "part": "Part 5", "dang_cau": "Từ loại", "chosen": "B", "correct": "B", "is_correct": True, "seconds": 10.0},
+                            {"qid": "W1_D1_Q02", "part": "Part 5", "dang_cau": "Thì động từ", "chosen": "D", "correct": "A", "is_correct": False, "seconds": 20.0},
+                        ]
+                        + [
+                            {"qid": f"W1_D1_Q0{i}", "part": "Part 5", "dang_cau": "Giới từ", "chosen": "", "correct": "C", "is_correct": False, "seconds": None}
+                            for i in range(3, 11)
+                        ],
+                    },
+                ],
+                "pack_status": {},
+            }
+            hist_path.write_text(json.dumps(legacy_hist), encoding="utf-8")
+
+            ana_legacy = _analytics.build_analytics(
+                plan_dir=PLAN_DIR,
+                history_path=hist_path,
+                error_log_path=err_log,
+            )
+            self.assertEqual(ana_legacy["overview"]["sessions_completed"], 1)
+            self.assertEqual(ana_legacy["overview"]["total_questions_done"], 2)
+            self.assertEqual(ana_legacy["overview"]["total_correct"], 1)
+            self.assertAlmostEqual(float(ana_legacy["overview"]["overall_accuracy_pct"]), 50.0, places=1)
+            p5_row = next(r for r in ana_legacy["by_part"] if r["part"] == "Part 5")
+            self.assertEqual(p5_row["web_answered"], 2)
+            self.assertEqual(p5_row["web_wrong"], 1)
+            self.assertAlmostEqual(float(p5_row["web_accuracy_pct"]), 50.0, places=1)
+            # Unanswered topic ("Giới từ") must not appear in weak_topics
+            self.assertNotIn("Giới từ", {t["topic"] for t in ana_legacy["weak_topics"]})
+            self.assertEqual(len(ana_legacy["recent_sessions"]), 1)
+            self.assertEqual(ana_legacy["recent_sessions"][0]["answered"], 2)
+            self.assertAlmostEqual(float(ana_legacy["recent_sessions"][0]["accuracy_pct"]), 50.0, places=1)
+
+            comp = _analytics.get_pack_completion_map(hist_path)
+            self.assertEqual(comp["week1"]["attempts"], 1)
+            self.assertAlmostEqual(float(comp["week1"]["last_accuracy_pct"]), 50.0, places=1)
+
+    def test_frontend_ui_contracts_audio_translation_part6_and_exit_button(self) -> None:
+        st_js, _, body_js = self._request("/static/app.js")
+        st_css, _, body_css = self._request("/static/style.css")
+        st_vjs, _, body_vjs = self._request("/static/vocab.js")
+        self.assertEqual((st_js, st_css, st_vjs), (200, 200, 200))
+
+        app_js = body_js.decode("utf-8")
+        style_css = body_css.decode("utf-8")
+        vocab_js = body_vjs.decode("utf-8")
+
+        # 1. Part 3/4 inline audio player always rendered (not gated behind isGroupGraded)
+        self.assertNotIn("if (isGroupGraded) {\n                groupWrap.appendChild(\n                  buildInlineAudioPlayer", app_js)
+        self.assertIn("pairedWithInline: true", app_js)
+
+        # 2. Option text selectable for translation, with selection-safe click guard & clean sentence extraction
+        self.assertIn(".option-text {\n  user-select: text;", style_css)
+        self.assertIn(".option-key {\n  user-select: none;", style_css)
+        self.assertIn(".option-text, .option-label", vocab_js)
+
+        # 3. Part 6 blanks normalized to ---N--- without --(N)--
+        self.assertIn("`---${numStr}---`", app_js)
+        self.assertNotIn("`--(${numStr})--`", app_js)
+
+        # 4. Submit button switches to exit-to-home after grading
+        self.assertIn("← Thoát về màn hình chính", app_js)
+        self.assertIn("syncSubmitButtonState()", app_js)
+
 
 if __name__ == "__main__":
     unittest.main()

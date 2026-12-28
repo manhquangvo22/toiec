@@ -1218,6 +1218,7 @@ body.sidebar-collapsed .sidebar,
 
 .qnav-score-strip {
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
   gap: 6px;
@@ -1234,6 +1235,11 @@ body.sidebar-collapsed .sidebar,
 
 .qnav-score-wrong {
   color: var(--danger-text);
+}
+
+.qnav-score-skipped {
+  color: var(--text-secondary);
+  font-weight: 600;
 }
 
 .qnav-groups {
@@ -1296,6 +1302,13 @@ body.sidebar-collapsed .sidebar,
   background-color: var(--danger-bg);
   color: var(--danger-text);
   font-weight: 700;
+}
+
+.qnav-cell.is-unanswered {
+  border-color: var(--border-strong);
+  border-style: dashed;
+  background-color: var(--bg-subtle);
+  color: var(--text-secondary);
 }
 
 html[data-theme="dark"] .qnav-cell.is-answered {
@@ -1821,12 +1834,12 @@ html[data-theme="dark"] .option-label.split-option-label.selected.opt-wrong {
   color: var(--success-text);
 }
 
-.split-verdict-tag.is-wrong,
-.split-verdict-tag.is-unanswered {
+.split-verdict-tag.is-wrong {
   background-color: var(--danger-bg);
   color: var(--danger-text);
 }
 
+.split-verdict-tag.is-unanswered,
 .split-verdict-tag.is-muted {
   background-color: var(--bg-subtle);
   color: var(--text-secondary);
@@ -2069,6 +2082,10 @@ html[data-theme="dark"] .option-label.split-option-label.selected.opt-wrong {
   border-left: 4px solid var(--danger);
 }
 
+.question-card.is-unanswered {
+  border-left: 4px solid var(--border-strong);
+}
+
 .question-header {
   display: flex;
   flex-wrap: wrap;
@@ -2117,8 +2134,19 @@ html[data-theme="dark"] .option-label.split-option-label.selected.opt-wrong {
   font-size: 15.5px;
   line-height: 1.55;
   cursor: pointer;
-  user-select: none;
+  user-select: text;
+  -webkit-user-select: text;
   transition: background-color 0.12s ease, border-color 0.12s ease;
+}
+
+.option-key {
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+.option-text {
+  user-select: text;
+  -webkit-user-select: text;
 }
 
 .option-label:hover {
@@ -3335,6 +3363,7 @@ html[data-theme="dark"] .option-label.split-option-label.selected.opt-wrong {
 .question-card.is-blind-options .option-text {
   filter: blur(6px);
   user-select: none;
+  -webkit-user-select: none;
   opacity: 0.45;
   transition: filter 0.15s ease, opacity 0.15s ease;
 }
@@ -3510,6 +3539,14 @@ html[data-theme="dark"] .full-audio-bar.is-playing {
   background-color: var(--bg-surface);
   border: 1px solid var(--border);
   border-radius: var(--radius-md);
+}
+
+.passage-group > .inline-audio-box {
+  margin-bottom: 0;
+}
+
+.group-audio-strip + .inline-audio-box {
+  margin-top: -6px;
 }
 
 .group-audio-strip-row {

@@ -215,6 +215,64 @@ def _save_history_unlocked(history_path: Path, data: dict[str, Any]) -> None:
     runtime_paths.atomic_write_json(history_path, data)
 
 
+def _is_answered_item(item: dict[str, Any]) -> bool:
+    """Return True only when the user actually selected an answer choice for this item."""
+    return bool(str(item.get("chosen") or "").strip())
+
+
+def _summarize_session_answered(ses: dict[str, Any]) -> dict[str, Any]:
+    """Compute answered-only accuracy & pacing metrics for both new and legacy sessions."""
+    raw_items = ses.get("items")
+    if isinstance(raw_items, list) and len(raw_items) > 0:
+        ans_items = [it for it in raw_items if isinstance(it, dict) and _is_answered_item(it)]
+        answered = len(ans_items)
+        correct = sum(1 for it in ans_items if bool(it.get("is_correct")))
+        wrong = answered - correct
+        total = max(answered, int(ses.get("total") or len(raw_items)))
+        unanswered = max(0, total - answered)
+        acc = round(correct / answered * 100.0, 1) if answered > 0 else None
+        timed = [
+            float(it["seconds"])
+            for it in ans_items
+            if isinstance(it.get("seconds"), (int, float))
+        ]
+        total_sec = round(sum(timed), 1) if timed else 0.0
+        avg_sec = round(total_sec / len(timed), 1) if timed else 0.0
+        parts = sorted({str(it.get("part") or "Part 5") for it in ans_items})
+        return {
+            "total": total,
+            "answered": answered,
+            "unanswered_count": unanswered,
+            "correct_count": correct,
+            "wrong_count": wrong,
+            "accuracy_pct": acc,
+            "total_seconds": total_sec,
+            "avg_seconds": avg_sec,
+            "parts": parts,
+        }
+
+    answered = max(0, int(ses.get("answered") or 0))
+    correct = min(answered, max(0, int(ses.get("correct_count") or 0)))
+    wrong = max(0, answered - correct)
+    total = max(answered, int(ses.get("total") or answered))
+    unanswered = max(0, total - answered)
+    acc = round(correct / answered * 100.0, 1) if answered > 0 else None
+    total_sec = round(float(ses.get("total_seconds") or 0.0), 1)
+    avg_sec = round(float(ses.get("avg_seconds") or 0.0), 1)
+    parts = sorted((ses.get("by_part") or {}).keys())
+    return {
+        "total": total,
+        "answered": answered,
+        "unanswered_count": unanswered,
+        "correct_count": correct,
+        "wrong_count": wrong,
+        "accuracy_pct": acc,
+        "total_seconds": total_sec,
+        "avg_seconds": avg_sec,
+        "parts": parts,
+    }
+
+
 def _compute_pack_completion_from_data(data: dict[str, Any]) -> dict[str, dict[str, Any]]:
     """Derive per-pack completion status from recorded pack sessions and manual toggles."""
     summary: dict[str, dict[str, Any]] = {}
@@ -227,7 +285,10 @@ def _compute_pack_completion_from_data(data: dict[str, Any]) -> dict[str, dict[s
         pack_id = raw_src.split("#", 1)[0].strip()
         if not pack_id:
             continue
-        acc = ses.get("accuracy_pct")
+        ses_stats = _summarize_session_answered(ses)
+        if ses_stats["answered"] == 0:
+            continue
+        acc = ses_stats["accuracy_pct"]
         acc_val = round(float(acc), 1) if isinstance(acc, (int, float)) else None
         ts = str(ses.get("timestamp") or "") or None
         slot = summary.setdefault(
@@ -353,18 +414,28 @@ def record_session(
     duration_target_minutes: int | None = None,
     mode: str | None = None,
 ) -> dict[str, Any]:
-    """Persist a completed graded session to study_history.json and return its summary."""
+    """Persist answered items of a graded session to study_history.json and return its summary."""
     results = grade_result.get("results") or []
+    total_count = int(grade_result.get("total", len(results)))
     by_part: dict[str, dict[str, Any]] = {}
     items_compact: list[dict[str, Any]] = []
+    answered_count = 0
+    correct_count = 0
+    timed_values: list[float] = []
 
     for row in results:
+        if not isinstance(row, dict) or not _is_answered_item(row):
+            continue
+        chosen = str(row.get("chosen") or "").strip()
         part = str(row.get("part") or "Part 5")
         ets = int(row.get("ets_target") or parser.ETS_TARGETS.get(part, 30))
         is_correct = bool(row.get("is_correct"))
         sec = row.get("seconds")
         sec_val = float(sec) if isinstance(sec, (int, float)) else None
-        chosen = str(row.get("chosen") or "")
+
+        answered_count += 1
+        if is_correct:
+            correct_count += 1
 
         slot = by_part.setdefault(
             part,
@@ -380,13 +451,13 @@ def record_session(
             },
         )
         slot["total"] += 1
-        if chosen:
-            slot["answered"] += 1
+        slot["answered"] += 1
         if is_correct:
             slot["correct"] += 1
         else:
             slot["wrong"] += 1
         if sec_val is not None:
+            timed_values.append(sec_val)
             slot["timed_count"] += 1
             slot["total_seconds"] += sec_val
             if sec_val > ets:
@@ -405,9 +476,32 @@ def record_session(
             }
         )
 
+    # Do not record sessions where the user clicked no answers (e.g. peeking at the key)
+    if answered_count == 0:
+        return {
+            "recorded": False,
+            "session_id": None,
+            "timestamp": _utc_now_iso(),
+            "session_type": session_type,
+            "source_id": source_id,
+            "title": title,
+            "mode": mode,
+            "duration_target_minutes": duration_target_minutes,
+            "total": total_count,
+            "answered": 0,
+            "unanswered_count": total_count,
+            "correct_count": 0,
+            "wrong_count": 0,
+            "accuracy_pct": None,
+            "total_seconds": 0.0,
+            "avg_seconds": 0.0,
+            "by_part": {},
+            "items": [],
+        }
+
     for slot in by_part.values():
         slot["accuracy_pct"] = round(
-            (slot["correct"] / slot["total"] * 100.0) if slot["total"] else 0.0, 1
+            (slot["correct"] / slot["answered"] * 100.0) if slot["answered"] else 0.0, 1
         )
         slot["avg_seconds"] = (
             round(slot["total_seconds"] / slot["timed_count"], 1)
@@ -415,6 +509,12 @@ def record_session(
             else None
         )
         slot["total_seconds"] = round(slot["total_seconds"], 1)
+
+    wrong_count = answered_count - correct_count
+    unanswered_count = max(0, total_count - answered_count)
+    accuracy_pct = round(correct_count / answered_count * 100.0, 1)
+    total_seconds = round(sum(timed_values), 1) if timed_values else 0.0
+    avg_seconds = round(total_seconds / len(timed_values), 1) if timed_values else 0.0
 
     session = {
         "session_id": f"ses_{uuid.uuid4().hex[:10]}",
@@ -424,13 +524,14 @@ def record_session(
         "title": title,
         "mode": mode,
         "duration_target_minutes": duration_target_minutes,
-        "total": int(grade_result.get("total", len(results))),
-        "answered": int(grade_result.get("answered", 0)),
-        "correct_count": int(grade_result.get("correct_count", 0)),
-        "wrong_count": int(grade_result.get("wrong_count", 0)),
-        "accuracy_pct": float(grade_result.get("accuracy_pct", 0.0)),
-        "total_seconds": float(grade_result.get("total_seconds", 0.0)),
-        "avg_seconds": float(grade_result.get("avg_seconds", 0.0)),
+        "total": total_count,
+        "answered": answered_count,
+        "unanswered_count": unanswered_count,
+        "correct_count": correct_count,
+        "wrong_count": wrong_count,
+        "accuracy_pct": accuracy_pct,
+        "total_seconds": total_seconds,
+        "avg_seconds": avg_seconds,
         "by_part": by_part,
         "items": items_compact,
     }
@@ -450,7 +551,7 @@ def record_session(
         # Keep the newest 200 sessions so file stays fast & compact
         if len(data["sessions"]) > 200:
             data["sessions"] = data["sessions"][-200:]
-        # Submitting a graded pack always marks it completed even if previously unmarked
+        # Submitting a graded pack with at least one answered item marks it completed
         if session_type == "pack":
             base_pack_id = str(source_id or "").split("#", 1)[0].strip()
             if base_pack_id:
@@ -460,7 +561,7 @@ def record_session(
                 }
         _save_history_unlocked(path, data)
 
-    return session
+    return {**session, "recorded": True}
 
 
 def _load_baseline_stats(plan_dir: Path) -> tuple[dict[str, dict[str, Any]], dict[str, float]]:
@@ -542,9 +643,19 @@ def build_analytics(
     total_correct = 0
     total_timed_sec = 0.0
     total_timed_qs = 0
+    non_empty_sessions: list[tuple[dict[str, Any], dict[str, Any]]] = []
 
     for ses in sessions:
+        if not isinstance(ses, dict):
+            continue
+        ses_stats = _summarize_session_answered(ses)
+        if ses_stats["answered"] == 0:
+            continue
+        non_empty_sessions.append((ses, ses_stats))
+
         for item in ses.get("items", []):
+            if not isinstance(item, dict) or not _is_answered_item(item):
+                continue
             part = item.get("part") or "Part 5"
             if part not in web_part_agg:
                 continue
@@ -742,15 +853,17 @@ def build_analytics(
             "session_type": s["session_type"],
             "source_id": s["source_id"],
             "title": s["title"],
-            "total": s["total"],
-            "correct_count": s["correct_count"],
-            "wrong_count": s["wrong_count"],
-            "accuracy_pct": s["accuracy_pct"],
-            "avg_seconds": s["avg_seconds"],
-            "total_seconds": s["total_seconds"],
-            "parts": sorted(s.get("by_part", {}).keys()),
+            "total": st["total"],
+            "answered": st["answered"],
+            "unanswered_count": st["unanswered_count"],
+            "correct_count": st["correct_count"],
+            "wrong_count": st["wrong_count"],
+            "accuracy_pct": st["accuracy_pct"],
+            "avg_seconds": st["avg_seconds"],
+            "total_seconds": st["total_seconds"],
+            "parts": st["parts"],
         }
-        for s in reversed(sessions[-15:])
+        for s, st in reversed(non_empty_sessions[-15:])
     ]
 
     mastered_qids = sum(1 for outcomes in qid_history.values() if outcomes and outcomes[-1] is True)
@@ -760,7 +873,7 @@ def build_analytics(
 
     return {
         "overview": {
-            "sessions_completed": len(sessions),
+            "sessions_completed": len(non_empty_sessions),
             "total_questions_done": total_questions_done,
             "total_correct": total_correct,
             "overall_accuracy_pct": round(
@@ -1092,6 +1205,8 @@ def generate_quick_drill(
     last_outcome: dict[str, bool] = {}
     for ses in history.get("sessions", []):
         for item in ses.get("items", []):
+            if not isinstance(item, dict) or not _is_answered_item(item):
+                continue
             qid = item.get("qid")
             if qid:
                 last_outcome[str(qid)] = bool(item.get("is_correct"))
@@ -1412,17 +1527,20 @@ def grade_quick_drill(
         row_copy["global_num"] = idx
         row_copy["local_num"] = idx
         row_copy["source_pack"] = src
-        if row_copy.get("is_correct"):
-            correct_count += 1
-        if row_copy.get("chosen"):
+        is_answered = _is_answered_item(row_copy)
+        row_copy["is_answered"] = is_answered
+        if is_answered:
             answered_count += 1
-        if isinstance(row_copy.get("seconds"), (int, float)):
-            timed_values.append(float(row_copy["seconds"]))
+            if row_copy.get("is_correct"):
+                correct_count += 1
+            if isinstance(row_copy.get("seconds"), (int, float)):
+                timed_values.append(float(row_copy["seconds"]))
         ordered_results.append(row_copy)
 
     total = len(ordered_results)
-    wrong_count = total - correct_count
-    accuracy_pct = round((correct_count / total * 100.0) if total else 0.0, 1)
+    unanswered_count = total - answered_count
+    wrong_count = answered_count - correct_count
+    accuracy_pct = round(correct_count / answered_count * 100.0, 1) if answered_count > 0 else None
     total_seconds = round(sum(timed_values), 1)
     avg_seconds = round(total_seconds / len(timed_values), 1) if timed_values else 0.0
 
@@ -1431,6 +1549,7 @@ def grade_quick_drill(
         "title": title,
         "total": total,
         "answered": answered_count,
+        "unanswered_count": unanswered_count,
         "correct_count": correct_count,
         "wrong_count": wrong_count,
         "accuracy_pct": accuracy_pct,
@@ -1468,6 +1587,7 @@ def grade_quick_drill(
         error_log_path=error_log_path,
     )
     grade_payload["session"] = {
+        "recorded": bool(session_record.get("recorded", True)),
         "session_id": session_record["session_id"],
         "by_part": session_record["by_part"],
     }
