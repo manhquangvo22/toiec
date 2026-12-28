@@ -24,6 +24,7 @@ MAX_SESSIONS = 2000
 MAX_SR_ITEMS = 5000
 MAX_VOCAB_WORDS = 10000
 MAX_VOCAB_SETS = 500
+MAX_VOCAB_TOMBSTONES = 4000
 MAX_PACK_STATUS = 500
 _VALID_IMPORT_MODES = frozenset({"merge", "replace"})
 
@@ -158,6 +159,16 @@ def _validate_vocab_data(obj: Any) -> dict[str, Any]:
         for wdata in raw_words:
             if not isinstance(wdata, dict):
                 raise ValueError("Invalid item inside vocab_data.words")
+    for tomb_field in ("deleted_sets", "deleted_words"):
+        raw_tomb = obj.get(tomb_field)
+        if raw_tomb is not None:
+            if not isinstance(raw_tomb, dict):
+                raise ValueError(f"vocab_data.{tomb_field} must be a JSON object")
+            if len(raw_tomb) > MAX_VOCAB_TOMBSTONES:
+                raise ValueError(f"vocab_data.{tomb_field} exceeds limit ({MAX_VOCAB_TOMBSTONES})")
+            for tk, tv in raw_tomb.items():
+                if not isinstance(tk, str) or not tk.strip() or not isinstance(tv, str) or not tv.strip():
+                    raise ValueError(f"Invalid entry inside vocab_data.{tomb_field}")
     return copy.deepcopy(obj)
 
 
@@ -230,7 +241,7 @@ def _merge_error_log(
     return merged
 
 
-def _vocab_word_rank(w: dict[str, Any]) -> tuple[int, int, int, int, str, str]:
+def _vocab_word_rank(w: dict[str, Any]) -> tuple[int, str, str, int, int, int]:
     srs = w.get("srs") if isinstance(w.get("srs"), dict) else {}
     raw_level = w.get("srs_level")
     if raw_level is None:
@@ -250,7 +261,7 @@ def _vocab_word_rank(w: dict[str, Any]) -> tuple[int, int, int, int, str, str]:
     correct = int(w.get("correct_reviews") or 0)
     last_rev = str(w.get("last_reviewed_at") or "")
     updated = str(w.get("updated_at") or "")
-    return (level, reviews, mastered, correct, last_rev, updated)
+    return (reviews, last_rev, updated, level, mastered, correct)
 
 
 def _merge_vocab_sessions(
@@ -362,6 +373,31 @@ def _vocab_word_semantic_key(w: dict[str, Any]) -> tuple[str, str] | None:
     return None
 
 
+def _merge_tombstone_maps(cur_map: Any, inc_map: Any) -> dict[str, str]:
+    merged: dict[str, str] = {}
+    for src in (cur_map, inc_map):
+        if not isinstance(src, dict):
+            continue
+        for k, v in src.items():
+            if not isinstance(k, str) or not k.strip() or not isinstance(v, str) or not v.strip():
+                continue
+            key = k.strip()
+            ts = v.strip()
+            if key not in merged or ts > merged[key]:
+                merged[key] = ts
+    if len(merged) > vocab.MAX_TOMBSTONES:
+        merged = dict(sorted(merged.items(), key=lambda kv: (kv[1], kv[0]))[-vocab.MAX_TOMBSTONES :])
+    return merged
+
+
+def _entry_latest_ts(entry: dict[str, Any]) -> str:
+    return max(
+        str(entry.get("updated_at") or ""),
+        str(entry.get("last_reviewed_at") or ""),
+        str(entry.get("created_at") or ""),
+    )
+
+
 def _merge_vocab_data_dict(
     current: dict[str, Any],
     incoming: dict[str, Any],
@@ -371,6 +407,9 @@ def _merge_vocab_data_dict(
     cur_updated = str(cur.get("updated_at") or "")
     inc_updated = str(inc.get("updated_at") or "")
     inc_is_newer = inc_updated >= cur_updated
+
+    merged_deleted_sets = _merge_tombstone_maps(cur.get("deleted_sets"), inc.get("deleted_sets"))
+    merged_deleted_words = _merge_tombstone_maps(cur.get("deleted_words"), inc.get("deleted_words"))
 
     # Merge sets by set_id (newer updated_at wins)
     merged_sets: dict[str, dict[str, Any]] = {}
@@ -387,7 +426,7 @@ def _merge_vocab_data_dict(
             if str(inc_s.get("updated_at") or "") >= str(cur_s.get("updated_at") or ""):
                 merged_sets[sid] = copy.deepcopy(inc_s)
 
-    # Merge words by word_id or (set_id, normalized) preserving higher SRS/review progress
+    # Merge words by word_id or (set_id, normalized) preserving newer reviews/edits
     merged_words: dict[str, dict[str, Any]] = {}
     sem_to_wid: dict[tuple[str, str], str] = {}
     for wid, wdata in (cur.get("words") or {}).items():
@@ -421,6 +460,41 @@ def _merge_vocab_data_dict(
                 if skey is not None:
                     sem_to_wid[skey] = wid
 
+    # Reconcile set deletion tombstones against active sets (newer re-creation/activity wins)
+    for sid, del_ts in list(merged_deleted_sets.items()):
+        if sid not in merged_sets:
+            continue
+        latest_set_ts = _entry_latest_ts(merged_sets[sid])
+        for wdata in merged_words.values():
+            if str(wdata.get("set_id") or "") == sid:
+                w_ts = _entry_latest_ts(wdata)
+                if w_ts > latest_set_ts:
+                    latest_set_ts = w_ts
+        if latest_set_ts > del_ts:
+            merged_deleted_sets.pop(sid, None)
+        else:
+            merged_sets.pop(sid, None)
+
+    # Reconcile word deletion tombstones and drop words belonging to deleted sets
+    for wid, wdata in list(merged_words.items()):
+        sid = str(wdata.get("set_id") or "")
+        if sid and sid in merged_deleted_sets and sid not in merged_sets:
+            merged_words.pop(wid, None)
+            continue
+        skey = _vocab_word_semantic_key(wdata)
+        sem_key_str = f"{skey[0]}::{skey[1]}" if skey is not None else ""
+        del_ts = max(
+            merged_deleted_words.get(wid, ""),
+            merged_deleted_words.get(sem_key_str, "") if sem_key_str else "",
+        )
+        if del_ts:
+            if _entry_latest_ts(wdata) > del_ts:
+                merged_deleted_words.pop(wid, None)
+                if sem_key_str:
+                    merged_deleted_words.pop(sem_key_str, None)
+            else:
+                merged_words.pop(wid, None)
+
     merged_sessions = _merge_vocab_sessions(cur.get("sessions"), inc.get("sessions"))
     merged = copy.deepcopy(cur)
     if "profile" in cur or "profile" in inc:
@@ -433,10 +507,21 @@ def _merge_vocab_data_dict(
     merged["sets"] = merged_sets
     merged["words"] = merged_words
     merged["sessions"] = merged_sessions
+    if "deleted_sets" in cur or "deleted_sets" in inc or merged_deleted_sets:
+        merged["deleted_sets"] = merged_deleted_sets
+    if "deleted_words" in cur or "deleted_words" in inc or merged_deleted_words:
+        merged["deleted_words"] = merged_deleted_words
 
     # Preserve exact updated_at when merged state matches incoming or current so idle re-syncs stay up_to_date
-    def _content_tuple(d: dict[str, Any]) -> tuple[Any, Any, Any, Any]:
-        return (d.get("sets"), d.get("words"), d.get("profile"), d.get("sessions"))
+    def _content_tuple(d: dict[str, Any]) -> tuple[Any, ...]:
+        return (
+            d.get("sets"),
+            d.get("words"),
+            d.get("profile"),
+            d.get("sessions"),
+            d.get("deleted_sets") or {},
+            d.get("deleted_words") or {},
+        )
 
     if _content_tuple(merged) == _content_tuple(inc) and inc_updated:
         merged["updated_at"] = inc_updated

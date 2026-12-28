@@ -10,6 +10,7 @@ Pure Python 3.12 standard library. Invoked from Kotlin ``LocalServerManager``:
 
 from __future__ import annotations
 
+import json
 import os
 import shutil
 import threading
@@ -95,22 +96,44 @@ def extract_bundle_zip(
     return True
 
 
+def _has_pending_ota_restart(data_dir: Path) -> bool:
+    state_file = data_dir / "ota_state.json"
+    if not state_file.is_file():
+        return False
+    try:
+        parsed = json.loads(state_file.read_text(encoding="utf-8"))
+        return isinstance(parsed, dict) and bool(parsed.get("pending_restart"))
+    except (OSError, json.JSONDecodeError):
+        return False
+
+
 def start_server(
     bundle_root: str,
     data_dir: str,
     *,
     host: str = "127.0.0.1",
     port: int = 0,
+    force_reload: bool = False,
 ) -> str:
     """Start (or reuse) the embedded loopback TOEIC Study HTTP server and return its URL."""
     global _SERVER, _THREAD, _SERVER_URL
 
+    resolved_bundle = Path(bundle_root).expanduser().resolve()
+    resolved_data = Path(data_dir).expanduser().resolve()
+    needs_reload = bool(force_reload or _has_pending_ota_restart(resolved_data))
+    if needs_reload:
+        stop_server()
+
     with _LOCK:
-        if _SERVER is not None and _THREAD is not None and _THREAD.is_alive() and _SERVER_URL:
+        if (
+            not needs_reload
+            and _SERVER is not None
+            and _THREAD is not None
+            and _THREAD.is_alive()
+            and _SERVER_URL
+        ):
             return _SERVER_URL
 
-        resolved_bundle = Path(bundle_root).expanduser().resolve()
-        resolved_data = Path(data_dir).expanduser().resolve()
         if not (resolved_bundle / "toeic_plan").is_dir():
             raise FileNotFoundError(f"Missing extracted toeic_plan directory under {resolved_bundle}")
         if not (resolved_bundle / "toeic_web" / "static").is_dir():
@@ -146,6 +169,7 @@ def start_server(
             resolved_data,
             resolved_bundle,
             _boot_server,
+            purge_loaded=needs_reload,
         )
         bound_host, bound_port = server.server_address[:2]
         display_host = "127.0.0.1" if bound_host in {"0.0.0.0", ""} else bound_host
@@ -163,6 +187,23 @@ def start_server(
         _THREAD = thread
         _SERVER_URL = url
         return url
+
+
+def restart_server(
+    bundle_root: str,
+    data_dir: str,
+    *,
+    host: str = "127.0.0.1",
+    port: int = 0,
+) -> str:
+    """Stop any running server and boot fresh with Full-OTA module reload."""
+    return start_server(
+        bundle_root,
+        data_dir,
+        host=host,
+        port=port,
+        force_reload=True,
+    )
 
 
 def get_server_url() -> str:

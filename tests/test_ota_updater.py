@@ -838,6 +838,84 @@ class TestFullOtaAndDynamicLoader(unittest.TestCase):
             self.assertEqual(upgrade_info["reason"], "bundle_upgraded")
             self.assertFalse(ov_runtime.exists())
 
+    def test_windows_permission_retry_on_atomic_swap_and_403_public_repo_fallback(self) -> None:
+        from unittest import mock
+
+        # 1. Transient PermissionError on rename (Windows Defender/Explorer lock) retries and succeeds
+        with tempfile.TemporaryDirectory(prefix="toeic_ota_win_retry_") as tmp:
+            root = Path(tmp)
+            staging = root / ".staging"
+            target = root / "runtime"
+            backup = root / ".old"
+            staging.mkdir()
+            (staging / "marker.txt").write_text("NEW_V2", encoding="utf-8")
+            target.mkdir()
+            (target / "marker.txt").write_text("OLD_V1", encoding="utf-8")
+
+            real_rename = Path.rename
+            fail_budget = {"remaining": 2}
+
+            def flaky_rename(self_path: Path, dst: Path):
+                if self_path == staging and fail_budget["remaining"] > 0:
+                    fail_budget["remaining"] -= 1
+                    raise PermissionError("simulated Windows transient lock")
+                return real_rename(self_path, dst)
+
+            with (
+                mock.patch.object(Path, "rename", flaky_rename),
+                mock.patch.object(ota_updater.time, "sleep", lambda _d: None),
+            ):
+                ota_updater._atomic_swap_dir(staging, target, backup)
+
+            self.assertEqual((target / "marker.txt").read_text(encoding="utf-8"), "NEW_V2")
+            self.assertFalse(backup.exists())
+            self.assertEqual(fail_budget["remaining"], 0)
+
+        # 2. Fine-grained token with only gist scope returning 403 on public repo falls back to unauthenticated GET
+        seen_auth_headers: list[str] = []
+
+        class _FallbackHandler(BaseHTTPRequestHandler):
+            def log_message(self, format: str, *args: Any) -> None:
+                return
+
+            def do_GET(self) -> None:
+                auth = self.headers.get("Authorization", "")
+                seen_auth_headers.append(auth)
+                if auth:
+                    raw = b'{"message":"Resource not accessible by personal access token"}'
+                    self.send_response(403)
+                    self.send_header("Content-Type", "application/json")
+                    self.send_header("Content-Length", str(len(raw)))
+                    self.end_headers()
+                    self.wfile.write(raw)
+                    return
+                raw = b'{"ok":true}'
+                self.send_response(200)
+                self.send_header("Content-Type", "application/json")
+                self.send_header("Content-Length", str(len(raw)))
+                self.end_headers()
+                self.wfile.write(raw)
+
+        srv = ThreadingHTTPServer(("127.0.0.1", 0), _FallbackHandler)
+        th = threading.Thread(target=srv.serve_forever, kwargs={"poll_interval": 0.05}, daemon=True)
+        th.start()
+        try:
+            host, port = srv.server_address[:2]
+            data = ota_updater._gh_get_json(
+                f"http://{host}:{port}/repos/manhquangvo22/toiec/commits/main",
+                token="github_pat_gist_only_token",
+                timeout=5.0,
+                ssl_context=None,
+            )
+            self.assertEqual(data, {"ok": True})
+            self.assertEqual(len(seen_auth_headers), 2)
+            self.assertTrue(seen_auth_headers[0].startswith("Bearer "))
+            self.assertEqual(seen_auth_headers[1], "")
+        finally:
+            srv.shutdown()
+            srv.server_close()
+            th.join(timeout=5.0)
+
 
 if __name__ == "__main__":
     unittest.main()

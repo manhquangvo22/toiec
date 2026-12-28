@@ -54,6 +54,13 @@ class AndroidFileBridge(private val activity: Activity) {
         }
     }
 
+    @JavascriptInterface
+    fun restartApp() {
+        mainHandler.post {
+            (activity as? MainActivity)?.restartLocalServerAndReload()
+        }
+    }
+
     private fun sanitizeFilename(raw: String): String {
         val base = raw.substringAfterLast('/').substringAfterLast('\\').trim()
         val cleaned = base.replace(Regex("[^A-Za-z0-9._-]"), "_")

@@ -38,6 +38,7 @@ import re
 import shutil
 import ssl
 import threading
+import time
 import urllib.error
 import urllib.request
 from datetime import datetime, timezone
@@ -481,11 +482,13 @@ def _gh_get(
     except urllib.error.HTTPError as exc:
         code = int(exc.code)
         exc.close()
-        if code == 401 and token:
+        if code in {401, 403} and token:
             try:
                 return _do_once(False)
             except urllib.error.HTTPError as exc2:
-                code = int(exc2.code)
+                # Preserve original 403/401 when unauthenticated retry fails with 404 (private repo)
+                if int(exc2.code) != 404:
+                    code = int(exc2.code)
                 exc2.close()
             except (urllib.error.URLError, TimeoutError, OSError) as exc2:
                 raise OtaError(
@@ -966,19 +969,71 @@ def _validate_ota_file(rel_path: str, category: str, raw: bytes, expected_git_sh
             raise OtaError(f"Tệp JSON '{rel_path}' không hợp lệ: {exc.msg}", status_code=502) from exc
 
 
+def _rmtree_with_retry(
+    path: Path,
+    *,
+    ignore_errors: bool = False,
+    max_retries: int = 5,
+    base_delay: float = 0.03,
+) -> None:
+    if not path.exists():
+        return
+    last_err: OSError | None = None
+    for attempt in range(max(1, max_retries)):
+        try:
+            shutil.rmtree(path)
+            return
+        except FileNotFoundError:
+            return
+        except PermissionError as exc:
+            last_err = exc
+            if attempt + 1 >= max_retries:
+                break
+            time.sleep(base_delay * (2**attempt))
+        except OSError as exc:
+            last_err = exc
+            break
+    if not ignore_errors and last_err is not None:
+        raise last_err
+
+
+def _rename_with_retry(
+    src: Path,
+    dest: Path,
+    *,
+    max_retries: int = 5,
+    base_delay: float = 0.03,
+) -> None:
+    last_err: OSError | None = None
+    for attempt in range(max(1, max_retries)):
+        try:
+            src.rename(dest)
+            return
+        except PermissionError as exc:
+            last_err = exc
+            if attempt + 1 >= max_retries:
+                break
+            time.sleep(base_delay * (2**attempt))
+    if last_err is not None:
+        raise last_err
+
+
 def _atomic_swap_dir(staging_dir: Path, target_dir: Path, backup_dir: Path) -> None:
     if backup_dir.exists():
-        shutil.rmtree(backup_dir)
+        _rmtree_with_retry(backup_dir)
     if target_dir.exists():
-        target_dir.rename(backup_dir)
+        _rename_with_retry(target_dir, backup_dir)
     try:
-        staging_dir.rename(target_dir)
+        _rename_with_retry(staging_dir, target_dir)
     except Exception:
         if backup_dir.exists() and not target_dir.exists():
-            backup_dir.rename(target_dir)
+            try:
+                _rename_with_retry(backup_dir, target_dir)
+            except OSError:
+                pass
         raise
     if backup_dir.exists():
-        shutil.rmtree(backup_dir, ignore_errors=True)
+        _rmtree_with_retry(backup_dir, ignore_errors=True)
 
 
 def _apply_ui_only_update(
@@ -1015,7 +1070,7 @@ def _apply_ui_only_update(
     backup_dir = ov_dir.parent / ".static.ota_old"
 
     if staging_dir.exists():
-        shutil.rmtree(staging_dir)
+        _rmtree_with_retry(staging_dir)
     staging_dir.mkdir(parents=True, exist_ok=True)
 
     file_meta: dict[str, dict[str, Any]] = {}
@@ -1163,7 +1218,7 @@ def apply_update(
         backup_dir = rt_dir.parent / ".runtime.ota_old"
 
         if staging_dir.exists():
-            shutil.rmtree(staging_dir)
+            _rmtree_with_retry(staging_dir)
         staging_dir.mkdir(parents=True, exist_ok=True)
         staging_resolved = staging_dir.resolve()
 
@@ -1226,7 +1281,7 @@ def apply_update(
                 static_stage = ov_static.parent / ".static.ota_staging"
                 static_backup = ov_static.parent / ".static.ota_old"
                 if static_stage.exists():
-                    shutil.rmtree(static_stage)
+                    _rmtree_with_retry(static_stage)
                 shutil.copytree(rt_dir / "toeic_web" / "static", static_stage)
                 _atomic_swap_dir(static_stage, ov_static, static_backup)
         except Exception:
@@ -1302,12 +1357,12 @@ def rollback_update(
         if override_runtime_dir is not None:
             rt_dir = Path(override_runtime_dir)
             if rt_dir.exists():
-                shutil.rmtree(rt_dir)
+                _rmtree_with_retry(rt_dir)
                 removed = True
         if override_static_dir is not None:
             ov_dir = Path(override_static_dir)
             if ov_dir.exists():
-                shutil.rmtree(ov_dir)
+                _rmtree_with_retry(ov_dir)
                 removed = True
 
         env_rt_root = _active_runtime_env_root()

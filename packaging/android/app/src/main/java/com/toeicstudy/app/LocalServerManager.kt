@@ -11,6 +11,7 @@ import java.net.Proxy
 import java.net.URL
 import java.util.concurrent.Executors
 import java.util.zip.ZipInputStream
+import org.json.JSONObject
 
 class LocalServerManager(private val appContext: Context) {
 
@@ -30,9 +31,16 @@ class LocalServerManager(private val appContext: Context) {
     fun ensureStarted(
         onStatus: (String) -> Unit,
         onComplete: (BootstrapResult) -> Unit,
+        forceRestart: Boolean = false,
     ) {
+        val dataDir = File(appContext.filesDir, "data")
         val existing = cachedUrl
-        if (!existing.isNullOrBlank() && isHealthOk(existing)) {
+        if (
+            !forceRestart &&
+            !hasPendingOtaRestart(dataDir) &&
+            !existing.isNullOrBlank() &&
+            isHealthOk(existing)
+        ) {
             onComplete(BootstrapResult.Ready(existing))
             return
         }
@@ -40,26 +48,36 @@ class LocalServerManager(private val appContext: Context) {
         executor.execute {
             val result = synchronized(lock) {
                 try {
+                    val mustRestart = forceRestart || hasPendingOtaRestart(dataDir)
                     val already = cachedUrl
-                    if (!already.isNullOrBlank() && isHealthOk(already)) {
+                    if (!mustRestart && !already.isNullOrBlank() && isHealthOk(already)) {
                         return@synchronized BootstrapResult.Ready(already)
+                    }
+                    if (mustRestart) {
+                        cachedUrl = null
                     }
 
                     val bundleDir = File(appContext.filesDir, "bundle")
-                    val dataDir = File(appContext.filesDir, "data")
                     dataDir.mkdirs()
 
                     onStatus("Đang kiểm tra kho đề & tài nguyên offline...")
                     ensureBundleExtracted(bundleDir)
 
-                    onStatus("Đang khởi động máy chủ học tập cục bộ...")
+                    onStatus(
+                        if (mustRestart) {
+                            "Đang khởi động lại máy chủ để nạp bản cập nhật mới..."
+                        } else {
+                            "Đang khởi động máy chủ học tập cục bộ..."
+                        },
+                    )
                     if (!Python.isStarted()) {
                         Python.start(AndroidPlatform(appContext))
                     }
                     val py = Python.getInstance()
                     val bootModule = py.getModule("toeic_android_boot")
+                    val entryMethod = if (mustRestart) "restart_server" else "start_server"
                     val url = bootModule.callAttr(
-                        "start_server",
+                        entryMethod,
                         bundleDir.absolutePath,
                         dataDir.absolutePath,
                     ).toString().trim()
@@ -79,6 +97,22 @@ class LocalServerManager(private val appContext: Context) {
             }
             onComplete(result)
         }
+    }
+
+    fun restartServer(
+        onStatus: (String) -> Unit,
+        onComplete: (BootstrapResult) -> Unit,
+    ) {
+        ensureStarted(onStatus = onStatus, onComplete = onComplete, forceRestart = true)
+    }
+
+    private fun hasPendingOtaRestart(dataDir: File): Boolean {
+        val stateFile = File(dataDir, "ota_state.json")
+        if (!stateFile.isFile) return false
+        return runCatching {
+            val obj = JSONObject(stateFile.readText(Charsets.UTF_8))
+            obj.optBoolean("pending_restart", false)
+        }.getOrDefault(false)
     }
 
     private fun ensureBundleExtracted(bundleDir: File) {

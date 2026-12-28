@@ -352,26 +352,32 @@ def _discover_existing_sync_gist_id(
     token: str,
     timeout: float,
     ssl_context: ssl.SSLContext | None,
+    per_page: int = 100,
+    max_pages: int = 5,
 ) -> str | None:
-    _, gists = _github_request(
-        "GET",
-        f"{api_base.rstrip('/')}/gists?per_page=30",
-        token=token,
-        timeout=timeout,
-        ssl_context=ssl_context,
-    )
-    if not isinstance(gists, list):
-        return None
-    for entry in gists:
-        if not isinstance(entry, dict):
-            continue
-        if entry.get("public") is True:
-            continue
-        files = entry.get("files")
-        if isinstance(files, dict) and SYNC_GIST_FILENAME in files:
-            gid = str(entry.get("id") or "").strip()
-            if gid and _GIST_ID_RE.fullmatch(gid):
-                return gid
+    base = api_base.rstrip("/")
+    for page in range(1, max(1, max_pages) + 1):
+        _, gists = _github_request(
+            "GET",
+            f"{base}/gists?per_page={per_page}&page={page}",
+            token=token,
+            timeout=timeout,
+            ssl_context=ssl_context,
+        )
+        if not isinstance(gists, list) or not gists:
+            return None
+        for entry in gists:
+            if not isinstance(entry, dict):
+                continue
+            if entry.get("public") is True:
+                continue
+            files = entry.get("files")
+            if isinstance(files, dict) and SYNC_GIST_FILENAME in files:
+                gid = str(entry.get("id") or "").strip()
+                if gid and _GIST_ID_RE.fullmatch(gid):
+                    return gid
+        if len(gists) < per_page:
+            return None
     return None
 
 

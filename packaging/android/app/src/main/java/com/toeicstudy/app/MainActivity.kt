@@ -209,32 +209,50 @@ class MainActivity : AppCompatActivity() {
         )
     }
 
-    private fun startLocalServerAndLoad() {
+    private fun startLocalServerAndLoad(forceRestart: Boolean = false) {
+        if (forceRestart) {
+            pageLoadedOnce = false
+            webView.visibility = View.INVISIBLE
+        }
         splashOverlay.visibility = View.VISIBLE
         splashProgress.visibility = View.VISIBLE
         splashRetryBtn.visibility = View.GONE
-        splashStatus.text = getString(R.string.loading_subtitle)
+        splashStatus.text = if (forceRestart) {
+            "Đang khởi động lại để áp dụng bản cập nhật..."
+        } else {
+            getString(R.string.loading_subtitle)
+        }
 
         val app = application as ToeicApp
-        app.serverManager.ensureStarted(
-            onStatus = { msg ->
-                runOnUiThread { splashStatus.text = msg }
-            },
-            onComplete = { result ->
-                runOnUiThread {
-                    when (result) {
-                        is LocalServerManager.BootstrapResult.Ready -> {
-                            webView.loadUrl(result.url)
+        val onStatus: (String) -> Unit = { msg ->
+            runOnUiThread { splashStatus.text = msg }
+        }
+        val onComplete: (LocalServerManager.BootstrapResult) -> Unit = { result ->
+            runOnUiThread {
+                when (result) {
+                    is LocalServerManager.BootstrapResult.Ready -> {
+                        if (forceRestart) {
+                            webView.clearCache(true)
                         }
-                        is LocalServerManager.BootstrapResult.Failure -> {
-                            splashProgress.visibility = View.GONE
-                            splashRetryBtn.visibility = View.VISIBLE
-                            splashStatus.text = "Lỗi khởi động: ${result.message}"
-                        }
+                        webView.loadUrl(result.url)
+                    }
+                    is LocalServerManager.BootstrapResult.Failure -> {
+                        splashProgress.visibility = View.GONE
+                        splashRetryBtn.visibility = View.VISIBLE
+                        splashStatus.text = "Lỗi khởi động: ${result.message}"
                     }
                 }
-            },
-        )
+            }
+        }
+        if (forceRestart) {
+            app.serverManager.restartServer(onStatus = onStatus, onComplete = onComplete)
+        } else {
+            app.serverManager.ensureStarted(onStatus = onStatus, onComplete = onComplete)
+        }
+    }
+
+    fun restartLocalServerAndReload() {
+        startLocalServerAndLoad(forceRestart = true)
     }
 
     override fun onDestroy() {

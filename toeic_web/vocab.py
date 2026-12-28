@@ -34,6 +34,7 @@ AUTO_PRACTICE_SET_ID: str = "auto_practice"
 MAX_BULK_IMPORT_ITEMS: int = 2000
 MAX_RAW_IMPORT_BYTES: int = 512 * 1024
 MAX_SESSIONS_HISTORY: int = 200
+MAX_TOMBSTONES: int = 2000
 
 ALLOWED_MODES: frozenset[str] = frozenset(
     {"flashcard", "quiz", "matching", "typing", "dictation", "special", "srs"}
@@ -260,7 +261,30 @@ def _empty_store(now: dt.datetime | None = None) -> dict[str, Any]:
         "sets": {},
         "words": {},
         "sessions": [],
+        "deleted_sets": {},
+        "deleted_words": {},
     }
+
+
+def _word_tombstone_key(set_id: str, normalized: str) -> str:
+    sid = str(set_id or "").strip()
+    norm = str(normalized or "").strip().lower()
+    if sid and norm:
+        return f"{sid}::{norm}"
+    return ""
+
+
+def _sanitize_tombstones(raw: Any) -> dict[str, str]:
+    if not isinstance(raw, dict):
+        return {}
+    cleaned: dict[str, str] = {}
+    for k, v in raw.items():
+        if isinstance(k, str) and k.strip() and isinstance(v, str) and v.strip():
+            cleaned[k.strip()] = v.strip()
+    if len(cleaned) <= MAX_TOMBSTONES:
+        return cleaned
+    newest = sorted(cleaned.items(), key=lambda kv: (kv[1], kv[0]))[-MAX_TOMBSTONES:]
+    return dict(newest)
 
 
 def _sanitize_settings(raw: Any, base: dict[str, Any] | None = None) -> dict[str, Any]:
@@ -444,6 +468,8 @@ def _normalize_store(data: Any, now: dt.datetime | None = None) -> dict[str, Any
             }
         )
     store["sessions"] = clean_sessions
+    store["deleted_sets"] = _sanitize_tombstones(data.get("deleted_sets"))
+    store["deleted_words"] = _sanitize_tombstones(data.get("deleted_words"))
     return store
 
 
@@ -471,6 +497,21 @@ def _load_unlocked(vocab_path: Path, now: dt.datetime | None = None) -> tuple[di
 
 
 def _save_unlocked(vocab_path: Path, store: dict[str, Any], now: dt.datetime | None = None) -> None:
+    deleted_sets = _sanitize_tombstones(store.get("deleted_sets"))
+    deleted_words = _sanitize_tombstones(store.get("deleted_words"))
+    for sid in store.get("sets") or {}:
+        deleted_sets.pop(sid, None)
+    for wid, wdata in (store.get("words") or {}).items():
+        deleted_words.pop(wid, None)
+        if isinstance(wdata, dict):
+            sem_key = _word_tombstone_key(
+                str(wdata.get("set_id") or ""),
+                str(wdata.get("normalized") or wdata.get("word") or ""),
+            )
+            if sem_key:
+                deleted_words.pop(sem_key, None)
+    store["deleted_sets"] = _sanitize_tombstones(deleted_sets)
+    store["deleted_words"] = _sanitize_tombstones(deleted_words)
     store["updated_at"] = _iso_utc(now)
     runtime_paths.atomic_write_json(vocab_path, store)
 
@@ -754,10 +795,17 @@ def delete_set(
         store, _ = _load_unlocked(vocab_path, ref_now)
         if sid not in store["sets"]:
             raise KeyError(f"Set not found: {sid}")
+        now_iso = _iso_utc(ref_now)
         del store["sets"][sid]
+        store.setdefault("deleted_sets", {})[sid] = now_iso
+        deleted_words = store.setdefault("deleted_words", {})
         removed_ids = [wid for wid, w in store["words"].items() if w["set_id"] == sid]
         for wid in removed_ids:
-            del store["words"][wid]
+            w = store["words"].pop(wid)
+            deleted_words[wid] = now_iso
+            sem_key = _word_tombstone_key(sid, str(w.get("normalized") or w.get("word") or ""))
+            if sem_key:
+                deleted_words[sem_key] = now_iso
         _save_unlocked(vocab_path, store, ref_now)
         return {"deleted_set_id": sid, "deleted_words": len(removed_ids)}
 
@@ -1011,7 +1059,16 @@ def delete_word(
         store, _ = _load_unlocked(vocab_path, ref_now)
         if wid not in store["words"]:
             raise KeyError(f"Word not found: {wid}")
-        del store["words"][wid]
+        now_iso = _iso_utc(ref_now)
+        removed_word = store["words"].pop(wid)
+        deleted_words = store.setdefault("deleted_words", {})
+        deleted_words[wid] = now_iso
+        sem_key = _word_tombstone_key(
+            str(removed_word.get("set_id") or ""),
+            str(removed_word.get("normalized") or removed_word.get("word") or ""),
+        )
+        if sem_key:
+            deleted_words[sem_key] = now_iso
         _save_unlocked(vocab_path, store, ref_now)
         return {"deleted_word_id": wid}
 

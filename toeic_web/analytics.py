@@ -1261,8 +1261,14 @@ def generate_quick_drill(
             q["context_html"] = _clean_quick_drill_context_html(str(q["context_html"]))
         part_counts[q["part"]] += 1
 
-    # Attach original ETS MP3 audio metadata for Part 2-4 questions
+    # Attach original ETS MP3 audio metadata for Part 2-4 questions + continuous Full Audio timeline
     audio_bank.attach_audio_to_questions(selected_questions, plan_dir)
+    quick_full_audio = audio_bank.build_full_audio_payload(
+        selected_questions,
+        plan_dir,
+        title="",
+        is_quick_drill=True,
+    )
 
     if is_single_part_mode and target_part is not None:
         countdown_seconds = sum(
@@ -1314,7 +1320,7 @@ def generate_quick_drill(
             "ưu tiên câu mới và câu cần ôn lại."
         )
 
-    return {
+    payload: dict[str, Any] = {
         "drill_id": f"qd_{uuid.uuid4().hex[:10]}",
         "title": title,
         "duration_minutes": effective_duration_minutes,
@@ -1334,6 +1340,10 @@ def generate_quick_drill(
         "question_count": len(selected_questions),
         "questions": selected_questions,
     }
+    if quick_full_audio is not None:
+        quick_full_audio["title"] = f"Full Audio · {title}"
+        payload["full_audio"] = quick_full_audio
+    return payload
 
 
 def grade_quick_drill(

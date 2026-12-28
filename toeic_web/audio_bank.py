@@ -321,10 +321,19 @@ def _load_ets_timestamps(
         mp3_path = _resolve_ets_mp3_in_dirs(ets_dirs, filename)
         if mp3_path is None:
             continue
+        raw_part_dirs = meta.get("part_directions")
+        part_directions: dict[str, float] = {}
+        if isinstance(raw_part_dirs, dict):
+            for p_name, p_sec in raw_part_dirs.items():
+                if p_name in {"Part 2", "Part 3", "Part 4"} and isinstance(p_sec, (int, float)):
+                    val = float(p_sec)
+                    if val >= 0.0:
+                        part_directions[p_name] = round(val, 2)
         valid_tracks[track_id] = {
             "file": filename,
             "duration_sec": float(meta.get("duration_sec") or 0.0),
             "mp3_url": f"/api/audio/ets/{track_id}.mp3",
+            "part_directions": part_directions,
         }
 
     by_qid: dict[str, dict[str, Any]] = {}
@@ -607,14 +616,268 @@ def attach_audio_to_questions(
     return questions
 
 
+def build_full_audio_payload(
+    questions: list[dict[str, Any]],
+    plan_dir: Path,
+    *,
+    title: str = "",
+    default_pack_id: str | None = None,
+    fallback_plan_dir: Path | None = None,
+    is_quick_drill: bool = False,
+) -> dict[str, Any] | None:
+    """Build STUDY4-style continuous Full Audio timeline metadata from attached question audios.
+
+    Expects ``attach_audio_to_questions()`` to have already populated ``q["audio"]`` and
+    ``q["audio_group_id"]`` on Part 2-4 questions.
+    Returns ``None`` when ``questions`` contains no listening items (e.g. Reading packs).
+    """
+    if not questions:
+        return None
+
+    items: list[dict[str, Any]] = []
+    seen_group_ids: set[str] = set()
+    i = 0
+    n = len(questions)
+    while i < n:
+        q = questions[i]
+        part = str(q.get("part") or "")
+        if part == "Part 2":
+            num = int(q.get("local_num") or q.get("global_num") or (i + 1))
+            qid = str(q.get("qid") or "")
+            items.append(
+                {
+                    "kind": "question",
+                    "part": "Part 2",
+                    "qids": [qid] if qid else [],
+                    "q_nums": [num],
+                    "short_label": f"Câu {num}",
+                    "audio_group_id": "",
+                    "audio": q.get("audio") if isinstance(q.get("audio"), dict) else None,
+                }
+            )
+            i += 1
+            continue
+
+        if part in {"Part 3", "Part 4"}:
+            gid = str(q.get("audio_group_id") or "")
+            if gid and gid in seen_group_ids:
+                i += 1
+                continue
+            grp_qs: list[dict[str, Any]] = [q]
+            if gid:
+                seen_group_ids.add(gid)
+                j = i + 1
+                while j < n and str(questions[j].get("audio_group_id") or "") == gid:
+                    grp_qs.append(questions[j])
+                    j += 1
+                i = j
+            else:
+                i += 1
+
+            aud = None
+            for gq in grp_qs:
+                if isinstance(gq.get("audio"), dict):
+                    aud = gq["audio"]
+                    break
+            qids = [str(gq.get("qid") or "") for gq in grp_qs if gq.get("qid")]
+            q_nums = [
+                int(gq.get("local_num") or gq.get("global_num") or (idx + 1))
+                for idx, gq in enumerate(grp_qs)
+            ]
+            short_label = (
+                f"Câu {q_nums[0]}–{q_nums[-1]}"
+                if len(q_nums) > 1
+                else f"Câu {q_nums[0]}"
+            )
+            items.append(
+                {
+                    "kind": "group",
+                    "part": part,
+                    "qids": qids,
+                    "q_nums": q_nums,
+                    "short_label": short_label,
+                    "audio_group_id": gid,
+                    "audio": aud,
+                }
+            )
+            continue
+
+        i += 1
+
+    if not items:
+        return None
+
+    parts_present = list(dict.fromkeys(it["part"] for it in items))
+    if parts_present == ["Part 2"]:
+        scope_kind = "part2_only"
+    elif "Part 2" not in parts_present:
+        scope_kind = "part34_continuous"
+    else:
+        scope_kind = "full_listening"
+
+    part_summary = "–".join(
+        [parts_present[0], parts_present[-1].replace("Part ", "")]
+        if len(parts_present) > 1
+        else parts_present
+    )
+    resolved_title = title.strip() if title.strip() else f"Full Audio Listening · {part_summary}"
+
+    ets_ts = _load_ets_timestamps(plan_dir, fallback_plan_dir=fallback_plan_dir)
+    ets_tracks = ets_ts["tracks"]
+
+    playable: list[dict[str, Any]] = []
+    for it in items:
+        aud = it.get("audio")
+        if (
+            isinstance(aud, dict)
+            and aud.get("mode") == "mp3_segment"
+            and str(aud.get("mp3_url") or "")
+            and float(aud.get("end_sec") or 0.0) > float(aud.get("start_sec") or 0.0)
+        ):
+            playable.append(it)
+
+    if not playable:
+        return {
+            "mode": "ets_audio_missing",
+            "scope_kind": scope_kind,
+            "title": resolved_title,
+            "parts": parts_present,
+            "spans": [],
+            "cues": [],
+            "total_duration_sec": 0.0,
+            "total_duration_with_directions_sec": 0.0,
+            "has_directions": False,
+            "is_quick_drill": is_quick_drill,
+            "audio_note": "Chưa có file MP3 gốc ETS trên máy này (không dùng giọng đọc AI).",
+        }
+
+    # Merge strictly consecutive questions on the same ETS track into single uncut spans
+    spans: list[dict[str, Any]] = []
+    cues: list[dict[str, Any]] = []
+    prev_it: dict[str, Any] | None = None
+    prev_track_id = ""
+    prev_end = 0.0
+
+    first_part_num_expected = {"Part 2": 7, "Part 3": 32, "Part 4": 71}
+
+    for it in playable:
+        aud = it["audio"]
+        track_id = str(aud.get("track_id") or "")
+        mp3_url = str(aud.get("mp3_url") or "")
+        start_sec = round(float(aud["start_sec"]), 2)
+        end_sec = round(float(aud["end_sec"]), 2)
+
+        can_merge = False
+        if prev_it is not None and track_id and track_id == prev_track_id:
+            gap = start_sec - prev_end
+            prev_last = prev_it["q_nums"][-1]
+            cur_first = it["q_nums"][0]
+            if not is_quick_drill:
+                if it["part"] == prev_it["part"]:
+                    can_merge = cur_first == prev_last + 1 and -1.0 <= gap <= 22.0
+                elif (
+                    (prev_it["part"] == "Part 2" and it["part"] == "Part 3" and prev_last == 31 and cur_first == 32)
+                    or (prev_it["part"] == "Part 3" and it["part"] == "Part 4" and prev_last == 70 and cur_first == 71)
+                ):
+                    can_merge = -1.0 <= gap <= 55.0
+
+        if can_merge and spans:
+            sp = spans[-1]
+            sp["end_sec"] = round(max(float(sp["end_sec"]), end_sec), 2)
+            if it["part"] not in sp["parts"]:
+                sp["parts"].append(it["part"])
+        else:
+            dir_start: float | None = None
+            if (
+                not is_quick_drill
+                and len(spans) == 0
+                and it["q_nums"][0] == first_part_num_expected.get(it["part"])
+            ):
+                raw_dir = (
+                    ets_tracks.get(track_id, {})
+                    .get("part_directions", {})
+                    .get(it["part"])
+                )
+                if isinstance(raw_dir, (int, float)):
+                    d_val = round(float(raw_dir), 2)
+                    if 0.0 <= d_val < start_sec and (start_sec - d_val) <= 55.0:
+                        dir_start = d_val
+            spans.append(
+                {
+                    "track_id": track_id,
+                    "mp3_url": mp3_url,
+                    "start_sec": start_sec,
+                    "end_sec": end_sec,
+                    "directions_start_sec": dir_start,
+                    "parts": [it["part"]],
+                }
+            )
+
+        cues.append(
+            {
+                "index": len(cues),
+                "kind": it["kind"],
+                "part": it["part"],
+                "label": f"{it['part']} · {it['short_label']}",
+                "short_label": it["short_label"],
+                "qids": it["qids"],
+                "q_nums": it["q_nums"],
+                "audio_group_id": it["audio_group_id"],
+                "span_index": len(spans) - 1,
+                "track_id": track_id,
+                "track_start_sec": start_sec,
+                "track_end_sec": end_sec,
+            }
+        )
+        prev_it = it
+        prev_track_id = track_id
+        prev_end = end_sec
+
+    # Compute base timeline offsets (without leading directions) and directions duration
+    acc = 0.0
+    for sp in spans:
+        sp["timeline_start_sec"] = round(acc, 2)
+        acc += max(0.5, float(sp["end_sec"]) - float(sp["start_sec"]))
+        sp["timeline_end_sec"] = round(acc, 2)
+
+    for cue in cues:
+        sp = spans[cue["span_index"]]
+        sp_t0 = float(sp["timeline_start_sec"])
+        sp_s0 = float(sp["start_sec"])
+        cue["timeline_start_sec"] = round(sp_t0 + max(0.0, float(cue["track_start_sec"]) - sp_s0), 2)
+        cue["timeline_end_sec"] = round(sp_t0 + max(0.0, float(cue["track_end_sec"]) - sp_s0), 2)
+
+    dir_lead = 0.0
+    if spans and isinstance(spans[0].get("directions_start_sec"), (int, float)):
+        dir_lead = max(0.0, float(spans[0]["start_sec"]) - float(spans[0]["directions_start_sec"]))
+
+    unique_tracks = {sp["track_id"] for sp in spans if sp.get("track_id")}
+    skipped_gap_count = max(0, len(spans) - 1) if len(unique_tracks) == 1 and not is_quick_drill else 0
+
+    return {
+        "mode": "mp3_continuous",
+        "scope_kind": scope_kind,
+        "title": resolved_title,
+        "parts": parts_present,
+        "spans": spans,
+        "cues": cues,
+        "total_duration_sec": round(acc, 2),
+        "total_duration_with_directions_sec": round(acc + dir_lead, 2),
+        "has_directions": dir_lead > 1.0,
+        "skipped_gap_count": skipped_gap_count,
+        "is_quick_drill": is_quick_drill,
+    }
+
+
 def attach_audio_to_pack(
     pack: dict[str, Any],
     plan_dir: Path,
     *,
     fallback_plan_dir: Path | None = None,
 ) -> dict[str, Any]:
-    """Attach ETS original MP3 audio metadata to every section of a loaded practice pack."""
+    """Attach ETS original MP3 audio metadata (per-item + Full Audio timelines) to a practice pack."""
     pack_id = str(pack.get("id") or "")
+    all_questions: list[dict[str, Any]] = []
     for sec in pack.get("sections") or []:
         qs = sec.get("questions")
         if isinstance(qs, list) and qs:
@@ -624,4 +887,27 @@ def attach_audio_to_pack(
                 default_pack_id=pack_id,
                 fallback_plan_dir=fallback_plan_dir,
             )
+            sec_title = str(sec.get("title") or "").strip()
+            sec_full = build_full_audio_payload(
+                qs,
+                plan_dir,
+                title=f"Full Audio · {sec_title}" if sec_title else "",
+                default_pack_id=pack_id,
+                fallback_plan_dir=fallback_plan_dir,
+            )
+            if sec_full is not None:
+                sec["full_audio"] = sec_full
+            all_questions.extend(qs)
+
+    if all_questions:
+        pack_title = str(pack.get("title") or pack_id).strip()
+        pack_full = build_full_audio_payload(
+            all_questions,
+            plan_dir,
+            title=f"Full Audio · {pack_title}" if pack_title else "",
+            default_pack_id=pack_id,
+            fallback_plan_dir=fallback_plan_dir,
+        )
+        if pack_full is not None:
+            pack["full_audio"] = pack_full
     return pack

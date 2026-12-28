@@ -183,6 +183,12 @@
     audioPosMap: new Map(),
     etsAudioElements: new Map(),
     etsAudioSession: 0,
+    fullAudioPosMap: new Map(),
+    fullAudioIncludeDirections: true,
+    p2AutoNext: false,
+    part2GlobalBlind: true,
+    activeFullAudioCtrl: null,
+    p2InlineStarters: [],
     pendingBackupBundle: null,
     backupInFlight: false,
     syncConfig: null,
@@ -191,6 +197,7 @@
     autoSyncTimerId: null,
     autoSyncPendingWhileInFlight: false,
     lastSyncCompletedAtMs: 0,
+    lastSyncAttemptAtMs: 0,
     otaStatusData: null,
     otaInFlight: false,
 
@@ -1549,6 +1556,9 @@
     state.quickDrillMeta = null;
     state.countdownTotalSeconds = 0;
     state.audioRevealMap.clear();
+    state.fullAudioPosMap.clear();
+    state.activeFullAudioCtrl = null;
+    state.p2InlineStarters = [];
     state.currentPackId = packId;
     closeSidebarOnMobile();
     syncSidebarVisibility();
@@ -1639,6 +1649,9 @@
     state.quickDrillMeta = null;
     state.countdownTotalSeconds = 0;
     state.audioRevealMap.clear();
+    state.fullAudioPosMap.clear();
+    state.activeFullAudioCtrl = null;
+    state.p2InlineStarters = [];
     state.activeSectionIndex = null;
     state.answers = {};
     state.timings = {};
@@ -1950,6 +1963,135 @@
     return `${m}:${String(s).padStart(2, "0")}`;
   }
 
+  function setAudioPlaybackRate(rateVal) {
+    state.audioPlaybackRate = rateVal;
+    const allSpeedBtns = document.querySelectorAll(".inline-audio-speed-btn");
+    for (const b of allSpeedBtns) {
+      b.classList.toggle("active", Number(b.dataset.rate) === rateVal);
+    }
+    for (const audioEl of state.etsAudioElements.values()) {
+      audioEl.playbackRate = rateVal;
+    }
+  }
+
+  function buildAudioSpeedGroup() {
+    const speedGroup = el("div", {
+      className: "inline-audio-controls",
+      role: "group",
+      "aria-label": "Tốc độ phát audio",
+    });
+    for (const rateVal of [0.75, 0.85, 1.0, 1.15, 1.25]) {
+      speedGroup.appendChild(
+        el(
+          "button",
+          {
+            type: "button",
+            className: `inline-audio-speed-btn${
+              state.audioPlaybackRate === rateVal ? " active" : ""
+            }`,
+            dataset: { rate: String(rateVal) },
+            onClick: () => setAudioPlaybackRate(rateVal),
+          },
+          `${rateVal}×`
+        )
+      );
+    }
+    return speedGroup;
+  }
+
+  function syncStickyTopOffset() {
+    const topbar = document.querySelector(".topbar");
+    if (!topbar) return;
+    const h = Math.round(topbar.getBoundingClientRect().height);
+    if (h > 0) {
+      document.documentElement.style.setProperty("--sticky-top-offset", `${h}px`);
+    }
+  }
+
+  function clearActiveAudioHighlight() {
+    if (!els.quizBody) return;
+    const prev = els.quizBody.querySelectorAll(".is-active-audio");
+    for (const node of prev) {
+      node.classList.remove("is-active-audio");
+    }
+  }
+
+  function setActiveAudioHighlight(node) {
+    clearActiveAudioHighlight();
+    if (node && node.classList) {
+      node.classList.add("is-active-audio");
+    }
+  }
+
+  function syncPart2BlindState(nextBlind) {
+    state.part2GlobalBlind = Boolean(nextBlind);
+    if (els.quizBody) {
+      const p2Cards = els.quizBody.querySelectorAll(".question-card[data-part2-blind-key]");
+      for (const card of p2Cards) {
+        const key = card.dataset.part2BlindKey;
+        if (key) {
+          state.audioRevealMap.set(key, state.part2GlobalBlind);
+        }
+        card.classList.toggle("is-blind-listening", state.part2GlobalBlind);
+        const btn = card.querySelector("[data-part2-blind-btn]");
+        if (btn) {
+          btn.textContent = state.part2GlobalBlind ? "Hiện chữ" : "Ẩn chữ (Nghe thuần)";
+        }
+      }
+    }
+    const chks = document.querySelectorAll("[data-part2-global-blind-chk]");
+    for (const chk of chks) {
+      chk.checked = state.part2GlobalBlind;
+      chk.indeterminate = false;
+    }
+  }
+
+  function syncGlobalPart2BlindCheckboxFromCards() {
+    if (!els.quizBody) return;
+    const p2Cards = els.quizBody.querySelectorAll(".question-card[data-part2-blind-key]");
+    if (p2Cards.length === 0) return;
+    let blindCount = 0;
+    for (const card of p2Cards) {
+      if (card.classList.contains("is-blind-listening")) blindCount += 1;
+    }
+    const allBlind = blindCount === p2Cards.length;
+    const noneBlind = blindCount === 0;
+    if (allBlind) state.part2GlobalBlind = true;
+    else if (noneBlind) state.part2GlobalBlind = false;
+
+    const chks = document.querySelectorAll("[data-part2-global-blind-chk]");
+    for (const chk of chks) {
+      if (allBlind) {
+        chk.checked = true;
+        chk.indeterminate = false;
+      } else if (noneBlind) {
+        chk.checked = false;
+        chk.indeterminate = false;
+      } else {
+        chk.checked = true;
+        chk.indeterminate = true;
+      }
+    }
+  }
+
+  function buildPart2BlindToggleCheckbox() {
+    const chk = el("input", {
+      type: "checkbox",
+      checked: Boolean(state.part2GlobalBlind),
+      dataset: { part2GlobalBlindChk: "true" },
+      onChange: () => syncPart2BlindState(chk.checked),
+    });
+    return el(
+      "label",
+      {
+        className: "full-audio-toggle",
+        title: "Ẩn chữ câu hỏi và đáp án Part 2 để luyện nghe thuần như đi thi",
+      },
+      chk,
+      el("span", null, "Ẩn chữ Part 2 (Nghe thuần)")
+    );
+  }
+
   function getOrCreateEtsAudio(mp3Url) {
     const existing = state.etsAudioElements.get(mp3Url);
     if (existing) {
@@ -1980,7 +2122,1085 @@
     return audioEl;
   }
 
-  function buildInlineAudioPlayer(audioSpec, playerKey, targetNode, isGraded) {
+  function computeFullAudioTimeline(spec, includeDirections) {
+    const rawSpans = Array.isArray(spec && spec.spans) ? spec.spans : [];
+    const rawCues = Array.isArray(spec && spec.cues) ? spec.cues : [];
+    const firstRaw = rawSpans[0] || null;
+    const rawDirStart =
+      firstRaw &&
+      firstRaw.directions_start_sec !== null &&
+      firstRaw.directions_start_sec !== undefined
+        ? Number(firstRaw.directions_start_sec)
+        : NaN;
+    const firstStart = firstRaw ? Number(firstRaw.start_sec) : NaN;
+    const hasDir = Boolean(
+      spec &&
+        spec.has_directions &&
+        firstRaw &&
+        Number.isFinite(rawDirStart) &&
+        Number.isFinite(firstStart) &&
+        rawDirStart >= 0 &&
+        rawDirStart < firstStart
+    );
+    const useDir = Boolean(includeDirections && hasDir);
+    const dirLead = useDir ? Math.max(0, firstStart - rawDirStart) : 0;
+
+    const spans = [];
+    let acc = 0;
+    for (let i = 0; i < rawSpans.length; i++) {
+      const sp = rawSpans[i];
+      const startSec = Number(sp && sp.start_sec);
+      const endSec = Number(sp && sp.end_sec);
+      if (
+        !sp ||
+        typeof sp.mp3_url !== "string" ||
+        !isSafeUrl(sp.mp3_url) ||
+        !Number.isFinite(startSec) ||
+        !Number.isFinite(endSec) ||
+        endSec <= startSec
+      ) {
+        continue;
+      }
+      const effStartSec = i === 0 && useDir ? rawDirStart : startSec;
+      const dur = Math.max(0.5, endSec - effStartSec);
+      spans.push({
+        rawIndex: i,
+        track_id: sp.track_id || "",
+        mp3_url: sp.mp3_url,
+        start_sec: startSec,
+        end_sec: endSec,
+        effStartSec,
+        effEndSec: endSec,
+        tStart: acc,
+        tEnd: acc + dur,
+        dur,
+        parts: Array.isArray(sp.parts) ? sp.parts : [],
+      });
+      acc += dur;
+    }
+
+    const spanByRawIndex = new Map();
+    spans.forEach((sp, idx) => {
+      sp.spanIndex = idx;
+      spanByRawIndex.set(sp.rawIndex, sp);
+    });
+
+    const cues = [];
+    for (const cue of rawCues) {
+      const sp = spanByRawIndex.get(Number(cue.span_index));
+      if (!sp) continue;
+      const trStart = Number(cue.track_start_sec);
+      const trEnd = Number(cue.track_end_sec);
+      const tStart =
+        sp.tStart +
+        Math.max(0, (Number.isFinite(trStart) ? trStart : sp.start_sec) - sp.effStartSec);
+      const tEnd =
+        sp.tStart +
+        Math.max(0, (Number.isFinite(trEnd) ? trEnd : sp.end_sec) - sp.effStartSec);
+      cues.push({
+        ...cue,
+        cueIndex: cues.length,
+        spanIndex: sp.spanIndex,
+        tStart,
+        tEnd: Math.max(tStart, tEnd),
+      });
+    }
+
+    const firstPart =
+      (spans[0] && spans[0].parts && spans[0].parts[0]) ||
+      (Array.isArray(spec && spec.parts) && spec.parts[0]) ||
+      "Listening";
+
+    return {
+      hasDir,
+      useDir,
+      dirLead,
+      spans,
+      cues,
+      totalDur: acc,
+      firstPart,
+    };
+  }
+
+  function mapTimelineToSpan(tl, tPos) {
+    if (!tl || !Array.isArray(tl.spans) || tl.spans.length === 0) return null;
+    const clamped = Math.max(0, Math.min(tl.totalDur, Number.isFinite(tPos) ? tPos : 0));
+    for (let i = 0; i < tl.spans.length; i++) {
+      const sp = tl.spans[i];
+      if (clamped < sp.tEnd - 0.001 || i === tl.spans.length - 1) {
+        const offsetInSpan = Math.max(0, Math.min(sp.dur, clamped - sp.tStart));
+        return {
+          spanIndex: i,
+          span: sp,
+          trackTime: sp.effStartSec + offsetInSpan,
+          timelinePos: clamped,
+        };
+      }
+    }
+    return null;
+  }
+
+  function findCueAtTimeline(tl, tPos) {
+    if (!tl) {
+      return { inDirections: false, cueIndex: -1, cue: null, part: "" };
+    }
+    if (tl.useDir && tPos < tl.dirLead - 0.05) {
+      return {
+        inDirections: true,
+        cueIndex: -1,
+        cue: null,
+        part: tl.firstPart,
+      };
+    }
+    if (!Array.isArray(tl.cues) || tl.cues.length === 0) {
+      return { inDirections: false, cueIndex: -1, cue: null, part: tl.firstPart };
+    }
+    let bestIdx = 0;
+    for (let i = 0; i < tl.cues.length; i++) {
+      if (tPos + 0.15 >= tl.cues[i].tStart) {
+        bestIdx = i;
+      } else {
+        break;
+      }
+    }
+    const cue = tl.cues[bestIdx] || null;
+    return {
+      inDirections: false,
+      cueIndex: cue ? bestIdx : -1,
+      cue,
+      part: cue ? cue.part : tl.firstPart,
+    };
+  }
+
+  function resolveCueTargetNode(cue) {
+    if (!cue || !els.quizBody) return null;
+    if (cue.kind === "group") {
+      if (cue.audio_group_id) {
+        const gNode = els.quizBody.querySelector(
+          `.passage-group[data-audio-group-id="${CSS.escape(cue.audio_group_id)}"]`
+        );
+        if (gNode) return gNode;
+      }
+      if (Array.isArray(cue.qids) && cue.qids[0]) {
+        const qCard = els.quizBody.querySelector(
+          `.question-card[data-qid="${CSS.escape(cue.qids[0])}"]`
+        );
+        if (qCard) return qCard.closest(".passage-group") || qCard;
+      }
+    } else if (Array.isArray(cue.qids) && cue.qids[0]) {
+      return els.quizBody.querySelector(
+        `.question-card[data-qid="${CSS.escape(cue.qids[0])}"]`
+      );
+    }
+    return null;
+  }
+
+  function buildPart2Toolbar(fullAudioSpec, hasUngradedPart2) {
+    const isMissing = !fullAudioSpec || fullAudioSpec.mode !== "mp3_continuous";
+    const autoNextChk = el("input", {
+      type: "checkbox",
+      checked: Boolean(state.p2AutoNext),
+      onChange: () => {
+        state.p2AutoNext = Boolean(autoNextChk.checked);
+      },
+    });
+    const autoNextToggle = el(
+      "label",
+      {
+        className: "full-audio-toggle",
+        title: "Khi bật, phát xong 1 câu Part 2 sẽ tự động chuyển sang câu kế tiếp",
+      },
+      autoNextChk,
+      el("span", null, "Tự chuyển câu kế")
+    );
+
+    const topRow = el(
+      "div",
+      { className: "p2-toolbar-row" },
+      el(
+        "div",
+        { className: "p2-toolbar-badges" },
+        el("span", { className: "badge badge-primary" }, "Part 2 · Tách từng câu đầy đủ"),
+        isMissing
+          ? el("span", { className: "badge badge-warn" }, "Thiếu MP3 ETS")
+          : el("span", { className: "badge badge-ok" }, "Giọng gốc ETS")
+      ),
+      !isMissing ? buildAudioSpeedGroup() : null,
+      el(
+        "div",
+        { className: "p2-toolbar-toggles" },
+        hasUngradedPart2 ? buildPart2BlindToggleCheckbox() : null,
+        !isMissing ? autoNextToggle : null
+      )
+    );
+
+    const noteEl =
+      isMissing && fullAudioSpec && fullAudioSpec.audio_note
+        ? el("div", { className: "inline-audio-note" }, String(fullAudioSpec.audio_note))
+        : null;
+
+    return el(
+      "div",
+      {
+        className: `p2-listening-toolbar${isMissing ? " is-missing" : ""}`,
+        role: "region",
+        "aria-label": "Thanh công cụ nghe Part 2",
+      },
+      topRow,
+      noteEl
+    );
+  }
+
+  function buildFullAudioBar(fullAudioSpec, scopeKey, options = {}) {
+    const showPart2BlindToggle = Boolean(options.showPart2BlindToggle);
+    const fullPlayerId = `full::${scopeKey}`;
+    let timeline = computeFullAudioTimeline(fullAudioSpec, state.fullAudioIncludeDirections);
+    const hasPlayable =
+      Boolean(fullAudioSpec) &&
+      fullAudioSpec.mode === "mp3_continuous" &&
+      timeline.spans.length > 0 &&
+      timeline.totalDur > 0;
+
+    if (!hasPlayable) {
+      state.activeFullAudioCtrl = null;
+      const missingPlayBtn = el(
+        "button",
+        {
+          type: "button",
+          className: "btn btn-primary btn-sm full-audio-play-btn",
+          disabled: true,
+        },
+        "Chưa có MP3 gốc ETS"
+      );
+      return el(
+        "div",
+        {
+          className: "full-audio-bar is-missing",
+          role: "region",
+          "aria-label": "Trình phát Full Audio Listening",
+        },
+        el(
+          "div",
+          { className: "full-audio-top" },
+          missingPlayBtn,
+          el(
+            "span",
+            { className: "full-audio-active-badge" },
+            (fullAudioSpec && fullAudioSpec.title) || "Full Audio Listening"
+          ),
+          el("span", { className: "badge badge-warn full-audio-status-badge" }, "Thiếu MP3 ETS"),
+          showPart2BlindToggle
+            ? el("div", { className: "full-audio-toggles" }, buildPart2BlindToggleCheckbox())
+            : null
+        ),
+        el(
+          "div",
+          { className: "inline-audio-note" },
+          (fullAudioSpec && fullAudioSpec.audio_note) ||
+            "Chưa có file MP3 gốc ETS trên máy này (không dùng giọng đọc AI)."
+        )
+      );
+    }
+
+    let savedPos = Math.max(
+      0,
+      Math.min(timeline.totalDur, Number(state.fullAudioPosMap.get(scopeKey)) || 0)
+    );
+    let activeAudioRef = null;
+    let activeSpanIdx = 0;
+    let activeRaf = null;
+    let activeTimeUpdate = null;
+    let activeErrHandler = null;
+    let activeLoadedHandler = null;
+    let scrubbing = false;
+    let lastHighlightedCueIdx = -2;
+    let pendingSeekTarget = null;
+    let pendingSeekUntilMs = 0;
+    const cueTimeRegistry = [];
+
+    const streamStatusLabel = () => {
+      if (timeline.spans.length === 1) {
+        return "1 luồng MP3 gốc liền mạch";
+      }
+      if (!fullAudioSpec.is_quick_drill && Number(fullAudioSpec.skipped_gap_count) > 0) {
+        return `${timeline.spans.length} đoạn liền mạch · tự qua câu thiếu`;
+      }
+      return `Nối liền mạch ${timeline.cues.length} đoạn`;
+    };
+
+    const playBtnLabel = (pos) => {
+      if (pos > 0.5 && pos < timeline.totalDur - 0.5) {
+        return `▶ Tiếp tục (${formatAudioClock(pos)})`;
+      }
+      return "▶ Phát full bài nghe";
+    };
+
+    const formatActiveBadgeText = (cueInfo, mode) => {
+      const prefix =
+        mode === "playing"
+          ? "Đang phát: "
+          : mode === "paused"
+            ? "Tạm dừng: "
+            : mode === "ended"
+              ? "Đã phát xong · "
+              : "Sẵn sàng: ";
+      if (cueInfo && cueInfo.inDirections) {
+        return `${prefix}Directions (${cueInfo.part})`;
+      }
+      if (cueInfo && cueInfo.cue && cueInfo.cue.label) {
+        return `${prefix}${cueInfo.cue.label}`;
+      }
+      return `${prefix}${fullAudioSpec.title || "Full Audio"}`;
+    };
+
+    const playBtn = el(
+      "button",
+      {
+        type: "button",
+        className: "btn btn-primary btn-sm full-audio-play-btn",
+      },
+      playBtnLabel(savedPos)
+    );
+
+    const initialCueInfo = findCueAtTimeline(timeline, savedPos);
+    const activeBadgeEl = el(
+      "span",
+      { className: "full-audio-active-badge" },
+      formatActiveBadgeText(initialCueInfo, savedPos > 0.5 ? "paused" : "ready")
+    );
+
+    const statusBadgeEl = el(
+      "span",
+      {
+        className: `badge ${
+          timeline.spans.length === 1 ? "badge-ok" : "badge-primary"
+        } full-audio-status-badge`,
+      },
+      streamStatusLabel()
+    );
+
+    const errNoteEl = el("div", { className: "inline-audio-note", hidden: true });
+
+    const curTimeEl = el("span", { className: "inline-audio-time" }, formatAudioClock(savedPos));
+    const durTimeEl = el(
+      "span",
+      { className: "inline-audio-time" },
+      formatAudioClock(timeline.totalDur)
+    );
+    const scrubberEl = el("input", {
+      type: "range",
+      className: "inline-audio-scrubber",
+      min: "0",
+      max: timeline.totalDur.toFixed(1),
+      step: "0.1",
+      value: savedPos.toFixed(1),
+      "aria-label": "Tua dòng thời gian Full Audio",
+    });
+
+    const updateScrubberUi = (pos) => {
+      const clamped = Math.max(0, Math.min(timeline.totalDur, pos));
+      scrubberEl.value = clamped.toFixed(1);
+      const pct = timeline.totalDur > 0 ? Math.min(100, (clamped / timeline.totalDur) * 100) : 0;
+      scrubberEl.style.setProperty("--scrub-pct", `${pct.toFixed(1)}%`);
+      curTimeEl.textContent = formatAudioClock(clamped);
+    };
+    updateScrubberUi(savedPos);
+
+    const syncCueTimestampBadges = () => {
+      for (const entry of cueTimeRegistry) {
+        const c = timeline.cues[entry.cueIdx];
+        if (c && entry.node) {
+          entry.node.textContent = `Mốc ${formatAudioClock(c.tStart)}`;
+        }
+      }
+    };
+
+    const getCurrentTimelinePos = () => {
+      if (
+        state.audioActiveId === fullPlayerId &&
+        activeAudioRef &&
+        activeAudioRef.readyState >= 1 &&
+        !activeAudioRef.seeking
+      ) {
+        const sp = timeline.spans[activeSpanIdx];
+        if (sp && Number.isFinite(activeAudioRef.currentTime)) {
+          const off = Math.max(0, Math.min(sp.dur, activeAudioRef.currentTime - sp.effStartSec));
+          return sp.tStart + off;
+        }
+      }
+      return savedPos;
+    };
+
+    const updateActiveCueUi = (cueInfo, isActivePlayback, scrollToTarget = false) => {
+      activeBadgeEl.textContent = formatActiveBadgeText(
+        cueInfo,
+        isActivePlayback ? "playing" : savedPos > 0.5 ? "paused" : "ready"
+      );
+      if (isActivePlayback) {
+        const nextIdx = cueInfo.inDirections ? -1 : cueInfo.cueIndex;
+        if (nextIdx !== lastHighlightedCueIdx || scrollToTarget) {
+          lastHighlightedCueIdx = nextIdx;
+          const targetNode = cueInfo.cue ? resolveCueTargetNode(cueInfo.cue) : null;
+          setActiveAudioHighlight(targetNode);
+          if (scrollToTarget && targetNode && !targetNode.hidden) {
+            targetNode.scrollIntoView({ behavior: "smooth", block: "nearest" });
+          }
+        }
+      } else if (scrollToTarget && cueInfo && cueInfo.cue) {
+        const targetNode = resolveCueTargetNode(cueInfo.cue);
+        if (targetNode && !targetNode.hidden) {
+          targetNode.scrollIntoView({ behavior: "smooth", block: "nearest" });
+        }
+      }
+    };
+
+    const detachListeners = (audioEl) => {
+      if (activeRaf !== null) {
+        window.cancelAnimationFrame(activeRaf);
+        activeRaf = null;
+      }
+      if (audioEl && activeTimeUpdate) {
+        audioEl.removeEventListener("timeupdate", activeTimeUpdate);
+        activeTimeUpdate = null;
+      }
+      if (audioEl && activeErrHandler) {
+        audioEl.removeEventListener("error", activeErrHandler);
+        activeErrHandler = null;
+      }
+      if (audioEl && activeLoadedHandler) {
+        audioEl.removeEventListener("loadedmetadata", activeLoadedHandler);
+        activeLoadedHandler = null;
+      }
+    };
+
+    const stopSelf = (saveCurrentPos = true, errMsg = "") => {
+      const audioEl = activeAudioRef;
+      let posToSave = savedPos;
+      if (saveCurrentPos && audioEl && audioEl.readyState >= 1 && !audioEl.seeking) {
+        const sp = timeline.spans[activeSpanIdx];
+        if (sp && Number.isFinite(audioEl.currentTime)) {
+          const off = Math.max(0, Math.min(sp.dur, audioEl.currentTime - sp.effStartSec));
+          posToSave = sp.tStart + off;
+        }
+      }
+      detachListeners(audioEl);
+      if (audioEl) {
+        try {
+          audioEl.pause();
+        } catch {
+          // Ignore pause error
+        }
+      }
+      activeAudioRef = null;
+      pendingSeekTarget = null;
+      lastHighlightedCueIdx = -2;
+      clearActiveAudioHighlight();
+      bar.classList.remove("is-playing");
+      savedPos = posToSave >= timeline.totalDur - 0.25 ? 0 : Math.max(0, posToSave);
+      state.fullAudioPosMap.set(scopeKey, savedPos);
+      if (state.audioActiveId === fullPlayerId) {
+        state.audioActiveId = null;
+        state.audioStopFn = null;
+      }
+      playBtn.textContent = playBtnLabel(savedPos);
+      const cueInfo = findCueAtTimeline(timeline, savedPos);
+      activeBadgeEl.textContent = formatActiveBadgeText(
+        cueInfo,
+        savedPos > 0.5 ? "paused" : "ready"
+      );
+      if (errMsg) {
+        errNoteEl.textContent = errMsg;
+        setVisible(errNoteEl, true);
+      }
+    };
+
+    const startSpanAt = (spanIdx, targetTrackTime, mySession, scrollToTarget = false) => {
+      const sp = timeline.spans[spanIdx];
+      if (!sp || mySession !== state.etsAudioSession || state.audioActiveId !== fullPlayerId) {
+        return;
+      }
+
+      const prevAudioRef = activeAudioRef;
+      if (prevAudioRef) {
+        detachListeners(prevAudioRef);
+      }
+
+      activeSpanIdx = spanIdx;
+      const audioEl = getOrCreateEtsAudio(sp.mp3_url);
+      if (prevAudioRef && prevAudioRef !== audioEl) {
+        try {
+          prevAudioRef.pause();
+        } catch {
+          // Ignore pause error
+        }
+      }
+      activeAudioRef = audioEl;
+      audioEl.playbackRate = state.audioPlaybackRate;
+
+      const clampedTrackTime = Math.max(
+        sp.effStartSec,
+        Math.min(sp.effEndSec - 0.05, targetTrackTime)
+      );
+      savedPos = sp.tStart + Math.max(0, clampedTrackTime - sp.effStartSec);
+      state.fullAudioPosMap.set(scopeKey, savedPos);
+      updateScrubberUi(savedPos);
+      updateActiveCueUi(findCueAtTimeline(timeline, savedPos), true, scrollToTarget);
+
+      const handleProgressTick = () => {
+        if (mySession !== state.etsAudioSession || state.audioActiveId !== fullPlayerId) {
+          return false;
+        }
+        const curSp = timeline.spans[activeSpanIdx];
+        if (!curSp) return false;
+        if (audioEl.seeking) return true;
+        if (pendingSeekTarget !== null) {
+          if (
+            Math.abs(audioEl.currentTime - pendingSeekTarget) <= 1.5 ||
+            Date.now() > pendingSeekUntilMs
+          ) {
+            pendingSeekTarget = null;
+          } else {
+            return true;
+          }
+        }
+
+        const curTrackTime = audioEl.currentTime;
+        if (curTrackTime >= curSp.effEndSec - 0.06 || audioEl.ended) {
+          const nextIdx = activeSpanIdx + 1;
+          if (nextIdx < timeline.spans.length) {
+            const nextSp = timeline.spans[nextIdx];
+            if (nextSp.mp3_url === curSp.mp3_url) {
+              activeSpanIdx = nextIdx;
+              savedPos = nextSp.tStart;
+              state.fullAudioPosMap.set(scopeKey, savedPos);
+              updateScrubberUi(savedPos);
+              updateActiveCueUi(findCueAtTimeline(timeline, savedPos), true, false);
+              try {
+                pendingSeekTarget = nextSp.effStartSec;
+                pendingSeekUntilMs = Date.now() + 600;
+                audioEl.currentTime = nextSp.effStartSec;
+              } catch {
+                pendingSeekTarget = null;
+              }
+              if (audioEl.paused) {
+                const np = audioEl.play();
+                if (np && typeof np.catch === "function") np.catch(() => {});
+              }
+              return true;
+            }
+            // Different MP3 track (e.g. Quick Drill multi-track): switch seamlessly
+            activeBadgeEl.textContent = "Đang chuyển sang đoạn tiếp theo...";
+            startSpanAt(nextIdx, nextSp.effStartSec, mySession, false);
+            return false;
+          }
+
+          // Reached final end of Full Audio timeline
+          detachListeners(audioEl);
+          try {
+            audioEl.pause();
+          } catch {
+            // Ignore pause error
+          }
+          activeAudioRef = null;
+          lastHighlightedCueIdx = -2;
+          clearActiveAudioHighlight();
+          bar.classList.remove("is-playing");
+          savedPos = 0;
+          state.fullAudioPosMap.set(scopeKey, 0);
+          updateScrubberUi(timeline.totalDur);
+          if (state.audioActiveId === fullPlayerId) {
+            state.audioActiveId = null;
+            state.audioStopFn = null;
+          }
+          playBtn.textContent = "▶ Phát lại từ đầu";
+          activeBadgeEl.textContent = "Đã phát xong full bài nghe";
+          return false;
+        }
+
+        if (!scrubbing && Number.isFinite(curTrackTime)) {
+          const off = Math.max(0, Math.min(curSp.dur, curTrackTime - curSp.effStartSec));
+          savedPos = curSp.tStart + off;
+          state.fullAudioPosMap.set(scopeKey, savedPos);
+          updateScrubberUi(savedPos);
+          updateActiveCueUi(findCueAtTimeline(timeline, savedPos), true, false);
+        }
+        return true;
+      };
+
+      const checkFrame = () => {
+        if (!handleProgressTick()) return;
+        activeRaf = window.requestAnimationFrame(checkFrame);
+      };
+
+      activeTimeUpdate = () => {
+        handleProgressTick();
+      };
+      activeErrHandler = () => {
+        if (mySession !== state.etsAudioSession || state.audioActiveId !== fullPlayerId) return;
+        stopSelf(false, "Không tải được file MP3 gốc ETS (không dùng giọng đọc AI).");
+      };
+
+      audioEl.addEventListener("timeupdate", activeTimeUpdate);
+      audioEl.addEventListener("error", activeErrHandler);
+
+      const beginPlayback = () => {
+        if (mySession !== state.etsAudioSession || state.audioActiveId !== fullPlayerId) return;
+        try {
+          if (Math.abs(audioEl.currentTime - clampedTrackTime) > 0.15) {
+            pendingSeekTarget = clampedTrackTime;
+            pendingSeekUntilMs = Date.now() + 600;
+            audioEl.currentTime = clampedTrackTime;
+          }
+        } catch {
+          pendingSeekTarget = null;
+        }
+        audioEl.playbackRate = state.audioPlaybackRate;
+        const pp = audioEl.play();
+        activeRaf = window.requestAnimationFrame(checkFrame);
+        if (pp && typeof pp.catch === "function") {
+          pp.catch(() => {
+            if (mySession !== state.etsAudioSession || state.audioActiveId !== fullPlayerId) return;
+            stopSelf(false, "Trình duyệt chặn tự phát audio. Hãy bấm nút Phát lại.");
+          });
+        }
+      };
+
+      if (audioEl.readyState >= 1) {
+        beginPlayback();
+      } else {
+        activeBadgeEl.textContent = "Đang nạp audio gốc ETS...";
+        activeLoadedHandler = () => {
+          activeLoadedHandler = null;
+          beginPlayback();
+        };
+        audioEl.addEventListener("loadedmetadata", activeLoadedHandler, { once: true });
+        if (audioEl.error) {
+          activeErrHandler();
+        } else if (audioEl.networkState === 0 || audioEl.networkState === 3) {
+          audioEl.load();
+        }
+      }
+    };
+
+    const startTimelineAt = (tPos, scrollToTarget = false) => {
+      const clamped = Math.max(0, Math.min(Math.max(0, timeline.totalDur - 0.05), tPos));
+      const mapped = mapTimelineToSpan(timeline, clamped);
+      if (!mapped) return;
+
+      stopInlineAudio();
+      if (!state.timerRunning && state.currentPack) {
+        startTimer();
+      }
+      setVisible(errNoteEl, false);
+      errNoteEl.textContent = "";
+
+      const mySession = ++state.etsAudioSession;
+      state.audioActiveId = fullPlayerId;
+      state.audioStopFn = () => stopSelf(true);
+      lastHighlightedCueIdx = -2;
+      bar.classList.add("is-playing");
+      playBtn.textContent = "⏸ Tạm dừng";
+
+      startSpanAt(mapped.spanIndex, mapped.trackTime, mySession, scrollToTarget);
+    };
+
+    const seekToTime = (targetPos, shouldPlay = false, scrollToTarget = false) => {
+      const clamped = Math.max(0, Math.min(Math.max(0, timeline.totalDur - 0.05), targetPos));
+      const isPlaying = state.audioActiveId === fullPlayerId;
+      savedPos = clamped;
+      state.fullAudioPosMap.set(scopeKey, savedPos);
+      updateScrubberUi(savedPos);
+      const cueInfo = findCueAtTimeline(timeline, savedPos);
+
+      if (shouldPlay || isPlaying) {
+        const mapped = mapTimelineToSpan(timeline, savedPos);
+        if (!mapped) return;
+        if (
+          isPlaying &&
+          activeAudioRef &&
+          activeSpanIdx === mapped.spanIndex &&
+          activeAudioRef.readyState >= 1
+        ) {
+          try {
+            pendingSeekTarget = mapped.trackTime;
+            pendingSeekUntilMs = Date.now() + 600;
+            activeAudioRef.currentTime = mapped.trackTime;
+          } catch {
+            pendingSeekTarget = null;
+            startTimelineAt(savedPos, scrollToTarget);
+            return;
+          }
+          updateActiveCueUi(cueInfo, true, scrollToTarget);
+          if (activeAudioRef.paused) {
+            const pp = activeAudioRef.play();
+            if (pp && typeof pp.catch === "function") pp.catch(() => {});
+          }
+        } else {
+          startTimelineAt(savedPos, scrollToTarget);
+        }
+      } else {
+        playBtn.textContent = playBtnLabel(savedPos);
+        updateActiveCueUi(cueInfo, false, scrollToTarget);
+      }
+    };
+
+    const seekToCue = (cueIdx, autoPlay = true, scrollToTarget = false) => {
+      const cue = timeline.cues[cueIdx];
+      if (!cue) return;
+      seekToTime(cue.tStart, autoPlay, scrollToTarget);
+    };
+
+    // Event wiring for Play/Pause, Scrubber, Transport buttons, Directions toggle
+    playBtn.addEventListener("click", () => {
+      if (state.audioActiveId === fullPlayerId) {
+        stopInlineAudio();
+        return;
+      }
+      const startFrom = savedPos >= timeline.totalDur - 0.25 ? 0 : savedPos;
+      startTimelineAt(startFrom, false);
+    });
+
+    scrubberEl.addEventListener("pointerdown", () => {
+      scrubbing = true;
+    });
+    scrubberEl.addEventListener("pointerup", () => {
+      scrubbing = false;
+    });
+    scrubberEl.addEventListener("pointercancel", () => {
+      scrubbing = false;
+    });
+    scrubberEl.addEventListener("input", () => {
+      scrubbing = true;
+      const val = parseFloat(scrubberEl.value);
+      if (Number.isFinite(val)) {
+        updateScrubberUi(val);
+        const previewInfo = findCueAtTimeline(timeline, val);
+        activeBadgeEl.textContent = formatActiveBadgeText(
+          previewInfo,
+          state.audioActiveId === fullPlayerId ? "playing" : "paused"
+        );
+      }
+    });
+    scrubberEl.addEventListener("change", () => {
+      scrubbing = false;
+      const val = parseFloat(scrubberEl.value);
+      if (Number.isFinite(val)) {
+        seekToTime(val, false, false);
+      }
+    });
+
+    const btnPrevCue = el(
+      "button",
+      { type: "button", className: "inline-audio-jump-btn", title: "Chuyển về đoạn nghe trước" },
+      "⏮ Đoạn trước"
+    );
+    const btnBack5 = el(
+      "button",
+      { type: "button", className: "inline-audio-jump-btn", title: "Tua lùi 5 giây" },
+      "↺ -5s"
+    );
+    const btnFwd5 = el(
+      "button",
+      { type: "button", className: "inline-audio-jump-btn", title: "Tua tới 5 giây" },
+      "+5s ↻"
+    );
+    const btnNextCue = el(
+      "button",
+      { type: "button", className: "inline-audio-jump-btn", title: "Chuyển sang đoạn nghe tiếp theo" },
+      "Đoạn sau ⏭"
+    );
+    const btnRestart = el(
+      "button",
+      { type: "button", className: "inline-audio-jump-btn", title: "Phát lại từ đầu bài nghe" },
+      "⟲ Từ đầu"
+    );
+
+    btnPrevCue.addEventListener("click", () => {
+      const isPlaying = state.audioActiveId === fullPlayerId;
+      const curPos = getCurrentTimelinePos();
+      const cueInfo = findCueAtTimeline(timeline, curPos);
+      if (cueInfo.inDirections) {
+        seekToTime(0, isPlaying, false);
+      } else if (cueInfo.cueIndex >= 0) {
+        const curCue = timeline.cues[cueInfo.cueIndex];
+        if (isPlaying && curPos - curCue.tStart > 3.0) {
+          seekToCue(cueInfo.cueIndex, true, true);
+        } else if (cueInfo.cueIndex > 0) {
+          seekToCue(cueInfo.cueIndex - 1, isPlaying, true);
+        } else if (timeline.useDir) {
+          seekToTime(0, isPlaying, false);
+        } else {
+          seekToCue(0, isPlaying, true);
+        }
+      }
+    });
+
+    btnBack5.addEventListener("click", () => {
+      const isPlaying = state.audioActiveId === fullPlayerId;
+      seekToTime(getCurrentTimelinePos() - 5, isPlaying, false);
+    });
+
+    btnFwd5.addEventListener("click", () => {
+      const isPlaying = state.audioActiveId === fullPlayerId;
+      seekToTime(getCurrentTimelinePos() + 5, isPlaying, false);
+    });
+
+    btnNextCue.addEventListener("click", () => {
+      const isPlaying = state.audioActiveId === fullPlayerId;
+      const curPos = getCurrentTimelinePos();
+      const cueInfo = findCueAtTimeline(timeline, curPos);
+      if (cueInfo.inDirections && timeline.cues.length > 0) {
+        seekToCue(0, isPlaying, true);
+      } else if (cueInfo.cueIndex >= 0 && cueInfo.cueIndex + 1 < timeline.cues.length) {
+        seekToCue(cueInfo.cueIndex + 1, isPlaying, true);
+      }
+    });
+
+    btnRestart.addEventListener("click", () => {
+      startTimelineAt(0, false);
+    });
+
+    let dirToggleEl = null;
+    if (timeline.hasDir) {
+      const dirChk = el("input", {
+        type: "checkbox",
+        checked: Boolean(state.fullAudioIncludeDirections),
+        onChange: () => {
+          const isPlaying = state.audioActiveId === fullPlayerId;
+          const oldTimeline = timeline;
+          const oldPos = getCurrentTimelinePos();
+          state.fullAudioIncludeDirections = Boolean(dirChk.checked);
+          timeline = computeFullAudioTimeline(fullAudioSpec, state.fullAudioIncludeDirections);
+
+          let nextPos = oldPos;
+          if (!oldTimeline.useDir && timeline.useDir) {
+            nextPos = !isPlaying && oldPos <= 0.1 ? 0 : Math.min(timeline.totalDur, oldPos + timeline.dirLead);
+          } else if (oldTimeline.useDir && !timeline.useDir) {
+            nextPos = Math.max(0, Math.min(timeline.totalDur, oldPos - oldTimeline.dirLead));
+          } else {
+            nextPos = Math.min(timeline.totalDur, oldPos);
+          }
+
+          scrubberEl.max = timeline.totalDur.toFixed(1);
+          durTimeEl.textContent = formatAudioClock(timeline.totalDur);
+          savedPos = nextPos;
+          state.fullAudioPosMap.set(scopeKey, savedPos);
+          updateScrubberUi(savedPos);
+          syncCueTimestampBadges();
+
+          if (isPlaying && oldTimeline.useDir && !timeline.useDir && oldPos < oldTimeline.dirLead) {
+            seekToTime(0, true, false);
+          } else {
+            const cueInfo = findCueAtTimeline(timeline, savedPos);
+            activeBadgeEl.textContent = formatActiveBadgeText(
+              cueInfo,
+              isPlaying ? "playing" : savedPos > 0.5 ? "paused" : "ready"
+            );
+            if (!isPlaying) {
+              playBtn.textContent = playBtnLabel(savedPos);
+            }
+          }
+        },
+      });
+      dirToggleEl = el(
+        "label",
+        {
+          className: "full-audio-toggle",
+          title: "Bật để nghe cả phần đọc hướng dẫn (Directions) đầu Part như thi thật",
+        },
+        dirChk,
+        el("span", null, "Gồm đọc Directions đầu Part")
+      );
+    }
+
+    const togglesWrap =
+      dirToggleEl || showPart2BlindToggle
+        ? el(
+            "div",
+            { className: "full-audio-toggles" },
+            dirToggleEl,
+            showPart2BlindToggle ? buildPart2BlindToggleCheckbox() : null
+          )
+        : null;
+
+    const bar = el(
+      "div",
+      {
+        className: "full-audio-bar",
+        role: "region",
+        "aria-label": "Trình phát Full Audio Listening",
+        dataset: { scopeKey },
+      },
+      el(
+        "div",
+        { className: "full-audio-top" },
+        playBtn,
+        activeBadgeEl,
+        statusBadgeEl,
+        togglesWrap
+      ),
+      el("div", { className: "full-audio-seek-row" }, curTimeEl, scrubberEl, durTimeEl),
+      el(
+        "div",
+        { className: "full-audio-controls-row" },
+        el(
+          "div",
+          {
+            className: "full-audio-transport",
+            role: "group",
+            "aria-label": "Điều khiển đoạn Full Audio",
+          },
+          btnPrevCue,
+          btnBack5,
+          btnFwd5,
+          btnNextCue,
+          btnRestart
+        ),
+        buildAudioSpeedGroup()
+      ),
+      errNoteEl
+    );
+
+    const findCueIndexForGroup = (audioGroupId, firstQid) => {
+      if (audioGroupId) {
+        const idx = timeline.cues.findIndex((c) => c.audio_group_id === audioGroupId);
+        if (idx >= 0) return idx;
+      }
+      if (firstQid) {
+        const idx = timeline.cues.findIndex(
+          (c) => Array.isArray(c.qids) && c.qids.includes(firstQid)
+        );
+        if (idx >= 0) return idx;
+      }
+      return -1;
+    };
+
+    const findCueIndexForQid = (qid) => {
+      if (!qid) return -1;
+      return timeline.cues.findIndex(
+        (c) => Array.isArray(c.qids) && c.qids.includes(qid)
+      );
+    };
+
+    state.activeFullAudioCtrl = {
+      scopeKey,
+      spec: fullAudioSpec,
+      getTimeline: () => timeline,
+      getCueTimeSec: (cueIdx) => {
+        const c = timeline.cues[cueIdx];
+        return c ? c.tStart : null;
+      },
+      seekToCue,
+      seekToTime,
+      registerCueTimeEl: (cueIdx, node) => {
+        cueTimeRegistry.push({ cueIdx, node });
+      },
+      findCueIndexForGroup,
+      findCueIndexForQid,
+    };
+
+    return bar;
+  }
+
+  function buildGroupAudioStrip(group, playerKey, isGroupGraded, fullCtrl) {
+    const audioSpec = group.groupAudio || {};
+    const firstQid =
+      Array.isArray(group.questions) && group.questions[0] ? group.questions[0].qid : "";
+    const cueIdx = fullCtrl ? fullCtrl.findCueIndexForGroup(group.audioGroupId, firstQid) : -1;
+    const scriptLines = Array.isArray(audioSpec.script_lines) ? audioSpec.script_lines : [];
+    const partLabel = audioSpec.part || (group.questions[0] && group.questions[0].part) || "Part 3";
+    const rangeLabel = audioSpec.group_label || "";
+    const stripTitle = rangeLabel ? `${partLabel} · ${rangeLabel}` : partLabel;
+
+    let timeBadge = null;
+    if (cueIdx >= 0 && fullCtrl) {
+      const cueSec = fullCtrl.getCueTimeSec(cueIdx);
+      timeBadge = el(
+        "span",
+        { className: "badge badge-muted group-audio-time-badge" },
+        `Mốc ${formatAudioClock(cueSec)}`
+      );
+      fullCtrl.registerCueTimeEl(cueIdx, timeBadge);
+    } else if (audioSpec.mode === "ets_audio_missing") {
+      timeBadge = el("span", { className: "badge badge-warn" }, "Thiếu MP3 ETS");
+    }
+
+    const jumpBtn =
+      cueIdx >= 0 && fullCtrl
+        ? el(
+            "button",
+            {
+              type: "button",
+              className: "btn btn-primary btn-sm group-audio-jump-btn",
+              title: "Phát liên tục từ đoạn hội thoại / bài nói này trên thanh Full Audio",
+              onClick: () => fullCtrl.seekToCue(cueIdx, true, false),
+            },
+            "▶ Nghe full từ đây"
+          )
+        : null;
+
+    let revealBtn = null;
+    let scriptPreviewEl = null;
+    if (!isGroupGraded && scriptLines.length > 0) {
+      const isShown = state.audioRevealMap.get(playerKey) === true;
+      scriptPreviewEl = el("div", {
+        className: "inline-audio-script-preview",
+        hidden: !isShown,
+      });
+      for (const line of scriptLines) {
+        scriptPreviewEl.appendChild(
+          el(
+            "p",
+            { className: "inline-audio-script-line" },
+            el("strong", null, `${line.speaker || "Speaker"}: `),
+            line.text || ""
+          )
+        );
+      }
+      revealBtn = el(
+        "button",
+        {
+          type: "button",
+          className: "btn btn-secondary btn-sm",
+          onClick: () => {
+            const nextShown = !(state.audioRevealMap.get(playerKey) === true);
+            state.audioRevealMap.set(playerKey, nextShown);
+            setVisible(scriptPreviewEl, nextShown);
+            revealBtn.textContent = nextShown ? "Ẩn script" : "Hiện script";
+          },
+        },
+        isShown ? "Ẩn script" : "Hiện script"
+      );
+    }
+
+    const missingNote =
+      !isGroupGraded && audioSpec.mode === "ets_audio_missing" && audioSpec.audio_note
+        ? el("div", { className: "inline-audio-note" }, String(audioSpec.audio_note))
+        : null;
+
+    return el(
+      "div",
+      {
+        className: `group-audio-strip${isGroupGraded ? " is-graded" : ""}`,
+        dataset: { audioKey: playerKey },
+      },
+      el(
+        "div",
+        { className: "group-audio-strip-row" },
+        el(
+          "div",
+          { className: "group-audio-strip-info" },
+          el("span", { className: "group-audio-strip-label" }, stripTitle),
+          timeBadge
+        ),
+        el("div", { className: "group-audio-strip-actions" }, jumpBtn, revealBtn)
+      ),
+      missingNote,
+      scriptPreviewEl
+    );
+  }
+
+  function buildInlineAudioPlayer(audioSpec, playerKey, targetNode, isGraded, opts = {}) {
     const isGroup = audioSpec.scope === "group";
     const startSec = Number(audioSpec.start_sec);
     const endSec = Number(audioSpec.end_sec);
@@ -2031,39 +3251,7 @@
       playBtnLabel(savedRel)
     );
 
-    const speedGroup = hasMp3Segment
-      ? el("div", {
-          className: "inline-audio-controls",
-          role: "group",
-          "aria-label": "Tốc độ phát audio",
-        })
-      : null;
-    if (speedGroup) {
-      for (const rateVal of [0.75, 0.85, 1.0, 1.15, 1.25]) {
-        const sBtn = el(
-          "button",
-          {
-            type: "button",
-            className: `inline-audio-speed-btn${
-              state.audioPlaybackRate === rateVal ? " active" : ""
-            }`,
-            dataset: { rate: String(rateVal) },
-            onClick: () => {
-              state.audioPlaybackRate = rateVal;
-              const allSpeedBtns = document.querySelectorAll(".inline-audio-speed-btn");
-              for (const b of allSpeedBtns) {
-                b.classList.toggle("active", Number(b.dataset.rate) === rateVal);
-              }
-              for (const audioEl of state.etsAudioElements.values()) {
-                audioEl.playbackRate = rateVal;
-              }
-            },
-          },
-          `${rateVal}×`
-        );
-        speedGroup.appendChild(sBtn);
-      }
-    }
+    const speedGroup = hasMp3Segment ? buildAudioSpeedGroup() : null;
 
     // Optional blind-listening / script reveal toggle (before grading)
     let revealBtn = null;
@@ -2102,11 +3290,19 @@
         );
       } else if (!isGroup && targetNode) {
         const blindClass = "is-blind-listening";
-        const defaultBlind = Boolean(audioSpec.hide_text_default);
+        const isPart2 = audioSpec.part === "Part 2";
+        const defaultBlind = isPart2
+          ? audioSpec.mode === "mp3_segment"
+            ? Boolean(state.part2GlobalBlind)
+            : Boolean(audioSpec.hide_text_default)
+          : Boolean(audioSpec.hide_text_default);
         const curBlind = state.audioRevealMap.has(playerKey)
           ? Boolean(state.audioRevealMap.get(playerKey))
           : defaultBlind;
         targetNode.classList.toggle(blindClass, curBlind);
+        if (isPart2) {
+          targetNode.dataset.part2BlindKey = playerKey;
+        }
 
         const labelFor = (blind) => (blind ? "Hiện chữ" : "Ẩn chữ (Nghe thuần)");
 
@@ -2115,11 +3311,15 @@
           {
             type: "button",
             className: "btn btn-secondary btn-sm",
+            dataset: isPart2 ? { part2BlindBtn: "true" } : null,
             onClick: () => {
               const nowBlind = !targetNode.classList.contains(blindClass);
               targetNode.classList.toggle(blindClass, nowBlind);
               state.audioRevealMap.set(playerKey, nowBlind);
               revealBtn.textContent = labelFor(nowBlind);
+              if (isPart2) {
+                syncGlobalPart2BlindCheckboxFromCards();
+              }
             },
           },
           labelFor(curBlind)
@@ -2222,6 +3422,9 @@
 
       const setIdleSegUi = (msg, relForLabel) => {
         box.classList.remove("is-playing");
+        if (targetNode && targetNode.classList) {
+          targetNode.classList.remove("is-active-audio");
+        }
         const r = typeof relForLabel === "number" ? relForLabel : savedRel;
         playBtn.textContent =
           r > 0.3 && r < segDur - 0.3
@@ -2264,6 +3467,7 @@
         state.audioPosMap.set(playerKey, savedRel);
         updateScrubberUi(savedRel);
         box.classList.add("is-playing");
+        setActiveAudioHighlight(targetNode);
         playBtn.textContent = "⏸ Tạm dừng";
         statusEl.textContent = "Đang nạp audio gốc...";
 
@@ -2274,7 +3478,7 @@
         const stopSelf = (saveCurrentPos = true, msg = "Đã tạm dừng") => {
           detachListeners(audioEl);
           let posToSave = savedRel;
-          if (saveCurrentPos && activeAudioRef) {
+          if (saveCurrentPos && activeAudioRef && !activeAudioRef.seeking) {
             const rawRel = activeAudioRef.currentTime - startSec;
             if (Number.isFinite(rawRel)) {
               posToSave = Math.max(0, Math.min(segDur, rawRel));
@@ -2297,8 +3501,11 @@
 
         state.audioStopFn = () => stopSelf(true, "Đã tạm dừng");
 
-        const checkFrame = () => {
-          if (mySession !== state.etsAudioSession || state.audioActiveId !== playerKey) return;
+        const handleSegProgress = () => {
+          if (mySession !== state.etsAudioSession || state.audioActiveId !== playerKey) {
+            return false;
+          }
+          if (audioEl.seeking) return true;
           const curRel = audioEl.currentTime - startSec;
           if (curRel >= segDur - 0.05 || audioEl.ended) {
             if (state.audioLoopMap.get(playerKey) === true) {
@@ -2309,38 +3516,55 @@
               statusEl.textContent = `Đang lặp đoạn · ${state.audioPlaybackRate}×`;
               const lp = audioEl.play();
               if (lp && typeof lp.catch === "function") lp.catch(() => {});
-            } else {
-              detachListeners(audioEl);
-              try {
-                audioEl.pause();
-              } catch {
-                // Ignore pause error
-              }
-              activeAudioRef = null;
-              savedRel = 0;
-              state.audioPosMap.set(playerKey, 0);
-              updateScrubberUi(segDur);
-              if (state.audioActiveId === playerKey) {
-                state.audioActiveId = null;
-                state.audioStopFn = null;
-              }
-              setIdleSegUi("Đã phát xong", 0);
-              return;
+              return true;
             }
-          } else if (!scrubbing && Number.isFinite(curRel)) {
+            detachListeners(audioEl);
+            try {
+              audioEl.pause();
+            } catch {
+              // Ignore pause error
+            }
+            activeAudioRef = null;
+            savedRel = 0;
+            state.audioPosMap.set(playerKey, 0);
+            updateScrubberUi(segDur);
+            if (state.audioActiveId === playerKey) {
+              state.audioActiveId = null;
+              state.audioStopFn = null;
+            }
+            setIdleSegUi("Đã phát xong", 0);
+
+            // Optional Part 2 auto-advance ONLY when explicitly enabled on Part 2 toolbar
+            if (opts.allowP2AutoNext && state.p2AutoNext === true) {
+              const myIdx = state.p2InlineStarters.findIndex((s) => s.playerKey === playerKey);
+              if (myIdx >= 0) {
+                for (let nxt = myIdx + 1; nxt < state.p2InlineStarters.length; nxt++) {
+                  const candidate = state.p2InlineStarters[nxt];
+                  if (candidate && candidate.card && !candidate.card.hidden) {
+                    candidate.card.scrollIntoView({ behavior: "smooth", block: "center" });
+                    candidate.start();
+                    break;
+                  }
+                }
+              }
+            }
+            return false;
+          }
+          if (!scrubbing && Number.isFinite(curRel)) {
             savedRel = Math.max(0, curRel);
             state.audioPosMap.set(playerKey, savedRel);
             updateScrubberUi(savedRel);
           }
+          return true;
+        };
+
+        const checkFrame = () => {
+          if (!handleSegProgress()) return;
           activeRaf = window.requestAnimationFrame(checkFrame);
         };
 
         activeTimeUpdate = () => {
-          if (mySession !== state.etsAudioSession || state.audioActiveId !== playerKey) return;
-          if (!scrubbing && Number.isFinite(audioEl.currentTime)) {
-            const curRel = Math.max(0, Math.min(segDur, audioEl.currentTime - startSec));
-            updateScrubberUi(curRel);
-          }
+          handleSegProgress();
         };
         activeErrHandler = () => {
           if (mySession !== state.etsAudioSession || state.audioActiveId !== playerKey) return;
@@ -2385,11 +3609,19 @@
           audioEl.addEventListener("loadedmetadata", activeLoadedHandler, { once: true });
           if (audioEl.error) {
             activeErrHandler();
-          } else {
+          } else if (audioEl.networkState === 0 || audioEl.networkState === 3) {
             audioEl.load();
           }
         }
       };
+
+      if (opts.registerP2Starter && audioSpec.part === "Part 2" && !isGroup) {
+        state.p2InlineStarters.push({
+          playerKey,
+          card: targetNode,
+          start: () => startSegmentAt(0),
+        });
+      }
 
       const seekRelative = (targetRel, autoPlay = false) => {
         const clamped = Math.max(0, Math.min(segDur - 0.05, targetRel));
@@ -2419,6 +3651,9 @@
         scrubbing = true;
       });
       scrubberEl.addEventListener("pointerup", () => {
+        scrubbing = false;
+      });
+      scrubberEl.addEventListener("pointercancel", () => {
         scrubbing = false;
       });
       scrubberEl.addEventListener("input", () => {
@@ -2536,7 +3771,7 @@
     return groups;
   }
 
-  function buildQuestionCard(q, gradeRes) {
+  function buildQuestionCard(q, gradeRes, audioOpts = {}) {
     const chosenLetter = state.answers[q.qid] || "";
     const cardClasses = ["question-card"];
     if (gradeRes) {
@@ -2544,6 +3779,23 @@
     }
 
     const headerBadges = [];
+    if (audioOpts.fullAudioCtrl && q.part === "Part 2") {
+      const cueIdx = audioOpts.fullAudioCtrl.findCueIndexForQid(q.qid);
+      if (cueIdx >= 0) {
+        headerBadges.push(
+          el(
+            "button",
+            {
+              type: "button",
+              className: "btn btn-secondary btn-sm p2-full-jump-btn",
+              title: "Nghe full liên tục từ câu Part 2 này trên thanh Full Audio",
+              onClick: () => audioOpts.fullAudioCtrl.seekToCue(cueIdx, true, false),
+            },
+            "▶ Nghe full từ đây"
+          )
+        );
+      }
+    }
     if (q.part) {
       headerBadges.push(el("span", { className: "badge badge-muted" }, q.part));
     }
@@ -2696,7 +3948,11 @@
         q.audio,
         `q_${state.currentPackId || "pack"}_${q.qid}`,
         card,
-        Boolean(gradeRes)
+        Boolean(gradeRes),
+        {
+          registerP2Starter: Boolean(audioOpts.allowP2AutoNext),
+          allowP2AutoNext: Boolean(audioOpts.allowP2AutoNext),
+        }
       );
       card.insertBefore(qAudioBox, headerEl.nextSibling);
     }
@@ -3238,10 +4494,75 @@
   function renderQuizBody() {
     if (!els.quizBody || !state.currentPack) return;
     stopInlineAudio();
+    state.activeFullAudioCtrl = null;
+    state.p2InlineStarters = [];
     clearEl(els.quizBody);
 
     const visibleSections = getVisibleSections();
     const resultsMap = getGradeResultsMap();
+
+    if (visibleSections.length === 0) {
+      if (els.packWorkspace) els.packWorkspace.classList.remove("has-split-reading");
+      if (els.viewPacks) els.viewPacks.classList.remove("has-split-reading");
+      if (
+        state.activeSectionIndex === null &&
+        state.currentPack.intro_html &&
+        String(state.currentPack.intro_html).trim()
+      ) {
+        const introBox = el("div", { className: "passage-box" });
+        mountTrustedHtml(introBox, state.currentPack.intro_html);
+        els.quizBody.appendChild(introBox);
+      }
+      els.quizBody.appendChild(
+        el("div", { className: "question-card" }, "Bộ đề này chưa có câu hỏi nào.")
+      );
+      return;
+    }
+
+    // Select active Full Audio / Listening toolbar spec for current scope
+    let fullAudioSpec = null;
+    if (visibleSections.length === 1) {
+      const onlySec = visibleSections[0];
+      const secHasListening =
+        Array.isArray(onlySec.questions) &&
+        onlySec.questions.some((q) => {
+          const p = String(q.part || "");
+          return p === "Part 2" || p === "Part 3" || p === "Part 4" || Boolean(q.audio);
+        });
+      fullAudioSpec =
+        onlySec.full_audio ||
+        (secHasListening ? state.currentPack.full_audio || null : null);
+    } else {
+      fullAudioSpec = state.currentPack.full_audio || null;
+    }
+
+    const scopeKey = `${state.currentPackId || "pack"}::${
+      state.activeSectionIndex === null ? "all" : state.activeSectionIndex
+    }`;
+    const scopeKind = fullAudioSpec ? fullAudioSpec.scope_kind : null;
+    const allVisibleQs = visibleSections.flatMap((s) =>
+      Array.isArray(s.questions) ? s.questions : []
+    );
+    const hasUngradedPart2 = allVisibleQs.some(
+      (q) => String(q.part || "") === "Part 2" && !resultsMap.has(q.qid)
+    );
+
+    if (scopeKind === "part2_only") {
+      els.quizBody.appendChild(buildPart2Toolbar(fullAudioSpec, hasUngradedPart2));
+      syncStickyTopOffset();
+    } else if (scopeKind === "part34_continuous") {
+      els.quizBody.appendChild(
+        buildFullAudioBar(fullAudioSpec, scopeKey, { showPart2BlindToggle: false })
+      );
+      syncStickyTopOffset();
+    } else if (scopeKind === "full_listening") {
+      els.quizBody.appendChild(
+        buildFullAudioBar(fullAudioSpec, scopeKey, {
+          showPart2BlindToggle: hasUngradedPart2,
+        })
+      );
+      syncStickyTopOffset();
+    }
 
     if (
       state.activeSectionIndex === null &&
@@ -3253,17 +4574,12 @@
       els.quizBody.appendChild(introBox);
     }
 
-    if (visibleSections.length === 0) {
-      if (els.packWorkspace) els.packWorkspace.classList.remove("has-split-reading");
-      if (els.viewPacks) els.viewPacks.classList.remove("has-split-reading");
-      els.quizBody.appendChild(
-        el("div", { className: "question-card" }, "Bộ đề này chưa có câu hỏi nào.")
-      );
-      return;
-    }
-
     const showSectionHeadings = visibleSections.length > 1;
     let hasAnySplitReading = false;
+    const cardAudioOpts = {
+      allowP2AutoNext: scopeKind === "part2_only",
+      fullAudioCtrl: scopeKind === "full_listening" ? state.activeFullAudioCtrl : null,
+    };
 
     visibleSections.forEach((section, secIdx) => {
       const questions = Array.isArray(section.questions) ? section.questions : [];
@@ -3320,18 +4636,40 @@
         } else if (hasPassage || hasGroupAudio) {
           const groupWrap = el("div", {
             className: "passage-group",
-            dataset: { contextId: group.groupKey || "" },
+            dataset: {
+              contextId: group.groupKey || "",
+              audioGroupId: group.audioGroupId || "",
+            },
           });
           if (hasGroupAudio) {
             const isGroupGraded = group.questions.some((q) => resultsMap.has(q.qid));
-            groupWrap.appendChild(
-              buildInlineAudioPlayer(
-                group.groupAudio,
-                `g_${state.currentPackId || "pack"}_${group.groupKey}`,
-                groupWrap,
-                isGroupGraded
-              )
-            );
+            const groupPlayerKey = `g_${state.currentPackId || "pack"}_${group.groupKey}`;
+            const useFullGroupMode =
+              scopeKind === "part34_continuous" || scopeKind === "full_listening";
+            if (useFullGroupMode) {
+              groupWrap.appendChild(
+                buildGroupAudioStrip(
+                  group,
+                  groupPlayerKey,
+                  isGroupGraded,
+                  state.activeFullAudioCtrl
+                )
+              );
+              if (isGroupGraded) {
+                groupWrap.appendChild(
+                  buildInlineAudioPlayer(group.groupAudio, groupPlayerKey, groupWrap, true)
+                );
+              }
+            } else {
+              groupWrap.appendChild(
+                buildInlineAudioPlayer(
+                  group.groupAudio,
+                  groupPlayerKey,
+                  groupWrap,
+                  isGroupGraded
+                )
+              );
+            }
           }
           if (hasPassage) {
             const passageBox = el("div", { className: "passage-box" });
@@ -3339,13 +4677,15 @@
             groupWrap.appendChild(passageBox);
           }
           for (const q of group.questions) {
-            groupWrap.appendChild(buildQuestionCard(q, resultsMap.get(q.qid) || null));
+            groupWrap.appendChild(
+              buildQuestionCard(q, resultsMap.get(q.qid) || null, cardAudioOpts)
+            );
           }
           secContainer.appendChild(groupWrap);
         } else {
           for (const q of group.questions) {
             secContainer.appendChild(
-              buildQuestionCard(q, resultsMap.get(q.qid) || null)
+              buildQuestionCard(q, resultsMap.get(q.qid) || null, cardAudioOpts)
             );
           }
         }
@@ -3353,6 +4693,10 @@
 
       els.quizBody.appendChild(secContainer);
     });
+
+    if (hasUngradedPart2) {
+      syncGlobalPart2BlindCheckboxFromCards();
+    }
 
     if (els.packWorkspace) {
       els.packWorkspace.classList.toggle("has-split-reading", hasAnySplitReading);
@@ -3701,6 +5045,7 @@
     state.srLoggedForCurrentGrade = false;
     state.timerSeconds = 0;
     state.lastActivityMs = null;
+    state.fullAudioPosMap.clear();
 
     setVisible(els.resultBanner, false);
     if (els.quizVocabBanner) {
@@ -4476,11 +5821,13 @@
         has_answers: true,
         question_count: questions.length,
         intro_html: "",
+        full_audio: drill.full_audio || null,
         sections: [
           {
             index: 0,
             title: drill.part ? `Luyện nhanh ${drill.part}` : "Bài luyện nhanh",
             question_count: questions.length,
+            full_audio: drill.full_audio || null,
             questions,
           },
         ],
@@ -4503,6 +5850,9 @@
       state.timerSeconds = 0;
       state.lastActivityMs = null;
       state.audioRevealMap.clear();
+      state.fullAudioPosMap.clear();
+      state.activeFullAudioCtrl = null;
+      state.p2InlineStarters = [];
 
       switchTab("packs");
       closeSidebarOnMobile();
@@ -6333,25 +7683,44 @@
     const renderCloudSyncState = (cfg) => {
       state.syncConfig = cfg || null;
       const configured = Boolean(cfg && cfg.configured);
+      const hasError = Boolean(configured && cfg.last_sync_status === "error" && cfg.last_error);
       if (els.btnTopbarSync) {
         els.btnTopbarSync.disabled = state.syncInFlight;
-        els.btnTopbarSync.classList.toggle("is-connected", configured);
+        els.btnTopbarSync.classList.toggle("is-connected", configured && !hasError);
+        els.btnTopbarSync.classList.toggle("is-error", hasError && !state.syncInFlight);
         els.btnTopbarSync.classList.toggle("is-syncing", state.syncInFlight);
         els.btnTopbarSync.title = configured
-          ? `Bấm để đồng bộ ngay (${cfg.device_name || "Thiết bị này"}${
-              cfg.last_sync_at ? ` · lần cuối ${formatDateShort(cfg.last_sync_at)}` : ""
-            })`
+          ? hasError
+            ? `Đồng bộ lỗi: ${cfg.last_error} (bấm để thử lại)`
+            : `Bấm để đồng bộ ngay (${cfg.device_name || "Thiết bị này"}${
+                cfg.last_sync_at ? ` · lần cuối ${formatDateShort(cfg.last_sync_at)}` : ""
+              })`
           : "Bấm để kết nối & đồng bộ dữ liệu giữa Linux, Windows và Android";
       }
       if (els.topbarSyncLabel) {
-        els.topbarSyncLabel.textContent = state.syncInFlight ? "Đang đồng bộ..." : "🔄 Đồng bộ";
+        els.topbarSyncLabel.textContent = state.syncInFlight
+          ? "Đang đồng bộ..."
+          : hasError
+          ? "⚠ Đồng bộ lỗi"
+          : "🔄 Đồng bộ";
       }
       if (els.chkSyncAuto) {
         els.chkSyncAuto.checked = isAutoSyncEnabled();
       }
       if (els.syncBadge) {
-        els.syncBadge.textContent = configured ? "Đã kết nối" : "Chưa kết nối";
-        els.syncBadge.className = configured ? "badge badge-ok" : "badge badge-muted";
+        if (!configured) {
+          els.syncBadge.textContent = "Chưa kết nối";
+          els.syncBadge.className = "badge badge-muted";
+        } else if (hasError) {
+          els.syncBadge.textContent = "Lỗi đồng bộ";
+          els.syncBadge.className = "badge badge-warn";
+        } else {
+          els.syncBadge.textContent = "Đã kết nối";
+          els.syncBadge.className = "badge badge-ok";
+        }
+      }
+      if (hasError && els.syncStatus && !els.syncStatus.textContent) {
+        setSyncStatus(`Lỗi đồng bộ gần nhất: ${cfg.last_error}`, "error");
       }
       if (els.btnSyncNow) {
         els.btnSyncNow.disabled = !configured || state.syncInFlight;
@@ -6390,6 +7759,7 @@
     const runCloudSyncNow = async ({ silent = false } = {}) => {
       if (state.syncInFlight) return null;
       state.syncInFlight = true;
+      state.lastSyncAttemptAtMs = Date.now();
       renderCloudSyncState(state.syncConfig);
       if (!silent) {
         setSyncStatus("Đang kết nối GitHub Gist riêng tư và gộp tiến độ 2 chiều...", "");
@@ -6479,10 +7849,8 @@
       if (!(state.syncConfig && state.syncConfig.configured)) return;
       if (state.syncInFlight) return;
       const nowMs = Date.now();
-      if (
-        state.lastSyncCompletedAtMs > 0 &&
-        nowMs - state.lastSyncCompletedAtMs < FOREGROUND_SYNC_COOLDOWN_MS
-      ) {
+      const lastMarkMs = Math.max(state.lastSyncCompletedAtMs, state.lastSyncAttemptAtMs);
+      if (lastMarkMs > 0 && nowMs - lastMarkMs < FOREGROUND_SYNC_COOLDOWN_MS) {
         return;
       }
       scheduleSilentAutoSync(delayMs);
@@ -6641,12 +8009,19 @@
       els.otaStatus.classList.toggle("is-ok", kind === "ok");
     };
 
+    const hasNativeAndroidRestart = () =>
+      Boolean(
+        typeof window !== "undefined" &&
+          window.AndroidBridge &&
+          typeof window.AndroidBridge.restartApp === "function"
+      );
+
     const renderOtaState = (st) => {
       state.otaStatusData = st || null;
       const supported = Boolean(st && st.supported);
       const hasOverride = Boolean(st && st.has_override);
       const pendingRestart = Boolean(st && st.pending_restart);
-      const restartSupported = Boolean(st && st.restart_supported);
+      const restartSupported = Boolean((st && st.restart_supported) || hasNativeAndroidRestart());
       const isFullMode = Boolean(st && st.mode === "full");
       if (els.otaBadge) {
         if (!supported) {
@@ -6771,7 +8146,7 @@
               ? ` (tải ${res.downloaded_count} tệp, giữ lại ${res.reused_count || 0} tệp không đổi)`
               : "";
           if (res.requires_restart) {
-            const canRestart = Boolean(res.status && res.status.restart_supported);
+            const canRestart = Boolean((res.status && res.status.restart_supported) || hasNativeAndroidRestart());
             const actionHint = canRestart
               ? " Bấm 'Khởi động lại để áp dụng' ngay bên trên để kích hoạt."
               : " Hãy đóng hoàn toàn và mở lại ứng dụng để kích hoạt toàn bộ tính năng mới.";
@@ -6803,6 +8178,10 @@
         renderOtaState(state.otaStatusData);
         setOtaStatus("Đang khởi động lại ứng dụng để kích hoạt phiên bản mới...", "ok");
         try {
+          if (hasNativeAndroidRestart()) {
+            window.AndroidBridge.restartApp();
+            return;
+          }
           await fetchJson("/api/update/restart", {
             method: "POST",
             headers: { "Content-Type": "application/json" },
@@ -6830,7 +8209,7 @@
           });
           renderOtaState(res.status);
           if (res.requires_restart) {
-            const canRestart = Boolean(res.status && res.status.restart_supported);
+            const canRestart = Boolean((res.status && res.status.restart_supported) || hasNativeAndroidRestart());
             const hint = canRestart
               ? " Bấm 'Khởi động lại để áp dụng' để trở về bản mặc định."
               : " Hãy đóng hoàn toàn và mở lại ứng dụng để quay về bản mặc định.";
@@ -6847,6 +8226,8 @@
         }
       });
     }
+
+    window.addEventListener("resize", syncStickyTopOffset, { passive: true });
 
     window.addEventListener("beforeunload", () => {
       stopInlineAudio();

@@ -300,6 +300,15 @@ a:hover {
   box-shadow: 0 0 0 3px var(--success-bg);
 }
 
+.topbar-sync-btn.is-error {
+  border-color: var(--danger);
+}
+
+.topbar-sync-btn.is-error .topbar-sync-dot {
+  background-color: var(--danger);
+  box-shadow: 0 0 0 3px var(--danger-bg);
+}
+
 .topbar-sync-btn.is-syncing {
   border-color: var(--primary);
   color: var(--primary-text);
@@ -3335,6 +3344,257 @@ html[data-theme="dark"] .option-label.split-option-label.selected.opt-wrong {
   opacity: 0.55;
 }
 
+/* ==========================================================================
+   STUDY4-Style Sticky Full Audio Bar, Part 2 Compact Toolbar & Group Strip
+   ========================================================================== */
+
+.full-audio-bar,
+.p2-listening-toolbar {
+  position: sticky;
+  top: calc(var(--sticky-top-offset, var(--header-height)) + 8px);
+  z-index: 30;
+  background-color: var(--bg-surface);
+  border: 1.5px solid var(--border-strong);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-sm);
+  display: flex;
+  flex-direction: column;
+  transition: border-color 0.16s ease, box-shadow 0.16s ease, background-color 0.16s ease;
+}
+
+.full-audio-bar {
+  padding: 12px 15px;
+  gap: 9px;
+}
+
+.full-audio-bar.is-playing {
+  border-color: var(--primary);
+  box-shadow: 0 4px 16px rgba(37, 99, 235, 0.15);
+}
+
+html[data-theme="dark"] .full-audio-bar.is-playing {
+  box-shadow: 0 4px 20px rgba(37, 99, 235, 0.3);
+}
+
+.full-audio-bar.is-missing,
+.p2-listening-toolbar.is-missing {
+  border-color: var(--warn-border);
+}
+
+.full-audio-top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
+.full-audio-play-btn {
+  min-height: 36px;
+  padding: 6px 14px;
+  font-size: 13.5px;
+  font-weight: 700;
+  flex-shrink: 0;
+}
+
+.full-audio-active-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 4px 11px;
+  border-radius: 999px;
+  background-color: var(--bg-subtle);
+  border: 1px solid var(--border);
+  color: var(--text-primary);
+  font-size: 13px;
+  font-weight: 700;
+  line-height: 1.35;
+}
+
+.full-audio-bar.is-playing .full-audio-active-badge {
+  background-color: var(--bg-selected);
+  border-color: var(--primary-soft);
+  color: var(--primary-text);
+}
+
+.full-audio-status-badge {
+  font-size: 11.5px;
+}
+
+.full-audio-toggles {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px 14px;
+  margin-left: auto;
+}
+
+.full-audio-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 12.5px;
+  font-weight: 600;
+  color: var(--text-secondary);
+  cursor: pointer;
+  user-select: none;
+}
+
+.full-audio-toggle:hover {
+  color: var(--text-primary);
+}
+
+.full-audio-toggle input[type="checkbox"] {
+  width: 15px;
+  height: 15px;
+  margin: 0;
+  accent-color: var(--primary);
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.full-audio-seek-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.full-audio-controls-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.full-audio-transport {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+}
+
+/* Part 2 Compact Listening Toolbar */
+.p2-listening-toolbar {
+  padding: 10px 14px;
+  gap: 8px;
+  border-radius: var(--radius-md);
+}
+
+.p2-toolbar-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+}
+
+.p2-toolbar-badges {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+}
+
+.p2-toolbar-toggles {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px 14px;
+  margin-left: auto;
+}
+
+/* Compact Group Audio Header (Part 3 / Part 4) */
+.group-audio-strip {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 9px 12px;
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+}
+
+.group-audio-strip-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.group-audio-strip-info {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
+.group-audio-strip-label {
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.group-audio-time-badge {
+  font-variant-numeric: tabular-nums;
+}
+
+.group-audio-strip-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+}
+
+.group-audio-jump-btn {
+  min-height: 32px;
+  padding: 4px 11px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.p2-full-jump-btn {
+  min-height: 28px;
+  padding: 3px 9px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+/* Active audio highlight on currently playing group or card */
+.passage-group,
+.question-card {
+  scroll-margin-top: calc(var(--sticky-top-offset, var(--header-height)) + 168px);
+}
+
+.passage-group.is-active-audio {
+  border-color: var(--primary);
+  background-color: var(--bg-selected);
+  box-shadow: 0 0 0 2px var(--primary-soft);
+  transition: border-color 0.16s ease, box-shadow 0.16s ease, background-color 0.16s ease;
+}
+
+.passage-group.is-active-audio .group-audio-strip {
+  border-color: var(--primary);
+}
+
+.question-card.is-active-audio {
+  border-color: var(--primary);
+  box-shadow: 0 0 0 2px var(--primary-soft);
+  transition: border-color 0.16s ease, box-shadow 0.16s ease;
+}
+
+@media (max-width: 900px) {
+  .full-audio-bar,
+  .p2-listening-toolbar {
+    top: calc(var(--sticky-top-offset, 108px) + 6px);
+    padding: 10px 12px;
+  }
+
+  .full-audio-toggles,
+  .p2-toolbar-toggles {
+    margin-left: 0;
+    width: 100%;
+  }
+}
+
 @media (max-width: 640px) {
   .qd-part-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -3348,6 +3608,49 @@ html[data-theme="dark"] .option-label.split-option-label.selected.opt-wrong {
   .inline-audio-status {
     margin-left: 0;
     width: 100%;
+  }
+
+  .full-audio-bar {
+    padding: 9px 10px;
+    gap: 7px;
+  }
+
+  .full-audio-play-btn {
+    flex: 1 1 auto;
+    min-height: 38px;
+  }
+
+  .full-audio-active-badge {
+    font-size: 12.5px;
+    max-width: 100%;
+  }
+
+  .full-audio-controls-row {
+    gap: 6px;
+  }
+
+  .full-audio-transport {
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  .full-audio-transport .inline-audio-jump-btn {
+    flex: 1 1 auto;
+    text-align: center;
+    padding: 5px 6px;
+    font-size: 11.5px;
+  }
+
+  .group-audio-strip {
+    padding: 8px 10px;
+  }
+
+  .group-audio-strip-actions {
+    width: 100%;
+  }
+
+  .group-audio-strip-actions .btn {
+    flex: 1 1 auto;
   }
 }
 
@@ -5546,6 +5849,20 @@ html[data-theme="dark"] .option-label.split-option-label.selected.opt-wrong {
     min-width: 44px;
     padding: 6px 10px;
     font-size: 13px;
+  }
+
+  .full-audio-bar .inline-audio-speed-btn,
+  .p2-listening-toolbar .inline-audio-speed-btn {
+    min-height: 32px;
+    min-width: 40px;
+    padding: 4px 8px;
+    font-size: 12px;
+  }
+
+  .p2-full-jump-btn {
+    min-height: 32px;
+    padding: 4px 10px;
+    font-size: 12.5px;
   }
 
   .backup-sync-actions,

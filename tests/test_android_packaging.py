@@ -86,11 +86,18 @@ class TestAndroidPackagingAndBoot(unittest.TestCase):
 
         file_kt = (_ANDROID_ROOT / "app/src/main/java/com/toeicstudy/app/AndroidFileBridge.kt").read_text(encoding="utf-8")
         self.assertIn("fun exportTextFile(", file_kt)
+        self.assertIn("fun restartApp()", file_kt)
         self.assertIn("FileProvider.getUriForFile", file_kt)
+
+        mgr_kt = (_ANDROID_ROOT / "app/src/main/java/com/toeicstudy/app/LocalServerManager.kt").read_text(encoding="utf-8")
+        self.assertIn("fun restartServer(", mgr_kt)
+        self.assertIn("hasPendingOtaRestart(", mgr_kt)
+        self.assertIn('"restart_server"', mgr_kt)
 
         main_kt = (_ANDROID_ROOT / "app/src/main/java/com/toeicstudy/app/MainActivity.kt").read_text(encoding="utf-8")
         self.assertIn('addJavascriptInterface(tts, "AndroidTTS")', main_kt)
         self.assertIn('addJavascriptInterface(AndroidFileBridge(this), "AndroidBridge")', main_kt)
+        self.assertIn("fun restartLocalServerAndReload()", main_kt)
         self.assertIn("onShowFileChooser", main_kt)
         self.assertIn("TOEICBridge.handleBack()", main_kt)
 
@@ -228,6 +235,94 @@ class TestAndroidPackagingAndBoot(unittest.TestCase):
             with self.assertRaises(ValueError):
                 boot_mod.extract_bundle_zip(evil_zip, root / "bundle", "fp_evil")
             self.assertFalse((root / "escaped.txt").exists())
+
+    def test_android_boot_restarts_and_activates_pending_full_ota_in_process(self) -> None:
+        import shutil
+        import subprocess
+        import sys
+
+        with tempfile.TemporaryDirectory(prefix="toeic_android_ota_restart_") as tmp:
+            root = Path(tmp)
+            bundle_dir = root / "bundle"
+            data_dir = root / "data"
+            (bundle_dir / "toeic_web").mkdir(parents=True)
+            shutil.copytree(_REPO_ROOT / "toeic_web" / "static", bundle_dir / "toeic_web" / "static")
+            (bundle_dir / "toeic_plan" / "packs").mkdir(parents=True)
+            (bundle_dir / "toeic_plan" / "sources").mkdir(parents=True)
+            shutil.copy2(_REPO_ROOT / "toeic_plan" / "error_log.json", bundle_dir / "toeic_plan" / "error_log.json")
+            (bundle_dir / ".fingerprint").write_text("lite:android_restart_test\n", encoding="utf-8")
+            data_dir.mkdir(parents=True)
+
+            # Prepare a staged Full-OTA runtime override directory that marks translator.py
+            ov_runtime = data_dir / "overrides" / "runtime"
+            (ov_runtime / "toeic_web").mkdir(parents=True)
+            for py_src in (_REPO_ROOT / "toeic_web").glob("*.py"):
+                shutil.copy2(py_src, ov_runtime / "toeic_web" / py_src.name)
+            shutil.copytree(_REPO_ROOT / "toeic_web" / "static", ov_runtime / "toeic_web" / "static")
+            shutil.copytree(bundle_dir / "toeic_plan", ov_runtime / "toeic_plan")
+            (ov_runtime / "toeic_web" / "translator.py").write_text(
+                (_REPO_ROOT / "toeic_web" / "translator.py").read_text(encoding="utf-8")
+                + '\nANDROID_OTA_RELOAD_MARKER = "RELOADED_OK"\n',
+                encoding="utf-8",
+            )
+
+            script = (
+                "import json, sys, urllib.request\n"
+                "from pathlib import Path\n"
+                f"sys.path.insert(0, {str(_REPO_ROOT)!r})\n"
+                f"sys.path.insert(0, {str(_ANDROID_ROOT / 'python')!r})\n"
+                "import toeic_android_boot as boot\n"
+                f"bundle_dir = Path({str(bundle_dir)!r})\n"
+                f"data_dir = Path({str(data_dir)!r})\n"
+                "# First boot BEFORE ota_state marks pending_restart (temporarily hide override)\n"
+                "ov = data_dir / 'overrides' / 'runtime'\n"
+                "ov_hidden = data_dir / 'overrides' / '.runtime_hidden'\n"
+                "ov.rename(ov_hidden)\n"
+                "url1 = boot.start_server(str(bundle_dir), str(data_dir))\n"
+                "import toeic_web.translator as tr1\n"
+                "marker_before = getattr(tr1, 'ANDROID_OTA_RELOAD_MARKER', None)\n"
+                "# Now stage Full-OTA with pending_restart=True while server is still alive\n"
+                "ov_hidden.rename(ov)\n"
+                "(data_dir / 'ota_state.json').write_text(json.dumps({\n"
+                "    'version': 2,\n"
+                "    'applied_sha': '1234567890abcdef1234567890abcdef12345678',\n"
+                "    'base_bundle_fingerprint': 'lite:android_restart_test',\n"
+                "    'pending_restart': True,\n"
+                "    'runtime_active': False,\n"
+                "}), encoding='utf-8')\n"
+                "# Calling start_server again (simulating Back-exit + reopen) must detect pending_restart and reload\n"
+                "url2 = boot.start_server(str(bundle_dir), str(data_dir))\n"
+                "import toeic_web.translator as tr2\n"
+                "marker_after_reopen = getattr(tr2, 'ANDROID_OTA_RELOAD_MARKER', None)\n"
+                "# Explicit restart_server() (simulating 1-tap button) must also succeed cleanly\n"
+                "url3 = boot.restart_server(str(bundle_dir), str(data_dir))\n"
+                "opener = urllib.request.build_opener(urllib.request.ProxyHandler({}))\n"
+                "with opener.open(f'{url3}/api/health', timeout=5) as resp:\n"
+                "    health_ok = json.loads(resp.read().decode('utf-8')).get('ok')\n"
+                "boot.stop_server()\n"
+                "st = json.loads((data_dir / 'ota_state.json').read_text(encoding='utf-8'))\n"
+                "print(json.dumps({\n"
+                "    'marker_before': marker_before,\n"
+                "    'marker_after_reopen': marker_after_reopen,\n"
+                "    'health_ok': health_ok,\n"
+                "    'pending_restart_after': st.get('pending_restart'),\n"
+                "    'runtime_active_after': st.get('runtime_active'),\n"
+                "    'urls_distinct': len({url1, url2, url3}) >= 2,\n"
+                "}))\n"
+            )
+            proc = subprocess.run(
+                [sys.executable, "-c", script],
+                capture_output=True,
+                text=True,
+                check=True,
+                timeout=30,
+            )
+            res = json.loads(proc.stdout.strip().splitlines()[-1])
+            self.assertIsNone(res["marker_before"])
+            self.assertEqual(res["marker_after_reopen"], "RELOADED_OK")
+            self.assertTrue(res["health_ok"])
+            self.assertFalse(res["pending_restart_after"])
+            self.assertTrue(res["runtime_active_after"])
 
 
 if __name__ == "__main__":
